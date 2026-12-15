@@ -1,0 +1,105 @@
+{
+  "vw": 320,
+  "vh": 800,
+  "scrollWidth": 341,
+  "overflowPx": 21,
+  "offenderCount": 8,
+  "offenders": [
+    {
+      "tag": "DIV",
+      "cls": "w-full green-pink-gradient p-[1px] rounded-[20px] ",
+      "right": 181,
+      "left": -76
+    },
+    {
+      "tag": "DIV",
+      "cls": "bg-tertiary rounded-[40px] py-5 px-12 min-h-[280px",
+      "right": 180,
+      "left": -75
+    },
+    {
+      "tag": "H3",
+      "cls": " text-gray-100    hover:first-letter:text-orange-5",
+      "right": 132,
+      "left": -27
+    },
+    {
+      "tag": "DIV",
+      "cls": "w-full green-pink-gradient p-[1px] rounded-[20px] ",
+      "right": 181,
+      "left": -76
+    },
+    {
+      "tag": "DIV",
+      "cls": "bg-tertiary rounded-[40px] py-5 px-12 min-h-[280px",
+      "right": 180,
+      "left": -75
+    },
+    {
+      "tag": "H3",
+      "cls": " text-gray-100    hover:first-letter:text-orange-5",
+      "right": 132,
+      "left": -27
+    },
+    {
+      "tag": "DIV",
+      "cls": "w-full green-pink-gradient p-[1px] rounded-[20px] ",
+      "right": 181,
+      "left": -76
+    },
+    {
+      "tag": "DIV",
+      "cls": "bg-tertiary rounded-[40px] py-5 px-12 min-h-[280px",
+      "right": 180,
+      "left": -75
+    }
+  ],
+  "canvasCount": 8,
+  "canvasCss": [
+    [
+      112,
+      112
+    ],
+    [
+      112,
+      112
+    ],
+    [
+      112,
+      112
+    ],
+    [
+      112,
+      112
+    ],
+    [
+      112,
+      112
+    ],
+    [
+      112,
+      112
+    ],
+    [
+      305,
+      1722
+    ],
+    [
+      257,
+      350
+    ]
+  ],
+  "brokenImages": 0,
+  "navPresent": true,
+  "sectionIds": [
+    "hero",
+    "about",
+    "work",
+    "tech",
+    "works",
+    "certificates",
+    "profiles",
+    "contact",
+    "footer"
+  ]
+}

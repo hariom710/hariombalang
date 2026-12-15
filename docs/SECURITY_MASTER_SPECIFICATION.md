@@ -1,0 +1,31 @@
+# Security Master Specification
+
+Version 1.0 | 2026-12-15 | Planning baseline `a7af6ffc2f3fb9d994074609d1bad42278a11597`
+
+## Authority and evidence
+
+Repository: `hariom710/hariombalang`, branch `main`; owner-confirmed production URL: https://hariombalang.netlify.app/. Read root `AGENTS.md` v1.2 and `FRONTEND_MASTER_SPECIFICATION.md`. Latest explicit owner instructions prevail over historical recommendations. Source: supplied frontend specification v1.0 and Phase 00 discovery report; their VERIFIED labels mean reported verification by OpenCode, not independent execution here. Revalidate against current checkout. All new methods and targets are proposals unless explicitly approved.
+
+Preserve every existing animation, feature, original asset and file; no deletion, static 3D substitution, new mobile restrictions, quality reduction or light/theme switching. Reduced motion only on explicit visitor preference. No production deployment or deployment-triggering push without approval. Record before/after evidence, failures and rollback.
+
+## Reported baseline
+
+Baseline `npm audit --json` executed successfully at `a7af6ff`: 42 findings (2 critical, 22 high, 17 moderate, 1 low). Command success is **not** security acceptance; the security gate is currently `FAIL` pending compatible remediation. Exact advisory IDs and dependency paths are available in audit JSON output; regenerate before remediation. No repository CSP/header configuration reported; deployed headers unverified. EmailJS public identifiers are not secrets; configuration drift reported. External links require review.
+
+## Remediation workflow
+
+1. Capture `npm audit --json`, production-only audit, dependency tree and lockfile; distinguish runtime exposure from development tooling.
+2. Record advisory, affected range, dependency path, exploitability, fix version and residual risk. Prioritize exploitable critical/high findings.
+3. Upgrade compatible groups incrementally; never blindly run forced audit fixes. Verify React/Three/R3F peer compatibility, build, lint and animation suite.
+4. Inspect tracked files and built bundles for genuine credentials without printing secrets. Vite public variables are not secret storage. Preserve EmailJS behavior with mocked submissions.
+5. Validate form input, duplicate submission handling and provider-side abuse controls; do not claim client validation prevents abuse. Review external links for noopener and safe URL handling.
+6. Evaluate CSP in report-only mode in authorized environment; inventory fonts, images, WebGL assets, workers, EmailJS endpoints and inline scripts. Avoid blanket unsafe allowances; verify graphics and form compatibility. Evaluate referrer policy, MIME sniffing and framing restrictions.
+7. Use least-privilege CI permissions, pinned trusted actions and lockfile-based installs. Never expose production secrets to untrusted builds.
+
+## Acceptance and rollback
+
+Re-run audit and record before/after advisory IDs, build and regression results. Aim for zero critical/high vulnerabilities where compatible; document exceptions and mitigations, never hide them. Restore prior compatible lockfile/config through scoped changes if regression occurs. Production headers or hosting changes require approval.
+
+## Tracking
+
+FE-I-07, FE-I-13, FE-I-21 and external-link review; Phase 04/05/18. No security remediation executed in this package.

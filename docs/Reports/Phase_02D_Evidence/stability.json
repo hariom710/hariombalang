@@ -1,0 +1,9 @@
+{
+  "phase": "02D",
+  "method": "isolated production-preview browser context; scroll through sections, repeated viewport transitions, then 6s idle",
+  "heapMB": {"start":45,"afterScroll":35,"afterResize":66,"after6s":48},
+  "framesIn2s": 268,
+  "final": {"canvas":16,"webgl2Contexts":16,"navigationEntries":1,"domNodes":647},
+  "consoleErrors": ["THREE.BufferGeometry.computeBoundingSphere(): Computed radius is NaN (FE-I-01)"],
+  "interpretation": "No monotonic heap growth observed across sampled points; cannot conclude absence of leak from four samples. No reload, no canvas accumulation, no unexpected context loss beyond known boundary behavior. Frame progression observed (268 rAF callbacks in 2s)."
+}

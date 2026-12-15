@@ -1,0 +1,17 @@
+{
+  "phase": "02C",
+  "method": "isolated Playwright browser context; WEBGL_lose_context on one technology-ball canvas",
+  "observed": {
+    "desktopCanvases": 16,
+    "desktopWebgl2Contexts": 16,
+    "mobileCanvases": 8,
+    "mobileWebgl2Contexts": 8,
+    "contextLossEventsAt768Boundary": 8,
+    "loseExtensionSupported": true,
+    "eventsAfterLoseRestore": ["lost", "restored"],
+    "canvasCountAfterRestore": 16,
+    "sceneMotionAfterRestore": false
+  },
+  "classification": "Browser restores the WebGL context automatically; application renderer does not resume Float animation. FE-I-18 remains open. 16 contexts is an observed count, not a proven hardware limit.",
+  "limitation": "Controlled context loss was performed only on the local test page, never on a production site. Restore-event delivery does not prove application-level renderer recovery."
+}

@@ -1,0 +1,53 @@
+# Owner Decision Register
+
+Version 1.0 | 2026-12-15 | Planning baseline `a7af6ffc2f3fb9d994074609d1bad42278a11597`
+
+## Authority and evidence
+
+Repository: `hariom710/hariombalang`, branch `main`; owner-confirmed production URL: https://hariombalang.netlify.app/. Read root `AGENTS.md` v1.2 and `FRONTEND_MASTER_SPECIFICATION.md`. Latest explicit owner instructions prevail over historical recommendations. Source: supplied frontend specification v1.0 and Phase 00 discovery report; their VERIFIED labels mean reported verification by OpenCode, not independent execution here. Revalidate against current checkout. All new methods and targets are proposals unless explicitly approved.
+
+Preserve every existing animation, feature, original asset and file; no deletion, static 3D substitution, new mobile restrictions, quality reduction or light/theme switching. Reduced motion only on explicit visitor preference. No production deployment or deployment-triggering push without approval. Record before/after evidence, failures and rollback.
+
+## Decision ledger
+
+| ID | Decision | Status | Constraint / next action |
+|---|---|---|---|
+| D01 | Enhance existing design | Approved | Apple-inspired dark immersive identity |
+| D02 | Preserve all animations | Mandatory | No deletion, disabling, static substitution or degradation |
+| D03 | Rendering architecture | Conditionally approved | Identical visual and interaction behavior; PoC first |
+| D04 | Asset optimization | Approved | Retain originals; no perceptible loss |
+| D05 | Progressive loading | Approved | Full experience when section reached |
+| D06 | Technology modernization | Approved | Compatible incremental modernization authorized in appropriate phases with regression and animation parity; no repeated owner approval |
+| D07 | Accessibility | Approved | Explicit visitor reduced-motion preference only |
+| D08 | Useful new features | Approved in principle | Justified scope; verify content |
+| D09 | Git branch | Approved | main supersedes old branch |
+| D10 | Production deployment | Restricted | Explicit approval required |
+| D11 | Light/dark switching | Rejected | Dark only, no toggle or system color detection |
+| D12 | Chrome responsiveness | Mandatory | 320–3840 checkpoints and live resize |
+| D13 | File deletion | Restricted | Explicit approval required |
+| D14 | Production URL | Confirmed / closed | https://hariombalang.netlify.app/; live reachability and auto-deploy remain separate technical verifications (OD-09) |
+| D15 | Restore mobile computer | Conditionally approved (OD-05) | Later implementation phase; feasibility, visual parity, reliability, responsiveness and performance verification required; no Phase 01B work |
+| D16 | Restore all mobile balls | Conditionally approved (OD-06) | Later implementation phase; all 13 animated balls restored only after feasibility/parity verification; no new mobile restrictions; no Phase 01B work |
+| D17 | Hidden Feedbacks | Approved status quo (OD-07) | Preserve but keep unmounted/hidden; no fabricated testimonials; activation requires separate owner decision and verified content |
+| D18 | Netlify auto-deploy | Open verification action (OD-09) | Not an owner preference; verify before any push; production deployment remains unauthorized |
+| D19 | EmailJS config migration | Pending implementation scope | Public IDs vs secrets; preserve behavior |
+| D20 | Specific dependency upgrades | Authorized in phase scope (OD-08) | Compatible testing tools in Phase 02; other upgrades per phase with compatibility/regression evidence; avoid unnecessary packages |
+
+## Phase 01B owner decisions (OD-01…OD-09)
+
+| ID | Decision | Status | Recorded effect |
+|---|---|---|---|
+| OD-01 | Historical documentation relocation | Approved | 12 reports retained at `docs/Reports/`, byte-identical to HEAD; no restore/delete/modify; active references updated. |
+| OD-02 | AGENTS.md reconciliation | Approved | v1.2 with all 51 sections and 12 Section 51 subsections preserved. |
+| OD-03 | Historical master requirements | Approved | Superseded-requirements notice added; original text preserved. |
+| OD-04 | Active implementation roadmap | Approved | `docs/MASTER_IMPLEMENTATION_ROADMAP.md` designated active; historical roadmap preserved in `docs/Reports/`. |
+| OD-05 | Mobile 3D computer restoration | Conditionally approved | Later phase only; feasibility, visual parity, reliability, responsiveness and performance verification; no Phase 01B implementation. |
+| OD-06 | All 13 mobile technology balls | Conditionally approved | Same gates as OD-05; no new mobile restrictions. |
+| OD-07 | Feedbacks.jsx | Approved status quo | Preserved but unmounted/hidden; no fabricated testimonials; activation needs separate decision. |
+| OD-08 | Testing dependencies | Approved for Phase 02 | Justified, compatible tools only; none installed in Phase 01B; lockfile integrity preserved. |
+| OD-09 | Deployment protection | Confirmed restriction | Production URL confirmed; canonical decision closed; no deploy/hosting change; Netlify auto-deploy trigger still unverified. |
+| OD-10 | Commit and push authorization | Approved (Phase 02D onward) | Reviewed commits and normal fast-forward pushes to GitHub `main` at the end of verified phases; supersedes ordinary commit/push prohibitions only; requires origin/branch/remote verification and Netlify deployment-trigger safety check; no force push, branch creation, destructive Git, unrelated changes, deployment or hosting changes. If trigger status is unverified, retain local commit and stop before pushing. |
+
+## Change control
+
+Record date, exact owner instruction, affected requirements, phase, impact and superseded decision. Do not treat a recommendation as approval. Do not repeatedly ask for routine decisions already authorized. Explicit deployment and deletion restrictions remain in force.

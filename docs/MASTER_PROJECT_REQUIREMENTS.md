@@ -5,6 +5,18 @@
 > **Baseline commit:** `7f3a0c939a7c6fa2ce6ce96c0bd1582f42855e99`  
 > **Source documents:** DOC-01…DOC-06 (historical investigation records). This document converts those findings into implementation requirements.  
 > **Authority rule:** After approval, this file supersedes conflicting recommendations in DOC-01…DOC-06. Historical evidence remains preserved but is not automatically executable.
+>
+> **Phase 01B authority notice (OD-03):** This draft remains PROPOSED and is not executable. Conflicting historical clauses below are SUPERSEDED by `AGENTS.md` v1.3 and owner decisions OD-01…OD-10. Original historical text is preserved unchanged. OD-10 authorizes reviewed commits and normal fast-forward pushes to GitHub `main` at verified phase boundaries, subject to deployment-trigger verification; it does not authorize deployment, force pushes, branches, destructive Git operations or unrelated changes.
+>
+> **Superseded-requirements mapping (historical clauses not executable):**
+> - Static posters / static Earth / static stars replacing live 3D (§§53–54, 56, 61, 66) → preserve live 3D (`AGENTS.md` §04).
+> - Replace 13 technology balls with icon grid / zero WebGL contexts (§55 and context targets) → preserve 13 animated balls (`AGENTS.md` §04; OD-06).
+> - Mandatory zero/single context targets (§§53–56, 66) → no forced context count at the expense of animations (`AGENTS.md` §13).
+> - Remove Typewriter / rotating roles / animation libraries for bundle size (§§64–65, 55) → preserve all animations (`AGENTS.md` §§04, 19).
+> - Light/dark theme options (historical UI/UX matrix) → dark-only (`AGENTS.md` §08).
+> - Delete unused assets/components (historical issue register) → asset/file preservation (`AGENTS.md` §06; OD-01, OD-07).
+> - Responsive range capped at 2560 → full 320–3840 plus live resize (`AGENTS.md` §§11–12).
+> - Additional implementation branches/worktrees → `main` only (`AGENTS.md` §34; OD-04).
 
 ---
 

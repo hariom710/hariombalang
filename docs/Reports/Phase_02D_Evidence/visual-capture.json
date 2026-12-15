@@ -1,0 +1,8 @@
+{
+  "phase": "02D",
+  "source": "production preview localhost:4174 after npm run build (13.95s)",
+  "conditions": "Chrome channel, DPR 1, normal motion enabled, fonts.ready + 2 RAF stabilization, CSS-pixel screenshots",
+  "captured": ["visual/width-320.png","visual/width-390.png","visual/width-640.png","visual/width-768.png","visual/width-820.png","visual/width-1024.png","visual/width-1440.png","visual/width-1920.png","visual/width-2560.png","visual/width-3840.png","visual/fullpage-1440.png"],
+  "blocked": [{"item":"fullpage-390.png","reason":"Playwright Page.captureScreenshot protocol error on full-page mobile capture; viewport width-390.png captured successfully"}],
+  "defect_focus": {"navbar": "width-640.png and width-768.png document FE-I-30 overlap range", "overflow": "width-320.png / width-390.png document FE-I-27", "ultrawide": "width-2560.png documents FE-I-28 Earth canvas positioning"}
+}

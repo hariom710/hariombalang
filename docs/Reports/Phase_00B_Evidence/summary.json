@@ -1,0 +1,40 @@
+{
+  "phase": "00B",
+  "date": "2026-12-15",
+  "baseline_commit": "a7af6ffc2f3fb9d994074609d1bad42278a11597",
+  "mode": "production preview at http://localhost:4173/",
+  "environment": {
+    "os": "Windows 11 Home Single Language 10.0.26300",
+    "node": "22.21.1",
+    "npm": "11.11.0",
+    "ram_total_gb": 7.34,
+    "gpu": "ANGLE (AMD Radeon(TM) Graphics, Direct3D11)",
+    "browser": "Chromium via Playwright; exact version not queried"
+  },
+  "responsive_matrix": {
+    "widths": [320,360,375,390,414,430,480,600,768,820,912,1024,1280,1366,1440,1536,1920,2560,3840],
+    "page_horizontal_overflow_px": {"320-600":21,"768-3840":0},
+    "canvas_count": {"320-768":8,"820-3840":16},
+    "broken_images": 0,
+    "section_ids": ["hero","about","work","tech","works","certificates","profiles","contact","footer"],
+    "ultrawide_defect": "at 2560px Earth canvas right edge ~2931px (371px beyond viewport); page scroll suppressed by overflow-hidden wrapper"
+  },
+  "live_transitions": {
+    "sequence": ["1280x720","390x844","820x1180","1280x720","449x800","451x800","767x800","769x800","1280x720","1920x1080","1280x720"],
+    "navigation_entries": 1,
+    "canvas_counts": [16,8,16,16,8,8,8,16,16,16,16],
+    "webgl_context_lost_events": 8,
+    "heap_mb_range": [38,55],
+    "reload": false
+  },
+  "performance": {
+    "desktop_cold_local": {"fcp_ms":428,"lcp_ms":428,"cls":0.0004,"ttfb_ms":9,"dcl_ms":305,"load_ms":307,"requests":90,"transfer_mb":19.8,"long_tasks_ms":[215,949],"canvas":16,"heap_mb":53},
+    "desktop_warm_local": {"fcp_ms":320,"lcp_ms":320,"cls":0,"ttfb_ms":12,"dcl_ms":157,"load_ms":158,"requests":105,"transfer_mb":1.22,"long_tasks_ms":[101,157,646],"canvas":16,"heap_mb":80},
+    "mobile_emulated_throttled_cold": {"viewport":[390,844],"dpr":1,"latency_ms":150,"download_kbps":160,"cpu_rate":4,"fcp_ms":3384,"lcp_ms":3384,"cls":0.0103,"ttfb_ms":153,"dcl_ms":2947,"load_ms":2951,"requests":30,"transfer_mb":0.62,"long_task_count":28,"canvas":8,"heap_mb":59},
+    "caveat": "single run per condition; local preview, no field data; not physical-device performance; no synthetic INP"
+  },
+  "build": {"success":true,"seconds":15.08,"modules":1548,"output_files":104,"output_bytes":23369028,"warning":"three chunk 879.01 kB > 500 kB"},
+  "animation": {"running_css_animations":56,"typewriter_changed":true,"scroll_dot_changed":true,"rotating_border_changed":true,"reduced_motion_emulated_changed":true,"reduced_motion_ignored":true},
+  "webgl": {"desktop_canvas_count":16,"desktop_webgl2_contexts":16,"mobile_canvas_count":8,"mobile_webgl2_contexts":8,"context_loss_at_breakpoint":8,"renderer":"ANGLE AMD Radeon Direct3D11"},
+  "functional": {"anchor_scroll_y":836,"mobile_menu_open":"flex","escape_closes_menu":false,"form_required_fields":["name","email","message"],"target_blank_without_noopener":0,"contact_delivery":"NOT TESTED"}
+}

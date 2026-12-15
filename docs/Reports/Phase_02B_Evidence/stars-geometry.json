@@ -1,0 +1,16 @@
+{
+  "phase": "02B addendum",
+  "method": "read-only Node reproduction of Stars.jsx:10 and maath inSphere",
+  "source_reference": "src/components/canvas/Stars.jsx:10 (Float32Array(5000)); :23 (stride={3}); node_modules/maath/dist/index-43782085.esm.js:431-444 (writes 3 floats per point)",
+  "bufferLengthFloats": 5000,
+  "attributeItemSize": 3,
+  "attributeCount": 1666.6666666666667,
+  "completeXYZGroups": 1666,
+  "trailingFloats": 2,
+  "floatsNeededFor5000Points": 15000,
+  "nanValuesInBuffer": 0,
+  "infinityValuesInBuffer": 0,
+  "boundingSphereRadius": null,
+  "error": "THREE.BufferGeometry.computeBoundingSphere(): Computed radius is NaN. The \"position\" attribute is likely to have NaN values.",
+  "interpretation": "No NaN/Infinity values exist in the source buffer. The fractional BufferAttribute.count (5000/3) makes computeBoundingSphere read past the last complete XYZ group, producing NaN in center.z and radius. Actual complete visible points: 1666, not 5000. Intended density is unverified; do not assume 5000."
+}

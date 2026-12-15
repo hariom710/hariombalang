@@ -1,0 +1,66 @@
+{
+  "phase": "02B addendum",
+  "environment": "production preview localhost:4174, Chrome channel, 1280x720, no throttling",
+  "observation": "Owner observed Three.js geometry and WebGL texture errors after opening DevTools with F12. Automated phase used viewport resize as an analogous trigger; it is not claim-equivalent to DevTools docking.",
+  "phaseTotals_consoleWrapper": [
+    {"phase": "initial-load", "count": 1},
+    {"phase": "scroll", "count": 1},
+    {"phase": "resize-1280", "count": 1},
+    {"phase": "resize-390", "count": 1},
+    {"phase": "resize-820", "count": 1},
+    {"phase": "resize-1280-return", "count": 1}
+  ],
+  "uniqueMessages": [
+    {
+      "level": "error",
+      "text": "THREE.BufferGeometry.computeBoundingSphere(): Computed radius is NaN. The \"position\" attribute is likely to have NaN values.",
+      "frequency_pageConsole": 1,
+      "frequency_consoleWrapper": 6,
+      "firstPhase": "initial-load",
+      "stack": "computeBoundingSphere -> _u.intersectsObject (three chunk 974bdb8c)",
+      "affectedScene": "Stars (Points geometry from Float32Array(5000), stride 3)",
+      "classification": "application defect FE-I-01"
+    },
+    {
+      "level": "warning",
+      "text": "WebGL: INVALID_VALUE: texSubImage2D: bad image data",
+      "frequency": 3,
+      "phases": ["scroll", "resize-1280", "resize-1280-return"],
+      "sourceLocation": "three chunk 974bdb8c line 3553",
+      "classification": "browser/WebGL warning during texture upload; suspected SVG decal textures FE-I-02"
+    },
+    {
+      "level": "warning",
+      "text": "[.WebGL-*] GL_INVALID_OPERATION: glTexImage2DRobustANGLE: Texture is immutable.",
+      "frequency": 3,
+      "phases": ["scroll", "resize-1280", "resize-1280-return"],
+      "sourceLocation": "browser/driver level",
+      "classification": "browser/driver-level WebGL warning; suspected re-upload after context lifecycle event FE-I-18"
+    },
+    {
+      "level": "log",
+      "text": "THREE.WebGLRenderer: Context Lost.",
+      "frequency": 8,
+      "phase": "resize-390",
+      "classification": "expected lifecycle at ≤768px unmount boundary; FE-I-18 lacks restore handling"
+    }
+  ],
+  "textureUploadInstrumentation": {
+    "method": "isolated new browser context; WebGL2 texSubImage2D wrapper recorded only image source and dimensions, then delegated to original; not part of performance measurements",
+    "callsCaptured": 63,
+    "imageBitmaps128x128": 54,
+    "svgImageUploads": [
+      "html5-482ade7f.svg 800x800",
+      "css-79f0f6aa.svg 800x800",
+      "javascript-bc4de72d.svg 150x150",
+      "typescript-0c9b7280.svg 800x800",
+      "reactjs-468c849b.svg 800x800",
+      "redux-bfa45a3d.svg 800x800",
+      "tailwind-9dcfbd9e.svg 800x800",
+      "nodejs-adc3fa63.svg 800x800",
+      "mongodb-a109ba15.svg 800x800"
+    ],
+    "limitation": "Instrumentation identifies uploads, not which exact upload emitted the 3 warnings. Three warnings among 63 uploads; do not attribute all SVG uploads as defective without further Phase 03 root-cause work."
+  },
+  "classification": "FE-I-01 confirmed application defect; FE-I-02 confirmed warning with suspected SVG decal source; FE-I-18 relevant to context-loss/re-upload behavior; no browser or driver defect proven."
+}

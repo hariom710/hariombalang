@@ -1,0 +1,46 @@
+{
+  "phase": "02D",
+  "environment": {
+    "commit": "a7af6ff",
+    "mode": "production build served by vite preview at localhost:4174",
+    "node": "22.21.1",
+    "npm": "11.11.0",
+    "os": "Windows 11 Home Single Language 10.0.26300",
+    "browser": "local Chrome channel via Playwright 1.55.1",
+    "gpu": "ANGLE AMD Radeon Direct3D11",
+    "ramGB": 7.34
+  },
+  "conditions": {
+    "desktop": {"viewport": "1280x720", "dpr": 1, "network": "unthrottled", "cpu": "1x"},
+    "mobile": {"viewport": "390x844", "dpr": 1, "latencyMs": 150, "downloadKbps": 160, "uploadKbps": 75, "cpu": "4x", "note": "desktop emulation, not physical device"}
+  },
+  "runs": {
+    "desktop-cold": [
+      {"fcp":580,"lcp":580,"cls":0.0033,"ttfb":4,"dcl":326,"load":326,"requests":90,"transferMB":19.8,"maxLongTask":490,"heapMB":30,"canvas":16},
+      {"fcp":576,"lcp":576,"cls":0.0033,"ttfb":3,"dcl":304,"load":305,"requests":90,"transferMB":19.8,"maxLongTask":612,"heapMB":32,"canvas":16},
+      {"fcp":680,"lcp":680,"cls":0.0033,"ttfb":3,"dcl":415,"load":416,"requests":90,"transferMB":19.8,"maxLongTask":644,"heapMB":31,"canvas":16}
+    ],
+    "desktop-warm": [
+      {"fcp":2376,"lcp":2376,"cls":0,"ttfb":3,"dcl":2248,"load":2248,"requests":105,"transferMB":1.22,"maxLongTask":1315,"heapMB":63,"canvas":16},
+      {"fcp":916,"lcp":916,"cls":0,"ttfb":4,"dcl":792,"load":792,"requests":105,"transferMB":1.22,"maxLongTask":725,"heapMB":56,"canvas":16},
+      {"fcp":552,"lcp":552,"cls":0,"ttfb":3,"dcl":446,"load":446,"requests":105,"transferMB":1.22,"maxLongTask":632,"heapMB":63,"canvas":16}
+    ],
+    "mobile-cold": [
+      {"fcp":3932,"lcp":3932,"cls":0.0052,"ttfb":152,"dcl":2783,"load":2789,"requests":30,"transferMB":0.62,"longTaskCount":15,"maxLongTask":807,"heapMB":12,"canvas":8},
+      {"fcp":3864,"lcp":3864,"cls":0.0052,"ttfb":152,"dcl":2770,"load":2777,"requests":30,"transferMB":0.62,"longTaskCount":14,"maxLongTask":771,"heapMB":12,"canvas":8},
+      {"fcp":3888,"lcp":3888,"cls":0.0052,"ttfb":152,"dcl":2770,"load":2776,"requests":30,"transferMB":0.62,"longTaskCount":16,"maxLongTask":780,"heapMB":12,"canvas":8}
+    ],
+    "mobile-warm": [
+      {"fcp":1332,"lcp":1332,"cls":0.0049,"ttfb":618,"dcl":1018,"load":1020,"requests":27,"transferMB":0.24,"longTaskCount":5,"maxLongTask":205,"heapMB":12,"canvas":8},
+      {"fcp":1316,"lcp":1316,"cls":0.0049,"ttfb":648,"dcl":1018,"load":1020,"requests":27,"transferMB":0.24,"longTaskCount":5,"maxLongTask":198,"heapMB":12,"canvas":8},
+      {"fcp":1328,"lcp":1328,"cls":0.0049,"ttfb":630,"dcl":1004,"load":1006,"requests":27,"transferMB":0.24,"longTaskCount":6,"maxLongTask":220,"heapMB":12,"canvas":8}
+    ]
+  },
+  "medians": {
+    "desktop-cold": {"fcp":580,"lcp":580,"cls":0.0033,"ttfb":3,"dcl":326,"load":326,"transferMB":19.8},
+    "desktop-warm": {"fcp":916,"lcp":916,"cls":0,"ttfb":3,"dcl":792,"load":792,"transferMB":1.22},
+    "mobile-cold": {"fcp":3888,"lcp":3888,"cls":0.0052,"ttfb":152,"dcl":2770,"load":2777,"transferMB":0.62},
+    "mobile-warm": {"fcp":1328,"lcp":1328,"cls":0.0049,"ttfb":630,"dcl":1018,"load":1020,"transferMB":0.24}
+  },
+  "limitations": ["Lighthouse performance score unavailable from tool", "TBT not directly measured; long tasks reported", "No field Core Web Vitals", "No physical-device GPU metrics", "Mobile transfer measured over 7s after load; deferred resources after that not included"]
+}

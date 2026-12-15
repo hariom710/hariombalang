@@ -1,0 +1,49 @@
+{
+  "phase": "02C",
+  "commands": {
+    "unit": "npm run test:unit",
+    "browser": "npm run test:e2e",
+    "combined": "npm test"
+  },
+  "counts": {
+    "unitTotal": 10,
+    "unitNormalPass": 8,
+    "unitExpectedFailures": 2,
+    "e2eTotal": 66,
+    "e2eNormalPass": 50,
+    "e2eExpectedFailures": 16,
+    "uniqueTotal": 76,
+    "expectedFailuresTotal": 18
+  },
+  "expectedFailures": {
+    "FE-I-27": 1,
+    "FE-I-28": 1,
+    "FE-I-29": 1,
+    "FE-I-30": 9,
+    "FE-I-08": 1,
+    "FE-I-01_T042": 3,
+    "FE-I-02_T043": 1,
+    "FE-I-18_T045": 1
+  },
+  "animationCoverage": {
+    "runtimePass": ["A01", "A02", "A08", "A09", "A10", "A11", "A12", "A13", "A14", "A15", "A16", "A17", "A18", "A19", "A21", "A23", "A25", "A26", "A27", "A29", "A30", "A31"],
+    "sourceLevelPass": ["A03", "A04", "A05", "A06", "A07"],
+    "declarationOnly": ["A20", "A22"],
+    "presenceOnly": ["A24", "A28"],
+    "expectedFailure": ["A28 geometry via T042", "reduced-motion via FE-I-08"]
+  },
+  "t041toT045": {
+    "T041": "PASS - no unexpected console errors",
+    "T042": "FAIL expected - FE-I-01 fractional count detected by unit reproduction and browser console",
+    "T043": "FAIL expected - FE-I-02 texture warnings reproduced in isolated context",
+    "T044": "PASS - live resize continuity, no reload, animations running",
+    "T045": "FAIL expected - FE-I-18 context restored but scene motion did not resume"
+  },
+  "verification": {
+    "lint": "FAIL baseline 136 problems (109 errors, 27 warnings); no new test-infrastructure errors",
+    "build": "PASS, 22.51 s, same chunk warnings as Phase 00B",
+    "gitIndexSignatureBefore": "1171f11a7f1292619eeebd33d65f83828946323d5532d72c884109a338a230e8",
+    "gitIndexSignatureAfter": "1171f11a7f1292619eeebd33d65f83828946323d5532d72c884109a338a230e8",
+    "appSourceDiff": "empty"
+  }
+}

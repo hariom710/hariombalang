@@ -1,0 +1,100 @@
+# Performance Master Specification
+
+Version 1.0 | 2026-12-15 | Planning baseline `a7af6ffc2f3fb9d994074609d1bad42278a11597`
+
+## Authority and evidence
+
+Repository: `hariom710/hariombalang`, branch `main`; owner-confirmed production URL: https://hariombalang.netlify.app/. Read root `AGENTS.md` v1.2 and `FRONTEND_MASTER_SPECIFICATION.md`. Latest explicit owner instructions prevail over historical recommendations. Source: supplied frontend specification v1.0 and Phase 00 discovery report; their VERIFIED labels mean reported verification by OpenCode, not independent execution here. Revalidate against current checkout. All new methods and targets are proposals unless explicitly approved.
+
+Preserve every existing animation, feature, original asset and file; no deletion, static 3D substitution, new mobile restrictions, quality reduction or light/theme switching. Reduced motion only on explicit visitor preference. No production deployment or deployment-triggering push without approval. Record before/after evidence, failures and rollback.
+
+## SECTION 24 — 3D model and texture optimization
+
+| Model | Path | Size | Meshes | Vertices | Materials | Textures | Notes |
+|---|---|---|---|---|---|---|---|
+| Desktop computer | `public/desktop_pc/scene.gltf` + `scene.bin` | 1.79 MB + 4.28 MB | 685 | ~88,539 | 86 | 51 | 1,514 nodes, 3,616 accessors, 0 clips |
+| Planet/Earth | `public/planet/scene.gltf` + `scene.bin` | 10 KB + 1.65 MB | 2 | ~33,091 | 2 | 2 | 1 animation clip |
+
+Largest textures `[VERIFIED]`: `Material_baseColor.jpeg` 2.93 MB (3840×2160), `Material.074_25_baseColor.jpeg` 1.69 MB (2048²), `Material_metallicRoughness.png` 640 KB (1024²), `Material.074_baseColor.png` 550 KB (1024²), `Clouds_baseColor.png` 713 KB (1024²), `Planet_baseColor.png` 612 KB (1024²).
+
+Investigate: GLTF→GLB, Meshopt/Draco geometry compression, KTX2/Basis texture compression, material/texture reuse, atlas where compatible, preloading/decoding strategy and asset caching. **Keep original files.** Any optimized variant must pass visual comparison and measured before/after performance; no polygon/texture reduction causing perceptible degradation. Decoder overhead must be measured (historical docs warn about this).
+
+---
+
+## SECTION 25 — Image, icon and font optimization
+
+- Hero background `src/assets/herobg.png` 930 KB (2880×1566) `[VERIFIED]`: investigate WebP/AVIF variant, responsive delivery and decoding priority; keep original.
+- Project images (3 used WebP, 289–344 KB) and certificate images (9 WebP, 25–302 KB): preserve readability; add explicit dimensions/aspect-ratio; `loading="lazy"` already on cards.
+- Company logos / tech icons / social icons: retain SVG where possible; optimize SVG markup without changing appearance; no rasterization of logos.
+- Fonts: Poppins remote now; consider WOFF2 subset/self-host where licensing permits; preconnect; `font-display: swap`; fallback stack; no font change without visual approval.
+- Responsive images via `srcset`/sizes where beneficial; avoid CLS via explicit dimensions.
+- **Do not alter logo appearance or certificate readability. Do not delete originals.**
+
+---
+
+## SECTION 26 — Frontend performance and latency optimization
+
+### 26.1 Strategy `[PROPOSED]`
+
+| Area | Approach |
+|---|---|
+| Critical rendering path | Small shell CSS/JS, defer non-critical graphics, avoid blocking fonts |
+| JavaScript | Keep manualChunks; tree-shaking; dynamic imports for below-the-fold/non-critical modules without hiding animations at section entry |
+| CSS | Single compiled Tailwind CSS; avoid duplicate custom rules; token layer |
+| Network | Cache hashed assets; preconnect only where needed; compress images/models |
+| Progressive loading | Load graphics progressively; visitor sees complete visual experience on reaching a section |
+| GPU initialization | Reuse resources; avoid duplicate context creation; measure before consolidating |
+| React rendering | Memoize expensive children where profiling shows re-renders; no global state library |
+| Main thread | Avoid long tasks; schedule non-critical work; measure with DevTools |
+| Frame timing | Preserve 60 fps target where hardware allows; never lower animation density to fake gains |
+| Memory | Dispose owned GPU resources; cleanup listeners/observers; long-duration tests |
+| Scroll | passive listeners; no layout thrash; preserve smooth scroll |
+
+### 26.2 Rules `[OWNER]`
+
+- Progressive loading is permitted; **permanent offscreen static replacement is not**.
+- Evaluate optimizations by measured results, not by feature removal.
+- Before/after comparison is mandatory: same build mode, viewport, network/CPU throttling, repeated runs, median reported.
+
+---
+
+## SECTION 38 — Performance targets and measurement methodology
+
+Governing project-level targets are defined in `AGENTS.md` §16 (v1.2); the values below are detailed engineering restatements, not an independent authority. They are `[PROPOSED — not achieved]`; do not represent them as measured results. `TESTING_MASTER_SPECIFICATION.md` §38 cross-references this section instead of duplicating values.
+
+Phase 02D measured local laboratory baselines under AGENTS.md §16 governance. Median FCP/LCP: desktop cold 580 ms, desktop warm 916 ms, mobile-emulated cold 3888 ms, mobile-emulated warm 1328 ms. CLS medians were 0.0033/0/0.0052/0.0049 respectively. Mobile-emulated cold FCP/LCP exceed the 1.8 s/2.5 s targets; targets were not weakened. TBT and Lighthouse performance score were not measured; long tasks and frame progression were recorded. Full data: `docs/Reports/Phase_02D_Evidence/performance.json`.
+
+### 38.1 Proposed targets `[PROPOSED — not achieved]`
+
+| Metric | Target |
+|---|---|
+| LCP | ≤ 2.5 s |
+| FCP | ≤ 1.8 s |
+| CLS | ≤ 0.1 |
+| INP | ≤ 200 ms |
+| TBT | ≤ 200 ms |
+| Lighthouse Performance | ≥ 90 |
+| Lighthouse Accessibility | ≥ 95 |
+| Lighthouse Best Practices | ≥ 95 |
+| Lighthouse SEO | ≥ 95 |
+| ESLint errors | 0 |
+| Unexplained application console errors | 0 |
+| Required regression tests | 100% passing |
+| Feature preservation | 100% |
+| Animation preservation | 100% |
+| Unapproved asset deletions | 0 |
+| Unintended horizontal overflow | 0 |
+
+### 38.2 Methodology
+
+Record: hardware/CPU, Chrome version, viewport, DPR, network throttling, CPU throttling, cache conditions, production build hash, runs (≥3), median and range. Compare against baseline from Section 3.5 using identical conditions. Laboratory metrics (DevTools/Lighthouse) are distinct from real-user Core Web Vitals. No identical frame rate is guaranteed across hardware. **Animations are never sacrificed to hit targets.**
+
+---
+
+## Experiment protocol
+
+Use production preview, same browser/hardware, viewport, DPR, network and CPU profile; run at least five cold and five warm trials per variant (proposed). Report median and range, transfer bytes, decoded texture memory estimates, long tasks and frame intervals. Separate startup from scrolling and contact interaction. Record cache and decoder overhead. Reject variants that change motion quality, density or interaction. Baseline current dev measurements are not production results.
+
+## Acceptance
+
+Record metric, baseline, candidate, delta, conditions, evidence and decision. Require no unexplained regressions, preserve A01–A31 and original assets. Targets are aspirational, not permission to disable graphics.

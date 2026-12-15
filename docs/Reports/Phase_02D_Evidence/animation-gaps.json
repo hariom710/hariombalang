@@ -1,0 +1,16 @@
+{
+  "phase": "02D",
+  "method": "isolated production-preview context; scrollIntoView and computed-style sampling; normal motion enabled",
+  "results": {
+    "A03": "runtime PASS - section opacity 0.14->1 and transform y -34->0 observed on scroll",
+    "A04": "limited - source-level unit verification only; sampled wrapper remained hidden in targeted run",
+    "A05": "runtime PASS - about paragraph opacity 0->1 after scroll",
+    "A06": "limited - score badge sampled at final state; no transition captured",
+    "A07": "runtime PASS - contact form wrapper translateX(-100%)->translateX(0%)",
+    "A20": "runtime PASS - getAnimations() reports snake-travel and timeline-border-shift running",
+    "A22": "declaration PASS - mulShdSpin keyframe present; actual loader state not captured",
+    "A24": "limited - card sampled at final state; reveal transition not captured",
+    "A28": "presence/context only - 16 canvases and 16 WebGL2 contexts; rotation not sampled; geometry defect covered by T042"
+  },
+  "limitation": "Scroll-triggered variants with once:true may complete before sampling; absence of captured transition is not proof of absence. No animation disabled for testing."
+}

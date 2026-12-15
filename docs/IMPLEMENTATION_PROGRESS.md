@@ -1,0 +1,59 @@
+# Implementation Progress
+
+Version 1.0 | 2026-12-15 | Planning baseline `a7af6ffc2f3fb9d994074609d1bad42278a11597`
+
+## Authority and evidence
+
+Repository: `hariom710/hariombalang`, branch `main`; owner-confirmed production URL: https://hariombalang.netlify.app/. Read root `AGENTS.md` v1.2 and `FRONTEND_MASTER_SPECIFICATION.md`. Latest explicit owner instructions prevail over historical recommendations. Source: supplied frontend specification v1.0 and Phase 00 discovery report; their VERIFIED labels mean reported verification by OpenCode, not independent execution here. Revalidate against current checkout. All new methods and targets are proposals unless explicitly approved.
+
+Preserve every existing animation, feature, original asset and file; no deletion, static 3D substitution, new mobile restrictions, quality reduction or light/theme switching. Reduced motion only on explicit visitor preference. No production deployment or deployment-triggering push without approval. Record before/after evidence, failures and rollback.
+
+## Current reported state
+
+Baseline main commit `a7af6ff`. Phase 01A completed 2026-12-15: read-only audit, contradiction register C-01–C-19 and byte-identical hash verification of 12 historical documents in `docs/Reports/`. Phase 01B (this update) reconciles documentation and records owner decisions OD-01–OD-09; root `AGENTS.md` is v1.2 with 51 sections. Active documentation: 16 active docs plus 12 approved historical reports under `docs/Reports/`. Frontend specification v1.0 reports 45 sections, 19 FE phases, 31 animation families and 26 issues. Phase 00B completed 2026-12-15 with limitations (production-preview responsive/graphics/performance baseline; report and evidence in `docs/Reports/`). Documentation-only changes; no source implementation, dependency installation, commit, push or deployment.
+
+| Phase | Status | Evidence / next gate |
+|---|---|---|
+| 00 | Reported complete with limitations | Discovery report; no production/mobile verification |
+| 01A | COMPLETE | Read-only audit; C-01–C-19; historical hash verification |
+| 01B | COMPLETE | Documentation reconciliation; OD-01–OD-09 recorded; AGENTS.md v1.2; no source work |
+| 00B | COMPLETE WITH LIMITATIONS | Production-preview responsive/graphics/performance baseline; report and evidence in `docs/Reports/` |
+| 02A | COMPLETE | Testing infrastructure + 4 unit/component + 3 browser smoke tests; report in docs/Reports/ |
+| 02B | COMPLETE | Functional, responsive and interaction regressions; 7 unit + 49 browser tests (12 expected failures) |
+| 02C | COMPLETE | Animation, geometry, console, texture and WebGL lifecycle regressions; 76 unique tests |
+| 02D | COMPLETE | Visual screenshots, accessibility/SEO baseline, 4×3 loading runs, stability and animation-gap evidence; OD-10 commit/push gate applied |
+| Phase 02 | COMPLETE | All subphases 02A–02D executed; website defects remain open for Phase 03 |
+| 03 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 04 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 05 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 06 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 07 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 08 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 09 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 10 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 11 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 12 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 13 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 14 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 15 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 16 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 17 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 18 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 19 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 20 | NOT STARTED | See master roadmap; authorization and prior gates required |
+
+## Blockers
+
+Phase 00B is COMPLETE WITH LIMITATIONS; screenshot/Lighthouse permission failures were revalidated as PASS; native browser zoom, Lighthouse performance score, GPU utilization and physical-device tests remain unavailable; mobile computer/ball restoration is conditionally authorized (OD-05/OD-06) but not implemented; Netlify auto-deploy trigger unverified; testing tools installed in Phase 02A and Playwright patched in Phase 02B; production URL confirmed but live reachability not re-tested.
+
+## Phase report template
+
+- Phase, scope, starting/ending commit and Git status
+- Files created/modified/deleted, dependencies, protected assets and animations
+- Actual changes and technical decisions
+- Tests executed, counts, evidence and status
+- Comparable performance measurements and limitations
+- Issues closed/open, risks, approvals and rollback
+- Commit/push/deployment status and next recommended action
+
+No completion percentage is inferred from documentation creation. Update only with actual evidence.

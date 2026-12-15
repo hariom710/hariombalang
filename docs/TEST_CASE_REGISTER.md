@@ -1,0 +1,168 @@
+# Test Case Register
+
+Version 1.0 | 2026-12-15 | Planning baseline `a7af6ffc2f3fb9d994074609d1bad42278a11597`
+
+## Authority and evidence
+
+Repository: `hariom710/hariombalang`, branch `main`; owner-confirmed production URL: https://hariombalang.netlify.app/. Read root `AGENTS.md` v1.2 and `FRONTEND_MASTER_SPECIFICATION.md`. Latest explicit owner instructions prevail over historical recommendations. Source: supplied frontend specification v1.0 and Phase 00 discovery report; their VERIFIED labels mean reported verification by OpenCode, not independent execution here. Revalidate against current checkout. All new methods and targets are proposals unless explicitly approved.
+
+Preserve every existing animation, feature, original asset and file; no deletion, static 3D substitution, new mobile restrictions, quality reduction or light/theme switching. Reduced motion only on explicit visitor preference. No production deployment or deployment-triggering push without approval. Record before/after evidence, failures and rollback.
+
+## Execution ledger
+
+Baseline status: all cases are planned; Phase 00B executed a subset in the production preview. Record commit, browser/environment, actual result, artifact and issue link on execution. Unexecuted cases remain NOT TESTED.
+
+### Phase 00B execution summary (2026-12-15)
+
+| Case | Result | Evidence / note |
+|---|---|---|
+| T001 Build | PASS | 1548 modules, 104 files, 23,369,028 bytes |
+| T003 Navigation anchors | PASS | `#about` → scrollY 836 |
+| T005 Mobile menu | PARTIAL | opens (`flex`); Escape does not close (FE-I-29) |
+| T013 Graphics failure injection | NOT TESTED | no fault injection performed |
+| T014 Stars geometry | FAIL | NaN console error confirmed; density unverified (FE-I-01) |
+| T015 Texture upload | FAIL | WebGL warnings confirmed (FE-I-02) |
+| T017 Responsive matrix | FAIL | 21 px overflow at 320–600 px (FE-I-27) |
+| T020 Reduced motion | FAIL | 56 animations still ran under `reduce` emulation (FE-I-08) |
+| T021 Cold/warm performance | PARTIAL | desktop cold/warm + one throttled mobile run; no medians |
+| T022 Asset manifest | PASS | no asset changes during Phase 00B |
+| T023 SEO metadata | FAIL | canonical still GitHub repo URL (FE-I-05) |
+| T024 Deployment gate | PASS | no deploy/push performed |
+| T026 Dark-only policy | PASS | no light theme observed |
+| T028 Deploy-trigger verification | BLOCKED | hosting-side state not inspectable |
+| T029 No unauthorized deployment | PASS | no deployment occurred |
+| T034 Console cleanliness | FAIL | 1 error + 4 warnings at load (FE-I-01/02) |
+| T038 Live resize continuity | PARTIAL | no reload; 8 context-loss events at breakpoint (FE-I-18) |
+All other cases: NOT TESTED. No case was changed to PASS without executed evidence.
+
+### Phase 02A smoke tests (infrastructure proof, not full register coverage)
+
+- Vitest: 3 motion utility assertions + 1 Navbar rendering assertion = 4 PASS.
+- Playwright: page/sections/canvas count, anchor navigation, mobile layout/menu/canvas count = 3 PASS.
+- These 7 smoke tests prove the harness works; they do not replace the 88 planned cases, and no known-defect assertion was weakened.
+
+### Scheduled regression coverage (FE-I-30, owner-reported navbar overlap)
+
+| ID | Scenario | Expected result | Status |
+|---|---|---|---|
+| T039 | Navbar at 640–817 px | Brand text and desktop links stay on one row with no overlap or clipping | FAIL (expected, FE-I-30) — implemented in Phase 02B |
+| T040 | Live resize 1280→390→820→640→1280 | No refresh; no overlap when menu visible; no height increase; nav state preserved | PASS — Phase 02B |
+
+Fix is scheduled for Phase 03; comprehensive verification in Phase 12. No production source was changed in Phase 02A.
+
+### Phase 02B execution summary (2026-12-15)
+
+- Unit/component: 7 PASS (motion utilities ×3, Navbar rendering ×1, Contact mocked EmailJS ×3).
+- Browser: 49 executed — 37 PASS and 12 expected failures tied to FE-I-27 (1), FE-I-28 (1), FE-I-29 (1) and FE-I-30 (9). No unexpected passes or infrastructure failures remain.
+- Register mapping: T001 build PASS; T003/T005/T007/T008/T009/T010/T011/T012/T023/T024 covered; R01–R19 automated layout-basics PASS; T039 FAIL (expected), T040 PASS.
+- Contact delivery: NOT TESTED; all EmailJS requests intercepted or mocked.
+- Full A01–A31 timing, WebGL lifecycle, visual regression, accessibility certification and performance budgets remain deferred to 02C/02D.
+
+### Scheduled graphics-console regressions (owner F12 observation, Phase 02C)
+
+| ID | Scenario | Expected result | Status |
+|---|---|---|---|
+| T041 | No unexplained application console errors during load/scroll/resize | Zero errors from app or Three.js | NOT TESTED — Phase 02C (FE-I-01) |
+| T042 | Stars buffer geometry validity | Float32Array length divisible by itemSize 3; integer count; no NaN/Infinity; valid bounding sphere | NOT TESTED — Phase 02C (FE-I-01) |
+| T043 | Texture upload warnings | Zero `texSubImage2D: bad image data` / `Texture is immutable` warnings | NOT TESTED — Phase 02C (FE-I-02) |
+| T044 | DevTools-equivalent viewport changes | No new console errors during docking-analogous viewport resize; not claimed identical to F12 | NOT TESTED — Phase 02C (FE-I-18) |
+| T045 | WebGL context loss/restore lifecycle | Loss events handled; no texture warnings on re-upload | NOT TESTED — Phase 02C (FE-I-18) |
+
+No source fix in Phase 02B. Fix phase: 03; architecture evaluation: 07; final verification: 19.
+
+### Phase 02C execution summary (2026-12-15)
+
+| Case | Result | Evidence |
+|---|---|---|
+| T041 | PASS | Console classification found no unexpected errors; known messages issue-linked |
+| T042 | FAIL (expected, FE-I-01) | Unit reproduction: fractional count 1666.666…, 1666 complete groups, NaN bounding sphere; browser console error reproduced |
+| T043 | FAIL (expected, FE-I-02) | Texture warnings reproduced in isolated browser context |
+| T044 | PASS | Live resize continuity; no reload; animations running across all transitions |
+| T045 | FAIL (expected, FE-I-18) | Context loss/restore events fired, but ball scene motion did not resume |
+| TA01–TA31 | Mixed | Runtime PASS for 22 families; source-level PASS for 5; declaration-only for 2; presence-only for 2; see Animation Preservation Register |
+
+Combined suite: 76 unique tests (10 unit + 66 browser); 58 normal PASS, 18 expected failures; 0 unexpected failures. No source fix applied.
+
+### Phase 02D baseline cases
+
+| ID | Scenario | Result |
+|---|---|---|
+| T046 | Visual baseline capture at 10 widths + full-page 1440 | PASS; full-page 390 BLOCKED (screenshot protocol error) |
+| T047 | Accessibility baseline (Lighthouse + DOM checks) | PARTIAL — a11y 0.85, best-practices 1.0, SEO 1.0; contrast/main/link-name failures |
+| T048 | Loading performance medians (4 conditions ×3 runs) | PASS measurement; mobile cold FCP/LCP FAIL vs targets |
+| T049 | Runtime stability (scroll/resize/6s idle) | PASS observation; no monotonic heap growth in four samples |
+| T050 | Remaining animation gaps A03–A07/A20/A22/A24/A28 | PARTIAL; A03/A05/A07/A20 runtime PASS; others limited |
+
+No new automated browser tests were added in Phase 02D; results are stored as baseline evidence.
+
+| ID | Scenario | Expected result | Status |
+|---|---|---|---|
+| T001 | Production build | Build succeeds without unexplained errors | NOT TESTED |
+| T002 | Lint | Zero errors; legitimate R3F rules configured narrowly | NOT TESTED |
+| T003 | Navigation anchors | Correct section and fixed-header offset | NOT TESTED |
+| T004 | Direct hash reload | Correct section after mount | NOT TESTED |
+| T005 | Mobile menu | Keyboard/touch open, close, focus and Escape | NOT TESTED |
+| T006 | Resume links | Valid intended document | NOT TESTED |
+| T007 | Project links | Correct safe destinations | NOT TESTED |
+| T008 | Certificate links | Correct accessible destinations | NOT TESTED |
+| T009 | Coding/social links | Correct safe destinations | NOT TESTED |
+| T010 | Contact success mock | Feedback and state correct | NOT TESTED |
+| T011 | Contact failure mock | Accessible error and retry | NOT TESTED |
+| T012 | Duplicate submit | No unintended repeated request | NOT TESTED |
+| T013 | Graphics failure injection | Isolated failure and recovery | NOT TESTED |
+| T014 | Stars geometry | Valid buffer and confirmed density | NOT TESTED |
+| T015 | Texture upload | No unexplained warnings | NOT TESTED |
+| T016 | Repeated resizing | No leaks or unexpected resets | NOT TESTED |
+| T017 | Responsive matrix | All required cases pass | NOT TESTED |
+| T018 | Keyboard navigation | All controls reachable | NOT TESTED |
+| T019 | Contrast | WCAG AA where applicable | NOT TESTED |
+| T020 | Reduced motion | Only explicit preference changes motion | NOT TESTED |
+| T021 | Cold/warm performance | Comparable measurements and no protected regression | NOT TESTED |
+| T022 | Asset manifest | Originals preserved | NOT TESTED |
+| T023 | SEO metadata | Correct canonical and metadata | NOT TESTED |
+| T024 | Deployment gate | No unauthorized publish | NOT TESTED |
+| T025 | Long session | No unexplained memory growth | NOT TESTED |
+| T026 | Dark-only policy | No light theme or switcher | NOT TESTED |
+| T027 | Canonical URL exactness | Canonical equals `https://hariombalang.netlify.app/`; never a GitHub repo URL | NOT TESTED |
+| T028 | Netlify deploy-trigger verification | Repo config inspected; hosting-side trigger verified before any push | NOT TESTED |
+| T029 | No unauthorized deployment | No production deploy/release/hosting change without approval | NOT TESTED |
+| T030 | No new mobile animation restrictions | Existing mobile caps unchanged; no additional device-based disabling | NOT TESTED |
+| T031 | Conditional mobile 3D restoration | Any restoration of computer/13 balls meets parity and feasibility gates | NOT TESTED |
+| T032 | No unauthorized file/asset deletion | No source, asset, doc or hidden component deleted without approval | NOT TESTED |
+| T033 | Original asset integrity | Original models/textures/images remain byte-identical; variants additive | NOT TESTED |
+| T034 | Console cleanliness | Zero unexplained application console errors | NOT TESTED |
+| T035 | Genuine-failure-only fallback | Static/fallback never replaces functioning animation | NOT TESTED |
+| T036 | Professional content integrity | No fabricated achievements/testimonials; Feedbacks stays hidden | NOT TESTED |
+| T037 | Main-branch-only / no destructive Git | Branch `main`; no force push/reset/clean without approval | NOT TESTED |
+| T038 | Live resize continuity | No refresh or unnecessary animation/context reset across resizes | NOT TESTED |
+| TA01 | Animation A01 | Preserve behavior per animation register | NOT TESTED |
+| TA02 | Animation A02 | Preserve behavior per animation register | NOT TESTED |
+| TA03 | Animation A03 | Preserve behavior per animation register | NOT TESTED |
+| TA04 | Animation A04 | Preserve behavior per animation register | NOT TESTED |
+| TA05 | Animation A05 | Preserve behavior per animation register | NOT TESTED |
+| TA06 | Animation A06 | Preserve behavior per animation register | NOT TESTED |
+| TA07 | Animation A07 | Preserve behavior per animation register | NOT TESTED |
+| TA08 | Animation A08 | Preserve behavior per animation register | NOT TESTED |
+| TA09 | Animation A09 | Preserve behavior per animation register | NOT TESTED |
+| TA10 | Animation A10 | Preserve behavior per animation register | NOT TESTED |
+| TA11 | Animation A11 | Preserve behavior per animation register | NOT TESTED |
+| TA12 | Animation A12 | Preserve behavior per animation register | NOT TESTED |
+| TA13 | Animation A13 | Preserve behavior per animation register | NOT TESTED |
+| TA14 | Animation A14 | Preserve behavior per animation register | NOT TESTED |
+| TA15 | Animation A15 | Preserve behavior per animation register | NOT TESTED |
+| TA16 | Animation A16 | Preserve behavior per animation register | NOT TESTED |
+| TA17 | Animation A17 | Preserve behavior per animation register | NOT TESTED |
+| TA18 | Animation A18 | Preserve behavior per animation register | NOT TESTED |
+| TA19 | Animation A19 | Preserve behavior per animation register | NOT TESTED |
+| TA20 | Animation A20 | Preserve behavior per animation register | NOT TESTED |
+| TA21 | Animation A21 | Preserve behavior per animation register | NOT TESTED |
+| TA22 | Animation A22 | Preserve behavior per animation register | NOT TESTED |
+| TA23 | Animation A23 | Preserve behavior per animation register | NOT TESTED |
+| TA24 | Animation A24 | Preserve behavior per animation register | NOT TESTED |
+| TA25 | Animation A25 | Preserve behavior per animation register | NOT TESTED |
+| TA26 | Animation A26 | Preserve behavior per animation register | NOT TESTED |
+| TA27 | Animation A27 | Preserve behavior per animation register | NOT TESTED |
+| TA28 | Animation A28 | Preserve behavior per animation register | NOT TESTED |
+| TA29 | Animation A29 | Preserve behavior per animation register | NOT TESTED |
+| TA30 | Animation A30 | Preserve behavior per animation register | NOT TESTED |
+| TA31 | Animation A31 | Preserve behavior per animation register | NOT TESTED |

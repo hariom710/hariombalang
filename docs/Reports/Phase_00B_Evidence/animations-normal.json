@@ -1,0 +1,63 @@
+{
+  "before": {
+    "runningAnimations": 56,
+    "animationNames": [
+      "edu-node-breathe",
+      "edu-holographic",
+      "edu-border-pulse",
+      "edu-badge-shine",
+      "edu-node-breathe",
+      "edu-holographic",
+      "edu-border-pulse",
+      "edu-badge-shine",
+      "edu-node-breathe",
+      "edu-holographic",
+      "edu-border-pulse",
+      "edu-badge-shine"
+    ],
+    "spin": [
+      "conic-gradient(rgb(240, 246, 252), rgb(145, 9|matrix(0.518718, -0.854945, 0.",
+      "conic-gradient(rgb(255, 161, 22), rgb(145, 94|matrix(0.518718, -0.854945, 0."
+    ],
+    "dotTransform": "matrix(1, 0, 0, 1, 0, 9.83963)",
+    "typeText": [
+      "Balang",
+      "Cloud & DevOps En",
+      "Cloud & DevOps En"
+    ],
+    "canvas": 16,
+    "scrollY": 0
+  },
+  "after": {
+    "runningAnimations": 56,
+    "animationNames": [
+      "edu-node-breathe",
+      "edu-holographic",
+      "edu-border-pulse",
+      "edu-badge-shine",
+      "edu-node-breathe",
+      "edu-holographic",
+      "edu-border-pulse",
+      "edu-badge-shine",
+      "edu-node-breathe",
+      "edu-holographic",
+      "edu-border-pulse",
+      "edu-badge-shine"
+    ],
+    "spin": [
+      "conic-gradient(rgb(240, 246, 252), rgb(145, 9|matrix(-0.345795, 0.93831, -0.",
+      "conic-gradient(rgb(255, 161, 22), rgb(145, 94|matrix(-0.345795, 0.93831, -0."
+    ],
+    "dotTransform": "matrix(1, 0, 0, 1, 0, 13.5343)",
+    "typeText": [
+      "Balang",
+      "Learn",
+      "Learn"
+    ],
+    "canvas": 16,
+    "scrollY": 0
+  },
+  "typewriterChanged": true,
+  "dotChanged": true,
+  "spinChanged": true
+}

@@ -1,0 +1,83 @@
+# Issue Register
+
+Version 1.0 | 2026-12-15 | Planning baseline `a7af6ffc2f3fb9d994074609d1bad42278a11597`
+
+## Authority and evidence
+
+Repository: `hariom710/hariombalang`, branch `main`; owner-confirmed production URL: https://hariombalang.netlify.app/. Read root `AGENTS.md` v1.2 and `FRONTEND_MASTER_SPECIFICATION.md`. Latest explicit owner instructions prevail over historical recommendations. Source: supplied frontend specification v1.0 and Phase 00 discovery report; their VERIFIED labels mean reported verification by OpenCode, not independent execution here. Revalidate against current checkout. All new methods and targets are proposals unless explicitly approved.
+
+Preserve every existing animation, feature, original asset and file; no deletion, static 3D substitution, new mobile restrictions, quality reduction or light/theme switching. Reduced motion only on explicit visitor preference. No production deployment or deployment-triggering push without approval. Record before/after evidence, failures and rollback.
+
+## SECTION 40 — Frontend issue register
+
+Status fields: **Provenance** = V (source-confirmed at baseline), H (historical, not re-verified), P (potential/unverified). **Lifecycle** = open / resolved / deferred / blocked (default: open). **Test result** = PASS / FAIL / BLOCKED / NOT TESTED / NOT APPLICABLE (`AGENTS.md` §33). Legacy V/H/P values in the Status column are provenance markers only; no issue row is a passed acceptance test unless separately recorded.
+
+| ID | Cat. | Sev. | Priority | Description | Evidence | Component | Viewport | Impact | Root cause | Solution | Animation | Pres. risk | Phase | Test | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| FE-I-01 | Runtime | High | P0 | Stars geometry NaN | `Stars.jsx:10,23`; Phase 00B production-preview console | Stars | all | geometry error, ~1666 pts | `Float32Array(5000)` with stride 3 | conditional repair after verifying intended star density and visual behavior | A28 | low | FE-04 | point count + no error | FAIL; open; intended density unverified |
+| FE-I-02 | Runtime | Med | P1 | WebGL texture warnings | Phase 00B console: 2 `bad image data` + 2 `Texture is immutable` | balls/decals | desktop | possible decal loss | `[UNVERIFIED]` | isolate texture path | A26 | medium | FE-04 | console clean | FAIL; open |
+| FE-I-03 | Rendering | High | P1 | 16 WebGL contexts | Phase 00B: 16 DOM canvases + 16 WebGL2 contexts desktop; 8/8 mobile | all 3D | desktop/mobile | context/GPU limit | independent canvases | shared renderer PoC | A25–A28 | high | FE-07 | context trace | FAIL; open; independently measured |
+| FE-I-04 | Reliability | High | P0 | No error boundary | no `componentDidCatch` in src | all | all | 3D failure may blank page | missing boundary | failure-only fallback | all | medium | FE-04 | failure injection | V |
+| FE-I-05 | SEO | Med | P2 | Canonical → repo URL | `index.html:14` | head | all | misattribution | stale config | update canonical to confirmed `https://hariombalang.netlify.app/` in authorized SEO phase | — | none | FE-17 | meta test | V; open; NOT TESTED |
+| FE-I-06 | Deploy | High | P1 | Deploy script targets other repo | `package.json:7` | config | all | wrong deploy | stale config | fix stale deploy target to active repo/hosting decision; never run deploy script | — | none | FE-02/17 | config check | V; open; NOT TESTED |
+| FE-I-07 | Config | Med | P2 | Hardcoded/conflicting EmailJS values | `Contact.jsx:9–15` | Contact | all | config drift | env commented out | env vars, same values | — | low | FE-04 | mocked form | V |
+| FE-I-08 | A11y | Med | P1 | No reduced-motion handling | Phase 00B emulation: 56 animations still running; typewriter/dot/border unchanged | global | all | motion sensitivity | not implemented | opt-in preference | all | high | FE-16 | emulation | FAIL; open |
+| FE-I-09 | Feature | Low | P2 | Feedbacks unmounted | `App.jsx`, `components/index.js` | Feedbacks | all | hidden content | not imported | decide expose/keep | A24 | medium | FE-15 | content check | V |
+| FE-I-10 | UX | Med | P1 | `#work` vs `#works` | `constants:43`, `Works` HOC | Navbar | all | wrong anchor | ID mismatch | add/rename links | — | low | FE-04 | nav tests | V |
+| FE-I-11 | SEO | Low | P2 | No robots/sitemap | `public/` listing | static | all | crawlability | absent | add files | — | none | FE-17 | HTTP check | V |
+| FE-I-12 | Quality | Med | P1 | Lint 136 problems | `npm run lint` | many | all | CI blocked | config + code | R3F lint config + fixes | A23 | low | FE-03/04 | lint green | V |
+| FE-I-13 | Security | High | P1 | 42 npm vulns | `npm audit` | deps | all | supply chain | transitive | staged compatible updates; audit execution succeeded, security acceptance FAIL pending remediation | none | medium | FE-04/05 | audit | V; open; FAIL (security gate) |
+| FE-I-14 | Compat | Med | P1 | Mobile 3D restrictions | `Computers.jsx:59`, `Tech.jsx:23–31` | Tech/Hero | ≤768 | fewer animations | matchMedia cap | owner decision | A25/A26 | high | FE-01/15 | count tests | V |
+| FE-I-15 | Perf | Med | P2 | Three chunk 879 KB | build warning | bundle | all | initial JS | chunk size | splitting/lazy | A25–A28 | medium | FE-09 | build compare | V |
+| FE-I-16 | Testing | High | P0 | No tests | package/test scan | project | all | no regression safety | absent | FE-03 harness | all | none | FE-03 | harness | V |
+| FE-I-17 | Code | Low | P2 | Tilt `options` on div | `About.jsx:203` | About | all | options unused | wrong element | move to `<Tilt>` | A23 | low | FE-04 | hover trace | V |
+| FE-I-18 | Reliability | Med | P1 | No context restore/dispose | Phase 00B: 8 `webglcontextlost` events at 768 boundary; only `preventDefault` in source | 3D | all | leaks/crash | missing handlers | restore + dispose | A25–A28 | medium | FE-04/07 | lifecycle | FAIL; open |
+| FE-I-19 | Assets | Med | P2 | 4K/2K textures large | file inventory | models | all | download/GPU | source resolution | optimized variants | A25/A27 | medium | FE-08 | visual diff | V |
+| FE-I-20 | Assets | Low | P3 | Unused assets present | import scan | assets | all | repo weight | legacy | **retain** | — | none | none | file check | V |
+| FE-I-21 | Security | Low | P2 | No CSP/headers in repo | config scan | hosting | all | defense in depth | hosting config | add headers config | — | low | FE-17 | header check | V |
+| FE-I-22 | UX | Med | P1 | 36px mobile overflow | historical doc | global | 320–430 | horizontal scroll | animation offsets | verify + fix | A01–A31 | medium | FE-01/12 | overflow test | H |
+| FE-I-23 | UX | Med | P1 | Direct hash reload fails | historical doc | nav | all | deep link broken | mount timing | re-scroll after mount | — | low | FE-04 | hash test | H |
+| FE-I-24 | A11y | Med | P1 | Icon controls unnamed/keyboard | historical doc + Phase 02D Lighthouse `link-name` | Works/Certs/Nav/Footer | all | AT/keyboard gap | div/img/link controls | buttons + names | A30 | low | FE-16 | a11y test | FAIL; open (6 unnamed links in DOM check) |
+| FE-I-25 | Perf | High | P2 | 20.75 MB cold transfer | historical doc | whole site | desktop | slow load | assets | FE-08/09 | A25–A28 | medium | FE-09 | perf | H |
+| FE-I-26 | 3D | Med | P2 | Planet has 1 animation clip | GLTF parse | Earth | all | unused? clip | source asset | verify usage; retain | A27 | medium | FE-07 | trace | P |
+| FE-I-27 | Responsive | High | P1 | 21 px page horizontal overflow at 320–600 px | Phase 00B geometry at 8 widths | global | 320–600 | horizontal scroll | not isolated in this phase | locate overflow source; fix without removing effects | all | high | FE-12 | overflow assert | FAIL; open |
+| FE-I-28 | Responsive | Med | P2 | Earth canvas extends ~371 px beyond viewport at 2560 px | Phase 00B 2560 screenshot/DOM | Contact | 2560 | off-screen canvas | oversized flex canvas | cap canvas width without changing scene | A27 | medium | FE-12 | geometry assert | FAIL; open |
+| FE-I-29 | A11y | Med | P1 | Escape does not close mobile menu | Phase 00B Playwright keyboard | Navbar | ≤768 | keyboard trap-like state | missing key handler | add Escape/outside-click handling | A30 | low | FE-16 | keyboard test | FAIL; open |
+| FE-I-30 | Responsive/UI | High | P1 | Navbar brand text overlaps desktop links at 640–817 px | Phase 02A Playwright: brand `<p>` right 355 px vs `<ul>` left 211–354 px; overlap 144→0 px; `navbar-640/660/720.png` | Navbar | 640–817 | brand name overlaps About/Work/Contact; owner reports links under brand | `sm:flex` reveals 384 px nav at 640 px while `justify-between` shrinks brand link below its min-content width | raise desktop breakpoint / prevent brand shrink and keep nav on one row; Phase 03 fix | A30/A31 | high | Phase 02B regression; Phase 03 fix; Phase 12 verify | navbar geometry assert | FAIL; open; regression covered |
+| FE-I-31 | A11y | Med | P1 | Insufficient color contrast | Phase 02D Lighthouse `color-contrast` failure | text/background | all | low-contrast text hard to read | palette choices | adjust dark token contrast without changing theme | — | low | FE-16 | Lighthouse + contrast check | FAIL; open |
+| FE-I-32 | A11y | Med | P2 | No main landmark | Phase 02D Lighthouse `landmark-one-main`; DOM `main` count 0 | document structure | all | screen-reader navigation gap | no `<main>` element | add main landmark wrapper | — | low | FE-16 | Lighthouse + DOM check | FAIL; open |
+
+**Phase 02B regression status:** FE-I-27 (T/e2e overflow assert), FE-I-28 (viewport/section Earth geometry), FE-I-29 (Escape key) and FE-I-30 (T039/T040) are implemented as issue-linked expected-failure tests. They assert intended behavior and remain website `FAIL`; removal condition is verified Phase 03 fix plus Phase 12 verification. Unexpected passes are reported, not suppressed.
+
+**Phase 02B graphics-console addendum (no duplicates created):** owner observed Three.js geometry and WebGL texture errors after F12. Evidence in `docs/Reports/Phase_02B_Evidence/graphics-console.json` and `stars-geometry.json`. FE-I-01: `Float32Array(5000)` + `itemSize=3` yields `count=1666.666…`, 1666 complete XYZ groups and 2 trailing floats; zero NaN/Infinity values in the source buffer, but fractional count makes `computeBoundingSphere` read past the final group and set NaN radius. Intended density unverified. FE-I-02: 3 `texSubImage2D: bad image data` warnings during scroll/resize; isolated instrumentation captured 63 texture uploads including 9 SVG decals (800×800 except javascript 150×150) and 54 128×128 ImageBitmaps; affected exact upload not proven. FE-I-18: 8 `Context Lost` events at the 768px unmount boundary plus 3 `Texture is immutable` warnings, suspected re-upload after context lifecycle. No browser/driver defect proven; Phase 02C adds console/texture/geometry regressions, Phase 03 root-cause fixes, Phase 07 architecture evaluation, Phase 19 final parity verification.
+
+**Phase 02C regression status:** T042 confirms FE-I-01 via fractional BufferAttribute count and NaN bounding sphere (expected failure); T043 reproduces FE-I-02 texture warnings in an isolated context (expected failure); T045 confirms FE-I-18 — browser `webglcontextrestored` fires but scene motion does not resume (expected failure); T041 finds no unexpected console errors; T044 confirms transition continuity. No issue closed; no duplicate issue created.
+
+---
+
+## SECTION 41 — Frontend risk register
+
+| Risk | Likelihood | Impact | Mitigation | Detection | Rollback | Approval |
+|---|---|---|---|---|---|---|
+| Animation regression | Medium | High | A01–A31 suite every phase | trace + visual diff | git revert | owner if intentional |
+| WebGL context limit | High | High | PoC, context monitoring | context count | revert migration | owner for consolidation |
+| Graphics compatibility | Medium | High | Chrome-primary testing, fallbacks only on failure | browser matrix | revert | none |
+| Dependency upgrade break | Medium | High | one group at a time, pins | build + tests | lockfile revert | owner |
+| Shared renderer visual drift | Medium | High | isolated PoC + parity | screenshots + traces | revert PoC | owner |
+| Texture compression quality loss | Medium | Medium | A/B visual, keep originals | visual diff | use original | none |
+| Model compression artifacts | Low | High | measure decoder overhead + visual | visual diff | use original | none |
+| Mobile GPU limits | High | Medium | measure on target viewport/hardware | perf tests | revert change | owner for behavior change |
+| Responsive regression | High | High | full matrix + live resize | overflow detector | revert CSS | none |
+| Font change identity/CLS | Medium | Medium | visual A/B, reserved space | screenshots + CLS | revert font | owner |
+| Visual identity change | Medium | High | token review, dark only | design review | revert tokens | owner |
+| Accessibility conflict with motion | Medium | Medium | motion enabled by default; opt-in reduced motion | axe + manual | revert | none |
+| Performance regression | Medium | Medium | before/after medians | perf harness | revert | none |
+| Browser compatibility | Low | Medium | Chrome-primary, others smoke | smoke tests | revert | none |
+| Unintended asset deletion | Low | High | file inventory check | `git status` + list | restore file | owner |
+| Accidental production deployment | Low | High | no deploy commands; verify main-push hooks | config review | n/a | **owner always** |
+
+---
+
+## Corrections and lifecycle
+
+Provenance V/H/P labels are retained for historical tracking; Phase 00B added independently measured evidence to FE-I-01/02/03/08/18 and created FE-I-27…29. FE-I-03 records an **observed** 16/8 WebGL2 context count, not a verified hardware limit. FE-I-28 is an overall layout FAIL at 2560 px despite zero page-level overflow. FE-I-18 distinguishes intentional renderer disposal from unexpected context loss. FE-I-01 repair requires density confirmation. FE-I-05 domain decision is closed; implementation remains open. FE-I-10 needs owner verification of intended Work/Projects anchors. Native zoom, DPR, frame-time and physical-device limitations remain preserved. All 32 issues remain open or retained by policy (FE-I-20); no fixes claimed. FE-I-30 is the owner-reported navbar overlap scheduled for Phase 02B regression, Phase 03 fix and Phase 12 comprehensive verification. FE-I-31/32 were added from Phase 02D Lighthouse evidence (contrast, main landmark) and FE-I-24 was updated with the confirmed link-name failure. Record owner, reproduction, commit, test ID, evidence and closure reason. Add new issues without renumbering existing IDs.
