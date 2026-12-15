@@ -96,11 +96,11 @@ FE-I-01/02 RESOLVED; 26 issues remain open. T042/T043 normal PASS, TA28 added, t
 
 ## 22. Commit and push
 
-Commit: `fix: correct stars geometry and WebGL texture handling`. Hash and push result recorded in final verification below. A follow-up documentation-only commit records the verified status.
+Commit: `fix: correct stars geometry and WebGL texture handling`. Hash: `7b0eb29ca430bff798d54af82b4aec79e76d9b13`. A follow-up documentation-only commit `docs: record Phase 03B commit verification` records the final status.
 
 ## 23. Deployment status
 
-The owner reported that the Netlify site was deleted, removing the automatic-deployment blocker. Push is authorized under OD-10 after normal fast-forward verification. No hosting setting changed.
+The owner reported that the Netlify site was deleted, removing the automatic-deployment blocker. Remote `main` before push was `07a5b4dfd13af18bca2e52ff56d30e4e50d0ef75`; push succeeded as `07a5b4d..7b0eb29 main -> main`. Remote `main` now matches the verified commit. No hosting setting changed.
 
 ## 24. Remaining blockers
 
