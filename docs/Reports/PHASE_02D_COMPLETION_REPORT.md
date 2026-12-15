@@ -122,15 +122,15 @@ Reviewed staged and unstaged changes; all belong to authorized phases 01B, 00B a
 
 ## 26. Commit message and commit hash
 
-Commit created after successful verification with message: `test: establish portfolio regression and performance baselines`. Hash: recorded in final verification below.
+Commit created after successful verification with message: `test: establish portfolio regression and performance baselines`. Hash: `a6bc0d05bd426907d956d5e27f1cfb85d611c561`. A follow-up documentation-only commit `docs: record Phase 02D commit verification` records the final verification details.
 
 ## 27. Remote main hash and push result
 
-Remote `main` before commit: `a7af6ffc2f3fb9d994074609d1bad42278a11597`. Push result: see final verification.
+Remote `main` after `git fetch origin main`: `a7af6ffc2f3fb9d994074609d1bad42278a11597`; local HEAD `a6bc0d05bd426907d956d5e27f1cfb85d611c561` is one commit ahead and a normal fast-forward push is structurally possible. Push result: **NOT PERFORMED — BLOCKED** by unverified Netlify deployment-trigger status under OD-10.
 
 ## 28. Netlify deployment-trigger verification
 
-No `netlify.toml`, `.github/workflows` or repository-side deployment hook configuration exists. Hosting-side build hooks and Netlify branch deploy settings are not inspectable from this repository. Therefore automatic deployment on push to `main` **cannot be verified**. Under OD-10, the local commit is retained and the push is stopped pending owner approval/confirmation.
+No `netlify.toml`, `.github/workflows` or repository-side deployment hook configuration exists. Unauthenticated GitHub hooks API returned HTTP 401; Netlify dashboard/build-hook settings are not accessible from this environment. Therefore automatic deployment on push to `main` **cannot be verified**. Under OD-10, the local commit is retained and the push is stopped pending owner approval/confirmation. No hosting setting was changed to bypass this restriction.
 
 ## 29. Remaining blockers
 
