@@ -17,6 +17,8 @@ module.exports = {
       },
       screens: {
         xs: "450px",
+        // Minimum width for brand (~291px) + desktop nav (~384px) + horizontal padding.
+        nav: "820px",
       },
       backgroundImage: {
         "hero-pattern": "url('/src/assets/herobg.png')",

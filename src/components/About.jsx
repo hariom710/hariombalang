@@ -89,7 +89,7 @@ const EducationCard = ({ edu, index }) => {
 
         {/* Card */}
         <motion.div
-          className="edu-card flex-1 relative overflow-hidden rounded-2xl p-[2px]"
+          className="edu-card flex-1 min-w-0 relative overflow-hidden rounded-2xl p-[2px]"
           whileHover={{ scale: 1.02, y: -5 }}
           transition={{ type: "spring", stiffness: 300, damping: 20 }}
         >

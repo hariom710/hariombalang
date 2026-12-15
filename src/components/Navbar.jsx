@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { styles } from '../styles'
 import { logo, menu, close } from '../assets'
@@ -8,6 +8,15 @@ const Navbar = () => {
   const [active, setActive] = useState("")
   const [toggle, setToggle] = useState(false)
 
+  useEffect(() => {
+    if (!toggle) return undefined
+    const handleEscape = (event) => {
+      if (event.key === 'Escape') setToggle(false)
+    }
+    window.addEventListener('keydown', handleEscape)
+    return () => window.removeEventListener('keydown', handleEscape)
+  }, [toggle])
+
   return (
     <nav className={`${styles.paddingX} w-full flex items-center fixed top-0 z-20 bg-primary`}>
       
@@ -16,7 +25,7 @@ const Navbar = () => {
         {/* Logo */}
         <Link
           to="/"
-          className='flex items-center gap-2'
+          className='flex shrink-0 items-center gap-2'
           onClick={() => {
             setActive("")
             window.scrollTo(0, 0)
@@ -24,13 +33,13 @@ const Navbar = () => {
         >
           <img src={logo} alt='logo' className='w-30 h-12 object-contain' />
 
-          <p className='text-white text-[18px] font-bold cursor-pointer flex'>
+          <p className='text-white text-[18px] font-bold cursor-pointer flex whitespace-nowrap'>
             Hariom&nbsp;<span>Balang</span>
           </p>
         </Link>
 
         {/* Desktop Menu */}
-        <ul className='list-none hidden sm:flex flex-row gap-10 items-center'>
+        <ul className='list-none hidden nav:flex flex-row gap-10 items-center'>
 
           {navLinks.map((nav) => (
             <li
@@ -57,7 +66,7 @@ const Navbar = () => {
         </ul>
 
         {/* Mobile Menu */}
-        <div className='sm:hidden flex flex-1 justify-end items-center'>
+        <div className='nav:hidden flex flex-1 justify-end items-center'>
 
           <img
             src={toggle ? close : menu}

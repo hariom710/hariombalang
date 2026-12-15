@@ -45,8 +45,8 @@ All other cases: NOT TESTED. No case was changed to PASS without executed eviden
 
 | ID | Scenario | Expected result | Status |
 |---|---|---|---|
-| T039 | Navbar at 640–817 px | Brand text and desktop links stay on one row with no overlap or clipping | FAIL (expected, FE-I-30) — implemented in Phase 02B |
-| T040 | Live resize 1280→390→820→640→1280 | No refresh; no overlap when menu visible; no height increase; nav state preserved | PASS — Phase 02B |
+| T039 | Navbar at 640–817 px | Brand text and desktop links stay on one row with no overlap or clipping | PASS — Phase 03A (FE-I-30 resolved) |
+| T040 | Live resize 1280→390→820→640→1280 | No refresh; no overlap when menu visible; no height increase; nav state preserved | PASS — Phase 02B/03A |
 
 Fix is scheduled for Phase 03; comprehensive verification in Phase 12. No production source was changed in Phase 02A.
 
@@ -54,7 +54,7 @@ Fix is scheduled for Phase 03; comprehensive verification in Phase 12. No produc
 
 - Unit/component: 7 PASS (motion utilities ×3, Navbar rendering ×1, Contact mocked EmailJS ×3).
 - Browser: 49 executed — 37 PASS and 12 expected failures tied to FE-I-27 (1), FE-I-28 (1), FE-I-29 (1) and FE-I-30 (9). No unexpected passes or infrastructure failures remain.
-- Register mapping: T001 build PASS; T003/T005/T007/T008/T009/T010/T011/T012/T023/T024 covered; R01–R19 automated layout-basics PASS; T039 FAIL (expected), T040 PASS.
+- Register mapping: T001 build PASS; T003/T005/T007/T008/T009/T010/T011/T012/T023/T024 covered; R01–R19 automated layout-basics PASS; T039/T040 PASS after Phase 03A.
 - Contact delivery: NOT TESTED; all EmailJS requests intercepted or mocked.
 - Full A01–A31 timing, WebGL lifecycle, visual regression, accessibility certification and performance budgets remain deferred to 02C/02D.
 
@@ -81,7 +81,14 @@ No source fix in Phase 02B. Fix phase: 03; architecture evaluation: 07; final ve
 | T045 | FAIL (expected, FE-I-18) | Context loss/restore events fired, but ball scene motion did not resume |
 | TA01–TA31 | Mixed | Runtime PASS for 22 families; source-level PASS for 5; declaration-only for 2; presence-only for 2; see Animation Preservation Register |
 
-Combined suite: 76 unique tests (10 unit + 66 browser); 58 normal PASS, 18 expected failures; 0 unexpected failures. No source fix applied.
+Baseline at end of Phase 02C: 76 unique tests (10 unit + 66 browser); 58 normal PASS, 18 expected failures; 0 unexpected failures. No source fix applied.
+
+### Phase 03A execution summary (2026-12-15)
+
+- FE-I-27/28/29/30 expected-failure annotations removed after verified fixes; four defect tests converted to normal regressions.
+- Combined suite: **76 unique tests — 70 normal PASS, 6 expected failures (FE-I-01 ×3, FE-I-08 ×1, FE-I-02 ×1, FE-I-18 ×1), 0 unexpected failures**.
+- R01–R19 all PASS; targeted 20-width navbar matrix PASS; mobile menu Escape PASS; Earth reveal geometry PASS.
+- Remaining expected failures belong to Phases 03B/03C/03D. No test was weakened to obtain a pass.
 
 ### Phase 02D baseline cases
 

@@ -1,0 +1,37 @@
+{
+  "phase": "03A",
+  "production_build": "rebuilt after source fixes, served by vite preview at localhost:4174",
+  "navbar": {
+    "before": "desktop nav visible from 640px; brand text overlapped nav from 640–817px; max overlap 144px",
+    "after": [
+      {"width":639,"desktop":false,"overlapPx":0,"heightPx":48},
+      {"width":640,"desktop":false,"overlapPx":0,"heightPx":48},
+      {"width":700,"desktop":false,"overlapPx":0,"heightPx":48},
+      {"width":767,"desktop":false,"overlapPx":0,"heightPx":48},
+      {"width":768,"desktop":false,"overlapPx":0,"heightPx":48},
+      {"width":769,"desktop":false,"overlapPx":0,"heightPx":48},
+      {"width":800,"desktop":false,"overlapPx":0,"heightPx":48},
+      {"width":817,"desktop":false,"overlapPx":0,"heightPx":48},
+      {"width":818,"desktop":false,"overlapPx":0,"heightPx":48},
+      {"width":820,"desktop":true,"overlapPx":0,"heightPx":48},
+      {"width":821,"desktop":true,"overlapPx":0,"heightPx":48},
+      {"width":1024,"desktop":true,"overlapPx":0,"heightPx":48}
+    ],
+    "breakpoint_rationale": "brand ~291px + desktop nav ~384px + sm horizontal padding 128px = ~803px; nav screen set to 820px with shrink-protected brand"
+  },
+  "mobileOverflow": {
+    "before": "scrollWidth - innerWidth = +21px at 320/390/600 during and after entrance motion",
+    "afterSettled": [
+      {"width":320,"overflowPx":-15},
+      {"width":390,"overflowPx":-15},
+      {"width":600,"overflowPx":-15}
+    ],
+    "note": "Transient overflow during Framer x-translations remains intentional animation; settled layout has no horizontal overflow."
+  },
+  "earth": {
+    "before": "canvas right ~2931px vs section right 1912px at 2560px when measured before reveal",
+    "afterReveal": {"canvasRight":1848,"parentRight":1848,"overflowPx":0},
+    "note": "Initial hidden slideIn transform temporarily places canvas outside its overflow-hidden parent; after scroll-triggered reveal it aligns exactly with parent."
+  },
+  "mobileMenu": {"openDisplay":"flex","afterEscapeDisplay":"none"}
+}

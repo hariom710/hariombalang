@@ -29,7 +29,10 @@ Every phase requires explicit scope, clean or understood Git state, baseline evi
 | 02B | FE-03 | Functional, responsive and interaction coverage | Remaining functional/R cases implemented |
 | 02C | FE-03 | Animation and WebGL regression coverage | Assertion-level A01–A31 + context instrumentation |
 | 02D | FE-03 | Visual, accessibility and performance baseline coverage | Baselines recorded; OD-10 commit/push after verification |
-| 03 | FE-04 | Stars, graphics isolation, navigation and form defects | Defect regression tests |
+| 03A | FE-04 | Responsive layout and navigation: FE-I-27/28/29/30 | Defect regression tests pass normally |
+| 03B | FE-04 | Geometry and texture correctness: FE-I-01/02 | Verified root-cause fixes and visual parity |
+| 03C | FE-04/07 | Graphics recovery and renderer reliability: FE-I-03/18 | Context lifecycle and recovery verified |
+| 03D | FE-04/16 | Reduced motion, critical accessibility and remaining functional defects | FE-I-08/24/31/32 and remaining defects closed |
 | 04 | FE-05 partial | Security audit and compatible remediation | Audit diff and residual risk |
 | 05 | FE-05 | Controlled dependency upgrades | Build and full animation parity |
 | 06 | FE-06 | React architecture and lifecycle | Component and lifecycle tests |

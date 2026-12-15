@@ -68,6 +68,8 @@ No family is marked PASS solely because its source declaration or canvas exists.
 
 Phase 02D gap follow-up (`docs/Reports/Phase_02D_Evidence/animation-gaps.json`): A03 runtime PASS (section reveal opacity/transform), A05 runtime PASS (paragraph opacity 0→1), A07 runtime PASS (contact wrapper translateX -100%→0%), A20 runtime PASS (`snake-travel` and `timeline-border-shift` animations running). A04, A06, A24 remained source/final-state only; A22 declaration PASS (`mulShdSpin` keyframe); A28 presence/context only with rotation unmeasured. No animation was disabled to obtain these observations.
 
+Phase 03A preservation note: the responsive/navigation fixes changed breakpoint selection, flex shrink behavior and added an Escape listener only. A01–A31 definitions, timings, easings, density and assets were not modified. The slideIn entrance transform remains intact; FE-I-28 verification now measures the settled reveal state rather than the transient hidden transform.
+
 | ID | Before trace | After trace | Result | Reviewer |
 |---|---|---|---|---|
 | A01 | Pending | Pending | NOT TESTED | — |

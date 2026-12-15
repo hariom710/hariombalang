@@ -78,11 +78,11 @@ Scripted resize sequences (`1280→390→1280`, repeated), context-count before/
 
 - R01–R08 (320–600 px): **FAIL** — 21 px page-level horizontal overflow at every checkpoint; 8 canvases.
 - R09–R19 (768–3840 px): **PASS** for page overflow (0 px). Canvas count is 8 at 768 px and 16 from 820 px upward.
-- Ultrawide note: at 2560 px the Earth canvas right edge is ~2931 px (FE-I-28). Page-level overflow is 0, but **overall layout acceptance is FAIL** because a major scene is clipped; the overflow-hidden wrapper only suppresses the scrollbar.
+- Ultrawide note (FE-I-28, RESOLVED Phase 03A): the earlier ~2931 px measurement captured the hidden slideIn transform before the section was revealed. After scroll-triggered reveal at 2560 px, canvas right = parent right = 1848 px with 0 clipping. Layout acceptance PASS after reveal.
 - Boundary widths 449/451/767/769 px were exercised during live transitions without reload.
 - Zoom cases remain **BLOCKED** (no native browser zoom tool); viewport resizing was not reported as zoom.
-- **Owner-reported navbar overlap (FE-I-30, investigated in Phase 02A):** desktop menu appears at `sm` = 640 px, but brand text overlaps the navigation row from 640–817 px (Phase 00B/02A measurement). Evidence: `navbar-640/660/720.png`. Fix scheduled for Phase 03; full verification Phase 12.
-- **Phase 02B automation:** R01–R19 layout-basics tests PASS. FE-I-27, FE-I-28, FE-I-29 and FE-I-30 have issue-linked expected-failure regression tests; T040 live-resize continuity PASS; T039 overlap tests FAIL as expected at 640–800 px and PASS at 639/805–821/1024 px under stabilized font/layout conditions. Expected-failure treatment is removed only after a verified Phase 03 fix.
+- **Owner-reported navbar overlap (FE-I-30, RESOLVED Phase 03A):** desktop menu now appears at 820 px using the measured intrinsic-width breakpoint; brand is shrink-protected. Overlap 0 at every tested width 639–1024 px, navbar height 48 px. Evidence: `docs/Reports/Phase_03A_Evidence/geometry.json`; Phase 12 re-verification remains.
+- **Phase 02B automation → Phase 03A resolution:** R01–R19 layout-basics tests PASS. FE-I-27/28/29/30 expected-failure annotations were removed after verified fixes; T039/T040 and all four defect tests now PASS normally. Settled page overflow is -15 px (no overflow) at 320/390/600 px.
 - **Phase 02D visual baselines:** screenshots captured at 320, 390, 640, 768, 820, 1024, 1440, 1920, 2560 and 3840 px plus full-page 1440 (`docs/Reports/Phase_02D_Evidence/visual/`). Full-page 390 capture was BLOCKED by a Playwright screenshot protocol error; the 390 px viewport screenshot exists. Native browser zoom and DPR emulation remain unverified; viewport resizing is not equivalent.
 
 ## Additional cases
