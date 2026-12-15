@@ -85,11 +85,11 @@ ISSUE_REGISTER: FE-I-27/28/29/30 RESOLVED, 28 issues remain open. TEST_CASE_REGI
 
 ## 20. Commit message and hash
 
-Commit: `fix: resolve responsive layout and navigation defects`. Hash recorded in final verification below. A follow-up documentation-only commit records verification details.
+Commit: `fix: resolve responsive layout and navigation defects`. Hash: `365050b58cdcab786bd7f622295284e657130497`. A follow-up documentation-only commit `docs: record Phase 03A commit verification` records the final verification details.
 
 ## 21. GitHub push and deployment status
 
-Remote `main` remains `a7af6ffc2f3fb9d994074609d1bad42278a11597`. Push **NOT PERFORMED**; the Phase 02D Netlify deployment-trigger blocker remains: no repository-side config, hosting hooks inaccessible, auto-deployment cannot be ruled out. No hosting setting changed.
+Remote `main` after `git fetch origin main` remains `a7af6ffc2f3fb9d994074609d1bad42278a11597`; local HEAD is three commits ahead with a structurally fast-forwardable push. Push **NOT PERFORMED**; the Phase 02D Netlify deployment-trigger blocker remains: no repository-side config, hosting hooks inaccessible, auto-deployment cannot be ruled out. Under OD-10 the local commits are retained and the push is stopped pending owner confirmation. No hosting setting changed.
 
 ## 22. Remaining blockers
 
