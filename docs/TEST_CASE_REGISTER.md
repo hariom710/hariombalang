@@ -63,8 +63,8 @@ Fix is scheduled for Phase 03; comprehensive verification in Phase 12. No produc
 | ID | Scenario | Expected result | Status |
 |---|---|---|---|
 | T041 | No unexplained application console errors during load/scroll/resize | Zero errors from app or Three.js | NOT TESTED — Phase 02C (FE-I-01) |
-| T042 | Stars buffer geometry validity | Float32Array length divisible by itemSize 3; integer count; no NaN/Infinity; valid bounding sphere | NOT TESTED — Phase 02C (FE-I-01) |
-| T043 | Texture upload warnings | Zero `texSubImage2D: bad image data` / `Texture is immutable` warnings | NOT TESTED — Phase 02C (FE-I-02) |
+| T042 | Stars buffer geometry validity | Float32Array length divisible by itemSize 3; integer count; no NaN/Infinity; valid bounding sphere | PASS — Phase 03B (FE-I-01 resolved) |
+| T043 | Texture upload warnings | Zero `texSubImage2D: bad image data` / `Texture is immutable` warnings | PASS — Phase 03B (FE-I-02 resolved) |
 | T044 | DevTools-equivalent viewport changes | No new console errors during docking-analogous viewport resize; not claimed identical to F12 | NOT TESTED — Phase 02C (FE-I-18) |
 | T045 | WebGL context loss/restore lifecycle | Loss events handled; no texture warnings on re-upload | NOT TESTED — Phase 02C (FE-I-18) |
 
@@ -75,8 +75,8 @@ No source fix in Phase 02B. Fix phase: 03; architecture evaluation: 07; final ve
 | Case | Result | Evidence |
 |---|---|---|
 | T041 | PASS | Console classification found no unexpected errors; known messages issue-linked |
-| T042 | FAIL (expected, FE-I-01) | Unit reproduction: fractional count 1666.666…, 1666 complete groups, NaN bounding sphere; browser console error reproduced |
-| T043 | FAIL (expected, FE-I-02) | Texture warnings reproduced in isolated browser context |
+| T042 | PASS after Phase 03B fix | Shared helper produces 4998 floats / 1666 vertices, finite bounds; no browser console error |
+| T043 | PASS after Phase 03B fix | No texture warnings after load, reveal and transitions |
 | T044 | PASS | Live resize continuity; no reload; animations running across all transitions |
 | T045 | FAIL (expected, FE-I-18) | Context loss/restore events fired, but ball scene motion did not resume |
 | TA01–TA31 | Mixed | Runtime PASS for 22 families; source-level PASS for 5; declaration-only for 2; presence-only for 2; see Animation Preservation Register |
@@ -88,7 +88,14 @@ Baseline at end of Phase 02C: 76 unique tests (10 unit + 66 browser); 58 normal 
 - FE-I-27/28/29/30 expected-failure annotations removed after verified fixes; four defect tests converted to normal regressions.
 - Combined suite: **76 unique tests — 70 normal PASS, 6 expected failures (FE-I-01 ×3, FE-I-08 ×1, FE-I-02 ×1, FE-I-18 ×1), 0 unexpected failures**.
 - R01–R19 all PASS; targeted 20-width navbar matrix PASS; mobile menu Escape PASS; Earth reveal geometry PASS.
-- Remaining expected failures belong to Phases 03B/03C/03D. No test was weakened to obtain a pass.
+- Remaining expected failures belong to Phases 03B/03C/03D.
+
+### Phase 03B execution summary (2026-12-15)
+
+- T042, T043 and the three shared stars-geometry unit assertions converted to normal PASS after verified fixes.
+- Added `TA28` browser assertion: stars scene matrix changes observed over 900 ms (6 unique matrices).
+- Combined suite: **78 unique tests (11 unit + 67 browser) — 76 normal PASS, 2 expected failures (FE-I-08, FE-I-18), 0 unexpected failures**.
+- Phase 03A transient-state follow-up recorded in `Phase_03B_Evidence/phase03a-transient.json`. No test was weakened to obtain a pass.
 
 ### Phase 02D baseline cases
 

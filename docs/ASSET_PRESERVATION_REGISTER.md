@@ -32,6 +32,8 @@ Investigate: GLTF→GLB, Meshopt/Draco geometry compression, KTX2/Basis texture 
 
 ---
 
+**Phase 03B preservation note:** No original asset was modified, converted or deleted. SVG decals are rasterized only in memory at native dimensions before WebGL upload; original files remain byte-identical. Stars geometry now uses 1666 complete vertices already present in the pre-repair render; no density increase.
+
 ## Reported inventory
 
 ### Reported asset inventory (Phase 00 baseline)

@@ -16,8 +16,7 @@ test('T041 console classification finds no unexpected errors', async ({ page }) 
   expect(classifyConsole(await allEntries(watcher)).unexpected).toEqual([])
 })
 
-test('T042 expected: no Three.js NaN geometry error', async ({ page }) => {
-  test.fail(true, 'FE-I-01 — remove after verified star geometry fix')
+test('T042 no Three.js NaN geometry error', async ({ page }) => {
   const watcher = await watchConsole(page)
   await page.goto('/')
   await stable(page)
@@ -26,8 +25,29 @@ test('T042 expected: no Three.js NaN geometry error', async ({ page }) => {
   expect(entries.filter((e) => /computeBoundingSphere\(\): Computed radius is NaN/.test(e.text)).length).toBe(0)
 })
 
-test('T043 expected: no WebGL texture warnings', async ({ page }) => {
-  test.fail(true, 'FE-I-02 — remove after verified texture upload fix')
+test('TA28 stars rotation produces changing matrices', async ({ page }) => {
+  await page.goto('/')
+  await stable(page)
+  const result = await page.evaluate(async () => {
+    const canvas = [...document.querySelectorAll('canvas')][14]
+    const gl = canvas?.getContext('webgl2') || canvas?.getContext('webgl')
+    if (!gl) return { supported: false }
+    const original = gl.uniformMatrix4fv.bind(gl)
+    const hashes = []
+    gl.uniformMatrix4fv = (location, transpose, value) => {
+      let hash = 0
+      for (let i = 0; i < value.length; i += 5) hash = (hash * 31 + Math.round(value[i] * 10000)) | 0
+      hashes.push(hash)
+      return original(location, transpose, value)
+    }
+    await new Promise((resolve) => setTimeout(resolve, 900))
+    return { supported: true, uniqueMatrices: new Set(hashes).size }
+  })
+  if (!result.supported) test.skip(true, 'WebGL matrix instrumentation unavailable')
+  expect(result.uniqueMatrices).toBeGreaterThan(1)
+})
+
+test('T043 no WebGL texture warnings', async ({ page }) => {
   const ctx = await page.context().browser().newContext({ viewport: { width: 1280, height: 720 } })
   try {
     const p = await ctx.newPage()

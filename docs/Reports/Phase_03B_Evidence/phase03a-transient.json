@@ -1,0 +1,14 @@
+{
+  "phase": "03B follow-up",
+  "mobileOverflow": {
+    "initial": {"320":21,"390":21,"600":21},
+    "settled": {"320":-15,"390":-15,"600":-15},
+    "interpretation": "Transient overflow occurs during protected Framer x-translations and resolves to none after reveal. Content remains accessible; no persistent scrollbar."
+  },
+  "earthEntrance": {
+    "beforeRevealOverflowPx":633,
+    "afterRevealOverflowPx":0,
+    "interpretation": "Initial hidden slideIn transform places the canvas outside its overflow-hidden parent. The reveal regression test uses scrollIntoViewIfNeeded plus polling; final geometry aligns exactly with parent."
+  },
+  "decision": "Intended offscreen entrance motion is preserved; no timing or distance change made."
+}

@@ -70,6 +70,8 @@ Phase 02D gap follow-up (`docs/Reports/Phase_02D_Evidence/animation-gaps.json`):
 
 Phase 03A preservation note: the responsive/navigation fixes changed breakpoint selection, flex shrink behavior and added an Escape listener only. A01–A31 definitions, timings, easings, density and assets were not modified. The slideIn entrance transform remains intact; FE-I-28 verification now measures the settled reveal state rather than the transient hidden transform.
 
+Phase 03B update: A28 gained runtime motion evidence (`TA28` matrix instrumentation, 6 unique matrices in 900 ms) while preserving the existing 1666-vertex density and rotation behavior. A26 decal animation remains intact after in-memory rasterization; original SVG assets unchanged. No protected animation was removed, lowered or retimed.
+
 | ID | Before trace | After trace | Result | Reviewer |
 |---|---|---|---|---|
 | A01 | Pending | Pending | NOT TESTED | — |

@@ -1,0 +1,14 @@
+{
+  "phase": "03B",
+  "before": {"badImageDataWarnings":3,"immutableTextureWarnings":3,"capturedUploads":63,"svgDecalUploads":9,"imageBitmapUploads":54},
+  "rootCause": "Chrome rejects direct texSubImage2D upload of SVG HTMLImageElement decals. Installed three@0.155.0 initially also computed fractional mip levels for NPOT SVGs; after single-level sampling the remaining failure was the SVG source itself.",
+  "confirmedAssets": [
+    {"file":"javascript-bc4de72d.svg","size":"150x150","operation":"texStorage2D(1 level) + texSubImage2D(HTMLImageElement)","warning":"bad image data + texture immutable"},
+    {"file":"threejs-1d0654a8.svg","size":"150x150","operation":"texStorage2D(1 level) + texSubImage2D(HTMLImageElement)","warning":"bad image data + texture immutable"},
+    {"file":"figma-371ef473.svg","size":"800x800","operation":"texStorage2D(1 level) + texSubImage2D(HTMLImageElement)","warning":"bad image data + texture immutable"}
+  ],
+  "fix": "In src/components/canvas/Ball.jsx, rasterize the loaded decal image into an in-memory canvas at its native dimensions and assign it to decal.image before upload; set generateMipmaps=false and LinearFilter. Original SVG assets are unchanged.",
+  "after": {"badImageDataWarnings":0,"immutableTextureWarnings":0,"consoleErrors":0,"sections":9,"canvases":16,"transitionsTested":["initial load","technology reveal","390px resize","back to 1280px"]},
+  "visual": "tech-balls-after.png and mobile-tech-after.png; decals remain visible and animated.",
+  "limitations": "Both warning types shared the same direct-SVG-upload root cause. No browser or driver defect is claimed."
+}

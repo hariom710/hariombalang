@@ -1,12 +1,37 @@
-import React,{Suspense}from 'react'
+import React, { Suspense, useMemo } from 'react'
 import { Canvas } from "@react-three/fiber"
 import { Decal,Float,OrbitControls,Preload,useTexture } from "@react-three/drei"
+import { LinearFilter } from 'three'
 import CanvasLoader from '../Loader'
 
 
 
 const Ball = (props) => {
   const [decal]=useTexture([props.imgUrl]);
+  // Chrome cannot upload an SVG HTMLImageElement directly as a WebGL texture source.
+  // Rasterize at the SVG's native dimensions in memory; original assets are untouched.
+  // Single-level sampling also avoids fractional mip levels for non-power-of-two decals.
+  useMemo(() => {
+    if (!decal) return;
+    decal.generateMipmaps = false;
+    decal.minFilter = LinearFilter;
+    const image = decal.image;
+    if (image && typeof HTMLCanvasElement !== 'undefined' && !(image instanceof HTMLCanvasElement)) {
+      const width = image.naturalWidth || image.width;
+      const height = image.naturalHeight || image.height;
+      if (width && height) {
+        const canvas = document.createElement('canvas');
+        canvas.width = width;
+        canvas.height = height;
+        const context = canvas.getContext('2d');
+        if (context) {
+          context.drawImage(image, 0, 0);
+          decal.image = canvas;
+        }
+      }
+    }
+    decal.needsUpdate = true;
+  }, [decal]);
   return (
     
     <Float speed={1.75} rotationIntensity={1} floatIntensity={2}>

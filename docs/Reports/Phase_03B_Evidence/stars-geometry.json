@@ -1,0 +1,9 @@
+{
+  "phase": "03B",
+  "rootCause": "Float32Array(5000) with itemSize 3 produced BufferAttribute.count 1666.666..., leaving a partial XYZ group. computeBoundingSphere read past the last complete group and returned NaN.",
+  "before": {"bufferFloats":5000,"completeVertices":1666,"trailingFloats":2,"attributeCount":1666.6666666666667,"boundingSphereRadius":"NaN","consoleError":true},
+  "after": {"bufferFloats":4998,"completeVertices":1666,"attributeCount":1666,"boundingSphereFinite":true,"consoleError":false},
+  "densityDecision": "No reliable evidence for 5000 intended stars. Preserved the 1666 complete vertices that were already rendered; no increase to 15000 floats and no change to radius, color, size, opacity, speed or rotation.",
+  "sharedHelper": "src/utils/stars.js createStarPositions(); Stars.jsx and tests/unit/starsGeometry.test.js use the same production helper.",
+  "a28Runtime": {"method":"WebGL uniformMatrix4fv instance instrumentation on stars canvas, isolated diagnostic run","uniqueMatricesIn900ms":6,"result":"rotation observable"}
+}
