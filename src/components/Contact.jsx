@@ -1,0 +1,141 @@
+import { useRef, useState } from "react"
+import { motion } from 'framer-motion'
+import emailjs from '@emailjs/browser'
+import { styles } from "../styles"
+import { EarthCanvas } from './canvas'
+import { SectionWrapper } from "../hoc"
+import { slideIn } from "../utils/motion"
+
+// const EMAILJS_SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID || 'service_v15tmbm'
+// const EMAILJS_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID || 'template_cttmepw'
+// const EMAILJS_PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY || 'ok93FNXjWVbZ3J7_s'
+
+const EMAILJS_SERVICE_ID = 'service_v15tmbm'
+const EMAILJS_TEMPLATE_ID = 'template_tm210vw'
+const EMAILJS_PUBLIC_KEY = 'vaMsU_cHGc3tUgkRB'
+
+const Contact = () => {
+  const formRef = useRef();
+  const [form, setForm] = useState({
+    name: "",
+    email: "",
+    message: "",
+  })
+  const [loading, setLoading] = useState(false);
+  const handleChange = (e) => {
+    const { name, value } = e.target;
+    setForm({ ...form, [name]: value })
+  }
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    if (!form.name.trim() || !form.email.trim() || !form.message.trim()) {
+      alert('Please fill all fields before sending.');
+      return;
+    }
+    setLoading(true);
+    try {
+      await emailjs.send(
+        EMAILJS_SERVICE_ID,
+        EMAILJS_TEMPLATE_ID,
+        {
+          from_name: form.name,
+          to_name: 'Hariom',
+          from_email: form.email,
+          to_email: 'b1865741@gmail.com',
+          message: form.message,
+        },
+        EMAILJS_PUBLIC_KEY
+      )
+      alert('Thank you! Your message has been sent.');
+      setForm({
+        name: '',
+        email: '',
+        message: '',
+      })
+    } catch (error) {
+      console.error('EmailJS send failed:', error)
+      const reason = error?.text || error?.message || 'Unknown error from EmailJS'
+      alert(`Message could not be sent: ${reason}`)
+    } finally {
+      setLoading(false);
+    }
+  }
+  return (
+    <div className="xl:mt-4 xl:flex-row flex-col-reverse flex gap-10 overflow-hidden ">
+      <motion.div
+        variants={slideIn("left", "tween", 0.2, 1)}
+        className="flex-[0.75] relative rounded-2xl p-[2px]"
+      >
+        {/* Google colors rotating gradient border */}
+        <div className="absolute inset-0 rounded-2xl overflow-hidden">
+          <div
+            className="absolute inset-[-50%] animate-spin-slow"
+            style={{
+              background: 'conic-gradient(from 0deg, #4285F4, #EA4335, #FBBC05, #34A853, #4285F4)',
+            }}
+          />
+        </div>
+
+        <div className="relative bg-black-100 p-8 rounded-2xl z-10">
+          <p className={styles.sectionSubText}>Currently Seeking. Looking for Software Engineer / ML Engineer roles where I can build scalable backend systems and AI-driven applications.</p>
+          <p className={styles.sectionSubText}>Get in  touch</p>
+          <h4 className={styles.heroHeadText}>Contact.</h4>
+          <form
+            ref={formRef}
+            onSubmit={handleSubmit}
+            className="mt-12 flex flex-col gap-8  "
+          >
+            <label className="flex flex-col">
+              <span className="text-white font-medium mb-4"> Name
+              </span>
+              <input
+                type="text"
+                name="name"
+                value={form.name}
+                onChange={handleChange}
+                required
+                placeholder="What is your name?"
+                className="bg-tertiary  py-4 px-6 placeholder:text-secondary border-cyan-600 border-2 text-white rounded-lg outline-none font-medium"
+              />
+            </label>
+            <label className="flex flex-col">
+              <span className="text-white font-medium mb-4"> Email
+              </span>
+              <input
+                type="email"
+                name="email"
+                value={form.email}
+                onChange={handleChange}
+                required
+                placeholder="What is your email"
+                className="bg-tertiary font-medium py-4 px-6 placeholder:text-secondary border-cyan-600 border-2 text-white rounded-lg outline-none"
+              />
+            </label>
+            <label className="flex flex-col">
+              <span className="text-white font-medium mb-4"> Message</span>
+              <textarea
+                rows={5}
+                name="message"
+                value={form.message}
+                onChange={handleChange}
+                required
+                placeholder="write a message"
+                className="bg-tertiary font-medium py-4 px-6 placeholder:text-secondary border-cyan-600 border-2 text-white rounded-lg outline-none"
+              />
+            </label>
+            <button type="submit" className="bg-cyan-700 py-3 px-8 outline-none font-bold  text-white w-fit rounded-full shadow-primary  " >
+              {loading ? 'sending...' : 'Send'}
+            </button>
+          </form>
+        </div>
+      </motion.div>
+      <motion.div
+        variants={slideIn("right", "tween", 0.2, 1)}
+        className="xl:flex-1 xl:h-auto md:h-[550px] h-[350px]"
+      >
+        <EarthCanvas />
+      </motion.div>
+    </div>
+  )
+}
+export default SectionWrapper(Contact, "contact")
