@@ -93,13 +93,17 @@ FE-I-18 PARTIAL/open with Phase 07 blocker; FE-I-27 fully resolved; FE-I-03 rema
 
 ## 22. Commit and push
 
-Commit: `fix: improve WebGL recovery and renderer lifecycle reliability`. Hash and push result recorded in final verification below. A follow-up documentation-only commit records verified status.
+Commit: `fix: improve WebGL recovery and renderer lifecycle reliability`. Hash: `a90e0d5591e7f6fecfedd89c8f4597636ad1d51c`. A follow-up documentation-only commit `docs: record Phase 03C commit verification` records final status.
 
-## 23. Remaining blockers
+## 23. GitHub push and deployment status
+
+Remote `main` before push was `823f50bec09746a9d5a09aaf70a1204945bf5e40`; push succeeded as `823f50b..a90e0d5 main -> main`. Remote `main` matched `a90e0d5` after push. No deployment or hosting change occurred; former Netlify site remains intentionally deleted under OD-11.
+
+## 24. Remaining blockers
 
 FE-I-18 rendering recovery requires renderer architecture work (Phase 07); FE-I-08 reduced-motion (Phase 03D); lint baseline; native zoom and physical-device limitations.
 
-## 24. Phase 03D readiness
+## 25. Phase 03D readiness
 
 READY for reduced-motion, critical accessibility and remaining functional defects, pending owner authorization.
 
