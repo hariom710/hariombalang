@@ -1,0 +1,679 @@
+{
+  "researchDate": "2026-12-16",
+  "runtime": {
+    "node": "v22.21.1",
+    "npm": "11.11.0",
+    "lockfileVersion": 3
+  },
+  "packages": [
+    {
+      "name": "@emailjs/browser",
+      "declared": "^3.11.0",
+      "installed": "3.11.0",
+      "kind": "dependency",
+      "latest": "5.0.3",
+      "engines": {
+        "node": ">=14.0.0"
+      },
+      "peers": null,
+      "sourceLocations": [
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04B_Evidence/emailjs-assessment.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "@react-three/drei",
+      "declared": "^9.122.0",
+      "installed": "9.122.0",
+      "kind": "dependency",
+      "latest": "10.7.9",
+      "engines": null,
+      "peers": {
+        "react": "^19",
+        "three": ">=0.159",
+        "react-dom": "^19",
+        "@react-three/fiber": "^9.0.0"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_00B_Evidence/audit-phase02b.json",
+        "docs/Reports/Phase_04A_Evidence/audit-before.json",
+        "docs/Reports/Phase_04A_Evidence/audit-fix-dryrun.json",
+        "docs/Reports/Phase_04A_Evidence/audit-prod-before.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "@react-three/fiber",
+      "declared": "^8.13.6",
+      "installed": "8.13.6",
+      "kind": "dependency",
+      "latest": "9.8.2",
+      "engines": null,
+      "peers": {
+        "expo": ">=43.0",
+        "react": ">=19 <19.4",
+        "three": ">=0.156",
+        "expo-gl": ">=11.0",
+        "react-dom": ">=19 <19.4",
+        "expo-asset": ">=8.4",
+        "react-native": ">=0.78",
+        "expo-file-system": ">=11.0"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_03C_Evidence/recovery-diagnosis.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "framer-motion",
+      "declared": "^10.15.0",
+      "installed": "10.15.0",
+      "kind": "dependency",
+      "latest": "15.0.3",
+      "engines": null,
+      "peers": {
+        "react": "^18.0.0 || ^19.0.0",
+        "remix": "^3.1.0",
+        "react-dom": "^18.0.0 || ^19.0.0"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json",
+        "package.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "maath",
+      "declared": "^0.7.0",
+      "installed": "0.7.0",
+      "kind": "dependency",
+      "latest": "0.10.8",
+      "engines": null,
+      "peers": {
+        "three": ">=0.134.0",
+        "@types/three": ">=0.134.0"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_02B_Evidence/stars-geometry.json",
+        "docs/Reports/Phase_04A_Evidence/audit-fix-dryrun.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "react",
+      "declared": "^18.2.0",
+      "installed": "18.2.0",
+      "kind": "dependency",
+      "latest": "19.3.1",
+      "engines": {
+        "node": ">=0.10.0"
+      },
+      "peers": null,
+      "sourceLocations": [
+        "docs/Reports/Phase_00B_Evidence/audit-phase02b.json",
+        "docs/Reports/Phase_02B_Evidence/graphics-console.json",
+        "docs/Reports/Phase_03C_Evidence/recovery-diagnosis.json",
+        "docs/Reports/Phase_04A_Evidence/advisory-matrix-before.json",
+        "docs/Reports/Phase_04A_Evidence/audit-after.json",
+        "docs/Reports/Phase_04A_Evidence/audit-before.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "react-dom",
+      "declared": "^18.2.0",
+      "installed": "18.2.0",
+      "kind": "dependency",
+      "latest": "19.3.1",
+      "engines": null,
+      "peers": {
+        "react": "^19.3.1"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04A_Evidence/remediation-matrix.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "react-icons",
+      "declared": "^4.10.1",
+      "installed": "4.10.1",
+      "kind": "dependency",
+      "latest": "5.7.0",
+      "engines": null,
+      "peers": {
+        "react": "*"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json",
+        "package.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "react-router-dom",
+      "declared": "^6.30.6",
+      "installed": "6.30.6",
+      "kind": "dependency",
+      "latest": "7.18.7",
+      "engines": {
+        "node": ">=20.0.0"
+      },
+      "peers": {
+        "react": ">=18",
+        "react-dom": ">=18"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_00B_Evidence/audit-phase02b.json",
+        "docs/Reports/Phase_04A_Evidence/audit-after.json",
+        "docs/Reports/Phase_04A_Evidence/audit-before.json",
+        "docs/Reports/Phase_04A_Evidence/audit-fix-dryrun.json",
+        "docs/Reports/Phase_04A_Evidence/audit-fix-dryrun2.json",
+        "docs/Reports/Phase_04A_Evidence/audit-mid.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "react-simple-typewriter",
+      "declared": "^5.0.1",
+      "installed": "5.0.1",
+      "kind": "dependency",
+      "latest": "5.0.1",
+      "engines": {
+        "node": ">=14"
+      },
+      "peers": {
+        "react": ">=18.0.0",
+        "react-dom": ">=18.0.0"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json",
+        "package.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "react-tilt",
+      "declared": "^1.0.2",
+      "installed": "1.0.2",
+      "kind": "dependency",
+      "latest": "1.0.2",
+      "engines": null,
+      "peers": {
+        "@types/react": "^18.0.29",
+        "@types/react-dom": "^18.0.11",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json",
+        "package.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "react-vertical-timeline-component",
+      "declared": "^3.6.0",
+      "installed": "3.6.0",
+      "kind": "dependency",
+      "latest": "4.0.0",
+      "engines": null,
+      "peers": {
+        "react": "^16.8.6 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+        "react-dom": "^16.8.6 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/consolidated-risk-register.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "three",
+      "declared": "^0.155.0",
+      "installed": "0.155.0",
+      "kind": "dependency",
+      "latest": "0.187.0",
+      "engines": null,
+      "peers": null,
+      "sourceLocations": [
+        "docs/Reports/Phase_00B_Evidence/audit-phase02b.json",
+        "docs/Reports/Phase_00B_Evidence/summary.json",
+        "docs/Reports/Phase_02B_Evidence/graphics-console.json",
+        "docs/Reports/Phase_03B_Evidence/texture-diagnosis.json",
+        "docs/Reports/Phase_03C_Evidence/recovery-diagnosis.json",
+        "docs/Reports/Phase_04A_Evidence/audit-after.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "@playwright/test",
+      "declared": "^1.55.1",
+      "installed": "1.55.1",
+      "kind": "devDependency",
+      "latest": "1.66.0",
+      "engines": {
+        "node": ">=20"
+      },
+      "peers": null,
+      "sourceLocations": [
+        "docs/Reports/Phase_00B_Evidence/audit-phase02b.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "@testing-library/jest-dom",
+      "declared": "^6.6.3",
+      "installed": "6.6.3",
+      "kind": "devDependency",
+      "latest": "8.0.0",
+      "engines": {
+        "npm": ">=6",
+        "node": ">=22",
+        "yarn": ">=1"
+      },
+      "peers": {
+        "vitest": ">=5 <6",
+        "@testing-library/dom": ">=10 <11"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json",
+        "package.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "@testing-library/react",
+      "declared": "^14.3.1",
+      "installed": "14.3.1",
+      "kind": "devDependency",
+      "latest": "16.3.3",
+      "engines": {
+        "node": ">=18"
+      },
+      "peers": {
+        "react": "^18.0.0 || ^19.0.0",
+        "react-dom": "^18.0.0 || ^19.0.0",
+        "@types/react": "^18.0.0 || ^19.0.0",
+        "@types/react-dom": "^18.0.0 || ^19.0.0",
+        "@testing-library/dom": "^10.0.0"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json",
+        "package.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "@types/react",
+      "declared": "^18.2.15",
+      "installed": "18.2.17",
+      "kind": "devDependency",
+      "latest": "19.3.4",
+      "engines": null,
+      "peers": {},
+      "sourceLocations": [
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json",
+        "package.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "@types/react-dom",
+      "declared": "^18.2.7",
+      "installed": "18.2.7",
+      "kind": "devDependency",
+      "latest": "19.3.0",
+      "engines": null,
+      "peers": {
+        "@types/react": "^19.3.0"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json",
+        "package.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "@vitejs/plugin-react",
+      "declared": "^4.0.3",
+      "installed": "4.0.3",
+      "kind": "devDependency",
+      "latest": "6.3.1",
+      "engines": {
+        "node": "^20.19.0 || >=22.12.0"
+      },
+      "peers": {
+        "vite": "^8.0.0",
+        "oxc-transform-react": ">=0.152.0 <0.157.0",
+        "@rolldown/plugin-babel": "^0.1.7 || ^0.2.0 || ^0.3.0",
+        "babel-plugin-react-compiler": "^1.0.0"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_04A_Evidence/audit-after.json",
+        "docs/Reports/Phase_04A_Evidence/audit-fix-dryrun2.json",
+        "docs/Reports/Phase_04A_Evidence/audit-mid.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/audit-fresh.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "autoprefixer",
+      "declared": "^10.4.14",
+      "installed": "10.4.14",
+      "kind": "devDependency",
+      "latest": "10.7.1",
+      "engines": {
+        "node": "^10 || ^12 || >=14"
+      },
+      "peers": {
+        "postcss": "^8.1.0"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json",
+        "package.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "eslint",
+      "declared": "^8.45.0",
+      "installed": "8.46.0",
+      "kind": "devDependency",
+      "latest": "10.17.0",
+      "engines": {
+        "node": "^20.19.0 || ^22.13.0 || >=24"
+      },
+      "peers": {
+        "jiti": "*"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_00B_Evidence/audit-phase02b.json",
+        "docs/Reports/Phase_04A_Evidence/audit-after.json",
+        "docs/Reports/Phase_04A_Evidence/audit-before.json",
+        "docs/Reports/Phase_04A_Evidence/audit-fix-dryrun.json",
+        "docs/Reports/Phase_04A_Evidence/audit-fix-dryrun2.json",
+        "docs/Reports/Phase_04A_Evidence/audit-mid.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "eslint-plugin-react",
+      "declared": "^7.32.2",
+      "installed": "7.33.0",
+      "kind": "devDependency",
+      "latest": "7.37.5",
+      "engines": {
+        "node": ">=4"
+      },
+      "peers": {
+        "eslint": "^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json",
+        "package.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "eslint-plugin-react-hooks",
+      "declared": "^4.6.0",
+      "installed": "4.6.0",
+      "kind": "devDependency",
+      "latest": "7.1.1",
+      "engines": {
+        "node": ">=18"
+      },
+      "peers": {
+        "eslint": "^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0 || ^9.0.0 || ^10.0.0"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json",
+        "package.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "eslint-plugin-react-refresh",
+      "declared": "^0.4.3",
+      "installed": "0.4.3",
+      "kind": "devDependency",
+      "latest": "0.5.8",
+      "engines": null,
+      "peers": {
+        "eslint": "^9 || ^10"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json",
+        "package.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "gh-pages",
+      "declared": "^5.0.0",
+      "installed": "5.0.0",
+      "kind": "devDependency",
+      "latest": "6.3.0",
+      "engines": {
+        "node": ">=10"
+      },
+      "peers": null,
+      "sourceLocations": [
+        "docs/Reports/Phase_00B_Evidence/audit-phase02b.json",
+        "docs/Reports/Phase_04A_Evidence/advisory-matrix-before.json",
+        "docs/Reports/Phase_04A_Evidence/audit-after.json",
+        "docs/Reports/Phase_04A_Evidence/audit-before.json",
+        "docs/Reports/Phase_04A_Evidence/audit-fix-dryrun.json",
+        "docs/Reports/Phase_04A_Evidence/audit-fix-dryrun2.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "jsdom",
+      "declared": "^24.1.3",
+      "installed": "24.1.3",
+      "kind": "devDependency",
+      "latest": "31.3.0",
+      "engines": {
+        "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+      },
+      "peers": {
+        "@napi-rs/canvas": "^1.0.13"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json",
+        "package.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "postcss",
+      "declared": "^8.5.35",
+      "installed": "8.5.35",
+      "kind": "devDependency",
+      "latest": "8.5.35",
+      "engines": {
+        "node": "^10 || ^12 || >=14"
+      },
+      "peers": null,
+      "sourceLocations": [
+        "docs/Reports/Phase_00B_Evidence/audit-phase02b.json",
+        "docs/Reports/Phase_04A_Evidence/advisory-matrix-before.json",
+        "docs/Reports/Phase_04A_Evidence/audit-after.json",
+        "docs/Reports/Phase_04A_Evidence/audit-before.json",
+        "docs/Reports/Phase_04A_Evidence/audit-fix-dryrun.json",
+        "docs/Reports/Phase_04A_Evidence/audit-fix-dryrun2.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "tailwindcss",
+      "declared": "^3.3.3",
+      "installed": "3.3.3",
+      "kind": "devDependency",
+      "latest": "4.3.5",
+      "engines": null,
+      "peers": null,
+      "sourceLocations": [
+        "docs/Reports/Phase_04A_Evidence/npm-ls-after.json",
+        "docs/Reports/Phase_04A_Evidence/npm-ls-before.json",
+        "docs/Reports/Phase_04D_Evidence/npm-ls-fresh.json",
+        "docs/Reports/Phase_04D_Evidence/sbom-spdx.json",
+        "package-lock.json",
+        "package.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "vite",
+      "declared": "^4.5.14",
+      "installed": "4.5.14",
+      "kind": "devDependency",
+      "latest": "8.4.4",
+      "engines": {
+        "node": "^20.19.0 || >=22.12.0"
+      },
+      "peers": {
+        "tsx": "^4.8.1",
+        "jiti": ">=1.21.0",
+        "less": "^4.0.0",
+        "sass": "^1.70.0",
+        "yaml": "^2.4.2",
+        "stylus": ">=0.54.8",
+        "terser": "^5.16.0",
+        "esbuild": "^0.27.0 || ^0.28.0",
+        "sugarss": "^5.0.0",
+        "@types/node": "^20.19.0 || >=22.12.0",
+        "sass-embedded": "^1.70.0",
+        "@vitejs/devtools": "^0.7.1 || ^0.8.0 || ^0.9.0"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_00B_Evidence/audit-phase02b.json",
+        "docs/Reports/Phase_02D_Evidence/performance.json",
+        "docs/Reports/Phase_03A_Evidence/geometry.json",
+        "docs/Reports/Phase_04A_Evidence/advisory-matrix-before.json",
+        "docs/Reports/Phase_04A_Evidence/audit-after.json",
+        "docs/Reports/Phase_04A_Evidence/audit-before.json"
+      ],
+      "lockResolved": true
+    },
+    {
+      "name": "vitest",
+      "declared": "^0.34.6",
+      "installed": "0.34.6",
+      "kind": "devDependency",
+      "latest": "5.1.2",
+      "engines": {
+        "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+      },
+      "peers": {
+        "vite": "^6.4.0 || ^7.0.0 || ^8.0.0",
+        "jsdom": "*",
+        "happy-dom": "*",
+        "@vitest/ui": "5.1.2",
+        "@types/node": "^22.0.0 || >=24.0.0",
+        "@edge-runtime/vm": "*",
+        "@opentelemetry/api": "^1.9.0",
+        "@vitest/coverage-v8": "5.1.2",
+        "@vitest/browser-preview": "5.1.2",
+        "@vitest/coverage-istanbul": "5.1.2",
+        "@vitest/browser-playwright": "5.1.2",
+        "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0"
+      },
+      "sourceLocations": [
+        "docs/Reports/Phase_00B_Evidence/audit-phase02b.json",
+        "docs/Reports/Phase_04A_Evidence/advisory-matrix-before.json",
+        "docs/Reports/Phase_04A_Evidence/audit-after.json",
+        "docs/Reports/Phase_04A_Evidence/audit-before.json",
+        "docs/Reports/Phase_04A_Evidence/audit-fix-dryrun.json",
+        "docs/Reports/Phase_04A_Evidence/audit-fix-dryrun2.json"
+      ],
+      "lockResolved": true
+    }
+  ]
+}

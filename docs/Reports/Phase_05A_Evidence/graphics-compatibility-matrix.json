@@ -1,0 +1,24 @@
+{
+  "researchDate": "2026-12-16",
+  "current": {"react":"18.2.0","react-dom":"18.2.0","three":"0.155.0","fiber":"8.13.6","drei":"9.122.0","maath":"0.7.0","gainmap-js":"3.7.5"},
+  "peerFacts": [
+    {"package":"@react-three/fiber@8.18.0","react":">=18 <19","three":">=0.133"},
+    {"package":"@react-three/fiber@9.8.2","react":">=19 <19.4","three":">=0.156"},
+    {"package":"@react-three/drei@9.122.0","react":"^18","three":">=0.137","fiber":"^8","gainmap":"^3.0.6"},
+    {"package":"@react-three/drei@10.7.9","react":"^19","three":">=0.159","fiber":"^9"},
+    {"package":"@monogrid/gainmap-js@3.0.5/3.0.6/3.7.5","three":">=0.159"},
+    {"package":"maath@0.10.8","three":">=0.134"}
+  ],
+  "verifiedFacts": [
+    {"fact":"drei 9.80.0 and 9.100.0 do not depend on @monogrid/gainmap-js; drei 9.114.0+ does","source":"npm registry metadata"},
+    {"fact":"drei lodash.pick advisory is fixed above 9.96.2, so 9.100.0 remains security-patched","source":"Phase 04A advisory matrix"},
+    {"fact":"npm ci and production build succeed despite the peer warning; 104/104 build hashes reproduce","source":"Phase 04D clean-install evidence"}
+  ],
+  "options": [
+    {"id":"G1","name":"Retain three 0.155, select drei 9.100.x","pros":"eliminates gainmap peer warning without touching visual core","cons":"must re-audit transitive advisories and verify drei 9.100 API parity","risk":"medium","status":"preferred candidate pending audit"},
+    {"id":"G2","name":"Upgrade three to >=0.159, retain React 18/fiber 8/drei 9.122","pros":"satisfies gainmap peer; keeps React 18","cons":"color management, lighting, material and texture color-space changes may alter visible scene","risk":"high","status":"requires visual parity testing"},
+    {"id":"G3","name":"Full graphics stack to React 19/fiber 9/drei 10/three 0.187","pros":"current supported stack","cons":"major coordinated migration with highest animation and appearance risk","risk":"critical","status":"defer unless G1/G2 fail"}
+  ],
+  "preserve": ["computer GLTF appearance", "13 ball decals and Float motion", "Earth autoRotate", "stars density and rotation", "WebGL recovery listeners", "reduced-motion live preference hook"],
+  "verification": "screenshot sequences, rendered-frame hashes, texture/decal checks, canvas counts and full graphics regression suite"
+}

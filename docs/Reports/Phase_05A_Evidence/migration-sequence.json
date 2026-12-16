@@ -1,0 +1,19 @@
+{
+  "provisionalSequence": [
+    {"phase":"05B","name":"Vitest and testing tools","packages":["vitest 5.1.2","jsdom 28.1.0","@testing-library/react 16.3.3","@testing-library/jest-dom 8.0.0","@testing-library/dom 10.4.2"],"requires":["Vite >=6.4 in test config"],"risk":"medium","ownerDecision":false},
+    {"phase":"05C","name":"Vite and build tools","packages":["vite 8.4.4","@vitejs/plugin-react 6.3.1"],"requires":["Node >=22.12","manualChunks verification","WASM worker and CSP recheck"],"risk":"high","ownerDecision":false},
+    {"phase":"05D","name":"React Router","packages":["react-router-dom 7.18.7"],"requires":["hash navigation and direct reload tests"],"risk":"medium","ownerDecision":false},
+    {"phase":"05E","name":"React and React DOM","packages":["react 18.3.1","react-dom 18.3.1"],"requires":["defer React 19 to 05F"],"risk":"low","ownerDecision":false},
+    {"phase":"05F","name":"Graphics stack","packages":["three","fiber","drei","maath","gainmap resolution"],"requires":["choose G1 or G2","full visual parity evidence"],"risk":"critical","ownerDecision":true},
+    {"phase":"05G","name":"Animation libraries and timeline","packages":["framer-motion","react-vertical-timeline-component 4.0.0"],"requires":["A01-A31 parity","reduced-motion live transitions"],"risk":"high","ownerDecision":true},
+    {"phase":"05H","name":"Remaining frontend and dev tools","packages":["eslint 9.39.5","plugins","emailjs","icons","autoprefixer"],"requires":["flat config migration","lint cleanup separated"],"risk":"medium","ownerDecision":true},
+    {"phase":"05I","name":"Integrated verification and security reassessment","packages":[],"requires":["fresh npm audit","npm ci","build hashes","113-test suite","CSP and animation evidence"],"risk":"medium","ownerDecision":false}
+  ],
+  "sequenceAdjustments": [
+    {"reason":"vitest 5 peer requires vite ^6.4||^7||^8","change":"05B and 05C may be executed as one coordinated group if isolated resolution fails"},
+    {"reason":"react-router high finding affects production bundle","change":"may move 05D earlier than React 19 work; it is not blocked by React 18"},
+    {"reason":"React 19 requires fiber 9 and drei 10","change":"React 19 stays in 05F, not 05E"},
+    {"reason":"timeline v4 removes install-time script","change":"05G can address FE-I-39 partially before full graphics migration"}
+  ],
+  "rollback": "Each subphase must use an isolated commit from verified HEAD, preserve lockfile copy, run the 113-test baseline and revert only its own files if regressions appear. No destructive Git operations."
+}

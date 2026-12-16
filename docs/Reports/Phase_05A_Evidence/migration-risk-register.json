@@ -1,0 +1,13 @@
+{
+  "groups": [
+    {"group":"05B","risk":"medium","security":"critical","breaking":["Vitest config API","jsdom environment","jest-dom peer"],"files":["vitest.config.js","package.json","tests/unit/*","tests/component/*"],"verification":["19 unit/component tests","mock behavior","CSP tests"],"rollback":"restore manifests and test config"},
+    {"group":"05C","risk":"high","security":"high","breaking":["Vite 8 config/rollup","esbuild/WASM worker","preview server"],"files":["vite.config.js","tools/security-preview.mjs","package.json"],"verification":["build hashes","CSP enforced","graphics and animation suites"],"rollback":"restore vite config/lockfile"},
+    {"group":"05D","risk":"medium","security":"high","breaking":["router v7 API","hash navigation behavior"],"files":["src/App.jsx","package.json"],"verification":["navigation and direct hash tests","responsive"],"rollback":"restore router version"},
+    {"group":"05E","risk":"low","security":"none","breaking":["React 18.3 patch only"],"files":["package.json"],"verification":["full suite"],"rollback":"restore lockfile"},
+    {"group":"05F","risk":"critical","security":"peer integrity","breaking":["three color management/lighting","fiber 8->9","drei 9->10","React 18->19"],"files":["src/components/canvas/*","src/utils/stars.js","package.json"],"verification":["rendered-frame evidence","screenshot sequences","A25-A28","reduced motion"],"rollback":"restore graphics files and lockfile"},
+    {"group":"05G","risk":"high","security":"lifecycle script","breaking":["Framer API/timing","timeline v4 layout"],"files":["src/components/*.jsx","index.css","package.json"],"verification":["A01-A24 runtime","timeline light visibility"],"rollback":"restore component files"},
+    {"group":"05H","risk":"medium","security":"low","breaking":["ESLint flat config","plugin peers"],"files":["eslint config","package.json"],"verification":["lint baseline not increased","tests"],"rollback":"restore lint config"},
+    {"group":"05I","risk":"medium","security":"consolidated","breaking":[],"files":["docs/Reports/*"],"verification":["fresh audit","clean install","build hashes","113 tests","CSP"],"rollback":"documentation only"}
+  ],
+  "riskLevels": {"low":"patch-only within current major","medium":"config/API changes with strong test coverage","high":"build or animation behavior may change","critical":"graphics/React coordinated migration with visual parity risk"}
+}

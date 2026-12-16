@@ -109,6 +109,8 @@ Phase 04C added report-only and enforced CSP verification against a local produc
 
 Phase 04D performed verification only: fresh audits, signature check, isolated clean install, byte-for-byte build comparison, SPDX fallback generation and a full 113-test regression rerun. No test was added or weakened. Evidence: `docs/Reports/Phase_04D_Evidence/`.
 
+Phase 05A is research only. It defines migration testing gates for 05B–05I: peer resolution, clean install, targeted tests, full 113-test suite, build, lint, security reassessment, enforced CSP and animation/responsive parity. No test was changed. Evidence: `docs/Reports/Phase_05A_Evidence/`.
+
 ## Gate policy
 
 Use TEST_CASE_REGISTER, RESPONSIVE_TEST_REGISTER and ANIMATION_PRESERVATION_REGISTER. PASS requires executed evidence; FAIL is observed mismatch; BLOCKED is an identified obstacle; NOT TESTED is unexecuted; NOT APPLICABLE needs justification. Known baseline defects remain visible, not suppressed. Do not update snapshots simply to conceal regression. CI must not deploy production. Require all mandatory cases before release.

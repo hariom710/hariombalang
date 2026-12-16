@@ -1,0 +1,32 @@
+{
+  "researchDate": "2026-12-16",
+  "statusVocabulary": ["VERIFIED COMPATIBLE", "DOCUMENTATION COMPATIBLE", "REQUIRES COORDINATED MIGRATION", "INCOMPATIBLE", "UNVERIFIED", "DEFERRED"],
+  "runtime": {"installedNode": "v22.21.1", "installedNpm": "11.11.0", "nodeRecommendation": "Node 24 LTS for future CI; current 22.21.1 satisfies vitest 5/vite 8/jsdom 28 engines but not jsdom 31", "nodeSource": "https://nodejs.org/en/about/previous-releases (v20 EOL Mar 2026; v22, v24 and v26 are LTS as of 2026-12-16)"},
+  "rows": [
+    {"package":"vitest","installed":"0.34.6","minimumPatched":"5.1.2","latestStable":"5.1.2","candidate":"5.1.2","engines":"^22.12.0 || ^24 || >=26","requires":["vite ^6.4 || ^7 || ^8","jsdom 28.x"],"status":"REQUIRES COORDINATED MIGRATION","group":"05B/05C","security":"critical GHSA-5xrq-8626-4rwp","animationRisk":"low"},
+    {"package":"vite","installed":"4.5.14","minimumPatched":"8.4.4","latestStable":"8.4.4","candidate":"8.4.4","engines":"^20.19 || >=22.12","requires":["@vitejs/plugin-react 6.3.1","vitest 5.1.2"],"status":"REQUIRES COORDINATED MIGRATION","group":"05C","security":"high (12 advisories)","animationRisk":"low-medium (build/WASM worker)"},
+    {"package":"@vitejs/plugin-react","installed":"4.0.3","candidate":"6.3.1","peer":"vite ^8.0.0","status":"REQUIRES COORDINATED MIGRATION","group":"05C"},
+    {"package":"react-router-dom","installed":"6.30.6","minimumPatched":"7.18.7","latestStable":"7.18.7","candidate":"7.18.7","engines":"node >=20","peers":"react >=18","status":"DOCUMENTATION COMPATIBLE","group":"05D","security":"high (4 advisories)","animationRisk":"low"},
+    {"package":"react / react-dom","installed":"18.2.0","candidate":"18.3.1","status":"VERIFIED COMPATIBLE (within major)","group":"05E","note":"React 19 requires fiber 9/drei 10; defer to coordinated graphics migration"},
+    {"package":"@react-three/fiber","installed":"8.13.6","candidate":"8.18.0","peer8":"react >=18 <19, three >=0.133","peer9":"react >=19 <19.4, fiber 9 group","status":"REQUIRES COORDINATED MIGRATION","group":"05F"},
+    {"package":"@react-three/drei","installed":"9.122.0","candidates":["9.100.0 (no gainmap, preserves three 0.155)","9.122.0 + three >=0.159","10.7.9 (React 19/fiber 9/three >=0.159)"],"status":"REQUIRES COORDINATED MIGRATION","group":"05F","security":"lodash.pick fixed above 9.96.2","animationRisk":"high"},
+    {"package":"three","installed":"0.155.0","latestStable":"0.187.0","candidate":"0.187.0 or retain 0.155 with drei 9.100.0","status":"REQUIRES COORDINATED MIGRATION","group":"05F","note":"color management, lighting and texture color-space changes require visual parity review"},
+    {"package":"@monogrid/gainmap-js","installed":"3.7.5","peer":"three >= 0.159.0","parent":"drei >=9.114","candidate":"eliminate by drei 9.100.0 or satisfy with three >=0.159","status":"REQUIRES COORDINATED MIGRATION","group":"05F"},
+    {"package":"maath","installed":"0.7.0","candidate":"0.10.8","peer":"three >=0.134","status":"DOCUMENTATION COMPATIBLE","group":"05F"},
+    {"package":"framer-motion","installed":"10.15.0","candidates":["11.18.2","12.43.0","15.0.3"],"peers":"react ^18 || ^19","status":"DEFERRED","group":"05G","animationRisk":"high - must verify MotionConfig reducedMotion and timing"},
+    {"package":"react-vertical-timeline-component","installed":"3.6.0","candidate":"4.0.0","peers":"react >=16.8 <=19","status":"DOCUMENTATION COMPATIBLE","group":"05G","note":"v4 removes risky postinstall; verify travelling-light CSS"},
+    {"package":"react-simple-typewriter","installed":"5.0.1","latestStable":"5.0.1","status":"VERIFIED COMPATIBLE - retain","group":"05H"},
+    {"package":"react-tilt","installed":"1.0.2","latestStable":"1.0.2","status":"VERIFIED COMPATIBLE - retain","group":"05H"},
+    {"package":"tailwindcss","installed":"3.3.3","latestStable":"4.3.5","status":"DEFERRED","group":"10/11","note":"major CSS pipeline redesign; no security driver"},
+    {"package":"postcss","installed":"8.5.35","latestStable":"8.5.35","status":"VERIFIED COMPATIBLE - retain","group":"05H"},
+    {"package":"autoprefixer","installed":"10.4.14","candidate":"10.7.1","peer":"postcss ^8.1.0","status":"DOCUMENTATION COMPATIBLE","group":"05H"},
+    {"package":"@emailjs/browser","installed":"3.11.0","latestStable":"5.0.3","status":"DEFERRED","group":"05H","note":"no confirmed security benefit; preserve Phase 04B protections"},
+    {"package":"eslint","installed":"8.46.0","candidate":"9.39.5","engines":"node >=20.19","status":"REQUIRES COORDINATED MIGRATION","group":"05H","note":"flat-config migration; plugin-react 7.37.5 supports 9.7+, plugin-refresh 0.5.8 requires 9+/10"},
+    {"package":"jsdom","installed":"24.1.3","candidate":"28.1.0","engines":"node >=20.19 (>=22.12 in 27+)","status":"DOCUMENTATION COMPATIBLE","group":"05B","note":"jsdom 31 requires node >=22.22.2, above current 22.21.1"},
+    {"package":"@testing-library/react","installed":"14.3.1","candidate":"16.3.3","requires":"@testing-library/dom ^10.0.0","status":"DOCUMENTATION COMPATIBLE","group":"05B"},
+    {"package":"@testing-library/jest-dom","installed":"6.6.3","candidate":"8.0.0","requires":"vitest >=5 <6; dom >=10","status":"REQUIRES COORDINATED MIGRATION","group":"05B"},
+    {"package":"@playwright/test","installed":"1.55.1","latestStable":"1.66.0","engines":"node >=20","status":"DEFERRED","group":"05I","note":"no browser engines beyond Chromium; no security driver"},
+    {"package":"react-icons","installed":"4.10.1","candidate":"5.7.0","status":"DEFERRED","group":"05H"}
+  ],
+  "retainedUnchanged": ["gh-pages 5.0.0 (deploy script stale; no hosting decision)", "eslint-plugin-react 7.33.0 (upgrade with ESLint 9 group)", "autoprefixer patch only", "postcss already patched"]
+}

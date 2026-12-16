@@ -62,7 +62,7 @@ Investigate: GLTF→GLB, Meshopt/Draco geometry compression, KTX2/Basis texture 
 
 Governing project-level targets are defined in `AGENTS.md` §16 (v1.2); the values below are detailed engineering restatements, not an independent authority. They are `[PROPOSED — not achieved]`; do not represent them as measured results. `TESTING_MASTER_SPECIFICATION.md` §38 cross-references this section instead of duplicating values.
 
-Phase 02D measured local laboratory baselines under AGENTS.md §16 governance. Median FCP/LCP: desktop cold 580 ms, desktop warm 916 ms, mobile-emulated cold 3888 ms, mobile-emulated warm 1328 ms. CLS medians were 0.0033/0/0.0052/0.0049 respectively. Mobile-emulated cold FCP/LCP exceed the 1.8 s/2.5 s targets; targets were not weakened. TBT and Lighthouse performance score were not measured; long tasks and frame progression were recorded. Full data: `docs/Reports/Phase_02D_Evidence/performance.json`.
+Phase 02D measured local laboratory baselines under AGENTS.md §16 governance. Median FCP/LCP: desktop cold 580 ms, desktop warm 916 ms, mobile-emulated cold 3888 ms, mobile-emulated warm 1328 ms. CLS medians were 0.0033/0/0.0052/0.0049 respectively. Mobile-emulated cold FCP/LCP exceed the 1.8 s/2.5 s targets; targets were not weakened. TBT and Lighthouse performance score were not measured; long tasks and frame progression were recorded. Full data: `docs/Reports/Phase_02D_Evidence/performance.json`. Phase 05A research did not re-benchmark; it requires each 05B-05I migration to compare bundle sizes, build warnings, loading observations and animation frame progression against this baseline without sacrificing animation quality.
 
 ### 38.1 Proposed targets `[PROPOSED — not achieved]`
 

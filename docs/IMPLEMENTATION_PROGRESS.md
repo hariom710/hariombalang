@@ -32,7 +32,8 @@ Baseline main commit `a7af6ff`. Phase 01A completed 2026-12-15: read-only audit,
 | 04B | COMPLETE WITH LIMITATIONS | FE-I-07/37 resolved; no genuine secret; validation, duplicate guard and accessible notices added; provider-side dashboard actions pending |
 | 04C | COMPLETE WITH LIMITATIONS | FE-I-38 resolved; CSP verified report-only and enforced locally; opener isolation, headers and clickjacking verified; hosting header integration pending |
 | 04D | COMPLETE WITH LIMITATIONS | 23 findings reconciled; peer/lifecycle risks registered; 548 signatures; npm ci + byte-identical builds; SPDX fallback; 113 tests pass; Phase 05 handoff ready |
-| 05 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 05A | COMPLETE WITH LIMITATIONS | 30 packages inventoried; patched candidates and coordinated migration groups documented; no dependency or source changed; owner decisions pending |
+| 05B-05I | PENDING | Await owner approval of Phase 05A targets |
 | 06 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 07 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 08 | NOT STARTED | See master roadmap; authorization and prior gates required |

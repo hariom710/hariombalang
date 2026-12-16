@@ -1,0 +1,14 @@
+{
+  "researchDate": "2026-12-16",
+  "baseline": {"total":23,"critical":2,"high":2,"moderate":17,"low":2,"production":3,"productionCritical":0},
+  "mappings": [
+    {"advisory":"GHSA-5xrq-8626-4rwp","package":"vitest","installed":"0.34.6","range":"<=4.0.0-beta.19","patched":"5.1.2","exposure":"test runner","compatibleRemediation":false,"majorMigration":true,"sequence":["05B","05C"]},
+    {"advisories":["GHSA-5gmw-xhrv-c9v3","GHSA-85c8-ppgw-ccpr"],"package":"tinypool","installed":"0.7.0","range":"<=2.1.1","patched":"via vitest 5.1.2","exposure":"test runner","compatibleRemediation":false,"majorMigration":true,"sequence":["05B"]},
+    {"advisories":["GHSA-587h-7wmj-h5pm","GHSA-93m4-6634-74q7","10 others"],"package":"vite","installed":"4.5.14","range":"<=6.4.3","patched":"8.4.4","exposure":"dev server","compatibleRemediation":false,"majorMigration":true,"sequence":["05C"]},
+    {"advisories":["GHSA-wrjc-x8rr-h8h6","GHSA-337j-9hxr-rhxg","GHSA-7m2v-44vx-v55w","GHSA-x8j4-g9rr-8j87"],"package":"react-router","installed":"6.30.6","range":"6.0.0-7.18.2","patched":"react-router-dom 7.18.7","exposure":"production browser bundle","compatibleRemediation":false,"majorMigration":true,"sequence":["05D"]},
+    {"issue":"three/gainmap-js peer mismatch","package":"@monogrid/gainmap-js","installed":"3.7.5","peer":"three >=0.159","exposure":"install/build/SBOM","compatibleRemediation":true,"majorMigration":false,"sequence":["05F"],"note":"drei 9.100.x candidate"},
+    {"issue":"timeline postinstall runs npm i","package":"react-vertical-timeline-component","installed":"3.6.0","exposure":"install-time network access","compatibleRemediation":true,"candidate":"4.0.0 removes postinstall","sequence":["05G"]},
+    {"advisories":["17 moderate","2 low"],"exposure":"dev/build tooling","compatibleRemediation":"several via compatible minors within Phase 04A overrides","majorMigration":false,"sequence":["05H","05I"]}
+  ],
+  "note":"Do not treat the audit tool's suggested major upgrade as the only remediation; minimum patched versions were independently checked via registry metadata."
+}
