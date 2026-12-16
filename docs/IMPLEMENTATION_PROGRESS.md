@@ -26,7 +26,7 @@ Baseline main commit `a7af6ff`. Phase 01A completed 2026-12-15: read-only audit,
 | 03A | COMPLETE | Responsive/navigation fixes FE-I-27/28/29/30; 70 normal passes, 6 expected failures |
 | 03B | COMPLETE | FE-I-01/02 fixed; 78 tests with 76 normal passes and 2 expected failures |
 | 03C | COMPLETE WITH LIMITATIONS | FE-I-18 listener ownership fixed; rendering recovery deferred to Phase 07; FE-I-27 transient overflow resolved |
-| 03D | PENDING | Reduced motion, critical accessibility and remaining functional defects |
+| 03D | COMPLETE | FE-I-08/23/24/31/32 resolved; a11y Lighthouse 100; SC 2.2.2 continuous motion needs owner decision; FE-I-18 expected failure retained |
 | 04 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 05 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 06 | NOT STARTED | See master roadmap; authorization and prior gates required |

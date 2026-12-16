@@ -101,7 +101,20 @@ Baseline at end of Phase 02C: 76 unique tests (10 unit + 66 browser); 58 normal 
 ### Phase 03C execution summary (2026-12-16)
 
 - T051 listener-ownership regression PASS; T045 remains expected failure because actual rendering recovery is not verified.
-- Combined suite: **79 unique tests (11 unit + 68 browser) — 77 normal PASS, 2 expected failures (FE-I-08, FE-I-18), 0 unexpected failures**.
+- Combined suite at end of Phase 03C: **79 unique tests (11 unit + 68 browser) — 77 normal PASS, 2 expected failures (FE-I-08, FE-I-18), 0 unexpected failures**.
+
+### Phase 03D execution summary (2026-12-16)
+
+| ID | Scenario | Result |
+|---|---|---|
+| T052 | Landmarks, accessible link names and image alt text | PASS — 1 main, 0 unnamed links, 0 missing alt |
+| T053 | Resume button contrast >=4.5:1 | PASS |
+| T054 | Keyboard Tab reaches interactive controls | PASS |
+| FE-I-08 | Reduced-motion preference and live change | PASS — normal pass, no expected failure |
+| FE-I-23 | Direct hash reload | PASS — normal pass |
+
+- Combined suite: **84 unique tests (11 unit + 73 browser) — 83 normal PASS, 1 expected failure (FE-I-18), 0 unexpected failures, 0 skipped**.
+- T045 retained as expected failure due to nondeterministic rendering recovery; assertion hardened to three recovery trials with matrix evidence.
 - Transient overflow fixed by education-section containment; texture filtering unchanged from Phase 03B and no warning regression observed. No test was weakened to obtain a pass.
 
 ### Phase 02D baseline cases

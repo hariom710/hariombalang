@@ -1,5 +1,6 @@
 import React, { Suspense, useMemo } from 'react'
 import { Canvas } from "@react-three/fiber"
+import { useReducedMotion } from "framer-motion"
 import { Decal,Float,OrbitControls,Preload,useTexture } from "@react-three/drei"
 import { LinearFilter } from 'three'
 import { useWebGLRecovery } from '../../utils/webglRecovery'
@@ -8,6 +9,7 @@ import CanvasLoader from '../Loader'
 
 
 const Ball = (props) => {
+  const reduceMotion = useReducedMotion();
   const [decal]=useTexture([props.imgUrl]);
   // Chrome cannot upload an SVG HTMLImageElement directly as a WebGL texture source.
   // Rasterize at the SVG's native dimensions in memory; original assets are untouched.
@@ -35,7 +37,7 @@ const Ball = (props) => {
   }, [decal]);
   return (
     
-    <Float speed={1.75} rotationIntensity={1} floatIntensity={2}>
+    <Float speed={reduceMotion ? 0 : 1.75} rotationIntensity={reduceMotion ? 0 : 1} floatIntensity={reduceMotion ? 0 : 2}>
       <ambientLight intensity={0.25} />
       <directionalLight position={[0,0,0.05]}/>
       <mesh castShadow receiveShadow scale={2.75}>

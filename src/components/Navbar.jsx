@@ -57,7 +57,7 @@ const Navbar = () => {
               href="https://drive.google.com/file/d/1TuRVhUbJ5A7uhiCzmYMH6hK_aVup206Y/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-[#915eff] text-white px-4 py-2 rounded-full text-[14px] font-medium hover:bg-[#7a4ad4] transition"
+              className="bg-[#7a4ad4] text-white px-4 py-2 rounded-full text-[14px] font-medium hover:bg-[#5f38ad] transition"
             >
               Resume
             </a>
@@ -98,7 +98,7 @@ const Navbar = () => {
                   href="https://drive.google.com/file/d/1TuRVhUbJ5A7uhiCzmYMH6hK_aVup206Y/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-[#915eff] text-white px-4 py-2 rounded-full text-[14px] font-medium hover:bg-[#7a4ad4] transition"
+                  className="bg-[#7a4ad4] text-white px-4 py-2 rounded-full text-[14px] font-medium hover:bg-[#5f38ad] transition"
                 >
                   Resume
                 </a>

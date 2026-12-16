@@ -1,4 +1,5 @@
 import { Tilt } from "react-tilt"
+import { useReducedMotion } from "framer-motion"
 import { motion } from 'framer-motion'
 import { styles } from "../styles"
 import { github } from "../assets"
@@ -10,6 +11,7 @@ import { fadeIn, textVariant } from "../utils/motion"
 
 
 const ProjectCard = ({ index, name, description, tags, image, source_code_link, live_demo_link }) => {
+  const reduceMotion = useReducedMotion()
   return (
     <motion.div
       variants={fadeIn("up", "spring", index % 3 * 0.5, 0.75)}
@@ -18,7 +20,7 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link, 
       viewport={{ once: true, amount: 0.1 }}
     >      <Tilt
       options={{
-        max: 45,
+        max: reduceMotion ? 0 : 45,
         scale: 1,
         speed: 450
       }}

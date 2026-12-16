@@ -63,3 +63,10 @@ test('contact form validation is safe and no real EmailJS request is sent (T010-
   await expect.poll(() => emailjsBlocked).toBe(true)
   expect(await page.locator('form button').textContent()).toBeTruthy()
 })
+
+test('direct hash navigation scrolls to its section after mount (FE-I-23)', async ({ page }) => {
+  await page.goto('/#about')
+  await stable(page)
+  await expect.poll(() => page.evaluate(() => Math.round(scrollY)), { timeout: 8000 }).toBeGreaterThan(0)
+  expect(await page.evaluate(() => location.hash)).toBe('#about')
+})

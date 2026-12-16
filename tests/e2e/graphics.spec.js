@@ -29,7 +29,14 @@ test('TA28 stars rotation produces changing matrices', async ({ page }) => {
   await page.goto('/')
   await stable(page)
   const result = await page.evaluate(async () => {
-    const canvas = [...document.querySelectorAll('canvas')][14]
+    const canvas = [...document.querySelectorAll('canvas')].find((element) => {
+      let node = element
+      while (node) {
+        if (getComputedStyle(node).pointerEvents === 'none') return true
+        node = node.parentElement
+      }
+      return false
+    })
     const gl = canvas?.getContext('webgl2') || canvas?.getContext('webgl')
     if (!gl) return { supported: false }
     const original = gl.uniformMatrix4fv.bind(gl)
@@ -75,22 +82,32 @@ test('T045 expected: animation resumes after WebGL context restoration', async (
       const gl = canvas.getContext('webgl2') || canvas.getContext('webgl')
       const ext = gl?.getExtension('WEBGL_lose_context')
       if (!ext) return { supported: false }
-      const hash = () => canvas.toDataURL().slice(-120)
       const events = []
       canvas.addEventListener('webglcontextlost', () => events.push('lost'))
       canvas.addEventListener('webglcontextrestored', () => events.push('restored'))
-      ext.loseContext()
-      await new Promise((r) => setTimeout(r, 400))
-      ext.restoreContext()
-      await new Promise((r) => setTimeout(r, 700))
-      const afterRestore = hash()
-      await new Promise((r) => setTimeout(r, 600))
-      return { supported: true, events, resumed: afterRestore !== hash() }
+      const recoveries = []
+      for (let trial = 0; trial < 3; trial += 1) {
+        ext.loseContext()
+        await new Promise((r) => setTimeout(r, 400))
+        ext.restoreContext()
+        await new Promise((r) => setTimeout(r, 900))
+        const original = gl.uniformMatrix4fv.bind(gl)
+        const hashes = []
+        gl.uniformMatrix4fv = (location, transpose, value) => {
+          let hash = 0
+          for (let i = 0; i < value.length; i += 5) hash = (hash * 31 + Math.round(value[i] * 10000)) | 0
+          hashes.push(hash)
+          return original(location, transpose, value)
+        }
+        await new Promise((r) => setTimeout(r, 900))
+        recoveries.push(new Set(hashes).size)
+      }
+      return { supported: true, events, recoveries }
     })
     if (!result.supported) test.skip(true, 'WEBGL_lose_context unavailable')
     expect(result.events).toContain('lost')
     expect(result.events).toContain('restored')
-    expect(result.resumed).toBe(true)
+    expect(result.recoveries.every((count) => count > 1)).toBe(true)
   } finally {
     await ctx.close()
   }

@@ -74,6 +74,8 @@ Phase 03B update: A28 gained runtime motion evidence (`TA28` matrix instrumentat
 
 Phase 03C update: context-loss listeners and one-shot invalidation were added without changing any A01–A31 definition, timing, density or quality. A25–A28 remain active in normal operation. Actual rendering recovery after controlled context loss remains unverified (FE-I-18); no animation was disabled or replaced to mask that limitation.
 
+Phase 03D update: explicit visitor reduced-motion preference now pauses CSS keyframes, smooth scrolling, typewriter cycling, continuous 3D rotation and Tilt motion while keeping all content visible and 3D scenes available. Default no-preference mode preserves all 31 families unchanged, verified by the existing animation suite and A28 runtime test. Reduced-motion opacity transitions may remain and are not treated as continuous motion.
+
 | ID | Before trace | After trace | Result | Reviewer |
 |---|---|---|---|---|
 | A01 | Pending | Pending | NOT TESTED | — |

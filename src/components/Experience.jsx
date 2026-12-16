@@ -1,4 +1,4 @@
-import { backIn, motion } from "framer-motion"
+import { backIn, motion, useReducedMotion } from "framer-motion"
 import { VerticalTimeline, VerticalTimelineElement } from "react-vertical-timeline-component"
 import { styles } from "../styles"
 import { experiences } from "../constants"
@@ -50,13 +50,14 @@ const ExperienceCard =({experience})=>{
   )
 }
 const Experience = () => {
+  const reduceMotion = useReducedMotion()
   return (
     <>
     
     <motion.div variants={textVariant()}>
     <Tilt
       options={{
-        max:45,
+        max: reduceMotion ? 0 : 45,
         scale:1,
         speed:450
       }}  className="bg-none p-4  sm:w-[360px] w-full"

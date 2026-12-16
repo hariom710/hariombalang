@@ -97,6 +97,8 @@ Phase 02C added `tests/unit/starsGeometry.test.js`, `tests/e2e/animations.spec.j
 
 Phase 02D established visual, accessibility and performance baselines without new dependencies. Evidence: `docs/Reports/Phase_02D_Evidence/` (visual screenshots, Lighthouse, DOM accessibility checks, four loading conditions ×3 runs, stability sampling and animation-gap observations). Lighthouse: accessibility 0.85, best-practices 1.0, SEO 1.0; performance score unavailable from the tool. Combined suite remained 76 unique tests with 58 normal PASS and 18 issue-linked expected failures. OD-10 governs end-of-phase commits and conditional pushes.
 
+Phase 03D added `tests/e2e/accessibility.spec.js` (landmarks, link names, contrast, keyboard focus) and reduced-motion/live-preference and direct-hash regressions. Evidence: `docs/Reports/Phase_03D_Evidence/` (Lighthouse accessibility 1.0, DOM checks, reduced-motion and functional JSON). Combined suite: 84 unique tests (11 unit + 73 browser) with 83 normal PASS and 1 expected failure (FE-I-18), 0 unexpected, 0 skipped. Default motion was never disabled.
+
 ## Gate policy
 
 Use TEST_CASE_REGISTER, RESPONSIVE_TEST_REGISTER and ANIMATION_PRESERVATION_REGISTER. PASS requires executed evidence; FAIL is observed mismatch; BLOCKED is an identified obstacle; NOT TESTED is unexecuted; NOT APPLICABLE needs justification. Known baseline defects remain visible, not suppressed. Do not update snapshots simply to conceal regression. CI must not deploy production. Require all mandatory cases before release.

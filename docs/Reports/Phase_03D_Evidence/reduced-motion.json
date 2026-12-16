@@ -1,0 +1,23 @@
+{
+  "phase": "03D",
+  "issue": "FE-I-08",
+  "before": "Under prefers-reduced-motion: reduce, ~56 CSS animations plus typewriter/scroll/border motion continued.",
+  "implementation": [
+    "MotionConfig reducedMotion=\"user\" at App root (Framer transform animations disabled for explicit preference only)",
+    "CSS @media reduce: scroll-behavior auto; animation: none; transition: none",
+    "Hero renders static first role instead of Typewriter when preference is reduce",
+    "Stars rotation skipped, Earth autoRotate off, Ball Float intensity 0 when reduce",
+    "Works/Certificates/Experience Tilt max 0 when reduce"
+  ],
+  "after": {
+    "cssKeyframeAnimationsRunning": 0,
+    "runningWaapiTransformAnimations": 0,
+    "opacityAnimationsAllowed": true,
+    "scrollBehavior": "auto",
+    "typewriterStatic": true,
+    "livePreferenceChangeWithoutReload": true,
+    "contentVisible": true
+  },
+  "normalMotion": "Default no-preference behavior unchanged; existing animation tests pass.",
+  "status": "RESOLVED"
+}

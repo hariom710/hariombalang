@@ -145,11 +145,46 @@ test('A03–A07/A20/A22 declarations and utility variants are present', async ({
   }
 })
 
-test('FE-I-08 expected: visitor reduced-motion preference changes nonessential motion', async ({ page }) => {
-  test.fail(true, 'FE-I-08 — remove expected failure after approved reduced-motion handling is verified')
+const reducedMotionState = (page) => page.evaluate(() => {
+  const running = document.getAnimations().filter((a) => a.playState === 'running')
+  const cssNames = running.filter((a) => a.animationName).map((a) => a.animationName)
+  const transformCount = running.filter((a) => {
+    try { return (a.effect?.getKeyframes() || []).some((frame) => 'transform' in frame) } catch { return false }
+  }).length
+  return { cssNames, transformCount, scrollBehavior: getComputedStyle(document.documentElement).scrollBehavior }
+})
+
+const heroRoleText = (page) => page.evaluate(() => {
+  const section = document.querySelector('.hash-span#hero')?.closest('section')
+  return [...(section?.querySelectorAll('p span') || [])].map((e) => e.textContent.trim()).filter(Boolean).join(' ')
+})
+
+test('FE-I-08 visitor reduced-motion preference changes nonessential motion', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/')
   await stable(page)
-  const names = await animationNames(page)
-  expect(names.length).toBe(0)
+  const state = await reducedMotionState(page)
+  expect(state.cssNames).toEqual([])
+  expect(state.transformCount).toBe(0)
+  expect(state.scrollBehavior).toBe('auto')
+  const before = await heroRoleText(page)
+  expect(before).toContain('Django Developer')
+  await page.waitForTimeout(1200)
+  expect(await heroRoleText(page)).toBe(before)
+  const about = page.locator('.hash-span#about').locator('xpath=..')
+  await expect(about).toBeVisible()
+})
+
+test('FE-I-08 live preference change applies without reload', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' })
+  await page.goto('/')
+  await stable(page)
+  expect((await reducedMotionState(page)).transformCount).toBeGreaterThan(0)
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await stable(page)
+  const state = await reducedMotionState(page)
+  expect(state.cssNames).toEqual([])
+  expect(state.transformCount).toBe(0)
+  expect(state.scrollBehavior).toBe('auto')
+  expect(await page.evaluate(() => performance.getEntriesByType('navigation').length)).toBe(1)
 })

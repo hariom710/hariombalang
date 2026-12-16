@@ -1,0 +1,12 @@
+{
+  "phase": "03D",
+  "FE-I-23": {
+    "before": "Direct navigation to /#about resulted in scrollY 0 after mount",
+    "fix": "App.jsx mount effect scrolls to the hash target on requestAnimationFrame",
+    "after": "Direct hash navigation scrolls to section; regression test passes"
+  },
+  "continuousAnimation": {
+    "finding": "WCAG 2.2 SC 2.2.2 concern remains for default continuous 3D/decorative motion; owner rules prohibit removing or permanently pausing animations.",
+    "status": "REQUIRES OWNER DECISION / deferred"
+  }
+}

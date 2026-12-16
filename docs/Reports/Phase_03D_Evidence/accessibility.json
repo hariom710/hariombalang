@@ -1,0 +1,9 @@
+{
+  "phase": "03D",
+  "lighthouseBefore": {"accessibility":0.85,"bestPractices":1,"seo":1,"failures":["color-contrast","landmark-one-main","link-name"]},
+  "lighthouseAfter": {"accessibility":1,"bestPractices":1,"seo":1,"failures":[]},
+  "domAfter": {"main":1,"nav":1,"footer":1,"links":27,"unnamedLinks":0,"imagesMissingAlt":0},
+  "contrastFix": "Resume buttons changed from #915eff (4.0:1) to #7a4ad4 (>=4.5:1); hover #5f38ad. Measured ratio by regression test passing 4.5:1.",
+  "namedLinks": ["Scroll to About section","Instagram profile","GitHub profile","X (Twitter) profile","Instagram profile (alternate icon)","LinkedIn profile"],
+  "keyboard": "Tab reaches interactive control; Escape mobile menu fix from Phase 03A preserved."
+}

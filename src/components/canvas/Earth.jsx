@@ -1,5 +1,6 @@
 import React, { Suspense } from "react";
 import { Canvas } from "@react-three/fiber";
+import { useReducedMotion } from "framer-motion";
 import { OrbitControls, Preload, useGLTF } from "@react-three/drei";
 
 import { useWebGLRecovery } from "../../utils/webglRecovery";
@@ -21,6 +22,7 @@ const Earth = () => {
 };
 
 const EarthCanvas = () => {
+  const reduceMotion = useReducedMotion();
   const { onCreated } = useWebGLRecovery();
   return (
     <Canvas
@@ -42,7 +44,7 @@ const EarthCanvas = () => {
     >
       <Suspense fallback={<CanvasLoader />}>
         <OrbitControls
-          autoRotate
+          autoRotate={!reduceMotion}
           
           enableZoom={false}
           maxPolarAngle={Math.PI / 2}
