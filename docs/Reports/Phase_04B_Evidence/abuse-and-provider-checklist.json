@@ -1,0 +1,25 @@
+{
+  "clientSideControls": {
+    "inFlightGuard": "implemented and verified by mocked request count (3 rapid clicks -> 1 request)",
+    "disabledWhilePending": "implemented",
+    "inputLimits": "name 100, email 254, message 2000 characters; control characters rejected",
+    "cooldown": "not implemented; client-side cooldown is bypassable and would add friction without authoritative protection",
+    "honeypot": "not implemented; bypassable and unnecessary without confirmed abuse",
+    "captcha": "not implemented; requires owner approval and provider/architecture decision"
+  },
+  "authoritativeControls": "Only EmailJS dashboard/rate limiting and allowed-origin settings can constrain direct API abuse; client checks are usability controls, not security boundaries.",
+  "ownerDashboardActions": [
+    "Confirm which domains/origins are allowed for the EmailJS service (no production domain is established after Netlify deletion; do not fabricate one)",
+    "Enable or review account-level rate limits and usage quotas",
+    "Review template recipient restrictions and template variable escaping behavior",
+    "Enable abuse/usage monitoring or alerts if available",
+    "Consider CAPTCHA only if real abuse is observed; requires owner approval",
+    "Reissue the public key if abuse is suspected (public key is not a secret but can be rotated in the dashboard)"
+  ],
+  "verificationStatus": {
+    "dashboardConfiguration": "NOT VERIFIED - no account access used",
+    "templateEscaping": "NOT VERIFIED - provider-side behavior outside local evidence",
+    "rateLimiting": "NOT VERIFIED - mocked tests only"
+  },
+  "phase04CCsp": "Allow connect-src https://api.emailjs.com so contact submissions continue to work."
+}

@@ -103,6 +103,8 @@ Phase 04A verified compatible dependency remediation with `npm ci --dry-run`, th
 
 Phase 03E replaced presence-only animation assertions with rendered-frame evidence: T055–T061 cover Earth auto-rotation, 13 animated balls on desktop and mobile, travelling timeline light, typewriter progression, live preference transitions and responsive animation coverage. T045 was converted to a normal pass only after 3/3 visible context-recovery trials for both ball and Earth. Evidence: `docs/Reports/Phase_03E_Evidence/`.
 
+Phase 04B added unit validation coverage and mocked EmailJS browser tests for invalid input, exact payload, duplicate clicks, provider rejection and network failure. All external EmailJS calls were intercepted; no real message was sent. Existing component tests were updated to assert accessible inline feedback instead of `alert()` without weakening their checks. Evidence: `docs/Reports/Phase_04B_Evidence/`.
+
 ## Gate policy
 
 Use TEST_CASE_REGISTER, RESPONSIVE_TEST_REGISTER and ANIMATION_PRESERVATION_REGISTER. PASS requires executed evidence; FAIL is observed mismatch; BLOCKED is an identified obstacle; NOT TESTED is unexecuted; NOT APPLICABLE needs justification. Known baseline defects remain visible, not suppressed. Do not update snapshots simply to conceal regression. CI must not deploy production. Require all mandatory cases before release.

@@ -1,0 +1,17 @@
+{
+  "installedVersion": "3.11.0",
+  "importedPackage": "@emailjs/browser",
+  "api": "default.send(serviceId, templateId, templateParams, publicKey)",
+  "transport": "XMLHttpRequest POST to https://api.emailjs.com (verified in installed cjs/api/sendPost.js)",
+  "identifiers": {
+    "serviceId": "present, public client identifier, REDACTED",
+    "templateId": "present, public client identifier, REDACTED",
+    "publicKey": "present, intended for browser use, REDACTED",
+    "recipient": "hardcoded owner email address, personal data but not a secret, REDACTED"
+  },
+  "classification": "EmailJS service/template IDs and public key are designed for client-side integration and are not private credentials. No SMTP password, access token or private key exists in the repository.",
+  "payloadFields": ["from_name", "to_name", "from_email", "to_email", "message"],
+  "providerOptionsObserved": ["explicit public key argument", "response status/text", "load and error events"],
+  "sdkCapabilitiesNotAssumed": ["no CAPTCHA in installed integration", "no trusted-domain enforcement in client SDK", "no authoritative rate limiting in client SDK"],
+  "cspEndpointForPhase04C": "https://api.emailjs.com"
+}

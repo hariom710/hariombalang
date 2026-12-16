@@ -35,6 +35,7 @@ Every phase requires explicit scope, clean or understood Git state, baseline evi
 | 03D | FE-04/16 | Reduced motion, critical accessibility and remaining functional defects (COMPLETE; SC 2.2.2 continuous motion needs owner decision) | FE-I-08/23/24/31/32 closed; FE-I-18 expected failure retained |
 | 03E | FE-04/13 | Animation-preservation corrective phase REOPENED: owner-browser root causes are stale cached bundle and explicit OS reduced-motion preference | Owner-browser evidence and T062 added; acceptance requires owner visual confirmation |
 | 04A | FE-05 partial | Security audit and compatible remediation (COMPLETE WITH LIMITATIONS; majors deferred to Phase 05) | 45 -> 23 findings; 57 advisories resolved; no production criticals |
+| 04B | FE-04/05 | Contact form security, EmailJS and secrets (COMPLETE WITH LIMITATIONS; provider dashboard actions pending owner) | No genuine secret; 1 request per valid submit; accessible feedback; mocked tests only |
 | 05 | FE-05 | Controlled dependency upgrades | Build and full animation parity |
 | 06 | FE-06 | React architecture and lifecycle | Component and lifecycle tests |
 | 07 | FE-07 | Shared rendering research, PoC, conditional migration | Visual and interaction parity or retain original |

@@ -28,7 +28,8 @@ Baseline main commit `a7af6ff`. Phase 01A completed 2026-12-15: read-only audit,
 | 03C | COMPLETE WITH LIMITATIONS | FE-I-18 listener ownership fixed; rendering recovery deferred to Phase 07; FE-I-27 transient overflow resolved |
 | 03D | COMPLETE | FE-I-08/23/24/31/32 resolved; a11y Lighthouse 100; SC 2.2.2 continuous motion needs owner decision; FE-I-18 expected failure retained |
 | 03E | REOPENED - AWAITING OWNER VERIFICATION | Owner-browser diagnosis: stale cached bundle fixed by hard reload; explicit OS-level prefers-reduced-motion pauses animations by design; T062 added; no code regression found |
-| 04A | COMPLETE WITH LIMITATIONS | 45 -> 23 vulnerabilities; 57 advisories resolved; 4 critical/high deferred to Phase 05 majors; 04B pending |
+| 04A | COMPLETE WITH LIMITATIONS | 45 -> 23 vulnerabilities; 57 advisories resolved; 4 critical/high deferred to Phase 05 majors |
+| 04B | COMPLETE WITH LIMITATIONS | FE-I-07/37 resolved; no genuine secret; validation, duplicate guard and accessible notices added; provider-side dashboard actions pending; 04C pending |
 | 05 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 06 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 07 | NOT STARTED | See master roadmap; authorization and prior gates required |

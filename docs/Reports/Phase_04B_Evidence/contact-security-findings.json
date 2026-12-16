@@ -1,0 +1,26 @@
+{
+  "phase": "04B",
+  "submissionLifecycle": {
+    "input": "three controlled inputs: name, email, message",
+    "validation": "validateContactInput: required, trimmed, length caps 100/254/2000, email shape, control-character rejection; native type=email also active",
+    "initiation": "onSubmit with inFlight ref guard and disabled button while pending",
+    "request": "emailjs.send(service, template, explicit 5-field payload, public key) via XHR POST to https://api.emailjs.com",
+    "success": "inline role=status notice, form cleared",
+    "failure": "inline role=alert generic notice, input preserved, no raw provider text",
+    "cleanup": "finally always clears inFlight ref and loading state"
+  },
+  "confirmedDefects": [
+    "No in-flight guard: rapid clicks could send multiple emails; fixed with useRef guard plus disabled button",
+    "Validation only checked non-empty trimmed strings; no email-shape, length or control-character checks; fixed",
+    "Raw EmailJS error text shown to visitor; replaced with generic message and non-sensitive console diagnostic",
+    "Feedback used blocking browser alert(); replaced with accessible role=status / role=alert text",
+    "Public configuration and a stale second public key were hardcoded in comments; stale comments removed and active config reads VITE_ env with backward-compatible fallback"
+  ],
+  "notConfirmed": [
+    "No private credential found in source, history or build output",
+    "No unsafe HTML rendering of user input",
+    "No telemetry or external logging added",
+    "No automatic retry loop"
+  ],
+  "status": "RESOLVED with provider-side items pending owner action"
+}

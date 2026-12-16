@@ -17,7 +17,7 @@ describe('Contact form (mocked EmailJS)', () => {
     render(<Contact />)
     fireEvent.submit(document.querySelector('form'))
     expect(emailjs.send).not.toHaveBeenCalled()
-    expect(window.alert).toHaveBeenCalledWith('Please fill all fields before sending.')
+    expect(screen.getByRole('alert').textContent).toContain('Please fill all fields before sending.')
   })
 
   it('submits captured values and shows success feedback', async () => {
@@ -29,7 +29,7 @@ describe('Contact form (mocked EmailJS)', () => {
     fireEvent.submit(document.querySelector('form'))
     await waitFor(() => expect(emailjs.send).toHaveBeenCalledTimes(1))
     expect(emailjs.send.mock.calls[0][2]).toMatchObject({ from_name: 'Ada', from_email: 'ada@example.com', message: 'Hello there' })
-    await waitFor(() => expect(window.alert).toHaveBeenCalledWith('Thank you! Your message has been sent.'))
+    await waitFor(() => expect(screen.getByRole('status').textContent).toContain('Thank you! Your message has been sent.'))
   })
 
   it('shows error feedback when EmailJS fails', async () => {
@@ -39,6 +39,7 @@ describe('Contact form (mocked EmailJS)', () => {
     fireEvent.change(screen.getByLabelText(/email/i), { target: { value: 'ada@example.com' } })
     fireEvent.change(screen.getByLabelText(/message/i), { target: { value: 'Hello there' } })
     fireEvent.submit(document.querySelector('form'))
-    await waitFor(() => expect(window.alert).toHaveBeenCalledWith(expect.stringContaining('Message could not be sent')))
+    await waitFor(() => expect(screen.getByRole('alert').textContent).toContain('Message could not be sent'))
+    expect(document.body.textContent).not.toContain('mock failure')
   })
 })

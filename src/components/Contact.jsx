@@ -5,14 +5,12 @@ import { styles } from "../styles"
 import { EarthCanvas } from './canvas'
 import { SectionWrapper } from "../hoc"
 import { slideIn } from "../utils/motion"
+import { validateContactInput } from "../utils/contactValidation"
 
-// const EMAILJS_SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID || 'service_v15tmbm'
-// const EMAILJS_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID || 'template_cttmepw'
-// const EMAILJS_PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY || 'ok93FNXjWVbZ3J7_s'
-
-const EMAILJS_SERVICE_ID = 'service_v15tmbm'
-const EMAILJS_TEMPLATE_ID = 'template_tm210vw'
-const EMAILJS_PUBLIC_KEY = 'vaMsU_cHGc3tUgkRB'
+// Public client identifiers only; VITE_ values are embedded in the browser bundle.
+const EMAILJS_SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID || 'service_v15tmbm'
+const EMAILJS_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID || 'template_tm210vw'
+const EMAILJS_PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY || 'vaMsU_cHGc3tUgkRB'
 
 const Contact = () => {
   const formRef = useRef();
@@ -22,42 +20,54 @@ const Contact = () => {
     message: "",
   })
   const [loading, setLoading] = useState(false);
+  const [notice, setNotice] = useState({ text: '', error: false })
+  const inFlight = useRef(false)
+
   const handleChange = (e) => {
     const { name, value } = e.target;
     setForm({ ...form, [name]: value })
+    if (notice.text) setNotice({ text: '', error: false })
   }
+
   const handleSubmit = async (e) => {
     e.preventDefault();
-    if (!form.name.trim() || !form.email.trim() || !form.message.trim()) {
-      alert('Please fill all fields before sending.');
-      return;
+    if (inFlight.current) return
+
+    const result = validateContactInput(form)
+    if (!result.valid) {
+      setNotice({ text: result.error, error: true })
+      return
     }
-    setLoading(true);
+    if (!EMAILJS_SERVICE_ID || !EMAILJS_TEMPLATE_ID || !EMAILJS_PUBLIC_KEY) {
+      setNotice({ text: 'Contact form is not configured. Please try again later.', error: true })
+      return
+    }
+
+    inFlight.current = true
+    setLoading(true)
+    setNotice({ text: '', error: false })
     try {
       await emailjs.send(
         EMAILJS_SERVICE_ID,
         EMAILJS_TEMPLATE_ID,
         {
-          from_name: form.name,
+          from_name: result.value.name,
           to_name: 'Hariom',
-          from_email: form.email,
+          from_email: result.value.email,
           to_email: 'b1865741@gmail.com',
-          message: form.message,
+          message: result.value.message,
         },
         EMAILJS_PUBLIC_KEY
       )
-      alert('Thank you! Your message has been sent.');
-      setForm({
-        name: '',
-        email: '',
-        message: '',
-      })
-    } catch (error) {
-      console.error('EmailJS send failed:', error)
-      const reason = error?.text || error?.message || 'Unknown error from EmailJS'
-      alert(`Message could not be sent: ${reason}`)
+      setNotice({ text: 'Thank you! Your message has been sent.', error: false })
+      setForm({ name: '', email: '', message: '' })
+    } catch {
+      // Do not echo provider errors: they can contain internal or personal data.
+      console.error('EmailJS send failed')
+      setNotice({ text: 'Message could not be sent. Please try again later.', error: true })
     } finally {
-      setLoading(false);
+      inFlight.current = false
+      setLoading(false)
     }
   }
   return (
@@ -123,9 +133,19 @@ const Contact = () => {
                 className="bg-tertiary font-medium py-4 px-6 placeholder:text-secondary border-cyan-600 border-2 text-white rounded-lg outline-none"
               />
             </label>
-            <button type="submit" className="bg-cyan-700 py-3 px-8 outline-none font-bold  text-white w-fit rounded-full shadow-primary  " >
+            <button
+              type="submit"
+              disabled={loading}
+              aria-busy={loading}
+              className="bg-cyan-700 py-3 px-8 outline-none font-bold  text-white w-fit rounded-full shadow-primary  "
+            >
               {loading ? 'sending...' : 'Send'}
             </button>
+            {notice.text && (
+              <p role={notice.error ? 'alert' : 'status'} className="text-sm font-medium text-white">
+                {notice.text}
+              </p>
+            )}
           </form>
         </div>
       </motion.div>

@@ -150,6 +150,20 @@ Baseline at end of Phase 02C: 76 unique tests (10 unit + 66 browser); 58 normal 
 - The earlier 91-test baseline could not detect the owner's cached older bundle or OS-level reduced-motion preference because Playwright contexts were fresh and explicitly `no-preference`. T062 codifies the owner's actual preference branch; no assertion was weakened.
 - Combined suite after the reopened investigation: **92 unique tests (11 unit + 81 browser) — 92 normal PASS, 0 expected failures, 0 unexpected failures, 0 skipped**.
 
+### Phase 04B execution summary (2026-12-16)
+
+| ID | Scenario | Result |
+|---|---|---|
+| T063 | Contact input validation (unit) | PASS — 8 cases covering trim, Unicode, multiline, malformed email, length and control characters |
+| T064 | Invalid input produces no EmailJS request | PASS — browser e2e with mocked endpoint |
+| T065 | Valid submission payload and form reset | PASS — only intended fields, Unicode and multiline preserved |
+| T066 | Rapid duplicate clicks | PASS — 3 clicks produced exactly 1 mocked request |
+| T067 | Provider rejection and network failure | PASS — generic accessible notice, input preserved, retry works |
+| Existing Contact component tests | Accessible feedback instead of `alert()` | PASS — 3 tests updated without weakening assertions |
+| FE-I-18 recovery and all animation/responsive regressions | Unchanged | PASS in complete suite |
+
+- Combined suite: **105 unique tests (19 unit/component + 86 browser) — 105 normal PASS, 0 expected failures, 0 unexpected failures, 0 skipped**.
+
 ### Phase 02D baseline cases
 
 | ID | Scenario | Result |
