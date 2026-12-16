@@ -67,3 +67,5 @@ Complete suite: **92 unique tests (11 unit + 81 browser) — 92 normal PASS, 0 e
 ## 15. Acceptance gate
 
 **Phase 03E is NOT accepted.** The owner must hard-reload `http://localhost:4174/` and either enable Windows animation effects (Settings → Accessibility → Visual effects → Animation effects) or explicitly authorize temporary DevTools `prefers-reduced-motion: no-preference` emulation, then visually confirm Earth rotation and the travelling light. Phase 04B remains on hold.
+
+**Commit:** `cc9333c294d8acd678b73e33753ccb4df59bc3d9` — `test: diagnose owner browser animation environment and add reduced-motion coverage`. A follow-up documentation commit records final verification. Remote `main` before push was `a078d126b1ad75304a65a600831af3295283829f`.
