@@ -99,6 +99,8 @@ Phase 02D established visual, accessibility and performance baselines without ne
 
 Phase 03D added `tests/e2e/accessibility.spec.js` (landmarks, link names, contrast, keyboard focus) and reduced-motion/live-preference and direct-hash regressions. Evidence: `docs/Reports/Phase_03D_Evidence/` (Lighthouse accessibility 1.0, DOM checks, reduced-motion and functional JSON). Combined suite: 84 unique tests (11 unit + 73 browser) with 83 normal PASS and 1 expected failure (FE-I-18), 0 unexpected, 0 skipped. Default motion was never disabled.
 
+Phase 04A verified compatible dependency remediation with `npm ci --dry-run`, the full 84-test suite, production build and existing lint. Evidence: `docs/Reports/Phase_04A_Evidence/` (audit before/after, advisory diff, remediation matrix, verification summary). TA28 selection was stabilized with an exact stars-canvas selector and sampling; expected-failure semantics unchanged.
+
 ## Gate policy
 
 Use TEST_CASE_REGISTER, RESPONSIVE_TEST_REGISTER and ANIMATION_PRESERVATION_REGISTER. PASS requires executed evidence; FAIL is observed mismatch; BLOCKED is an identified obstacle; NOT TESTED is unexecuted; NOT APPLICABLE needs justification. Known baseline defects remain visible, not suppressed. Do not update snapshots simply to conceal regression. CI must not deploy production. Require all mandatory cases before release.

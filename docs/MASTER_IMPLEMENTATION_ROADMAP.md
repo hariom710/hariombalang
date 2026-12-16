@@ -33,7 +33,7 @@ Every phase requires explicit scope, clean or understood Git state, baseline evi
 | 03B | FE-04 | Geometry and texture correctness: FE-I-01/02 (COMPLETE) | Verified fixes; 0 NaN errors, 0 texture warnings |
 | 03C | FE-04/07 | Graphics recovery and renderer reliability: FE-I-03/18 (COMPLETE WITH LIMITATIONS; FE-I-18 rendering recovery deferred to Phase 07) | Listener ownership verified; full rendering recovery BLOCKED |
 | 03D | FE-04/16 | Reduced motion, critical accessibility and remaining functional defects (COMPLETE; SC 2.2.2 continuous motion needs owner decision) | FE-I-08/23/24/31/32 closed; FE-I-18 expected failure retained |
-| 04 | FE-05 partial | Security audit and compatible remediation | Audit diff and residual risk |
+| 04A | FE-05 partial | Security audit and compatible remediation (COMPLETE WITH LIMITATIONS; majors deferred to Phase 05) | 45 -> 23 findings; 57 advisories resolved; no production criticals |
 | 05 | FE-05 | Controlled dependency upgrades | Build and full animation parity |
 | 06 | FE-06 | React architecture and lifecycle | Component and lifecycle tests |
 | 07 | FE-07 | Shared rendering research, PoC, conditional migration | Visual and interaction parity or retain original |

@@ -1,0 +1,54 @@
+{
+  "environment": {
+    "node": "v22.21.1",
+    "npm": "11.11.0",
+    "lockfileVersion": 3,
+    "registry": "https://registry.npmjs.org/",
+    "credentialsExposed": false
+  },
+  "baseline": { "total": 45, "critical": 4, "high": 22, "moderate": 18, "low": 1, "affectedPackages": 45, "uniqueAdvisories": 85 },
+  "productionBaseline": { "total": 13, "critical": 0, "high": 10, "moderate": 3, "low": 0, "uniqueAdvisories": 16 },
+  "final": { "total": 23, "critical": 2, "high": 2, "moderate": 17, "low": 2, "affectedPackages": 23, "uniqueAdvisories": 29 },
+  "productionFinal": { "total": 3, "critical": 0, "high": 1, "moderate": 2, "low": 0 },
+  "advisories": { "resolved": 57, "new": 1, "newIds": ["GHSA-93m4-6634-74q7"], "newExplanation": "Windows-only Vite dev-server fs.deny bypass; newly applicable because vite 4.4.7 was below its >=4.5.3 vulnerable range. No new dependency introduced." },
+  "groups": [
+    {
+      "group": "production browser bundle",
+      "changes": ["@react-three/drei 9.80.0 -> 9.122.0", "react-router-dom 6.14.2 -> 6.30.6"],
+      "resolved": "lodash.pick prototype pollution GHSA-p6mc-m468-83gw; router advisories GHSA-1112052-equivalents; three-stdlib/chevrotain chain",
+      "compatibility": "drei peers react ^18 / react-dom ^18 / three >=0.137 / fiber ^8 satisfied; router peers react >=16.8 satisfied",
+      "verification": "build PASS; graphics, animations and smoke targeted tests PASS"
+    },
+    {
+      "group": "build tooling",
+      "changes": ["postcss 8.4.27 -> 8.5.35", "vite 4.4.7 -> 4.5.14"],
+      "resolved": "postcss high advisories; most Vite 4.x dev-server fs.deny advisories",
+      "compatibility": "same major versions; vite engines ^14.18 || >=16 satisfied by Node 22",
+      "verification": "build PASS; 84-test suite PASS"
+    },
+    {
+      "group": "same-major transitive overrides",
+      "changes": [
+        "cross-spawn 7.0.3 -> 7.1.2",
+        "@babel/traverse 7.22.8 -> 7.29.20",
+        "brace-expansion 1.1.11 -> 1.1.22",
+        "braces 3.0.2 -> 3.0.3",
+        "browserslist 4.21.9 -> 4.29.6",
+        "flatted 3.2.7 -> 3.6.1",
+        "js-yaml 4.1.0 -> 4.3.3",
+        "lodash 4.17.21 -> 4.18.1",
+        "minimatch 3.1.2 -> 3.1.5",
+        "picomatch 2.3.1 -> 2.3.2"
+      ],
+      "rationale": "All overrides stay within the installed major version and match upstream patched ranges; npm audit fix --dry-run could not resolve them without major changes. No --force or --legacy-peer-deps used.",
+      "verification": "npm ci --dry-run PASS; full suite PASS; build PASS; lint unchanged at 136"
+    }
+  ],
+  "remainingCriticalHigh": [
+    { "package": "vitest", "severity": "critical", "exposure": "test runner only", "fix": "vitest 5.1.2 (semver major)", "phase": "05" },
+    { "package": "tinypool", "severity": "critical", "exposure": "vitest worker pool only", "fix": "via vitest 5.1.2 major", "phase": "05" },
+    { "package": "vite", "severity": "high", "exposure": "dev server only, Windows launch-editor/fs.deny", "fix": "vite 8.4.4 (semver major)", "phase": "05" },
+    { "package": "react-router", "severity": "high", "exposure": "production bundle, requires v7 API migration", "fix": "react-router-dom 7.18.7 (semver major)", "phase": "05" }
+  ],
+  "rejected": ["npm audit fix --force", "--legacy-peer-deps", "blanket npm update", "arbitrary lockfile edits", "vitest major upgrade in this phase"]
+}

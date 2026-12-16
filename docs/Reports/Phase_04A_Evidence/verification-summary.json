@@ -1,0 +1,17 @@
+{
+  "reproducibleInstall": "PASS - npm ci --dry-run (up to date, 3s); no credentials exposed; registry https://registry.npmjs.org/",
+  "lockfile": "version 3; only package.json and package-lock.json changed for dependency remediation; no node_modules or temp artifacts staged",
+  "tests": {
+    "unit": "11 passed",
+    "browser": "72 normal passed + 1 expected failure; 0 unexpected; 0 skipped",
+    "total": "84 unique - 83 normal PASS, 1 expected failure (FE-I-18/T045)",
+    "expectedFailures": ["FE-I-18/T045"]
+  },
+  "testStabilityFix": "TA28 canvas selection changed to the unique stars canvas selector div[style*='pointer-events: none'] canvas with 5x400ms sampling; full-suite flake resolved without weakening the >1 unique matrix assertion.",
+  "build": "PASS - ~17.5s; unchanged >500 kB chunk warning; three chunk 864.4 KB on disk (no pre-change size captured in this phase, so no delta claimed)",
+  "lint": "136 problems (109 errors, 27 warnings) - unchanged baseline; no new lint error",
+  "graphics": "T041/T042/T043/T044/T051 PASS; FE-I-18/T045 expected failure retained; canvas and WebGL2 counts unchanged",
+  "animation": "All 31 families preserved in normal mode; reduced-motion behavior unchanged; TA28 star rotation verified",
+  "accessibility": "FE-I-08/23/24/31/32 regressions passing; no accessibility change in this phase",
+  "assets": "No original asset modified, deleted or converted; no real EmailJS submission; no new mobile graphics restriction; dark-only design unchanged"
+}

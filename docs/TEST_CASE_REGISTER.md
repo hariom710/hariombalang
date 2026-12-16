@@ -117,6 +117,13 @@ Baseline at end of Phase 02C: 76 unique tests (10 unit + 66 browser); 58 normal 
 - T045 retained as expected failure due to nondeterministic rendering recovery; assertion hardened to three recovery trials with matrix evidence.
 - Transient overflow fixed by education-section containment; texture filtering unchanged from Phase 03B and no warning regression observed. No test was weakened to obtain a pass.
 
+### Phase 04A execution summary (2026-12-16)
+
+- Dependency-only changes (@react-three/drei, react-router-dom, postcss, vite, same-major overrides) plus a TA28 canvas-selection stabilization; no application behavior changed.
+- Combined suite remains **84 unique tests (11 unit + 73 browser) — 83 normal PASS, 1 expected failure (FE-I-18/T045), 0 unexpected failures, 0 skipped**.
+- TA28 originally failed once in the full suite while passing in isolation; the stars canvas selector was made exact and sampling extended to 5×400 ms without weakening the >1 unique matrix assertion.
+- `npm ci --dry-run` PASS; build PASS; lint unchanged at 136 problems. No test or assertion was removed.
+
 ### Phase 02D baseline cases
 
 | ID | Scenario | Result |

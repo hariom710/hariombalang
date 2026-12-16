@@ -10,7 +10,7 @@ Preserve every existing animation, feature, original asset and file; no deletion
 
 ## Reported baseline
 
-Baseline `npm audit --json` executed successfully at `a7af6ff`: 42 findings (2 critical, 22 high, 17 moderate, 1 low). Command success is **not** security acceptance; the security gate is currently `FAIL` pending compatible remediation. Exact advisory IDs and dependency paths are available in audit JSON output; regenerate before remediation. No repository CSP/header configuration reported; deployed headers unverified. EmailJS public identifiers are not secrets; configuration drift reported. External links require review.
+Historical baseline at `a7af6ff`: 42 findings (2 critical, 22 high, 17 moderate, 1 low). Phase 04A fresh baseline at `4ba1e42`: 45 findings (4 critical, 22 high, 18 moderate, 1 low), 85 unique advisories, 13 production-tree findings. After compatible remediation: 23 findings (2 critical, 2 high, 17 moderate, 2 low), 29 unique advisories, 3 production-tree findings with no critical. 57 advisories resolved; 1 newly applicable Windows-only Vite dev-server advisory documented. Remaining critical/high (vitest, tinypool, vite, react-router) require semver-major upgrades assigned to Phase 05. Command success is **not** security acceptance; the gate remains `PARTIAL`. Exact advisory IDs and dependency paths are available in audit JSON output; regenerate before remediation. No repository CSP/header configuration reported; deployed headers unverified. EmailJS public identifiers are not secrets; configuration drift reported. External links require review.
 
 ## Remediation workflow
 

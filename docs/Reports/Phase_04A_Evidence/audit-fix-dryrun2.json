@@ -1,0 +1,2477 @@
+add tinyglobby 0.2.17
+add picomatch 4.0.7
+add fdir 6.5.0
+add json-buffer 3.0.1
+add keyv 4.5.4
+add @ungap/structured-clone 1.4.0
+add baseline-browser-mapping 2.11.44
+add @types/babel__traverse 7.28.0
+add @types/babel__template 7.4.4
+add @types/babel__generator 7.27.1
+add @babel/helper-globals 7.29.17
+add @jridgewell/remapping 2.3.5
+add @types/babel__core 7.20.5
+add @rolldown/pluginutils 1.0.0-beta.27
+change yaml 2.3.1 => 2.9.1
+change update-browserslist-db 1.0.11 => 1.4.0
+remove to-fast-properties 2.0.0
+remove supports-color 5.5.0
+change sucrase 3.34.0 => 3.35.1
+remove glob 7.1.6
+change semver 6.3.1 => 6.3.2
+change react-refresh 0.14.0 => 0.17.0
+change postcss-selector-parser 6.0.13 => 6.1.6
+change picomatch 2.3.1 => 2.3.2
+change node-releases 2.0.13 => 2.0.69
+change minimatch 3.1.2 => 3.1.5
+change micromatch 4.0.5 => 4.0.8
+change lodash 4.17.21 => 4.18.1
+change jsesc 2.5.2 => 3.1.0
+change js-yaml 4.1.0 => 4.3.3
+change import-fresh 3.3.0 => 3.3.1
+change ignore 5.2.4 => 5.3.2
+remove has-flag 3.0.0
+change globals 11.12.0 => 13.24.0
+change flatted 3.2.7 => 3.6.1
+change flat-cache 3.0.4 => 3.2.0
+change fill-range 7.0.1 => 7.1.1
+change eslint-visitor-keys 3.4.2 => 3.4.3
+change eslint 8.46.0 => 8.57.1
+remove globals 13.20.0
+change escalade 3.1.1 => 3.2.0
+change esbuild 0.18.17 => 0.18.20
+change electron-to-chromium 1.4.475 => 1.5.507
+remove cssesc 3.0.0
+change cross-spawn 7.0.3 => 7.1.2
+change convert-source-map 1.9.0 => 2.0.0
+remove color-name 1.1.3
+remove color-convert 1.9.3
+remove chalk 2.4.2
+change caniuse-lite 1.0.30001766 => 1.0.30001834
+change browserslist 4.21.9 => 4.29.6
+change braces 3.0.2 => 3.0.3
+change brace-expansion 1.1.11 => 1.1.22
+remove ansi-styles 3.2.1
+change ajv 6.12.6 => 6.15.0
+change @vitejs/plugin-react 4.0.3 => 4.7.0
+change fflate 0.8.2 => 0.8.4
+change @jridgewell/trace-mapping 0.3.18 => 0.3.31
+remove @jridgewell/sourcemap-codec 1.4.14
+remove @jridgewell/set-array 1.1.2
+change @jridgewell/resolve-uri 3.1.0 => 3.1.3
+change @jridgewell/gen-mapping 0.3.3 => 0.3.13
+change @humanwhocodes/object-schema 1.2.1 => 2.0.3
+change @humanwhocodes/config-array 0.11.10 => 0.13.0
+change @eslint/js 8.46.0 => 8.57.1
+change @eslint/eslintrc 2.1.1 => 2.1.4
+remove globals 13.20.0
+change @esbuild/win32-x64 0.18.17 => 0.18.20
+change @babel/types 7.22.5 => 7.29.20
+change @babel/traverse 7.22.8 => 7.29.20
+change @babel/template 7.22.5 => 7.29.17
+change @babel/plugin-transform-react-jsx-source 7.22.5 => 7.29.7
+change @babel/plugin-transform-react-jsx-self 7.22.5 => 7.29.7
+change @babel/parser 7.22.7 => 7.29.20
+remove @babel/highlight 7.22.5
+change @babel/helpers 7.22.6 => 7.29.20
+change @babel/helper-validator-option 7.22.5 => 7.29.17
+change @babel/helper-validator-identifier 7.22.5 => 7.29.20
+change @babel/helper-string-parser 7.22.5 => 7.29.20
+remove @babel/helper-split-export-declaration 7.22.6
+remove @babel/helper-simple-access 7.22.5
+change @babel/helper-plugin-utils 7.22.5 => 7.29.17
+change @babel/helper-module-transforms 7.22.9 => 7.29.20
+change @babel/helper-module-imports 7.22.5 => 7.29.17
+remove @babel/helper-hoist-variables 7.22.5
+remove @babel/helper-function-name 7.22.5
+remove @babel/helper-environment-visitor 7.22.5
+change @babel/helper-compilation-targets 7.22.9 => 7.29.17
+change @babel/generator 7.22.9 => 7.29.20
+change @babel/core 7.22.9 => 7.29.20
+change @babel/compat-data 7.22.9 => 7.29.17
+change @babel/code-frame 7.22.5 => 7.29.20
+remove @ampproject/remapping 2.2.1
+{
+  "add": [
+    {
+      "name": "tinyglobby",
+      "version": "0.2.17",
+      "path": "D:\\projets\\hariombalang\\node_modules\\tinyglobby"
+    },
+    {
+      "name": "picomatch",
+      "version": "4.0.7",
+      "path": "D:\\projets\\hariombalang\\node_modules\\tinyglobby\\node_modules\\picomatch"
+    },
+    {
+      "name": "fdir",
+      "version": "6.5.0",
+      "path": "D:\\projets\\hariombalang\\node_modules\\tinyglobby\\node_modules\\fdir"
+    },
+    {
+      "name": "json-buffer",
+      "version": "3.0.1",
+      "path": "D:\\projets\\hariombalang\\node_modules\\json-buffer"
+    },
+    {
+      "name": "keyv",
+      "version": "4.5.4",
+      "path": "D:\\projets\\hariombalang\\node_modules\\keyv"
+    },
+    {
+      "name": "@ungap/structured-clone",
+      "version": "1.4.0",
+      "path": "D:\\projets\\hariombalang\\node_modules\\@ungap\\structured-clone"
+    },
+    {
+      "name": "baseline-browser-mapping",
+      "version": "2.11.44",
+      "path": "D:\\projets\\hariombalang\\node_modules\\baseline-browser-mapping"
+    },
+    {
+      "name": "@types/babel__traverse",
+      "version": "7.28.0",
+      "path": "D:\\projets\\hariombalang\\node_modules\\@types\\babel__traverse"
+    },
+    {
+      "name": "@types/babel__template",
+      "version": "7.4.4",
+      "path": "D:\\projets\\hariombalang\\node_modules\\@types\\babel__template"
+    },
+    {
+      "name": "@types/babel__generator",
+      "version": "7.27.1",
+      "path": "D:\\projets\\hariombalang\\node_modules\\@types\\babel__generator"
+    },
+    {
+      "name": "@babel/helper-globals",
+      "version": "7.29.17",
+      "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-globals"
+    },
+    {
+      "name": "@jridgewell/remapping",
+      "version": "2.3.5",
+      "path": "D:\\projets\\hariombalang\\node_modules\\@jridgewell\\remapping"
+    },
+    {
+      "name": "@types/babel__core",
+      "version": "7.20.5",
+      "path": "D:\\projets\\hariombalang\\node_modules\\@types\\babel__core"
+    },
+    {
+      "name": "@rolldown/pluginutils",
+      "version": "1.0.0-beta.27",
+      "path": "D:\\projets\\hariombalang\\node_modules\\@rolldown\\pluginutils"
+    }
+  ],
+  "added": 14,
+  "audited": 554,
+  "change": [
+    {
+      "from": {
+        "name": "yaml",
+        "version": "2.3.1",
+        "path": "D:\\projets\\hariombalang\\node_modules\\yaml"
+      },
+      "to": {
+        "name": "yaml",
+        "version": "2.9.1",
+        "path": "D:\\projets\\hariombalang\\node_modules\\yaml"
+      }
+    },
+    {
+      "from": {
+        "name": "update-browserslist-db",
+        "version": "1.0.11",
+        "path": "D:\\projets\\hariombalang\\node_modules\\update-browserslist-db"
+      },
+      "to": {
+        "name": "update-browserslist-db",
+        "version": "1.4.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\update-browserslist-db"
+      }
+    },
+    {
+      "from": {
+        "name": "sucrase",
+        "version": "3.34.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\sucrase"
+      },
+      "to": {
+        "name": "sucrase",
+        "version": "3.35.1",
+        "path": "D:\\projets\\hariombalang\\node_modules\\sucrase"
+      }
+    },
+    {
+      "from": {
+        "name": "semver",
+        "version": "6.3.1",
+        "path": "D:\\projets\\hariombalang\\node_modules\\semver"
+      },
+      "to": {
+        "name": "semver",
+        "version": "6.3.2",
+        "path": "D:\\projets\\hariombalang\\node_modules\\semver"
+      }
+    },
+    {
+      "from": {
+        "name": "react-refresh",
+        "version": "0.14.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\react-refresh"
+      },
+      "to": {
+        "name": "react-refresh",
+        "version": "0.17.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\react-refresh"
+      }
+    },
+    {
+      "from": {
+        "name": "postcss-selector-parser",
+        "version": "6.0.13",
+        "path": "D:\\projets\\hariombalang\\node_modules\\postcss-selector-parser"
+      },
+      "to": {
+        "name": "postcss-selector-parser",
+        "version": "6.1.6",
+        "path": "D:\\projets\\hariombalang\\node_modules\\postcss-selector-parser"
+      }
+    },
+    {
+      "from": {
+        "name": "picomatch",
+        "version": "2.3.1",
+        "path": "D:\\projets\\hariombalang\\node_modules\\picomatch"
+      },
+      "to": {
+        "name": "picomatch",
+        "version": "2.3.2",
+        "path": "D:\\projets\\hariombalang\\node_modules\\picomatch"
+      }
+    },
+    {
+      "from": {
+        "name": "node-releases",
+        "version": "2.0.13",
+        "path": "D:\\projets\\hariombalang\\node_modules\\node-releases"
+      },
+      "to": {
+        "name": "node-releases",
+        "version": "2.0.69",
+        "path": "D:\\projets\\hariombalang\\node_modules\\node-releases"
+      }
+    },
+    {
+      "from": {
+        "name": "minimatch",
+        "version": "3.1.2",
+        "path": "D:\\projets\\hariombalang\\node_modules\\minimatch"
+      },
+      "to": {
+        "name": "minimatch",
+        "version": "3.1.5",
+        "path": "D:\\projets\\hariombalang\\node_modules\\minimatch"
+      }
+    },
+    {
+      "from": {
+        "name": "micromatch",
+        "version": "4.0.5",
+        "path": "D:\\projets\\hariombalang\\node_modules\\micromatch"
+      },
+      "to": {
+        "name": "micromatch",
+        "version": "4.0.8",
+        "path": "D:\\projets\\hariombalang\\node_modules\\micromatch"
+      }
+    },
+    {
+      "from": {
+        "name": "lodash",
+        "version": "4.17.21",
+        "path": "D:\\projets\\hariombalang\\node_modules\\lodash"
+      },
+      "to": {
+        "name": "lodash",
+        "version": "4.18.1",
+        "path": "D:\\projets\\hariombalang\\node_modules\\lodash"
+      }
+    },
+    {
+      "from": {
+        "name": "jsesc",
+        "version": "2.5.2",
+        "path": "D:\\projets\\hariombalang\\node_modules\\jsesc"
+      },
+      "to": {
+        "name": "jsesc",
+        "version": "3.1.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\jsesc"
+      }
+    },
+    {
+      "from": {
+        "name": "js-yaml",
+        "version": "4.1.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\js-yaml"
+      },
+      "to": {
+        "name": "js-yaml",
+        "version": "4.3.3",
+        "path": "D:\\projets\\hariombalang\\node_modules\\js-yaml"
+      }
+    },
+    {
+      "from": {
+        "name": "import-fresh",
+        "version": "3.3.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\import-fresh"
+      },
+      "to": {
+        "name": "import-fresh",
+        "version": "3.3.1",
+        "path": "D:\\projets\\hariombalang\\node_modules\\import-fresh"
+      }
+    },
+    {
+      "from": {
+        "name": "ignore",
+        "version": "5.2.4",
+        "path": "D:\\projets\\hariombalang\\node_modules\\ignore"
+      },
+      "to": {
+        "name": "ignore",
+        "version": "5.3.2",
+        "path": "D:\\projets\\hariombalang\\node_modules\\ignore"
+      }
+    },
+    {
+      "from": {
+        "name": "globals",
+        "version": "11.12.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\globals"
+      },
+      "to": {
+        "name": "globals",
+        "version": "13.24.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\globals"
+      }
+    },
+    {
+      "from": {
+        "name": "flatted",
+        "version": "3.2.7",
+        "path": "D:\\projets\\hariombalang\\node_modules\\flatted"
+      },
+      "to": {
+        "name": "flatted",
+        "version": "3.6.1",
+        "path": "D:\\projets\\hariombalang\\node_modules\\flatted"
+      }
+    },
+    {
+      "from": {
+        "name": "flat-cache",
+        "version": "3.0.4",
+        "path": "D:\\projets\\hariombalang\\node_modules\\flat-cache"
+      },
+      "to": {
+        "name": "flat-cache",
+        "version": "3.2.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\flat-cache"
+      }
+    },
+    {
+      "from": {
+        "name": "fill-range",
+        "version": "7.0.1",
+        "path": "D:\\projets\\hariombalang\\node_modules\\fill-range"
+      },
+      "to": {
+        "name": "fill-range",
+        "version": "7.1.1",
+        "path": "D:\\projets\\hariombalang\\node_modules\\fill-range"
+      }
+    },
+    {
+      "from": {
+        "name": "eslint-visitor-keys",
+        "version": "3.4.2",
+        "path": "D:\\projets\\hariombalang\\node_modules\\eslint-visitor-keys"
+      },
+      "to": {
+        "name": "eslint-visitor-keys",
+        "version": "3.4.3",
+        "path": "D:\\projets\\hariombalang\\node_modules\\eslint-visitor-keys"
+      }
+    },
+    {
+      "from": {
+        "name": "eslint",
+        "version": "8.46.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\eslint"
+      },
+      "to": {
+        "name": "eslint",
+        "version": "8.57.1",
+        "path": "D:\\projets\\hariombalang\\node_modules\\eslint"
+      }
+    },
+    {
+      "from": {
+        "name": "escalade",
+        "version": "3.1.1",
+        "path": "D:\\projets\\hariombalang\\node_modules\\escalade"
+      },
+      "to": {
+        "name": "escalade",
+        "version": "3.2.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\escalade"
+      }
+    },
+    {
+      "from": {
+        "name": "esbuild",
+        "version": "0.18.17",
+        "path": "D:\\projets\\hariombalang\\node_modules\\esbuild"
+      },
+      "to": {
+        "name": "esbuild",
+        "version": "0.18.20",
+        "path": "D:\\projets\\hariombalang\\node_modules\\esbuild"
+      }
+    },
+    {
+      "from": {
+        "name": "electron-to-chromium",
+        "version": "1.4.475",
+        "path": "D:\\projets\\hariombalang\\node_modules\\electron-to-chromium"
+      },
+      "to": {
+        "name": "electron-to-chromium",
+        "version": "1.5.507",
+        "path": "D:\\projets\\hariombalang\\node_modules\\electron-to-chromium"
+      }
+    },
+    {
+      "from": {
+        "name": "cross-spawn",
+        "version": "7.0.3",
+        "path": "D:\\projets\\hariombalang\\node_modules\\cross-spawn"
+      },
+      "to": {
+        "name": "cross-spawn",
+        "version": "7.1.2",
+        "path": "D:\\projets\\hariombalang\\node_modules\\cross-spawn"
+      }
+    },
+    {
+      "from": {
+        "name": "convert-source-map",
+        "version": "1.9.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\convert-source-map"
+      },
+      "to": {
+        "name": "convert-source-map",
+        "version": "2.0.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\convert-source-map"
+      }
+    },
+    {
+      "from": {
+        "name": "caniuse-lite",
+        "version": "1.0.30001766",
+        "path": "D:\\projets\\hariombalang\\node_modules\\caniuse-lite"
+      },
+      "to": {
+        "name": "caniuse-lite",
+        "version": "1.0.30001834",
+        "path": "D:\\projets\\hariombalang\\node_modules\\caniuse-lite"
+      }
+    },
+    {
+      "from": {
+        "name": "browserslist",
+        "version": "4.21.9",
+        "path": "D:\\projets\\hariombalang\\node_modules\\browserslist"
+      },
+      "to": {
+        "name": "browserslist",
+        "version": "4.29.6",
+        "path": "D:\\projets\\hariombalang\\node_modules\\browserslist"
+      }
+    },
+    {
+      "from": {
+        "name": "braces",
+        "version": "3.0.2",
+        "path": "D:\\projets\\hariombalang\\node_modules\\braces"
+      },
+      "to": {
+        "name": "braces",
+        "version": "3.0.3",
+        "path": "D:\\projets\\hariombalang\\node_modules\\braces"
+      }
+    },
+    {
+      "from": {
+        "name": "brace-expansion",
+        "version": "1.1.11",
+        "path": "D:\\projets\\hariombalang\\node_modules\\brace-expansion"
+      },
+      "to": {
+        "name": "brace-expansion",
+        "version": "1.1.22",
+        "path": "D:\\projets\\hariombalang\\node_modules\\brace-expansion"
+      }
+    },
+    {
+      "from": {
+        "name": "ajv",
+        "version": "6.12.6",
+        "path": "D:\\projets\\hariombalang\\node_modules\\ajv"
+      },
+      "to": {
+        "name": "ajv",
+        "version": "6.15.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\ajv"
+      }
+    },
+    {
+      "from": {
+        "name": "@vitejs/plugin-react",
+        "version": "4.0.3",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@vitejs\\plugin-react"
+      },
+      "to": {
+        "name": "@vitejs/plugin-react",
+        "version": "4.7.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@vitejs\\plugin-react"
+      }
+    },
+    {
+      "from": {
+        "name": "fflate",
+        "version": "0.8.2",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@types\\three\\node_modules\\fflate"
+      },
+      "to": {
+        "name": "fflate",
+        "version": "0.8.4",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@types\\three\\node_modules\\fflate"
+      }
+    },
+    {
+      "from": {
+        "name": "@jridgewell/trace-mapping",
+        "version": "0.3.18",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@jridgewell\\trace-mapping"
+      },
+      "to": {
+        "name": "@jridgewell/trace-mapping",
+        "version": "0.3.31",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@jridgewell\\trace-mapping"
+      }
+    },
+    {
+      "from": {
+        "name": "@jridgewell/resolve-uri",
+        "version": "3.1.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@jridgewell\\resolve-uri"
+      },
+      "to": {
+        "name": "@jridgewell/resolve-uri",
+        "version": "3.1.3",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@jridgewell\\resolve-uri"
+      }
+    },
+    {
+      "from": {
+        "name": "@jridgewell/gen-mapping",
+        "version": "0.3.3",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@jridgewell\\gen-mapping"
+      },
+      "to": {
+        "name": "@jridgewell/gen-mapping",
+        "version": "0.3.13",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@jridgewell\\gen-mapping"
+      }
+    },
+    {
+      "from": {
+        "name": "@humanwhocodes/object-schema",
+        "version": "1.2.1",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@humanwhocodes\\object-schema"
+      },
+      "to": {
+        "name": "@humanwhocodes/object-schema",
+        "version": "2.0.3",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@humanwhocodes\\object-schema"
+      }
+    },
+    {
+      "from": {
+        "name": "@humanwhocodes/config-array",
+        "version": "0.11.10",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@humanwhocodes\\config-array"
+      },
+      "to": {
+        "name": "@humanwhocodes/config-array",
+        "version": "0.13.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@humanwhocodes\\config-array"
+      }
+    },
+    {
+      "from": {
+        "name": "@eslint/js",
+        "version": "8.46.0",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@eslint\\js"
+      },
+      "to": {
+        "name": "@eslint/js",
+        "version": "8.57.1",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@eslint\\js"
+      }
+    },
+    {
+      "from": {
+        "name": "@eslint/eslintrc",
+        "version": "2.1.1",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@eslint\\eslintrc"
+      },
+      "to": {
+        "name": "@eslint/eslintrc",
+        "version": "2.1.4",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@eslint\\eslintrc"
+      }
+    },
+    {
+      "from": {
+        "name": "@esbuild/win32-x64",
+        "version": "0.18.17",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@esbuild\\win32-x64"
+      },
+      "to": {
+        "name": "@esbuild/win32-x64",
+        "version": "0.18.20",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@esbuild\\win32-x64"
+      }
+    },
+    {
+      "from": {
+        "name": "@babel/types",
+        "version": "7.22.5",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\types"
+      },
+      "to": {
+        "name": "@babel/types",
+        "version": "7.29.20",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\types"
+      }
+    },
+    {
+      "from": {
+        "name": "@babel/traverse",
+        "version": "7.22.8",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\traverse"
+      },
+      "to": {
+        "name": "@babel/traverse",
+        "version": "7.29.20",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\traverse"
+      }
+    },
+    {
+      "from": {
+        "name": "@babel/template",
+        "version": "7.22.5",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\template"
+      },
+      "to": {
+        "name": "@babel/template",
+        "version": "7.29.17",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\template"
+      }
+    },
+    {
+      "from": {
+        "name": "@babel/plugin-transform-react-jsx-source",
+        "version": "7.22.5",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\plugin-transform-react-jsx-source"
+      },
+      "to": {
+        "name": "@babel/plugin-transform-react-jsx-source",
+        "version": "7.29.7",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\plugin-transform-react-jsx-source"
+      }
+    },
+    {
+      "from": {
+        "name": "@babel/plugin-transform-react-jsx-self",
+        "version": "7.22.5",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\plugin-transform-react-jsx-self"
+      },
+      "to": {
+        "name": "@babel/plugin-transform-react-jsx-self",
+        "version": "7.29.7",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\plugin-transform-react-jsx-self"
+      }
+    },
+    {
+      "from": {
+        "name": "@babel/parser",
+        "version": "7.22.7",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\parser"
+      },
+      "to": {
+        "name": "@babel/parser",
+        "version": "7.29.20",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\parser"
+      }
+    },
+    {
+      "from": {
+        "name": "@babel/helpers",
+        "version": "7.22.6",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helpers"
+      },
+      "to": {
+        "name": "@babel/helpers",
+        "version": "7.29.20",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helpers"
+      }
+    },
+    {
+      "from": {
+        "name": "@babel/helper-validator-option",
+        "version": "7.22.5",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-validator-option"
+      },
+      "to": {
+        "name": "@babel/helper-validator-option",
+        "version": "7.29.17",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-validator-option"
+      }
+    },
+    {
+      "from": {
+        "name": "@babel/helper-validator-identifier",
+        "version": "7.22.5",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-validator-identifier"
+      },
+      "to": {
+        "name": "@babel/helper-validator-identifier",
+        "version": "7.29.20",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-validator-identifier"
+      }
+    },
+    {
+      "from": {
+        "name": "@babel/helper-string-parser",
+        "version": "7.22.5",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-string-parser"
+      },
+      "to": {
+        "name": "@babel/helper-string-parser",
+        "version": "7.29.20",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-string-parser"
+      }
+    },
+    {
+      "from": {
+        "name": "@babel/helper-plugin-utils",
+        "version": "7.22.5",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-plugin-utils"
+      },
+      "to": {
+        "name": "@babel/helper-plugin-utils",
+        "version": "7.29.17",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-plugin-utils"
+      }
+    },
+    {
+      "from": {
+        "name": "@babel/helper-module-transforms",
+        "version": "7.22.9",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-module-transforms"
+      },
+      "to": {
+        "name": "@babel/helper-module-transforms",
+        "version": "7.29.20",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-module-transforms"
+      }
+    },
+    {
+      "from": {
+        "name": "@babel/helper-module-imports",
+        "version": "7.22.5",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-module-imports"
+      },
+      "to": {
+        "name": "@babel/helper-module-imports",
+        "version": "7.29.17",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-module-imports"
+      }
+    },
+    {
+      "from": {
+        "name": "@babel/helper-compilation-targets",
+        "version": "7.22.9",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-compilation-targets"
+      },
+      "to": {
+        "name": "@babel/helper-compilation-targets",
+        "version": "7.29.17",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-compilation-targets"
+      }
+    },
+    {
+      "from": {
+        "name": "@babel/generator",
+        "version": "7.22.9",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\generator"
+      },
+      "to": {
+        "name": "@babel/generator",
+        "version": "7.29.20",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\generator"
+      }
+    },
+    {
+      "from": {
+        "name": "@babel/core",
+        "version": "7.22.9",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\core"
+      },
+      "to": {
+        "name": "@babel/core",
+        "version": "7.29.20",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\core"
+      }
+    },
+    {
+      "from": {
+        "name": "@babel/compat-data",
+        "version": "7.22.9",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\compat-data"
+      },
+      "to": {
+        "name": "@babel/compat-data",
+        "version": "7.29.17",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\compat-data"
+      }
+    },
+    {
+      "from": {
+        "name": "@babel/code-frame",
+        "version": "7.22.5",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\code-frame"
+      },
+      "to": {
+        "name": "@babel/code-frame",
+        "version": "7.29.20",
+        "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\code-frame"
+      }
+    }
+  ],
+  "changed": 59,
+  "funding": 140,
+  "remove": [
+    {
+      "name": "to-fast-properties",
+      "version": "2.0.0",
+      "path": "D:\\projets\\hariombalang\\node_modules\\to-fast-properties"
+    },
+    {
+      "name": "supports-color",
+      "version": "5.5.0",
+      "path": "D:\\projets\\hariombalang\\node_modules\\supports-color"
+    },
+    {
+      "name": "glob",
+      "version": "7.1.6",
+      "path": "D:\\projets\\hariombalang\\node_modules\\sucrase\\node_modules\\glob"
+    },
+    {
+      "name": "has-flag",
+      "version": "3.0.0",
+      "path": "D:\\projets\\hariombalang\\node_modules\\has-flag"
+    },
+    {
+      "name": "globals",
+      "version": "13.20.0",
+      "path": "D:\\projets\\hariombalang\\node_modules\\eslint\\node_modules\\globals"
+    },
+    {
+      "name": "cssesc",
+      "version": "3.0.0",
+      "path": "D:\\projets\\hariombalang\\node_modules\\cssesc"
+    },
+    {
+      "name": "color-name",
+      "version": "1.1.3",
+      "path": "D:\\projets\\hariombalang\\node_modules\\color-name"
+    },
+    {
+      "name": "color-convert",
+      "version": "1.9.3",
+      "path": "D:\\projets\\hariombalang\\node_modules\\color-convert"
+    },
+    {
+      "name": "chalk",
+      "version": "2.4.2",
+      "path": "D:\\projets\\hariombalang\\node_modules\\chalk"
+    },
+    {
+      "name": "ansi-styles",
+      "version": "3.2.1",
+      "path": "D:\\projets\\hariombalang\\node_modules\\ansi-styles"
+    },
+    {
+      "name": "@jridgewell/sourcemap-codec",
+      "version": "1.4.14",
+      "path": "D:\\projets\\hariombalang\\node_modules\\@jridgewell\\trace-mapping\\node_modules\\@jridgewell\\sourcemap-codec"
+    },
+    {
+      "name": "@jridgewell/set-array",
+      "version": "1.1.2",
+      "path": "D:\\projets\\hariombalang\\node_modules\\@jridgewell\\set-array"
+    },
+    {
+      "name": "globals",
+      "version": "13.20.0",
+      "path": "D:\\projets\\hariombalang\\node_modules\\@eslint\\eslintrc\\node_modules\\globals"
+    },
+    {
+      "name": "@babel/highlight",
+      "version": "7.22.5",
+      "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\highlight"
+    },
+    {
+      "name": "@babel/helper-split-export-declaration",
+      "version": "7.22.6",
+      "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-split-export-declaration"
+    },
+    {
+      "name": "@babel/helper-simple-access",
+      "version": "7.22.5",
+      "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-simple-access"
+    },
+    {
+      "name": "@babel/helper-hoist-variables",
+      "version": "7.22.5",
+      "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-hoist-variables"
+    },
+    {
+      "name": "@babel/helper-function-name",
+      "version": "7.22.5",
+      "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-function-name"
+    },
+    {
+      "name": "@babel/helper-environment-visitor",
+      "version": "7.22.5",
+      "path": "D:\\projets\\hariombalang\\node_modules\\@babel\\helper-environment-visitor"
+    },
+    {
+      "name": "@ampproject/remapping",
+      "version": "2.2.1",
+      "path": "D:\\projets\\hariombalang\\node_modules\\@ampproject\\remapping"
+    }
+  ],
+  "removed": 20,
+  "audit": {
+    "auditReportVersion": 2,
+    "vulnerabilities": {
+      "@babel/core": {
+        "name": "@babel/core",
+        "severity": "low",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1123528,
+            "name": "@babel/core",
+            "dependency": "@babel/core",
+            "title": "@babel/core: Arbitrary File Read via sourceMappingURL Comment",
+            "url": "https://github.com/advisories/GHSA-4x5r-pxfx-6jf8",
+            "severity": "low",
+            "cwe": [
+              "CWE-22",
+              "CWE-200"
+            ],
+            "cvss": {
+              "score": 3.2,
+              "vectorString": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:C/C:L/I:N/A:N"
+            },
+            "range": "<=7.29.0"
+          }
+        ],
+        "effects": [],
+        "range": "<=7.29.0",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "@babel/helpers": {
+        "name": "@babel/helpers",
+        "severity": "moderate",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1104001,
+            "name": "@babel/helpers",
+            "dependency": "@babel/helpers",
+            "title": "Babel has inefficient RegExp complexity in generated code with .replace when transpiling named capturing groups",
+            "url": "https://github.com/advisories/GHSA-968p-4wvh-cqc8",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-1333"
+            ],
+            "cvss": {
+              "score": 6.2,
+              "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": "<7.26.10"
+          }
+        ],
+        "effects": [],
+        "range": "<7.26.10",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "@babel/traverse": {
+        "name": "@babel/traverse",
+        "severity": "critical",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1117420,
+            "name": "@babel/traverse",
+            "dependency": "@babel/traverse",
+            "title": "Babel vulnerable to arbitrary code execution when compiling specifically crafted malicious code",
+            "url": "https://github.com/advisories/GHSA-67hx-6x53-jw92",
+            "severity": "critical",
+            "cwe": [
+              "CWE-184",
+              "CWE-697"
+            ],
+            "cvss": {
+              "score": 9.3,
+              "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+            },
+            "range": "<7.23.2"
+          }
+        ],
+        "effects": [],
+        "range": "<7.23.2",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "@vitejs/plugin-react": {
+        "name": "@vitejs/plugin-react",
+        "severity": "low",
+        "isDirect": false,
+        "via": [
+          "vite"
+        ],
+        "effects": [],
+        "range": "2.0.0-alpha.0 - 4.1.1",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "ajv": {
+        "name": "ajv",
+        "severity": "moderate",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1113714,
+            "name": "ajv",
+            "dependency": "ajv",
+            "title": "ajv has ReDoS when using `$data` option",
+            "url": "https://github.com/advisories/GHSA-2g4f-4pwh-qvx6",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-400",
+              "CWE-1333"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<6.14.0"
+          }
+        ],
+        "effects": [],
+        "range": "<6.14.0",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "brace-expansion": {
+        "name": "brace-expansion",
+        "severity": "high",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1105443,
+            "name": "brace-expansion",
+            "dependency": "brace-expansion",
+            "title": "brace-expansion Regular Expression Denial of Service vulnerability",
+            "url": "https://github.com/advisories/GHSA-v6h2-p8h4-qcjw",
+            "severity": "low",
+            "cwe": [
+              "CWE-400"
+            ],
+            "cvss": {
+              "score": 3.1,
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L"
+            },
+            "range": ">=1.0.0 <=1.1.11"
+          },
+          {
+            "source": 1115540,
+            "name": "brace-expansion",
+            "dependency": "brace-expansion",
+            "title": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
+            "url": "https://github.com/advisories/GHSA-f886-m6hf-6m8v",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-400"
+            ],
+            "cvss": {
+              "score": 6.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+            },
+            "range": "<1.1.13"
+          },
+          {
+            "source": 1123897,
+            "name": "brace-expansion",
+            "dependency": "brace-expansion",
+            "title": "brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups",
+            "url": "https://github.com/advisories/GHSA-3jxr-9vmj-r5cp",
+            "severity": "high",
+            "cwe": [
+              "CWE-400",
+              "CWE-407"
+            ],
+            "cvss": {
+              "score": 5.3,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+            },
+            "range": "<1.1.16"
+          },
+          {
+            "source": 1130588,
+            "name": "brace-expansion",
+            "dependency": "brace-expansion",
+            "title": "brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash",
+            "url": "https://github.com/advisories/GHSA-mh99-v99m-4gvg",
+            "severity": "high",
+            "cwe": [
+              "CWE-400",
+              "CWE-770"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": "<1.1.17"
+          },
+          {
+            "source": 1130737,
+            "name": "brace-expansion",
+            "dependency": "brace-expansion",
+            "title": "brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitigation",
+            "url": "https://github.com/advisories/GHSA-rgw5-rvv9-x895",
+            "severity": "high",
+            "cwe": [
+              "CWE-400",
+              "CWE-770"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": "<1.1.18"
+          },
+          {
+            "source": 1240100,
+            "name": "brace-expansion",
+            "dependency": "brace-expansion",
+            "title": "brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of service",
+            "url": "https://github.com/advisories/GHSA-q2hr-2g5m-vwhr",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-400",
+              "CWE-407"
+            ],
+            "cvss": {
+              "score": 5.3,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+            },
+            "range": "<1.1.21"
+          },
+          {
+            "source": 1240104,
+            "name": "brace-expansion",
+            "dependency": "brace-expansion",
+            "title": "brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion",
+            "url": "https://github.com/advisories/GHSA-qhr7-859c-m2p7",
+            "severity": "high",
+            "cwe": [
+              "CWE-400",
+              "CWE-674"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": "<1.1.20"
+          },
+          {
+            "source": 1240108,
+            "name": "brace-expansion",
+            "dependency": "brace-expansion",
+            "title": "brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion",
+            "url": "https://github.com/advisories/GHSA-6j4f-fj2g-mc7p",
+            "severity": "high",
+            "cwe": [
+              "CWE-400",
+              "CWE-674"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": "<1.1.19"
+          }
+        ],
+        "effects": [],
+        "range": "<=1.1.20",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "braces": {
+        "name": "braces",
+        "severity": "high",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1098094,
+            "name": "braces",
+            "dependency": "braces",
+            "title": "Uncontrolled resource consumption in braces",
+            "url": "https://github.com/advisories/GHSA-grv7-fg5c-xmjg",
+            "severity": "high",
+            "cwe": [
+              "CWE-400",
+              "CWE-1050"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": "<3.0.3"
+          }
+        ],
+        "effects": [],
+        "range": "<3.0.3",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "browserslist": {
+        "name": "browserslist",
+        "severity": "high",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1153171,
+            "name": "browserslist",
+            "dependency": "browserslist",
+            "title": "Browserslist: Unbounded memory growth (no cache eviction) via distinct query results, leading to eventual OOM",
+            "url": "https://github.com/advisories/GHSA-c83g-rgw3-j3cx",
+            "severity": "high",
+            "cwe": [
+              "CWE-770"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": "<=4.28.6"
+          },
+          {
+            "source": 1153172,
+            "name": "browserslist",
+            "dependency": "browserslist",
+            "title": "Browserslist: Uncaught crash / prototype write via untrusted browserslist-stats.json custom stats (normalizeStats)",
+            "url": "https://github.com/advisories/GHSA-73wf-gq98-2v4g",
+            "severity": "high",
+            "cwe": [
+              "CWE-248",
+              "CWE-1321"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": "<=4.28.6"
+          }
+        ],
+        "effects": [],
+        "range": "<=4.28.6",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "cross-spawn": {
+        "name": "cross-spawn",
+        "severity": "critical",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1104664,
+            "name": "cross-spawn",
+            "dependency": "cross-spawn",
+            "title": "Regular Expression Denial of Service (ReDoS) in cross-spawn",
+            "url": "https://github.com/advisories/GHSA-3xgq-45jj-v275",
+            "severity": "high",
+            "cwe": [
+              "CWE-1333"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": ">=7.0.0 <7.0.5"
+          },
+          {
+            "source": 1250823,
+            "name": "cross-spawn",
+            "dependency": "cross-spawn",
+            "title": "cross-spawn: Command injection on Windows when spawning batch files",
+            "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+            "severity": "critical",
+            "cwe": [
+              "CWE-78"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": ">=7.0.0 <7.1.0"
+          },
+          {
+            "source": 1251581,
+            "name": "cross-spawn",
+            "dependency": "cross-spawn",
+            "title": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+            "url": "https://github.com/advisories/GHSA-w3gc-668g-rf8f",
+            "severity": "high",
+            "cwe": [
+              "CWE-78"
+            ],
+            "cvss": {
+              "score": 8.1,
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            },
+            "range": ">=7.0.0 <7.1.1"
+          }
+        ],
+        "effects": [],
+        "range": "7.0.0 - 7.1.0",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "esbuild": {
+        "name": "esbuild",
+        "severity": "moderate",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1102341,
+            "name": "esbuild",
+            "dependency": "esbuild",
+            "title": "esbuild enables any website to send any requests to the development server and read the response",
+            "url": "https://github.com/advisories/GHSA-67mh-4wv8-2f99",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-346"
+            ],
+            "cvss": {
+              "score": 5.3,
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N"
+            },
+            "range": "<=0.24.2"
+          }
+        ],
+        "effects": [
+          "vite"
+        ],
+        "range": "<=0.24.2",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": {
+          "name": "vite",
+          "version": "8.4.4",
+          "isSemVerMajor": true
+        }
+      },
+      "eslint": {
+        "name": "eslint",
+        "severity": "moderate",
+        "isDirect": true,
+        "via": [
+          "file-entry-cache"
+        ],
+        "effects": [],
+        "range": "5.14.0 - 9.0.0-rc.0",
+        "nodes": [
+          "",
+          "node_modules/eslint"
+        ],
+        "fixAvailable": {
+          "name": "eslint",
+          "version": "10.17.0",
+          "isSemVerMajor": true
+        }
+      },
+      "fflate": {
+        "name": "fflate",
+        "severity": "moderate",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1164782,
+            "name": "fflate",
+            "dependency": "fflate",
+            "title": "fflate unzipSync can enter an infinite loop when parsing malformed ZIP64 archives",
+            "url": "https://github.com/advisories/GHSA-px8p-9vwx-vf98",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-400"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": ">=0.8.0 <0.8.3"
+          }
+        ],
+        "effects": [],
+        "range": "0.8.0 - 0.8.2",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "file-entry-cache": {
+        "name": "file-entry-cache",
+        "severity": "moderate",
+        "isDirect": false,
+        "via": [
+          "flat-cache"
+        ],
+        "effects": [
+          "eslint"
+        ],
+        "range": "4.0.0 - 7.0.2",
+        "nodes": [
+          "node_modules/file-entry-cache"
+        ],
+        "fixAvailable": {
+          "name": "eslint",
+          "version": "10.17.0",
+          "isSemVerMajor": true
+        }
+      },
+      "flat-cache": {
+        "name": "flat-cache",
+        "severity": "moderate",
+        "isDirect": false,
+        "via": [
+          "rimraf"
+        ],
+        "effects": [
+          "file-entry-cache"
+        ],
+        "range": "1.3.4 - 4.0.0",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": {
+          "name": "eslint",
+          "version": "10.17.0",
+          "isSemVerMajor": true
+        }
+      },
+      "flatted": {
+        "name": "flatted",
+        "severity": "high",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1114526,
+            "name": "flatted",
+            "dependency": "flatted",
+            "title": "flatted vulnerable to unbounded recursion DoS in parse() revive phase",
+            "url": "https://github.com/advisories/GHSA-25h7-pfq9-p65f",
+            "severity": "high",
+            "cwe": [
+              "CWE-674"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": "<3.4.0"
+          },
+          {
+            "source": 1241196,
+            "name": "flatted",
+            "dependency": "flatted",
+            "title": "Prototype Pollution via parse() in NodeJS flatted",
+            "url": "https://github.com/advisories/GHSA-rf6f-7fwh-wjgh",
+            "severity": "high",
+            "cwe": [
+              "CWE-915",
+              "CWE-1321"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=3.4.1"
+          }
+        ],
+        "effects": [],
+        "range": "<=3.4.1",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "gh-pages": {
+        "name": "gh-pages",
+        "severity": "moderate",
+        "isDirect": true,
+        "via": [
+          "globby"
+        ],
+        "effects": [],
+        "range": "0.11.0 - 6.1.1",
+        "nodes": [
+          "node_modules/gh-pages"
+        ],
+        "fixAvailable": {
+          "name": "gh-pages",
+          "version": "6.3.0",
+          "isSemVerMajor": true
+        }
+      },
+      "glob": {
+        "name": "glob",
+        "severity": "moderate",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1251594,
+            "name": "glob",
+            "dependency": "glob",
+            "title": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+            "url": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-20",
+              "CWE-693"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=14.0.5"
+          }
+        ],
+        "effects": [
+          "globby",
+          "rimraf",
+          "sucrase"
+        ],
+        "range": "<=14.0.5",
+        "nodes": [
+          "",
+          "node_modules/glob"
+        ],
+        "fixAvailable": {
+          "name": "gh-pages",
+          "version": "6.3.0",
+          "isSemVerMajor": true
+        }
+      },
+      "globby": {
+        "name": "globby",
+        "severity": "moderate",
+        "isDirect": false,
+        "via": [
+          "glob"
+        ],
+        "effects": [
+          "gh-pages"
+        ],
+        "range": "<=10.0.2",
+        "nodes": [
+          "node_modules/globby"
+        ],
+        "fixAvailable": {
+          "name": "gh-pages",
+          "version": "6.3.0",
+          "isSemVerMajor": true
+        }
+      },
+      "js-yaml": {
+        "name": "js-yaml",
+        "severity": "high",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1112715,
+            "name": "js-yaml",
+            "dependency": "js-yaml",
+            "title": "js-yaml has prototype pollution in merge (<<)",
+            "url": "https://github.com/advisories/GHSA-mh29-5h37-fv8m",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-1321"
+            ],
+            "cvss": {
+              "score": 5.3,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+            },
+            "range": ">=4.0.0 <4.1.1"
+          },
+          {
+            "source": 1121860,
+            "name": "js-yaml",
+            "dependency": "js-yaml",
+            "title": "JS-YAML: Quadratic-complexity DoS in merge key handling via repeated aliases",
+            "url": "https://github.com/advisories/GHSA-h67p-54hq-rp68",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-407"
+            ],
+            "cvss": {
+              "score": 5.3,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+            },
+            "range": ">=4.0.0 <=4.1.1"
+          },
+          {
+            "source": 1123911,
+            "name": "js-yaml",
+            "dependency": "js-yaml",
+            "title": "js-yaml: YAML merge-key chains can force quadratic CPU consumption",
+            "url": "https://github.com/advisories/GHSA-52cp-r559-cp3m",
+            "severity": "high",
+            "cwe": [
+              "CWE-400",
+              "CWE-407"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": ">=4.0.0 <4.3.0"
+          },
+          {
+            "source": 1138115,
+            "name": "js-yaml",
+            "dependency": "js-yaml",
+            "title": "JS-YAML: Quadratic CPU consumption in !!omap resolution (3.x and 4.x) — CVE-2026-59870 fix not backported",
+            "url": "https://github.com/advisories/GHSA-5p4m-2wfm-xmqj",
+            "severity": "high",
+            "cwe": [
+              "CWE-407"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": ">=4.0.0 <4.3.1"
+          },
+          {
+            "source": 1193727,
+            "name": "js-yaml",
+            "dependency": "js-yaml",
+            "title": "js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources",
+            "url": "https://github.com/advisories/GHSA-2883-xcg3-v3hh",
+            "severity": "high",
+            "cwe": [
+              "CWE-400",
+              "CWE-407"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": ">=4.0.0 <4.3.2"
+          }
+        ],
+        "effects": [],
+        "range": "4.0.0 - 4.3.1",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "lodash": {
+        "name": "lodash",
+        "severity": "high",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1115806,
+            "name": "lodash",
+            "dependency": "lodash",
+            "title": "lodash vulnerable to Code Injection via `_.template` imports key names",
+            "url": "https://github.com/advisories/GHSA-r5fr-rjxr-66jc",
+            "severity": "high",
+            "cwe": [
+              "CWE-94"
+            ],
+            "cvss": {
+              "score": 8.1,
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            },
+            "range": ">=4.0.0 <=4.17.23"
+          },
+          {
+            "source": 1244531,
+            "name": "lodash",
+            "dependency": "lodash",
+            "title": "Lodash has Prototype Pollution Vulnerability in `_.unset`, `_.omit`, and `_.pullAt` functions",
+            "url": "https://github.com/advisories/GHSA-xxjr-mmjv-4gpg",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-1321"
+            ],
+            "cvss": {
+              "score": 6.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L"
+            },
+            "range": ">=4.0.0 <=4.17.22"
+          }
+        ],
+        "effects": [],
+        "range": "4.0.0 - 4.17.23",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "micromatch": {
+        "name": "micromatch",
+        "severity": "moderate",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1098681,
+            "name": "micromatch",
+            "dependency": "micromatch",
+            "title": "Regular Expression Denial of Service (ReDoS) in micromatch",
+            "url": "https://github.com/advisories/GHSA-952p-6rrq-rcjv",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-1333"
+            ],
+            "cvss": {
+              "score": 5.3,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+            },
+            "range": "<4.0.8"
+          }
+        ],
+        "effects": [],
+        "range": "<4.0.8",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "minimatch": {
+        "name": "minimatch",
+        "severity": "high",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1113459,
+            "name": "minimatch",
+            "dependency": "minimatch",
+            "title": "minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern",
+            "url": "https://github.com/advisories/GHSA-3ppc-4f35-3m26",
+            "severity": "high",
+            "cwe": [
+              "CWE-1333"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<3.1.3"
+          },
+          {
+            "source": 1113538,
+            "name": "minimatch",
+            "dependency": "minimatch",
+            "title": "minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments",
+            "url": "https://github.com/advisories/GHSA-7r86-cg39-jmmj",
+            "severity": "high",
+            "cwe": [
+              "CWE-407"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": "<3.1.3"
+          },
+          {
+            "source": 1113546,
+            "name": "minimatch",
+            "dependency": "minimatch",
+            "title": "minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions",
+            "url": "https://github.com/advisories/GHSA-23c5-xmqv-rm74",
+            "severity": "high",
+            "cwe": [
+              "CWE-1333"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": "<3.1.4"
+          }
+        ],
+        "effects": [],
+        "range": "<=3.1.3",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "picomatch": {
+        "name": "picomatch",
+        "severity": "high",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1115549,
+            "name": "picomatch",
+            "dependency": "picomatch",
+            "title": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
+            "url": "https://github.com/advisories/GHSA-3v7f-55p6-f55p",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-1321"
+            ],
+            "cvss": {
+              "score": 5.3,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+            },
+            "range": "<2.3.2"
+          },
+          {
+            "source": 1115552,
+            "name": "picomatch",
+            "dependency": "picomatch",
+            "title": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
+            "url": "https://github.com/advisories/GHSA-c2c7-rcm5-vvqj",
+            "severity": "high",
+            "cwe": [
+              "CWE-1333"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": "<2.3.2"
+          }
+        ],
+        "effects": [],
+        "range": "<=2.3.1",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "postcss-selector-parser": {
+        "name": "postcss-selector-parser",
+        "severity": "moderate",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1243379,
+            "name": "postcss-selector-parser",
+            "dependency": "postcss-selector-parser",
+            "title": "PostCSS: Quadratic complexity in flat selector parsing allows CPU exhaustion",
+            "url": "https://github.com/advisories/GHSA-rj75-hqrm-r3gf",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-400",
+              "CWE-407"
+            ],
+            "cvss": {
+              "score": 5.9,
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": "<6.1.5"
+          }
+        ],
+        "effects": [],
+        "range": "<6.1.5",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "react-router": {
+        "name": "react-router",
+        "severity": "high",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1124268,
+            "name": "react-router",
+            "dependency": "react-router",
+            "title": "React Router: Open redirect via backslash in <Link> and useNavigate (CVE-2025-68470 bypass)",
+            "url": "https://github.com/advisories/GHSA-wrjc-x8rr-h8h6",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-601"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": ">=6.0.0 <7.18.0"
+          },
+          {
+            "source": 1124272,
+            "name": "react-router",
+            "dependency": "react-router",
+            "title": "React Router: Arbitrary Constructor Injection via deserializeErrors() in React Router SSR Hydration",
+            "url": "https://github.com/advisories/GHSA-337j-9hxr-rhxg",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-470"
+            ],
+            "cvss": {
+              "score": 6.1,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+            },
+            "range": ">=6.4.0 <7.18.0"
+          },
+          {
+            "source": 1251023,
+            "name": "react-router",
+            "dependency": "react-router",
+            "title": "React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization",
+            "url": "https://github.com/advisories/GHSA-7m2v-44vx-v55w",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-601"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": ">=6.4.0 <7.18.3"
+          },
+          {
+            "source": 1251043,
+            "name": "react-router",
+            "dependency": "react-router",
+            "title": "React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling",
+            "url": "https://github.com/advisories/GHSA-x8j4-g9rr-8j87",
+            "severity": "high",
+            "cwe": [
+              "CWE-400",
+              "CWE-1333"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": ">=6.0.0 <7.18.3"
+          }
+        ],
+        "effects": [
+          "react-router-dom"
+        ],
+        "range": "6.0.0 - 7.18.2",
+        "nodes": [
+          "node_modules/react-router"
+        ],
+        "fixAvailable": {
+          "name": "react-router-dom",
+          "version": "7.18.7",
+          "isSemVerMajor": true
+        }
+      },
+      "react-router-dom": {
+        "name": "react-router-dom",
+        "severity": "moderate",
+        "isDirect": true,
+        "via": [
+          "react-router"
+        ],
+        "effects": [],
+        "range": "6.0.0-alpha.0 - 7.17.0",
+        "nodes": [
+          "node_modules/react-router-dom"
+        ],
+        "fixAvailable": {
+          "name": "react-router-dom",
+          "version": "7.18.7",
+          "isSemVerMajor": true
+        }
+      },
+      "rimraf": {
+        "name": "rimraf",
+        "severity": "moderate",
+        "isDirect": false,
+        "via": [
+          "glob"
+        ],
+        "effects": [
+          "flat-cache"
+        ],
+        "range": "2.3.0 - 3.0.2 || 4.2.0 - 6.1.3",
+        "nodes": [
+          "node_modules/rimraf"
+        ],
+        "fixAvailable": {
+          "name": "eslint",
+          "version": "10.17.0",
+          "isSemVerMajor": true
+        }
+      },
+      "semver": {
+        "name": "semver",
+        "severity": "moderate",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1253089,
+            "name": "semver",
+            "dependency": "semver",
+            "title": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+            "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-400",
+              "CWE-770"
+            ],
+            "cvss": {
+              "score": 6.2,
+              "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": ">=6.0.0 <6.3.2"
+          }
+        ],
+        "effects": [],
+        "range": "6.0.0 - 6.3.1",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "sucrase": {
+        "name": "sucrase",
+        "severity": "moderate",
+        "isDirect": false,
+        "via": [
+          "glob"
+        ],
+        "effects": [],
+        "range": "3.13.0 - 3.35.0",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      },
+      "tinypool": {
+        "name": "tinypool",
+        "severity": "critical",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1241260,
+            "name": "tinypool",
+            "dependency": "tinypool",
+            "title": "Tinypool: Prototype Pollution gadget in worker options leads to Remote Code Execution",
+            "url": "https://github.com/advisories/GHSA-5gmw-xhrv-c9v3",
+            "severity": "critical",
+            "cwe": [
+              "CWE-1321"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=2.1.0"
+          },
+          {
+            "source": 1241261,
+            "name": "tinypool",
+            "dependency": "tinypool",
+            "title": "Tinypool: Prototype Pollution Gadget to RCE in run() options",
+            "url": "https://github.com/advisories/GHSA-85c8-ppgw-ccpr",
+            "severity": "critical",
+            "cwe": [
+              "CWE-94",
+              "CWE-1321"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<2.1.2"
+          }
+        ],
+        "effects": [
+          "vitest"
+        ],
+        "range": "<=2.1.1",
+        "nodes": [
+          "node_modules/tinypool"
+        ],
+        "fixAvailable": {
+          "name": "vitest",
+          "version": "5.1.2",
+          "isSemVerMajor": true
+        }
+      },
+      "vite": {
+        "name": "vite",
+        "severity": "high",
+        "isDirect": true,
+        "via": [
+          {
+            "source": 1107323,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "Vite middleware may serve files starting with the same name with the public directory",
+            "url": "https://github.com/advisories/GHSA-g4jq-h2w9-997c",
+            "severity": "low",
+            "cwe": [
+              "CWE-22",
+              "CWE-200",
+              "CWE-284"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=5.4.19"
+          },
+          {
+            "source": 1107327,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "Vite's `server.fs` settings were not applied to HTML files",
+            "url": "https://github.com/advisories/GHSA-jqfw-vq24-v9c3",
+            "severity": "low",
+            "cwe": [
+              "CWE-23",
+              "CWE-200",
+              "CWE-284"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=5.4.19"
+          },
+          {
+            "source": 1109132,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "vite allows server.fs.deny bypass via backslash on Windows",
+            "url": "https://github.com/advisories/GHSA-93m4-6634-74q7",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-22"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": ">=4.5.3 <5.0.0"
+          },
+          {
+            "source": 1116229,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling",
+            "url": "https://github.com/advisories/GHSA-4w7w-66w2-5vf9",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-22",
+              "CWE-200"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=6.4.1"
+          },
+          {
+            "source": 1120061,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "launch-editor vulnerable to command injection via the crafted request on Windows",
+            "url": "https://github.com/advisories/GHSA-c27g-q93r-2cwf",
+            "severity": "high",
+            "cwe": [
+              "CWE-77"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=5.4.8"
+          },
+          {
+            "source": 1120784,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "launch-editor: NTLMv2 hash disclosure via UNC path handling on Windows",
+            "url": "https://github.com/advisories/GHSA-v6wh-96g9-6wx3",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-73",
+              "CWE-522"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=6.4.2"
+          },
+          {
+            "source": 1242622,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "launch-editor: escapeCmdArgs() omits % escaping on Windows",
+            "url": "https://github.com/advisories/GHSA-698v-4r3x-3vcv",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-78"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=6.4.3"
+          },
+          {
+            "source": 1242651,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "launch-editor: Editor CLI flag misinterpretation causing arbitrary command execution for some editors",
+            "url": "https://github.com/advisories/GHSA-r825-w8mm-5pxw",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-88"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=6.4.3"
+          },
+          {
+            "source": 1242658,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "launch-editor: `fs.existsSync()` existence check can be bypassed on Windows",
+            "url": "https://github.com/advisories/GHSA-587h-7wmj-h5pm",
+            "severity": "high",
+            "cwe": [
+              "CWE-77"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=6.4.3"
+          },
+          {
+            "source": 1242724,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "Vite: Cross origin script execution through Vite custom middleware",
+            "url": "https://github.com/advisories/GHSA-9jrq-w75r-8gcw",
+            "severity": "low",
+            "cwe": [
+              "CWE-80"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=6.4.3"
+          },
+          {
+            "source": 1242730,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine",
+            "url": "https://github.com/advisories/GHSA-rq7h-c2jc-7f22",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-22",
+              "CWE-284"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=6.4.3"
+          },
+          {
+            "source": 1243432,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "vite: `server.fs.deny` bypass on Windows alternate paths",
+            "url": "https://github.com/advisories/GHSA-fx2h-pf6j-xcff",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-22",
+              "CWE-200"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=6.4.2"
+          },
+          "esbuild"
+        ],
+        "effects": [
+          "@vitejs/plugin-react"
+        ],
+        "range": "<=6.4.3",
+        "nodes": [
+          "node_modules/vite"
+        ],
+        "fixAvailable": {
+          "name": "vite",
+          "version": "8.4.4",
+          "isSemVerMajor": true
+        }
+      },
+      "vitest": {
+        "name": "vitest",
+        "severity": "critical",
+        "isDirect": true,
+        "via": [
+          {
+            "source": 1139528,
+            "name": "vitest",
+            "dependency": "vitest",
+            "title": "When Vitest UI server is listening, arbitrary file can be read and executed",
+            "url": "https://github.com/advisories/GHSA-5xrq-8626-4rwp",
+            "severity": "critical",
+            "cwe": [
+              "CWE-22",
+              "CWE-862"
+            ],
+            "cvss": {
+              "score": 9.8,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            },
+            "range": "<3.2.6"
+          },
+          "tinypool"
+        ],
+        "effects": [],
+        "range": "<=4.0.0-beta.19",
+        "nodes": [
+          "node_modules/vitest"
+        ],
+        "fixAvailable": {
+          "name": "vitest",
+          "version": "5.1.2",
+          "isSemVerMajor": true
+        }
+      },
+      "yaml": {
+        "name": "yaml",
+        "severity": "moderate",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1115556,
+            "name": "yaml",
+            "dependency": "yaml",
+            "title": "yaml is vulnerable to Stack Overflow via deeply nested YAML collections",
+            "url": "https://github.com/advisories/GHSA-48c2-rrv3-qjmp",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-674"
+            ],
+            "cvss": {
+              "score": 4.3,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L"
+            },
+            "range": ">=2.0.0 <2.8.3"
+          }
+        ],
+        "effects": [],
+        "range": "2.0.0 - 2.8.2",
+        "nodes": [
+          ""
+        ],
+        "fixAvailable": true
+      }
+    },
+    "metadata": {
+      "vulnerabilities": {
+        "info": 0,
+        "low": 2,
+        "moderate": 17,
+        "high": 10,
+        "critical": 4,
+        "total": 33
+      },
+      "dependencies": {
+        "prod": 99,
+        "dev": 453,
+        "optional": 3,
+        "peer": 0,
+        "peerOptional": 0,
+        "total": 553
+      }
+    }
+  }
+}

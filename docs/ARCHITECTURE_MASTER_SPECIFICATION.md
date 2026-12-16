@@ -18,26 +18,28 @@ Versions read from `node_modules/*/package.json` on 2026-12-15. Declared ranges 
 |---|---|---|
 | react | 18.2.0 | `src/main.jsx`, all components |
 | react-dom | 18.2.0 | `createRoot` in `src/main.jsx:6–9` |
-| vite | 4.4.7 | `vite.config.js`, dev/build |
+| vite | 4.5.14 (Phase 04A security patch) | `vite.config.js`, dev/build |
 | @vitejs/plugin-react | 4.0.3 | JSX transform |
 | three | 0.155.0 | all `src/components/canvas/*` |
 | @react-three/fiber | 8.13.6 | `<Canvas>`, `useFrame`, `frameloop="demand"` |
-| @react-three/drei | 9.80.0 | `useGLTF`, `useTexture`, `Float`, `Decal`, `Points`, `OrbitControls`, `Preload`, `Html` |
+| @react-three/drei | 9.122.0 (Phase 04A security patch) | `useGLTF`, `useTexture`, `Float`, `Decal`, `Points`, `OrbitControls`, `Preload`, `Html` |
 | maath | 0.7.0 | `Stars.jsx:4,10` `random.inSphere` |
 | framer-motion | 10.15.0 | `SectionWrapper`, all entrance/scroll/hover motion |
 | react-tilt | 1.0.2 | About, Experience, Works, Certificates |
 | react-simple-typewriter | 5.0.1 | `Hero.jsx:5,22–28` |
-| react-router-dom | 6.14.2 | `BrowserRouter` / `Link` |
+| react-router-dom | 6.30.6 (Phase 04A security patch) | `BrowserRouter` / `Link` |
 | react-icons | 4.10.1 | `Footer.jsx:3` |
 | react-vertical-timeline-component | 3.6.0 | `Experience.jsx:2,7` |
 | @emailjs/browser | 3.11.0 | `Contact.jsx:3,37–48` |
 | tailwindcss | 3.3.3 | `tailwind.config.js`, `index.css` |
-| postcss | 8.4.27 | CSS pipeline |
+| postcss | 8.5.35 (Phase 04A security patch) | CSS pipeline |
 | autoprefixer | 10.4.14 | CSS pipeline |
 | eslint | 8.46.0 | `npm run lint` |
 | gh-pages | 5.0.0 | `package.json:7` deploy script (stale target) |
 
 No TypeScript, no state-management library, no test framework, no CI config, no additional frontend framework.
+
+Phase 04A added same-major `overrides` for cross-spawn, @babel/traverse, brace-expansion, braces, browserslist, flatted, js-yaml, lodash, minimatch and picomatch; no architecture or major-version change. Remaining critical/high advisories require Phase 05 semver-major upgrades (vitest/vite/react-router).
 
 ### 3.2 Entry point, routing, composition `[VERIFIED]`
 

@@ -29,14 +29,7 @@ test('TA28 stars rotation produces changing matrices', async ({ page }) => {
   await page.goto('/')
   await stable(page)
   const result = await page.evaluate(async () => {
-    const canvas = [...document.querySelectorAll('canvas')].find((element) => {
-      let node = element
-      while (node) {
-        if (getComputedStyle(node).pointerEvents === 'none') return true
-        node = node.parentElement
-      }
-      return false
-    })
+    const canvas = document.querySelector('div[style*="pointer-events: none"] canvas')
     const gl = canvas?.getContext('webgl2') || canvas?.getContext('webgl')
     if (!gl) return { supported: false }
     const original = gl.uniformMatrix4fv.bind(gl)
@@ -47,8 +40,12 @@ test('TA28 stars rotation produces changing matrices', async ({ page }) => {
       hashes.push(hash)
       return original(location, transpose, value)
     }
-    await new Promise((resolve) => setTimeout(resolve, 900))
-    return { supported: true, uniqueMatrices: new Set(hashes).size }
+    let unique = 0
+    for (let sample = 0; sample < 5 && unique <= 1; sample += 1) {
+      await new Promise((resolve) => setTimeout(resolve, 400))
+      unique = new Set(hashes).size
+    }
+    return { supported: true, uniqueMatrices: unique }
   })
   if (!result.supported) test.skip(true, 'WebGL matrix instrumentation unavailable')
   expect(result.uniqueMatrices).toBeGreaterThan(1)
