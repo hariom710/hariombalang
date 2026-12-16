@@ -114,11 +114,11 @@ Security, Issue, Test-case, Testing, Owner Decision, Roadmap and Progress docume
 
 ## 27. Commit and push
 
-Recorded below after final verification.
+Commit: `ddbddef05ba3f5895483c39b9ad3ab3f41449fb1` — `fix: harden contact form security and EmailJS submission handling`. A follow-up documentation commit records final verification. Secret scan clean; no private environment file or credential was committed.
 
 ## 28. Remote main hash and push result
 
-Recorded below after final verification.
+Remote `main` before push was `b8ca7eaa64a8095f76b16017279d251f74216b7a`; fast-forward push succeeded (`b8ca7ea..ddbddef main -> main`). Local HEAD equals remote `main`; working tree clean. No deployment or hosting change occurred.
 
 ## 29. Remaining security limitations
 
