@@ -161,11 +161,11 @@ Modified: `package.json`, `package-lock.json`, roadmap, progress, architecture/t
 
 ## 39. Commit message and hash
 
-Recorded below after commit and push.
+Commit: `dcd749d910037ee71f69686fe8854887677f413f` — `chore: prepare React modernization and coordinated graphics compatibility`. A follow-up documentation commit records final verification.
 
 ## 40. Remote main hash and push result
 
-Recorded below after commit and push.
+Remote `main` before push was `25600465172bf50fbc60c8ba10e03db2cbd51b1b`; fast-forward push succeeded (`2560046..dcd749d main -> main`). Local HEAD and remote `main` match after the follow-up commit; working tree clean. No deployment or hosting change.
 
 ## 41. Correct local preview URL
 
