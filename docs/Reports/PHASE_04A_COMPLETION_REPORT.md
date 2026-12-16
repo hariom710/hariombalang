@@ -111,11 +111,11 @@ Security, Issue, Test-case, Testing, Architecture, Roadmap and Progress document
 
 ## 26. Commit and push
 
-Recorded below in final verification.
+Primary commit: `2e05b6aa4527367d17a5416523e577bdba067d8a` — `fix: remediate compatible dependency security vulnerabilities`. A follow-up documentation commit removes a zero-byte diagnostic artifact accidentally created by a failed evidence-write command and records final verification. Secret scan clean; no temporary installation artifacts staged.
 
 ## 27. Remote main hash and push result
 
-Recorded below in final verification.
+Remote `main` before push was `4ba1e426030077ec3118e140ddd39f793640fe48`; fast-forward push succeeded (`4ba1e42..2e05b6a main -> main`). Final local and remote hashes after the follow-up commit are verified below. No deployment or hosting change occurred.
 
 ## 28. Remaining security blockers
 
