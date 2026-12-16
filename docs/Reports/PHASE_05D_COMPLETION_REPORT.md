@@ -129,11 +129,11 @@ Modified: `package.json`, `package-lock.json`, roadmap, progress, security/archi
 
 ## 31. Commit message and hash
 
-Recorded below after commit and push.
+Commit: `f4914957855309cb3790132e9877e893c079ed62` — `chore: modernize React Router and resolve production security advisories`. A follow-up documentation commit records final verification.
 
 ## 32. Remote main hash and push result
 
-Recorded below after commit and push.
+Remote `main` before push was `7b8b1336ea940476f1fbc768a0c4947651b9997f`; fast-forward push succeeded (`7b8b133..f491495 main -> main`). Local HEAD and remote `main` match after the follow-up commit; working tree clean. No deployment or hosting change.
 
 ## 33. Correct local preview URL
 
