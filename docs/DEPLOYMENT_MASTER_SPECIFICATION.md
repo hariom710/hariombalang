@@ -4,17 +4,17 @@ Version 1.0 | 2026-12-15 | Planning baseline `a7af6ffc2f3fb9d994074609d1bad42278
 
 ## Authority and evidence
 
-Repository: `hariom710/hariombalang`, branch `main`; owner-confirmed production URL: https://hariombalang.netlify.app/. Read root `AGENTS.md` v1.2 and `FRONTEND_MASTER_SPECIFICATION.md`. Latest explicit owner instructions prevail over historical recommendations. Source: supplied frontend specification v1.0 and Phase 00 discovery report; their VERIFIED labels mean reported verification by OpenCode, not independent execution here. Revalidate against current checkout. All new methods and targets are proposals unless explicitly approved.
+Repository: `hariom710/hariombalang`, branch `main`; former production URL `https://hariombalang.netlify.app/` intentionally deleted under OD-11; no current production URL established. Read root `AGENTS.md` v1.4 and `FRONTEND_MASTER_SPECIFICATION.md`. Latest explicit owner instructions prevail over historical recommendations. Source: supplied frontend specification v1.0 and Phase 00 discovery report; their VERIFIED labels mean reported verification by OpenCode, not independent execution here. Revalidate against current checkout. All new methods and targets are proposals unless explicitly approved.
 
 Preserve every existing animation, feature, original asset and file; no deletion, static 3D substitution, new mobile restrictions, quality reduction or light/theme switching. Reduced motion only on explicit visitor preference. No production deployment or deployment-triggering push without approval. Record before/after evidence, failures and rollback.
 
 ## Baseline and blocker
 
-Owner-confirmed production URL: https://hariombalang.netlify.app/ (canonical-domain decision closed under OD-09). Live reachability, Netlify project linkage, publish directory, build command, environment settings and automatic `main`-branch deployment remain **unverified technical checks**. Phase 00 reports a stale deploy script targeting another repository; do not execute it. No push, release or hosting change is authorized while the auto-deploy trigger is unverified.
+Former production URL: https://hariombalang.netlify.app/ (intentionally deleted under OD-11; "Site not found" is expected, not a regression). Current production URL: **not established**. Deployment status: **not deployed**, based on owner confirmation. GitHub `main` synchronization is authorized under OD-10; no release, hosting change or deployment is authorized. Phase 00 reports a stale deploy script targeting another repository; do not execute it.
 
 ## Read-only discovery
 
-Inspect Git remote, package scripts, Netlify configuration, dashboard build settings, deploy hooks and GitHub integrations using authorized access. Record production branch, build command, publish directory, Node version, redirects, headers and environment variable names (not values). Verify whether any push, tag or workflow can publish production. If uncertain, block push; local implementation can proceed when separately authorized.
+Git remote, branch and fast-forward state must be verified before authorized pushes. Do not recreate or configure the deleted Netlify site or invent a replacement host. If future production hosting is explicitly authorized by the owner, then inspect build settings, deploy hooks and environment configuration under that decision. The deleted former site is not a push blocker.
 
 ## CI design (proposed)
 
@@ -30,7 +30,7 @@ Identify previous successful Netlify deploy and verify authorized restoration pr
 
 ## Git authorization (OD-10)
 
-Reviewed commits and normal fast-forward pushes to GitHub `main` are authorized at the end of verified implementation phases. Before pushing, verify origin, branch, fast-forward relationship and whether Netlify automatically deploys `main`. If automatic deployment would occur or cannot be ruled out, retain the local commit and stop before pushing; request owner approval. No force push, tag, release, hosting change or production deployment is authorized.
+Reviewed commits and normal fast-forward pushes to GitHub `main` are authorized at the end of verified implementation phases. Verify origin, branch and fast-forward relationship. The former Netlify site is deleted, so its unavailability does not block ordinary pushes. If new evidence establishes an active production deployment on `main`, follow the owner's current deployment authorization before pushing. No force push, tag, release, hosting change or production deployment is authorized.
 
 ## Status
 

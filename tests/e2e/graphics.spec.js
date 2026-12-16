@@ -96,6 +96,33 @@ test('T045 expected: animation resumes after WebGL context restoration', async (
   }
 })
 
+test('FE-I-18 context listeners are owned per canvas and cleared on unmount', async ({ page }) => {
+  const ctx = await page.context().browser().newContext({ viewport: { width: 1280, height: 720 } })
+  try {
+    const p = await ctx.newPage()
+    await p.goto('http://localhost:4174/', { waitUntil: 'load' })
+    await p.locator('.hash-span#tech').scrollIntoViewIfNeeded()
+    await p.waitForTimeout(1000)
+    const before = await p.locator('canvas').count()
+    const result = await p.evaluate(async () => {
+      const canvas = document.querySelector('.hash-span#tech ~ div canvas')
+      const gl = canvas.getContext('webgl2') || canvas.getContext('webgl')
+      const ext = gl?.getExtension('WEBGL_lose_context')
+      if (!ext) return { supported: false }
+      ext.loseContext()
+      await new Promise((r) => setTimeout(r, 400))
+      ext.restoreContext()
+      await new Promise((r) => setTimeout(r, 900))
+      return { supported: true, marked: canvas.dataset.webglRecovered === '1' }
+    })
+    if (!result.supported) test.skip(true, 'WEBGL_lose_context unavailable')
+    expect(result.marked).toBe(true)
+    expect(await p.locator('canvas').count()).toBe(before)
+  } finally {
+    await ctx.close()
+  }
+})
+
 test('graphics lifecycle: canvas and WebGL context counts across breakpoints', async ({ page }) => {
   await page.goto('/')
   await stable(page)

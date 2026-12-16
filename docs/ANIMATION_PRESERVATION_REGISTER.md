@@ -72,6 +72,8 @@ Phase 03A preservation note: the responsive/navigation fixes changed breakpoint 
 
 Phase 03B update: A28 gained runtime motion evidence (`TA28` matrix instrumentation, 6 unique matrices in 900 ms) while preserving the existing 1666-vertex density and rotation behavior. A26 decal animation remains intact after in-memory rasterization; original SVG assets unchanged. No protected animation was removed, lowered or retimed.
 
+Phase 03C update: context-loss listeners and one-shot invalidation were added without changing any A01–A31 definition, timing, density or quality. A25–A28 remain active in normal operation. Actual rendering recovery after controlled context loss remains unverified (FE-I-18); no animation was disabled or replaced to mask that limitation.
+
 | ID | Before trace | After trace | Result | Reviewer |
 |---|---|---|---|---|
 | A01 | Pending | Pending | NOT TESTED | — |

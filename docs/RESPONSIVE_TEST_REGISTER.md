@@ -83,6 +83,7 @@ Scripted resize sequences (`1280→390→1280`, repeated), context-count before/
 - Zoom cases remain **BLOCKED** (no native browser zoom tool); viewport resizing was not reported as zoom.
 - **Owner-reported navbar overlap (FE-I-30, RESOLVED Phase 03A):** desktop menu now appears at 820 px using the measured intrinsic-width breakpoint; brand is shrink-protected. Overlap 0 at every tested width 639–1024 px, navbar height 48 px. Evidence: `docs/Reports/Phase_03A_Evidence/geometry.json`; Phase 12 re-verification remains.
 - **Phase 02B automation → Phase 03A resolution:** R01–R19 layout-basics tests PASS. FE-I-27/28/29/30 expected-failure annotations were removed after verified fixes; T039/T040 and all four defect tests now PASS normally. Settled page overflow is -15 px (no overflow) at 320/390/600 px.
+- **Phase 03C transient resolution:** education timeline container uses `overflow-x-clip`; measured overflow is -15 px both initially and after reveal at 320/390/600 px while entrance transforms remain intact. Earth hidden `slideIn` position remains intentional; FE-I-28 stays resolved.
 - **Phase 02D visual baselines:** screenshots captured at 320, 390, 640, 768, 820, 1024, 1440, 1920, 2560 and 3840 px plus full-page 1440 (`docs/Reports/Phase_02D_Evidence/visual/`). Full-page 390 capture was BLOCKED by a Playwright screenshot protocol error; the 390 px viewport screenshot exists. Native browser zoom and DPR emulation remain unverified; viewport resizing is not equivalent.
 
 ## Additional cases

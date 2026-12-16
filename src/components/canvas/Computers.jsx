@@ -2,6 +2,7 @@ import React, { Suspense, useEffect, useState } from "react";
 import { Canvas } from "@react-three/fiber";
 import { OrbitControls, Preload, useGLTF } from "@react-three/drei";
 import { SectionWrapper } from "../../hoc";
+import { useWebGLRecovery } from "../../utils/webglRecovery";
 import CanvasLoader from "../Loader";
 
 const Computers = ({ isMobile }) => {
@@ -34,6 +35,7 @@ const Computers = ({ isMobile }) => {
 
 const ComputersCanvas = () => {
   const [isMobile, setIsMobile] = useState(false);
+  const { onCreated } = useWebGLRecovery();
 
   useEffect(() => {
   
@@ -69,11 +71,7 @@ const ComputersCanvas = () => {
         powerPreference: 'low-power',
         antialias: false,
       }}
-      onCreated={({ gl }) => {
-        gl.domElement.addEventListener('webglcontextlost', (e) => {
-          e.preventDefault();
-        });
-      }}
+      onCreated={onCreated}
     >
       <Suspense fallback={<CanvasLoader />}>
         <OrbitControls

@@ -905,7 +905,7 @@ No light mode, theme switching or automatic system theme detection.
 ### 35.2 Requirements `[OWNER/PROPOSED]`
 
 - Semantic HTML and heading hierarchy; crawlable section content (currently client-rendered).
-- Canonical to the **owner-confirmed production domain** `https://hariombalang.netlify.app/` (decision closed; AGENTS.md §27). The current `index.html:14` canonical is an incorrect implementation to correct in an authorized SEO phase. Live reachability and Netlify auto-deploy remain unverified technical checks; no deployment is authorized.
+- Former domain `https://hariombalang.netlify.app/` was intentionally deleted under OD-11; no current production domain is established. The current `index.html:14` canonical points to a GitHub repository and is an incorrect implementation, but correction awaits an explicitly chosen production host and an authorized SEO phase. Do not use the deleted URL as canonical; no deployment is authorized.
 - Complete OG/Twitter tags including `og:image` and absolute URLs; structured Person data retained and validated; project structured data where appropriate and verified.
 - Image alt text, direct hash links, correct anchors (Section 10), sitemap/robots integration in `public/`.
 - Prerendering assessment `[PROPOSED]`: prototype against raw HTML/hydration/JS-disabled behavior; do not adopt blindly. SPA retention requires explicit decision.

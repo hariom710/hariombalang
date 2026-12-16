@@ -1,0 +1,15 @@
+{
+  "phase": "03C",
+  "feIssue": "FE-I-18",
+  "observed": {
+    "webgl_lose_context": ["webglcontextlost","webglcontextrestored"],
+    "renderer": "installed @react-three/fiber 8.13.6 has no internal webglcontextrestored handler",
+    "nativeRestore": "browser restores context; Three.js resets info.render.frame; R3F demand loop does not resume scene rendering",
+    "rebuildAttempt": "remounting Canvas produced cross-context disposal warnings and too-many-contexts warnings; abandoned",
+    "invalidationAttempts": ["invalidate(2)","active=true","setFrameloop('always') then demand","explicit gl.render"] did not restore visible rendering"
+  },
+  "implemented": "Per-canvas listener ownership, preventDefault on loss, marker dataset and one invalidate after restored; no remount, no duplicate renderer, no recovery after unmount.",
+  "result": "Partial recovery only: events and listener ownership verified; actual rendering/animation recovery NOT verified.",
+  "status": "FE-I-18 remains OPEN / expected failure; blocker documented for Phase 07 renderer architecture work.",
+  "classification": "Application lifecycle partially improved; root cause extends into installed R3F/Three.js renderer restoration behavior. No browser or driver defect claimed."
+}

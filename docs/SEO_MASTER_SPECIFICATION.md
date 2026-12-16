@@ -4,7 +4,7 @@ Version 1.0 | 2026-12-15 | Planning baseline `a7af6ffc2f3fb9d994074609d1bad42278
 
 ## Authority and evidence
 
-Repository: `hariom710/hariombalang`, branch `main`; owner-confirmed production URL: https://hariombalang.netlify.app/ (canonical decision closed; live reachability and auto-deploy still unverified). Read root `AGENTS.md` v1.2 and `FRONTEND_MASTER_SPECIFICATION.md`. Latest explicit owner instructions prevail over historical recommendations. Source: frontend specification v1.0 and Phase 00 discovery report; their VERIFIED labels mean reported verification by OpenCode, not independent execution here. Revalidate against current checkout. All new methods and targets are proposals unless explicitly approved.
+Repository: `hariom710/hariombalang`, branch `main`; former production URL `https://hariombalang.netlify.app/` intentionally deleted under OD-11; no current production URL established. Read root `AGENTS.md` v1.4 and `FRONTEND_MASTER_SPECIFICATION.md`. Latest explicit owner instructions prevail over historical recommendations. Source: frontend specification v1.0 and Phase 00 discovery report; their VERIFIED labels mean reported verification by OpenCode, not independent execution here. Revalidate against current checkout. All new methods and targets are proposals unless explicitly approved.
 
 Preserve every existing animation, feature, original asset and file; no deletion, static 3D substitution, new mobile restrictions, quality reduction or light/theme switching. Reduced motion only on explicit visitor preference. No production deployment or deployment-triggering push without approval. Record before/after evidence, failures and rollback.
 
@@ -17,7 +17,7 @@ Preserve every existing animation, feature, original asset and file; no deletion
 ### 35.2 Requirements `[OWNER/PROPOSED]`
 
 - Semantic HTML and heading hierarchy; crawlable section content (currently client-rendered).
-- Canonical to the **owner-confirmed production domain** `https://hariombalang.netlify.app/` (decision closed under OD-09/AGENTS.md §27). The current `index.html:14` canonical is an incorrect implementation to be corrected only in an authorized SEO phase. Live reachability and Netlify automatic deployment behavior remain unverified technical checks; no deployment is authorized.
+- The former domain `https://hariombalang.netlify.app/` is deleted and must not be used as an active canonical. The current `index.html:14` canonical points to a GitHub repository URL and remains an incorrect implementation, but correction awaits an explicitly established production host and an authorized SEO phase. No SEO/canonical implementation change is authorized by OD-11.
 - Complete OG/Twitter tags including `og:image` and absolute URLs; structured Person data retained and validated; project structured data where appropriate and verified.
 - Image alt text, direct hash links, correct anchors (Section 10), sitemap/robots integration in `public/`.
 - Prerendering assessment `[PROPOSED]`: prototype against raw HTML/hydration/JS-disabled behavior; do not adopt blindly. SPA retention requires explicit decision.
@@ -27,7 +27,7 @@ Preserve every existing animation, feature, original asset and file; no deletion
 
 ## Owner domain correction
 
-The owner subsequently supplied https://hariombalang.netlify.app/ as the official production reference. Live deployment and headers remain unverified. Replace stale repository canonical only during authorized SEO phase.
+The owner subsequently deleted https://hariombalang.netlify.app/ (OD-11). Its "Site not found" response is expected; no current production reference is established. Do not replace the stale repository canonical until a production host is explicitly chosen and an SEO phase is authorized.
 
 ## Implementation checklist
 

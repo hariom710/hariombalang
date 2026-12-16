@@ -4,8 +4,8 @@
 **Project:** Hariom Balang Portfolio
 **Owner:** Hariom Balang
 **Repository:** https://github.com/hariom710/hariombalang.git
-**Production website:** https://hariombalang.netlify.app/
-**Hosting platform:** Netlify
+**Former production website (deleted):** https://hariombalang.netlify.app/ — current production URL not established
+**Hosting platform:** Netlify (former site intentionally deleted; no active deployment established)
 **Local repository:** `D:\projets\hariombalang`
 **Official development branch:** `main`
 **Development environment:** OpenCode
@@ -14,7 +14,7 @@
 **Design direction:** Premium Apple-inspired dark immersive 3D portfolio
 **Production deployment:** Explicit owner approval required
 
-**Document version:** 1.3
+**Document version:** 1.4
 **Creation date:** 2026-12-15
 **Repository baseline commit:** `a7af6ffc2f3fb9d994074609d1bad42278a11597`
 **Baseline repository configuration (verified at `a7af6ff` during Phase 01A/01B, not a live status claim):** branch `main`, remote `origin` = `https://github.com/hariom710/hariombalang.git`. Working tree contains the approved historical relocation (12 tracked original paths deleted; byte-identical untracked copies in `docs/Reports/`) and untracked active documentation. Re-verify Git status before every task.
@@ -385,9 +385,9 @@ Before introducing one, evaluate user/recruiter benefit, performance cost, depen
 
 ## 27. SEO and production URL policy
 
-Official owner-supplied production website: **https://hariombalang.netlify.app/**
+Former owner-supplied production website: **https://hariombalang.netlify.app/** — intentionally deleted by the owner; its "Site not found" response is expected and is not a website regression. No current production URL is established; do not invent one. Canonical/SEO changes involving a future host require explicit owner approval.
 
-Use it for appropriate production canonical references. Document and verify page titles, meta descriptions, canonical URLs, Open Graph metadata, social sharing images, Twitter cards, structured Person data, heading hierarchy, sitemap, robots configuration, crawlable content and direct/hash navigation.
+The deleted URL must not be used as an active canonical reference. Document and verify page titles, meta descriptions, canonical URLs, Open Graph metadata, social sharing images, Twitter cards, structured Person data, heading hierarchy, sitemap, robots configuration, crawlable content and direct/hash navigation when a production host is established. No SEO/canonical implementation change is authorized by the deletion alone.
 
 Never use a GitHub repository URL as the website canonical URL. Do not invent additional domains. Do not change hosting configuration without authorization.
 
@@ -443,11 +443,11 @@ Under OD-10, committing and normal fast-forward pushing to GitHub `main` are aut
 
 ## 35. Production deployment protection
 
-Explicit owner approval is required before production deployment. Production site: https://hariombalang.netlify.app/
+Explicit owner approval is required before any production deployment. No current production site is established: the former Netlify site `https://hariombalang.netlify.app/` was intentionally deleted by the owner and its "Site not found" response is expected. Do not recreate or deploy it without a new explicit owner decision.
 
 Do not deploy, trigger Netlify production deployment, run production deployment commands, publish releases, create release tags that trigger deployment, modify production environment variables/domains/DNS/hosting settings/deployment hooks, enable automatic production deployment or bypass approval gates.
 
-Before pushing to `main`, verify whether Netlify automatically deploys that branch. Under OD-10, an ordinary reviewed commit and fast-forward push are authorized only after this deployment-trigger check is completed and verified safe; otherwise retain the local commit and stop before pushing. If a push would trigger production deployment, do not push without separate approval. A successful local build or CI run is **not** authorization to deploy. OD-10 never authorizes force pushes, tags, releases, hosting changes or production deployment.
+GitHub `main` synchronization is authorized under OD-10 after normal fast-forward verification. The former Netlify site is deleted, so its unavailability is not a push blocker; do not repeatedly block ordinary pushes solely on that basis. If new evidence establishes an active automatic production deployment on `main`, follow the owner's current deployment authorization and stop before pushing if deployment is not approved. A successful local build or CI run is **not** authorization to deploy. OD-10/OD-11 never authorize force pushes, tags, releases, hosting changes or production deployment.
 
 ## 36. Build and configuration standards
 
@@ -592,12 +592,12 @@ Explicitly reject: removing the 3D computer; replacing technology balls with sta
 
 ## 49. Document maintenance and authority
 
-- **Version:** 1.3
+- **Version:** 1.4
 - **Creation date:** 2026-12-15
 - **Baseline commit:** `a7af6ffc2f3fb9d994074609d1bad42278a11597`
 - **Scope:** repository-wide agent instructions.
 - **Related authoritative documentation:** `docs/FRONTEND_MASTER_SPECIFICATION.md`, `docs/MASTER_PROJECT_REQUIREMENTS.md` (PROPOSED draft; superseded clauses marked), `docs/MASTER_IMPLEMENTATION_ROADMAP.md` (active), `docs/OWNER_DECISION_REGISTER.md`. Historical reports: `docs/Reports/`.
-- **Revision history:** 1.0 — initial authoritative repository instructions created 2026-12-15; 1.1 — added Section 51, Context Management and Token Efficiency, without changing any existing requirement; 1.2 — Phase 01B reconciliation: active-roadmap/historical-path references, locked-install guidance, active-documentation cross-references, baseline labels and recorded owner decisions; 1.3 — OD-10 authorizes reviewed commits and normal fast-forward pushes to GitHub `main` at the end of verified implementation phases, subject to Netlify deployment-trigger verification; all 51 sections preserved.
+- **Revision history:** 1.0 — initial authoritative repository instructions created 2026-12-15; 1.1 — added Section 51, Context Management and Token Efficiency, without changing any existing requirement; 1.2 — Phase 01B reconciliation: active-roadmap/historical-path references, locked-install guidance, active-documentation cross-references, baseline labels and recorded owner decisions; 1.3 — OD-10 authorizes reviewed commits and normal fast-forward pushes to GitHub `main` at the end of verified implementation phases, subject to Netlify deployment-trigger verification; 1.4 — OD-11 records that the former Netlify site was intentionally deleted, current production URL is not established, GitHub `main` synchronization remains authorized, and future hosting deployment requires a new explicit owner decision; all 51 sections preserved.
 
 **Recorded owner decisions (Phase 01B — authoritative; see `docs/OWNER_DECISION_REGISTER.md`):**
 
@@ -610,7 +610,7 @@ Explicitly reject: removing the 3D computer; replacing technology balls with sta
 - OD-08: justified compatible testing dependencies are authorized in Phase 02; none installed in Phase 01B.
 - OD-09: production deployment remains unauthorized; no release, hosting change or deployment-triggering action. Netlify automatic deployment behavior is still unverified.
 - OD-10: reviewed commits and normal fast-forward pushes to GitHub `main` are authorized at the end of verified implementation phases. This supersedes prior ordinary commit/push prohibitions but NOT deployment, force-push, branch, destructive Git, unrelated-change or deletion restrictions. Verify origin, branch, remote relationship and Netlify deployment-trigger status before pushing; if trigger status is unverified or unsafe, retain the local commit and stop before pushing.
-- Production URL `https://hariombalang.netlify.app/` is owner-confirmed; canonical domain selection is closed. Live reachability and auto-deploy trigger remain separate technical verifications.
+- OD-11: the former Netlify site `https://hariombalang.netlify.app/` was intentionally deleted; "Site not found" is expected and not a regression. No current production URL is established. GitHub `main` synchronization remains authorized under OD-10; future hosting deployment or canonical/SEO changes require a new explicit owner decision. Ordinary pushes are not blocked solely by the deleted former site.
 
 Do not silently change this file in implementation phases. Owner requirements may be updated only when explicitly authorized. Proposed changes must identify the reason. Do not weaken animation, asset or deployment protection rules without explicit owner authorization.
 

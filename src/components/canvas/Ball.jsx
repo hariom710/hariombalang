@@ -2,6 +2,7 @@ import React, { Suspense, useMemo } from 'react'
 import { Canvas } from "@react-three/fiber"
 import { Decal,Float,OrbitControls,Preload,useTexture } from "@react-three/drei"
 import { LinearFilter } from 'three'
+import { useWebGLRecovery } from '../../utils/webglRecovery'
 import CanvasLoader from '../Loader'
 
 
@@ -63,12 +64,14 @@ const Ball = (props) => {
 
 
 const BallCanvas=({icon}) =>{
+  const { onCreated } = useWebGLRecovery();
   return(
     <Canvas
       frameloop="demand"
      
       
       gl={{ preserveDrawingBuffer: true }}
+      onCreated={onCreated}
     >
       <Suspense fallback={<CanvasLoader />}>
         <OrbitControls

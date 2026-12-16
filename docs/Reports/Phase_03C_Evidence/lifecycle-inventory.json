@@ -1,0 +1,8 @@
+{
+  "computer": {"canvas":"1 desktop / 0 mobile","renderer":"canvas-local R3F Canvas","loop":"demand + OrbitControls","resources":"GLTF texture cache via drei","lossHandler":"shared useWebGLRecovery","disposal":"R3F unmount; mobile matchMedia unmount"},
+  "technologyBalls": {"canvas":"13 desktop / 6 mobile","renderer":"canvas-local R3F Canvas each","loop":"demand + Float","resources":"useTexture decals rasterized in memory (Phase 03B)","lossHandler":"shared useWebGLRecovery","disposal":"R3F unmount; mobile matchMedia unmount"},
+  "earth": {"canvas":"1","renderer":"canvas-local R3F Canvas","loop":"demand + OrbitControls autoRotate","resources":"GLTF scene/textures via drei cache","lossHandler":"shared useWebGLRecovery","disposal":"R3F unmount with section"},
+  "stars": {"canvas":"1","renderer":"canvas-local R3F Canvas","loop":"continuous useFrame","resources":"shared Float32Array helper (Phase 03B)","lossHandler":"shared useWebGLRecovery","disposal":"R3F unmount with global background"},
+  "contextCounts": {"desktop":{"canvases":16,"webgl2Contexts":16},"mobile":{"canvases":8,"webgl2Contexts":8}},
+  "note": "Observed counts are not hardware limits. FE-I-03 remains open for Phase 07 architecture evaluation."
+}

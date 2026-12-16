@@ -46,7 +46,8 @@ Preserve every existing animation, feature, original asset and file; no deletion
 | OD-07 | Feedbacks.jsx | Approved status quo | Preserved but unmounted/hidden; no fabricated testimonials; activation needs separate decision. |
 | OD-08 | Testing dependencies | Approved for Phase 02 | Justified, compatible tools only; none installed in Phase 01B; lockfile integrity preserved. |
 | OD-09 | Deployment protection | Confirmed restriction | Production URL confirmed; canonical decision closed; no deploy/hosting change; Netlify auto-deploy trigger still unverified. |
-| OD-10 | Commit and push authorization | Approved (Phase 02D onward) | Reviewed commits and normal fast-forward pushes to GitHub `main` at the end of verified phases; supersedes ordinary commit/push prohibitions only; requires origin/branch/remote verification and Netlify deployment-trigger safety check; no force push, branch creation, destructive Git, unrelated changes, deployment or hosting changes. If trigger status is unverified, retain local commit and stop before pushing. |
+| OD-10 | Commit and push authorization | Approved (Phase 02D onward) | Reviewed commits and normal fast-forward pushes to GitHub `main` at the end of verified phases; supersedes ordinary commit/push prohibitions only; requires origin/branch/remote verification; no force push, branch creation, destructive Git, unrelated changes, deployment or hosting changes. Former-site deployment-trigger handling is superseded by OD-11. |
+| OD-11 | Former production site deleted | Confirmed (Phase 03C) | `https://hariombalang.netlify.app/` intentionally deleted; "Site not found" expected and not a regression. No current production URL established; do not invent one. GitHub `main` synchronization remains authorized; future hosting deployment or canonical/SEO changes require a new explicit owner decision; do not recreate site or change hosting. |
 
 ## Change control
 

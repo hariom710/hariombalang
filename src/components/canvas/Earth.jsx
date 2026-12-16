@@ -2,6 +2,7 @@ import React, { Suspense } from "react";
 import { Canvas } from "@react-three/fiber";
 import { OrbitControls, Preload, useGLTF } from "@react-three/drei";
 
+import { useWebGLRecovery } from "../../utils/webglRecovery";
 import CanvasLoader from "../Loader";
 
 const Earth = () => {
@@ -20,6 +21,7 @@ const Earth = () => {
 };
 
 const EarthCanvas = () => {
+  const { onCreated } = useWebGLRecovery();
   return (
     <Canvas
       shadows
@@ -36,11 +38,7 @@ const EarthCanvas = () => {
         far: 200,
         position: [-4, 3, 6],
       }}
-      onCreated={({ gl }) => {
-        gl.domElement.addEventListener('webglcontextlost', (e) => {
-          e.preventDefault();
-        });
-      }}
+      onCreated={onCreated}
     >
       <Suspense fallback={<CanvasLoader />}>
         <OrbitControls

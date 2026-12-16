@@ -2,6 +2,7 @@ import {useState,Suspense,useRef,useMemo} from 'react'
 import { Canvas,useFrame } from '@react-three/fiber'
 import {Points ,PointMaterial,Preload} from '@react-three/drei'
 import { createStarPositions } from '../../utils/stars'
+import { useWebGLRecovery } from '../../utils/webglRecovery'
 
 
 
@@ -37,6 +38,7 @@ const Stars = (props) => {
 }
 
 const StarsCanvas=()=>{
+  const { onCreated } = useWebGLRecovery();
   return(
     <div  className='w-full h-full absolute inset-0 z-[0]' style={{pointerEvents:'none'}}>
       <Canvas
@@ -48,11 +50,7 @@ const StarsCanvas=()=>{
         }}
         dpr={[1, 1.5]}
         style={{ background: 'transparent' }}
-        onCreated={({ gl }) => {
-          gl.domElement.addEventListener('webglcontextlost', (e) => {
-            e.preventDefault();
-          });
-        }}
+        onCreated={onCreated}
       >
         <Suspense fallback={null}>
           <Stars />

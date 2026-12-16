@@ -25,7 +25,7 @@ Baseline main commit `a7af6ff`. Phase 01A completed 2026-12-15: read-only audit,
 | Phase 02 | COMPLETE | All subphases 02A–02D executed; website defects remain open for Phase 03 |
 | 03A | COMPLETE | Responsive/navigation fixes FE-I-27/28/29/30; 70 normal passes, 6 expected failures |
 | 03B | COMPLETE | FE-I-01/02 fixed; 78 tests with 76 normal passes and 2 expected failures |
-| 03C | PENDING | Graphics recovery and renderer reliability FE-I-03/18 |
+| 03C | COMPLETE WITH LIMITATIONS | FE-I-18 listener ownership fixed; rendering recovery deferred to Phase 07; FE-I-27 transient overflow resolved |
 | 03D | PENDING | Reduced motion, critical accessibility and remaining functional defects |
 | 04 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 05 | NOT STARTED | See master roadmap; authorization and prior gates required |

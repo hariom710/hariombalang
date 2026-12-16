@@ -239,7 +239,7 @@ const About = () => {
 </div>
 
 {/* ========== EDUCATION SECTION ========== */}
-<div className="mt-28">
+<div className="mt-28 overflow-x-clip">
   <motion.div
     initial={{ opacity: 0, y: -50 }}
     whileInView={{ opacity: 1, y: 0 }}

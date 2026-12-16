@@ -66,7 +66,8 @@ Fix is scheduled for Phase 03; comprehensive verification in Phase 12. No produc
 | T042 | Stars buffer geometry validity | Float32Array length divisible by itemSize 3; integer count; no NaN/Infinity; valid bounding sphere | PASS — Phase 03B (FE-I-01 resolved) |
 | T043 | Texture upload warnings | Zero `texSubImage2D: bad image data` / `Texture is immutable` warnings | PASS — Phase 03B (FE-I-02 resolved) |
 | T044 | DevTools-equivalent viewport changes | No new console errors during docking-analogous viewport resize; not claimed identical to F12 | NOT TESTED — Phase 02C (FE-I-18) |
-| T045 | WebGL context loss/restore lifecycle | Loss events handled; no texture warnings on re-upload | NOT TESTED — Phase 02C (FE-I-18) |
+| T045 | WebGL context loss/restore lifecycle | Scene rendering and animation resume after genuine restoration | FAIL expected — Phase 03C partial only (FE-I-18) |
+| T051 | Per-canvas WebGL listener ownership | Loss/restoration listeners owned per canvas; marker set; no extra canvases | PASS — Phase 03C |
 
 No source fix in Phase 02B. Fix phase: 03; architecture evaluation: 07; final verification: 19.
 
@@ -94,8 +95,14 @@ Baseline at end of Phase 02C: 76 unique tests (10 unit + 66 browser); 58 normal 
 
 - T042, T043 and the three shared stars-geometry unit assertions converted to normal PASS after verified fixes.
 - Added `TA28` browser assertion: stars scene matrix changes observed over 900 ms (6 unique matrices).
-- Combined suite: **78 unique tests (11 unit + 67 browser) — 76 normal PASS, 2 expected failures (FE-I-08, FE-I-18), 0 unexpected failures**.
-- Phase 03A transient-state follow-up recorded in `Phase_03B_Evidence/phase03a-transient.json`. No test was weakened to obtain a pass.
+- Combined suite at end of Phase 03B: **78 unique tests (11 unit + 67 browser) — 76 normal PASS, 2 expected failures (FE-I-08, FE-I-18), 0 unexpected failures**.
+- Phase 03A transient-state follow-up recorded in `Phase_03B_Evidence/phase03a-transient.json`.
+
+### Phase 03C execution summary (2026-12-16)
+
+- T051 listener-ownership regression PASS; T045 remains expected failure because actual rendering recovery is not verified.
+- Combined suite: **79 unique tests (11 unit + 68 browser) — 77 normal PASS, 2 expected failures (FE-I-08, FE-I-18), 0 unexpected failures**.
+- Transient overflow fixed by education-section containment; texture filtering unchanged from Phase 03B and no warning regression observed. No test was weakened to obtain a pass.
 
 ### Phase 02D baseline cases
 

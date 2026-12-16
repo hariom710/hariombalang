@@ -6,7 +6,7 @@
 > **Source documents:** DOC-01…DOC-06 (historical investigation records). This document converts those findings into implementation requirements.  
 > **Authority rule:** After approval, this file supersedes conflicting recommendations in DOC-01…DOC-06. Historical evidence remains preserved but is not automatically executable.
 >
-> **Phase 01B authority notice (OD-03):** This draft remains PROPOSED and is not executable. Conflicting historical clauses below are SUPERSEDED by `AGENTS.md` v1.3 and owner decisions OD-01…OD-10. Original historical text is preserved unchanged. OD-10 authorizes reviewed commits and normal fast-forward pushes to GitHub `main` at verified phase boundaries, subject to deployment-trigger verification; it does not authorize deployment, force pushes, branches, destructive Git operations or unrelated changes.
+> **Phase 01B authority notice (OD-03):** This draft remains PROPOSED and is not executable. Conflicting historical clauses below are SUPERSEDED by `AGENTS.md` v1.4 and owner decisions OD-01…OD-11. Original historical text is preserved unchanged. OD-10 authorizes reviewed commits and normal fast-forward pushes to GitHub `main` at verified phase boundaries; OD-11 records that the former Netlify site is deleted, so no current production URL exists and future deployment requires a new owner decision. Neither decision authorizes deployment, force pushes, branches, destructive Git operations or unrelated changes.
 >
 > **Superseded-requirements mapping (historical clauses not executable):**
 > - Static posters / static Earth / static stars replacing live 3D (§§53–54, 56, 61, 66) → preserve live 3D (`AGENTS.md` §04).
@@ -25,7 +25,7 @@
 ### 1. Project identity and purpose
 
 - **Project:** Hariom Balang personal portfolio website.
-- **Current production:** `https://hariombalang.netlify.app/` (verified HTTP 200, Netlify Edge, HTTPS/HSTS, Brotli on sampled JS).
+- **Former production (historical):** `https://hariombalang.netlify.app/` (historically verified HTTP 200; intentionally deleted under OD-11). Current production: not established; no deployment authorized without a new owner decision.
 - **Repository root:** `D:/projets/hariombalang` (branch `main`).
 - **Active worktree:** `C:/Users/Hp/.local/share/opencode/worktree/77bbfd/mighty-rocket` (detached HEAD at baseline).
 - **Purpose:** A fast, reliable, secure, accessible, original and professionally credible static portfolio that lets recruiters, hiring managers and technical interviewers verify Hariom Balang’s engineering capability and contact him. It is not an animation showcase. Essential professional information must never depend on WebGL, animations, third-party services or successful client-side rendering.
