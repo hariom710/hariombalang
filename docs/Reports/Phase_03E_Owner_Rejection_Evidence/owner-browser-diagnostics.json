@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-16",
+  "commit": "a078d126b1ad75304a65a600831af3295283829f",
+  "browserTool": "OpenCode in-app Chromium tab (owner's visible tab)",
+  "tabID": "tab_e5404d0d-adce-4f49-977e-58a35f16d687",
+  "url": "http://localhost:4174/",
+  "beforeHardReload": {
+    "bundle": "./assets/index-d0d4954a.js",
+    "css": "./assets/index-f7106b94.css",
+    "canvasCount": 8,
+    "ballCanvases": 6,
+    "cssRunningAnimations": 0,
+    "reduce": true,
+    "noPreference": false,
+    "navigationType": "reload"
+  },
+  "servedBuildAtSameTime": {
+    "bundle": "./assets/index-51815977.js",
+    "css": "./assets/index-f582af5b.css",
+    "ballCanvasesAfterHardReload": 13,
+    "canvasCountAfterHardReload": 15
+  },
+  "environment": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.7977.167 Safari/537.36",
+    "viewport": {"width": 736, "height": 670},
+    "devicePixelRatio": 1.25,
+    "visibilityState": "visible",
+    "hidden": false,
+    "webgl": "WebGL 2.0, ANGLE (AMD Radeon(TM) Graphics, D3D11), not context-lost",
+    "reduce": true,
+    "noPreference": false,
+    "scrollBehavior": "auto",
+    "timelinePseudoAnimation": "none",
+    "consoleErrors": 0,
+    "failedRequests": 0
+  },
+  "windowsAccessibility": {
+    "HKCU Control Panel Desktop WindowMetrics MinAnimate": "0",
+    "HKCU Explorer VisualEffects VisualFXSetting": "3 (custom)",
+    "interpretation": "Windows animation effects are disabled, which makes Chrome report prefers-reduced-motion: reduce. DevTools emulation cannot be distinguished from the OS in-page; no emulation was performed by the agent on this tab."
+  },
+  "servers": [
+    {"port": 4174, "purpose": "current project production preview (dist), used by owner tab"},
+    {"port": 4173, "purpose": "stale Phase 00B build at Temp/opencode/phase00b-build; not used by owner"},
+    {"port": 5173, "purpose": "two Vite dev servers, one from a different worktree (mighty-rocket); not used by owner"},
+    {"port": 5174, "purpose": "current project dev server; not used by owner"}
+  ],
+  "conclusion": "Two independent causes: (1) the owner's tab held a cached pre-Phase-03E index.html (old bundle, 6 mobile balls); a cache-bypass reload loaded the current bundle with 13 balls. (2) The owner's Chrome explicitly requests prefers-reduced-motion: reduce because Windows animation effects are disabled, so Phase 03D intentionally pauses the Earth, timeline light, CSS keyframes and typewriter. No console errors, failed requests, WebGL failure or incorrect project directory was found."
+}

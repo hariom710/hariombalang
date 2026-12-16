@@ -3,7 +3,7 @@
 **Version:** 1.0
 **Date:** 2026-12-16
 **Baseline commit:** `3ee2155ca062a8f3e43bf2b0c6202809bd7b0b53`
-**Result:** **COMPLETE.** Owner-reported Earth and technology-ball regressions were reproduced, root-caused and repaired with rendered-frame evidence. The timeline-light report was not reproduced. FE-I-18 is resolved with visible recovery evidence. Phase 04A is not repeated.
+**Result:** **REOPENED — see `PHASE_03E_OWNER_REJECTION_INVESTIGATION.md`.** The automated restoration was verified, but the owner's actual browser was later found to be serving a stale cached bundle and to have an explicit OS-level reduced-motion preference. This report's automated results remain valid for `no-preference` only; acceptance is pending owner visual verification.
 
 ---
 

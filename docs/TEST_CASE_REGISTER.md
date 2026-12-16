@@ -137,9 +137,18 @@ Baseline at end of Phase 02C: 76 unique tests (10 unit + 66 browser); 58 normal 
 | T061 | Animation inventory across 10 representative widths | PASS — 13 balls, keyframes running, no overflow |
 | T045 | Visible rendering after WebGL context restoration | PASS — normal pass after 3/3 ball and Earth recovery trials |
 
-- Combined suite: **91 unique tests (11 unit + 80 browser) — 91 normal PASS, 0 expected failures, 0 unexpected failures, 0 skipped**.
+- Combined suite after Phase 03E: **91 unique tests (11 unit + 80 browser) — 91 normal PASS, 0 expected failures, 0 unexpected failures, 0 skipped**.
 - FE-I-18 expected-failure annotation removed only after visible recovery was verified; T045 now asserts blank-during-loss and changing frames after restore.
 - T060 was made poll-based after one full-suite timing flake; assertion strength unchanged.
+
+### Reopened Phase 03E owner-environment coverage
+
+| ID | Scenario | Result |
+|---|---|---|
+| T062 | Explicit reduced-motion keeps content visible and pauses decorative motion | PASS — 0 CSS keyframes, timeline `none`, static typewriter/ball, 1 main, 13 balls |
+
+- The earlier 91-test baseline could not detect the owner's cached older bundle or OS-level reduced-motion preference because Playwright contexts were fresh and explicitly `no-preference`. T062 codifies the owner's actual preference branch; no assertion was weakened.
+- Combined suite after the reopened investigation: **92 unique tests (11 unit + 81 browser) — 92 normal PASS, 0 expected failures, 0 unexpected failures, 0 skipped**.
 
 ### Phase 02D baseline cases
 

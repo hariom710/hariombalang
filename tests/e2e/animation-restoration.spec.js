@@ -116,6 +116,34 @@ test('T060 live motion preference changes resume and pause 3D motion without rel
   expect(await page.evaluate(() => performance.getEntriesByType('navigation').length)).toBe(1)
 })
 
+test('T062 explicit reduced-motion keeps content visible and pauses decorative motion', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.goto('/')
+  await page.locator('.hash-span#tech').scrollIntoViewIfNeeded()
+  const state = await page.evaluate(() => ({
+    reduce: matchMedia('(prefers-reduced-motion: reduce)').matches,
+    noPreference: matchMedia('(prefers-reduced-motion: no-preference)').matches,
+    cssRunning: document.getAnimations().filter((a) => a.playState === 'running' && a.animationName).length,
+    timelineAnimation: getComputedStyle(document.querySelector('.vertical-timeline'), '::after').animationName,
+    scrollBehavior: getComputedStyle(document.documentElement).scrollBehavior,
+    mains: document.querySelectorAll('main').length,
+    balls: document.querySelectorAll('.hash-span#tech ~ div canvas').length,
+    role: document.querySelector('.hash-span#hero')?.closest('section')?.querySelector('p span')?.textContent.trim(),
+  }))
+  expect(state.reduce).toBe(true)
+  expect(state.noPreference).toBe(false)
+  expect(state.cssRunning).toBe(0)
+  expect(state.timelineAnimation).toBe('none')
+  expect(state.scrollBehavior).toBe('auto')
+  expect(state.mains).toBe(1)
+  expect(state.balls).toBe(13)
+  expect(state.role).toContain('Django Developer')
+  const selector = '.hash-span#tech ~ div canvas'
+  await expect.poll(async () => (await sampleCanvas(page, 6, selector)).ink, { timeout: 15000 }).toBeGreaterThan(100)
+  const ball = await motion(page, () => sampleCanvas(page, 6, selector), 4, 400)
+  expect(new Set(ball.slice(1).map((f) => f.hash)).size).toBe(1)
+})
+
 test('T061 animation inventory persists across representative responsive widths', async ({ page }) => {
   for (const width of [320, 390, 600, 768, 820, 1024, 1280, 1920, 2560, 3840]) {
     await page.setViewportSize({ width, height: 900 })
