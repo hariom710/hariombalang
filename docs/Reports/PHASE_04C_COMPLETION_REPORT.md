@@ -125,7 +125,7 @@ Security, Deployment, Architecture, Issue, Test-case, Testing, Roadmap and Progr
 
 ## 30. Final verification and commit
 
-Recorded below after commit and push.
+Commit: `273a07cf2ca2c8fdf4f884d8f4129d400bddb822` — `fix: harden browser security policies and external navigation`. A follow-up documentation commit records final verification. Remote `main` before push was `9f0b94f15221293edb0e59f838d5e59cc8c82fa6`; fast-forward push succeeded (`9f0b94f..273a07c main -> main`). No deployment or hosting change occurred.
 
 ## 31. Remaining security limitations
 
