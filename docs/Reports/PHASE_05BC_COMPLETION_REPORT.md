@@ -143,11 +143,11 @@ Modified: `package.json`, `package-lock.json`, `vite.config.js`, AGENTS.md, OD r
 
 ## 32. Commit message and hash
 
-Recorded below after commit and push.
+Commit: `1a7dc6525c60b7b825f62a81e239a9239c0a64f2` — `chore: modernize Vite and Vitest with coordinated compatibility migration`. A follow-up documentation commit records final verification.
 
 ## 33. Remote main hash and push result
 
-Recorded below after commit and push.
+Remote `main` before push was `300928393fe9fde38a2717295a18e654a224abd0`; fast-forward push succeeded (`3009283..1a7dc65 main -> main`). Local HEAD and remote `main` match after the follow-up commit; working tree is clean. No deployment or hosting change occurred.
 
 ## 34. Correct local preview URL
 
