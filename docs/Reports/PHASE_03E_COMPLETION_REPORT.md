@@ -129,7 +129,7 @@ Animation, Issue, Test-case, Responsive, Testing and Frontend registers/specs, R
 
 ## 30. Final verification and commit
 
-Recorded below after the final test run and push.
+Primary commit: `5e1b0e1bfc61b461b3c2cd5571cfdb64109a6427` — `fix: restore original animations and strengthen runtime regression coverage`. A follow-up documentation commit records final hashes. Remote `main` before push was `3ee2155ca062a8f3e43bf2b0c6202809bd7b0b53`; fast-forward push succeeded (`3ee2155..5e1b0e1 main -> main`). No deployment or hosting change occurred.
 
 ## 31. Remaining animation limitations
 
