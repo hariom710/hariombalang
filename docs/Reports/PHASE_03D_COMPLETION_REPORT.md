@@ -111,7 +111,7 @@ FE-I-18 rendering recovery (Phase 07); FE-I-03 renderer architecture (Phase 07);
 
 ## 25. Commit and push
 
-Recorded in final verification below.
+Commit: `ce24088e3a100df4a1d75d966a0458664eabc22a` — `fix: improve accessibility and critical functional correctness`. Remote `main` before push was `9074275ed87a7713ee0ce733db46170b14207522`; fast-forward push succeeded (`9074275..ce24088 main -> main`). Remote `main` matches local HEAD and the working tree is clean. No deployment or hosting change occurred.
 
 ## 26. Phase 04 readiness
 
