@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-16",
+  "matrix": [
+    {"package":"react-dom","installed":"18.3.1","react18":"compatible","react19":"must upgrade with React 19","action":"05F coordinated"},
+    {"package":"react-router-dom","installed":"7.18.7","react18":">=18","react19":">=18 declared","action":"peer-compatible; runtime verify in 05F"},
+    {"package":"@react-three/fiber","installed":"8.13.6","react18":">=18","react19":"v9 requires react >=19 <19.4","action":"05F coordinated"},
+    {"package":"@react-three/drei","installed":"9.122.0","react18":"^18","react19":"v10 requires react ^19, fiber ^9, three >=0.159","action":"05F coordinated"},
+    {"package":"three","installed":"0.155.0","react18":"n/a","react19":"n/a","action":"05F coordinated; gainmap peer requires >=0.159"},
+    {"package":"maath","installed":"0.7.0","react18":"compatible","react19":"0.10.8 peer three >=0.134","action":"05F coordinated"},
+    {"package":"framer-motion","installed":"10.15.0","react18":"^18","react19":"12.x/15.x peers ^18||^19","action":"05G after parity review"},
+    {"package":"react-tilt","installed":"1.0.2","react18":"^18.2.0 peer","react19":"peer not updated; legacy DOM access risk","action":"05G verify; replace only with parity evidence and approval"},
+    {"package":"react-simple-typewriter","installed":"5.0.1","react18":">=18","react19":">=18 declared","action":"runtime verify"},
+    {"package":"react-vertical-timeline-component","installed":"3.6.0","react18":"no peer declared","react19":"v4 supports ^19 and removes postinstall","action":"05G"},
+    {"package":"react-icons","installed":"4.10.1","react18":"*","react19":"* declared","action":"retain"},
+    {"package":"@testing-library/react","installed":"16.3.3","react18":"^18||^19","react19":"supported","action":"retain"}
+  ],
+  "requiredCoordinatedGroup": ["react","react-dom","three","@react-three/fiber","@react-three/drei","maath","gainmap-js / three-mesh-bvh resolution","framer-motion and timeline/tilt if React 19 incompatible"],
+  "notPerformed": ["React 19 install", "graphics-stack migration", "TypeScript conversion"]
+}

@@ -198,6 +198,12 @@ Baseline at end of Phase 02C: 76 unique tests (10 unit + 66 browser); 58 normal 
 - Navigation evidence: direct hash, refresh with hash, link clicks, browser back/forward and mobile menu all reach the intended sections with 13 balls and 1 main landmark; no console errors.
 - Animation continuity after migration: Earth 4 unique frames, sampled balls 3 unique frames each, timeline 4 distinct positions, typewriter 3 distinct samples.
 
+### Phase 05E execution summary (2026-12-16)
+
+- React/React DOM 18.3.1 transition; no test deleted, skipped or weakened. Full suite: **113 unique tests — 113 normal PASS, 0 expected/unexpected/skipped**.
+- Fresh Vite dev server at `http://localhost:5185/` produced **0** React console warnings or page errors.
+- Runtime parity: Earth 4 unique frames, sampled balls 3 unique frames each, timeline 4 distinct positions, typewriter 3 distinct samples, CSS animations 35 normal / 0 reduced / 35 restored.
+
 ### Phase 02D baseline cases
 
 | ID | Scenario | Result |

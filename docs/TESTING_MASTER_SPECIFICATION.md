@@ -109,6 +109,8 @@ Phase 04C added report-only and enforced CSP verification against a local produc
 
 Phase 04D performed verification only: fresh audits, signature check, isolated clean install, byte-for-byte build comparison, SPDX fallback generation and a full 113-test regression rerun. No test was added or weakened. Evidence: `docs/Reports/Phase_04D_Evidence/`.
 
+Phase 05E upgraded React/React DOM 18.2.0 → 18.3.1. All 113 tests pass unchanged; a fresh Vite dev server produced no React deprecation warnings. React 19 and graphics compatibility remain planned for Phase 05F with a proof-of-concept gate.
+
 Phase 05D upgraded react-router-dom to 7.18.7. All 113 tests pass unchanged; navigation baseline and post-migration evidence (direct hash, refresh, back/forward, mobile menu, animation continuity) is in `docs/Reports/Phase_05D_Evidence/`. No test was added or weakened.
 
 Phase 05B+05C migrated Vitest 0.34.6 to 5.1.2, jsdom 24.1.3 to 28.1.0 and Testing Library to React 16.3.3 / DOM 10.4.2 / jest-dom 8.0.0. All 19 unit/component and 94 browser tests pass unchanged; no assertion was weakened. Evidence: `docs/Reports/Phase_05BC_Evidence/`.

@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-16",
+  "reactVersions": {"before": "18.2.0", "after": "18.3.1"},
+  "developmentWarnings": {"url": "http://localhost:5185/", "method": "fresh Vite 8 dev server, visited hero, tech and contact sections", "warnings": [], "pageErrors": [], "state": {"canvases": 16, "balls": 13, "runningCssAnimations": 35}},
+  "productionRuntime": {
+    "servedBundle": "./assets/index-7jETqIUz.js",
+    "typewriterUniqueSamples": 3,
+    "technologyBalls": 13,
+    "ballUniqueFrames": [{"index":0,"unique":3},{"index":6,"unique":3},{"index":12,"unique":3}],
+    "timelineUniquePositions": 4,
+    "earthUniqueFrames": 4,
+    "runningCssAnimations": 35,
+    "reduceCssAnimations": 0,
+    "restoredCssAnimations": 35
+  },
+  "deprecatedApiScan": {"scope": "src and tests", "patterns": ["ReactDOM.render", "ReactDOM.hydrate", "unmountComponentAtNode", "findDOMNode", "defaultProps", "legacy string refs", "createClass"], "firstPartyHits": 0}
+}

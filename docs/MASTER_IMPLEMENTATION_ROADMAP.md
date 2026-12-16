@@ -41,7 +41,8 @@ Every phase requires explicit scope, clean or understood Git state, baseline evi
 | 05A | FE-05 | Technology research, compatibility and migration planning (COMPLETE WITH LIMITATIONS; owner approval needed for targets) | 30-package inventory, patched candidates, coordinated migration groups |
 | 05B+05C | FE-05 | Coordinated Vitest/Vite/build migration (COMPLETE; OD-13 authorizes compatible majors) | 23 -> 15 findings, 0 criticals; 113 tests pass; animations and CSP verified |
 | 05D | FE-05 | React Router modernization (COMPLETE; production high advisories resolved) | react-router-dom 7.18.7; 15 -> 13 findings, 0 high/critical; navigation and animation parity verified |
-| 05E-05I | FE-05 | Remaining controlled upgrades per approved plan | Build, security reassessment and full animation parity |
+| 05E | FE-05 | React 18.3 transition and React 19 readiness (COMPLETE; no React 19 installed) | 18.3.1 upgrade, 0 dev warnings, 113 tests pass, 05F-A PoC plan ready |
+| 05F-05I | FE-05 | Coordinated graphics, animation libraries, remaining tools and verification | Build, security reassessment and full animation parity |
 | 06 | FE-06 | React architecture and lifecycle | Component and lifecycle tests |
 | 07 | FE-07 | Shared rendering research, PoC, conditional migration | Visual and interaction parity or retain original |
 | 08 | FE-08 | Optimized asset variants | Original hashes and visual QA |
