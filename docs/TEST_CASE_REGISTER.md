@@ -162,7 +162,22 @@ Baseline at end of Phase 02C: 76 unique tests (10 unit + 66 browser); 58 normal 
 | Existing Contact component tests | Accessible feedback instead of `alert()` | PASS — 3 tests updated without weakening assertions |
 | FE-I-18 recovery and all animation/responsive regressions | Unchanged | PASS in complete suite |
 
-- Combined suite: **105 unique tests (19 unit/component + 86 browser) — 105 normal PASS, 0 expected failures, 0 unexpected failures, 0 skipped**.
+- Combined suite after Phase 04B: **105 unique tests (19 unit/component + 86 browser) — 105 normal PASS, 0 expected failures, 0 unexpected failures, 0 skipped**.
+
+### Phase 04C execution summary (2026-12-16)
+
+| ID | Scenario | Result |
+|---|---|---|
+| T068 | CSP and security headers on local production build | PASS — enforced CSP, nosniff, DENY framing, referrer and permissions headers present |
+| T069 | Legitimate resources under enforced CSP | PASS — 0 violations, 16 canvases, 13 balls, fonts and animations loaded |
+| T070 | Prohibited inline script and external image | PASS — both blocked with recorded violations |
+| T071 | External-link and programmatic opener isolation | PASS — all anchors and window.open calls isolated |
+| T072 | Framing denied and sensitive features disabled | PASS — iframe harness blocked, camera/geolocation false |
+| T073 | MIME types and nosniff | PASS — JS/CSS/SVG/GLTF correct |
+| T074 | Report-only CSP delivery | PASS — no blocking, no violations |
+| T075 | Contact form under enforced CSP | PASS — 1 mocked request, success notice |
+
+- Combined suite: **113 unique tests (19 unit/component + 94 browser) — 113 normal PASS, 0 expected failures, 0 unexpected failures, 0 skipped**.
 
 ### Phase 02D baseline cases
 

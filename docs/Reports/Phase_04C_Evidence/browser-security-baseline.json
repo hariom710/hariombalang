@@ -1,0 +1,20 @@
+{
+  "phase": "04C",
+  "build": "current dist from npm run build; local production preview 4174 (no security headers) and local Node header server 4180/4181/4182",
+  "developmentVsProduction": "Vite dev-server headers are not deployed security. Enforcement tested only against a local Node server serving the production dist.",
+  "baseline": {
+    "existingCsp": "none",
+    "metaCsp": "none",
+    "inlineScripts": "JSON-LD Person data block only; no executable inline script",
+    "inlineStyles": "React/Framer inline style attributes and dynamic transforms",
+    "externalOrigins": ["https://fonts.googleapis.com", "https://fonts.gstatic.com", "https://api.emailjs.com"],
+    "consoleSecurityWarnings": "none observed",
+    "workerUsage": "Three.js decoder creates a blob worker; WASM decoder requires wasm-unsafe-eval",
+    "blobDataUsage": "blob: worker URL; data: not required at runtime in observed load",
+    "productionHosting": "none established; former Netlify site intentionally deleted (OD-11)"
+  },
+  "confirmedDefects": [
+    "Programmatic window.open calls used _blank without opener isolation in Works.jsx (2) and Certificates.jsx (1); fixed with noopener,noreferrer features",
+    "No production security-header specification existed; prepared hosting-independent policy and local enforcement tests"
+  ]
+}

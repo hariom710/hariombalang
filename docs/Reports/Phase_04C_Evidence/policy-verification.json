@@ -1,0 +1,20 @@
+{
+  "reportOnly": {
+    "initialViolations": [{"directive": "script-src", "blocked": "wasm-eval", "source": "three-*.js"}],
+    "finalViolations": [],
+    "resolution": "Added 'wasm-unsafe-eval' to script-src only; no unsafe-eval or unsafe-inline script permission",
+    "resourcesLoaded": true
+  },
+  "enforced": {
+    "violationsBeforeTestInjections": 0,
+    "resources": {"canvases": 16, "technologyBalls": 13, "runningCssAnimations": 36, "fonts": 27},
+    "motion": {"typewriterUniqueSamples": 3, "ballUniqueFrames": 3, "timelineUniquePositions": 4, "earthUniqueFrames": 4},
+    "prohibitedInlineScript": {"executed": false, "violation": "script-src-elem"},
+    "prohibitedExternalImage": {"loaded": false, "violation": "img-src"},
+    "contactFormMocked": {"requestCount": 1, "status": "Thank you message shown"},
+    "framing": {"loadedInHarness": false, "mechanisms": ["X-Frame-Options DENY", "frame-ancestors 'none'"]},
+    "permissions": {"camera": false, "geolocation": false},
+    "failedLegitimateRequests": 0
+  },
+  "conclusion": "Enforced policy is compatible with all verified application resources, animations and the mocked contact submission."
+}

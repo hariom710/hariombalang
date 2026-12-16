@@ -34,11 +34,11 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link, 
             className="w-full h-full object-cover rounded-2xl " />
           <div className="absolute inset-0 flex justify-end m-3 card-img_hover gap-2">
             {live_demo_link && (
-              <div onClick={() => window.open(live_demo_link, "_blank")} className="bg-[#915eff] w-10 h-10 rounded-full justify-center flex items-center cursor-pointer hover:bg-[#7a4ad4] transition-colors">
+              <div onClick={() => window.open(live_demo_link, "_blank", "noopener,noreferrer")} className="bg-[#915eff] w-10 h-10 rounded-full justify-center flex items-center cursor-pointer hover:bg-[#7a4ad4] transition-colors">
                 <span className="text-white text-[18px]">🌐</span>
               </div>
             )}
-            <div onClick={() => window.open(source_code_link, "_blank")} className="black-gradient w-10 h-10 rounded-full justify-center flex items-center cursor-pointer">
+            <div onClick={() => window.open(source_code_link, "_blank", "noopener,noreferrer")} className="black-gradient w-10 h-10 rounded-full justify-center flex items-center cursor-pointer">
 
               <img src={github} alt="github" className="w-3/4 h-3/4 object-contain" />
 

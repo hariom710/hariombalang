@@ -1,0 +1,15 @@
+{
+  "categories": [
+    {"resource": "JS modules", "origin": "self", "directive": "script-src", "essential": true, "exception": "wasm-unsafe-eval only for Three.js decoder WASM", "evidence": "report-only violation wasm-eval from three-*.js; resolved with narrow exception"},
+    {"resource": "CSS bundle", "origin": "self", "directive": "style-src-elem", "essential": true, "exception": "none"},
+    {"resource": "Google Fonts stylesheet", "origin": "https://fonts.googleapis.com", "directive": "style-src-elem", "essential": true, "exception": "explicit trusted origin"},
+    {"resource": "Poppins font files", "origin": "https://fonts.gstatic.com", "directive": "font-src", "essential": true, "exception": "explicit trusted origin"},
+    {"resource": "Framer/React inline styles and transforms", "origin": "inline attributes", "directive": "style-src-attr/style-src", "essential": true, "exception": "unsafe-inline for styles only; required for protected animations"},
+    {"resource": "Images, SVG decals, textures", "origin": "self", "directive": "img-src", "essential": true, "exception": "data: and blob: allowed for canvas-generated images"},
+    {"resource": "GLTF/GLB models and buffers", "origin": "self", "directive": "fetch/default-src", "essential": true, "exception": "none"},
+    {"resource": "Three.js decoder worker", "origin": "blob:", "directive": "worker-src", "essential": true, "exception": "blob: worker allowed"},
+    {"resource": "EmailJS XHR", "origin": "https://api.emailjs.com", "directive": "connect-src", "essential": true, "exception": "explicit endpoint only"},
+    {"resource": "External navigation", "origin": "multiple static URLs", "directive": "n/a (navigation)", "essential": true, "exception": "noopener isolation"}
+  ],
+  "notRequired": ["frame-src", "object-src", "media-src", "manifest-src", "external CSP reporting"]
+}

@@ -22,7 +22,7 @@ Install from lockfile, run lint, unit/component tests, browser regression, produ
 
 ## Release checklist
 
-Require Phase 19 evidence, exact commit, approved build artifact, confirmed production configuration, backup/previous deploy reference, rollback procedure and explicit owner approval. Verify URL, sections, animation behavior, responsive layout, metadata, headers, network and console after release. Contact smoke test must not send real mail unless authorized.
+Phase 04C prepared a hosting-independent security-header specification and locally enforced CSP evidence at `docs/Reports/Phase_04C_Evidence/security-headers-spec.md`; these are requirements for the future host, not active production configuration. Require Phase 19 evidence, exact commit, approved build artifact, confirmed production configuration, backup/previous deploy reference, rollback procedure and explicit owner approval. Verify URL, sections, animation behavior, responsive layout, metadata, headers, network and console after release. Contact smoke test must not send real mail unless authorized.
 
 ## Rollback
 
