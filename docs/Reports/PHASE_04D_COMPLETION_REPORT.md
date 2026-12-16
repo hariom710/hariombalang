@@ -141,7 +141,7 @@ Security, Architecture, Deployment, Testing, Issue, Test-case, Roadmap and Progr
 
 ## 34. Final verification and commit
 
-Recorded below after commit and push.
+Commit: `d0a07eb2c0f834fb2e61b5cde0cc51419fa51c2a` — `chore: verify supply-chain security and consolidate security baseline`. A follow-up documentation commit records final verification. Remote `main` before push was `98fece79e53c990e47fda215fc89ccca2c015b34`; fast-forward push succeeded (`98fece7..d0a07eb main -> main`). No deployment, hosting change, dependency change or asset change occurred.
 
 ## 35. Remaining blockers and limitations
 
