@@ -185,6 +185,13 @@ Baseline at end of Phase 02C: 76 unique tests (10 unit + 66 browser); 58 normal 
 - Re-ran the complete suite without changes: **113 unique tests — 113 normal PASS, 0 expected/unexpected/skipped**.
 - Supply-chain checks: fresh audits, signature verification, isolated `npm ci`, byte-identical build comparison and lock-derived SPDX artifact stored in `docs/Reports/Phase_04D_Evidence/`.
 
+### Phase 05B+05C execution summary (2026-12-16)
+
+- Coordinated Vitest/Vite migration; no test deleted, skipped or downgraded. All 19 unit/component and 94 browser tests pass under the new toolchain.
+- Full suite: **113 unique tests — 113 normal PASS, 0 expected/unexpected/skipped**.
+- Runtime parity evidence: typewriter 3 distinct samples, 13 balls with 3 distinct frames at sampled indices, timeline 4 distinct positions, Earth 4 distinct frames, 35 running CSS keyframes, 0 unexpected console errors.
+- Enforced CSP and contact-form security tests pass under the migrated production build.
+
 ### Phase 02D baseline cases
 
 | ID | Scenario | Result |

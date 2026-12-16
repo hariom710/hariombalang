@@ -109,6 +109,8 @@ Phase 04C added report-only and enforced CSP verification against a local produc
 
 Phase 04D performed verification only: fresh audits, signature check, isolated clean install, byte-for-byte build comparison, SPDX fallback generation and a full 113-test regression rerun. No test was added or weakened. Evidence: `docs/Reports/Phase_04D_Evidence/`.
 
+Phase 05B+05C migrated Vitest 0.34.6 to 5.1.2, jsdom 24.1.3 to 28.1.0 and Testing Library to React 16.3.3 / DOM 10.4.2 / jest-dom 8.0.0. All 19 unit/component and 94 browser tests pass unchanged; no assertion was weakened. Evidence: `docs/Reports/Phase_05BC_Evidence/`.
+
 Phase 05A is research only. It defines migration testing gates for 05B–05I: peer resolution, clean install, targeted tests, full 113-test suite, build, lint, security reassessment, enforced CSP and animation/responsive parity. No test was changed. Evidence: `docs/Reports/Phase_05A_Evidence/`.
 
 ## Gate policy

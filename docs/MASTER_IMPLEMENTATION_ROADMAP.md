@@ -39,7 +39,8 @@ Every phase requires explicit scope, clean or understood Git state, baseline evi
 | 04C | FE-05 | Browser security, CSP and external-link isolation (COMPLETE WITH LIMITATIONS; hosting header integration pending) | CSP locally report-only and enforced; opener isolation fixed; animations verified under policy |
 | 04D | FE-05/18 | Supply-chain verification and Phase 04 closure (COMPLETE WITH LIMITATIONS; migration/hosting actions remain) | 23 findings reconciled; 548 signatures verified; clean install and identical builds; 16 risks registered |
 | 05A | FE-05 | Technology research, compatibility and migration planning (COMPLETE WITH LIMITATIONS; owner approval needed for targets) | 30-package inventory, patched candidates, coordinated migration groups |
-| 05B-05I | FE-05 | Controlled dependency upgrades per approved plan | Build, security reassessment and full animation parity |
+| 05B+05C | FE-05 | Coordinated Vitest/Vite/build migration (COMPLETE; OD-13 authorizes compatible majors) | 23 -> 15 findings, 0 criticals; 113 tests pass; animations and CSP verified |
+| 05D-05I | FE-05 | Remaining controlled upgrades per approved plan | Build, security reassessment and full animation parity |
 | 06 | FE-06 | React architecture and lifecycle | Component and lifecycle tests |
 | 07 | FE-07 | Shared rendering research, PoC, conditional migration | Visual and interaction parity or retain original |
 | 08 | FE-08 | Optimized asset variants | Original hashes and visual QA |

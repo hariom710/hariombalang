@@ -1,0 +1,38 @@
+{
+  "before": 29,
+  "after": 10,
+  "resolved": [
+    "GHSA-48c2-rrv3-qjmp",
+    "GHSA-4w7w-66w2-5vf9",
+    "GHSA-4x5r-pxfx-6jf8",
+    "GHSA-587h-7wmj-h5pm",
+    "GHSA-5gmw-xhrv-c9v3",
+    "GHSA-5xrq-8626-4rwp",
+    "GHSA-67mh-4wv8-2f99",
+    "GHSA-698v-4r3x-3vcv",
+    "GHSA-85c8-ppgw-ccpr",
+    "GHSA-93m4-6634-74q7",
+    "GHSA-968p-4wvh-cqc8",
+    "GHSA-9jrq-w75r-8gcw",
+    "GHSA-c27g-q93r-2cwf",
+    "GHSA-fx2h-pf6j-xcff",
+    "GHSA-g4jq-h2w9-997c",
+    "GHSA-jqfw-vq24-v9c3",
+    "GHSA-r825-w8mm-5pxw",
+    "GHSA-rq7h-c2jc-7f22",
+    "GHSA-v6wh-96g9-6wx3"
+  ],
+  "new": [],
+  "remaining": [
+    "GHSA-2g4f-4pwh-qvx6",
+    "GHSA-337j-9hxr-rhxg",
+    "GHSA-7m2v-44vx-v55w",
+    "GHSA-952p-6rrq-rcjv",
+    "GHSA-c6wh-w8c3-cv3g",
+    "GHSA-px8p-9vwx-vf98",
+    "GHSA-rfgr-cjwv-66j6",
+    "GHSA-rj75-hqrm-r3gf",
+    "GHSA-wrjc-x8rr-h8h6",
+    "GHSA-x8j4-g9rr-8j87"
+  ]
+}

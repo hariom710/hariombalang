@@ -6,12 +6,14 @@ export default defineConfig({
   plugins: [react()],
   base: '',
   build: {
-    rollupOptions: {
+    rolldownOptions: {
       output: {
-        manualChunks: {
-          vendor: ['react', 'react-dom', 'react-router-dom'],
-          three: ['three', '@react-three/fiber', '@react-three/drei'],
-          motion: ['framer-motion'],
+        codeSplitting: {
+          groups: [
+            { test: /node_modules[\\/](react|react-dom|react-router|react-router-dom)[\\/]/, name: 'vendor' },
+            { test: /node_modules[\\/](three|three-stdlib|@react-three|maath)[\\/]/, name: 'three' },
+            { test: /node_modules[\\/]framer-motion[\\/]/, name: 'motion' },
+          ],
         },
       },
     },

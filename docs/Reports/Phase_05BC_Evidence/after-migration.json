@@ -1,0 +1,148 @@
+{
+  "assets": [
+    {
+      "name": "backend-hTXvHAtb.png",
+      "size": 28776,
+      "hash": "565fc01f0613153a"
+    },
+    {
+      "name": "creator-B3dXWOt8.png",
+      "size": 21772,
+      "hash": "dbbffaecec7d491f"
+    },
+    {
+      "name": "CRYPTO-DfB_C_Vr.webp",
+      "size": 344396,
+      "hash": "9cca7818011cba9b"
+    },
+    {
+      "name": "DJANGO-BRU7xO_v.webp",
+      "size": 24886,
+      "hash": "5b96b28cd76b0cb1"
+    },
+    {
+      "name": "EC_COUNCIL-Dr_p6pxs.webp",
+      "size": 27400,
+      "hash": "a932e633de7be9bc"
+    },
+    {
+      "name": "EDUNET-97ZTrj2f.webp",
+      "size": 40004,
+      "hash": "6fc9c6431c59b5dd"
+    },
+    {
+      "name": "EVOPTIMA-BA-GRC3q.webp",
+      "size": 335432,
+      "hash": "9ca7b0431da5faf6"
+    },
+    {
+      "name": "github-BUfx7uqA.png",
+      "size": 11067,
+      "hash": "3b4e16096277d9fb"
+    },
+    {
+      "name": "HACKERRANK-Bm-9vpD0.webp",
+      "size": 32582,
+      "hash": "148a0d86b92dc76a"
+    },
+    {
+      "name": "herobg-CSqWnoE3.png",
+      "size": 930529,
+      "hash": "ecbfddc8a4def1fd"
+    },
+    {
+      "name": "index-75mr2J8f.js",
+      "size": 103063,
+      "hash": "a39415020d66e124"
+    },
+    {
+      "name": "index-BBgF80kv.css",
+      "size": 31330,
+      "hash": "173c1d63466fef42"
+    },
+    {
+      "name": "INFOSYS-D9FMyPDm.webp",
+      "size": 52214,
+      "hash": "6e19cb0d813a0fed"
+    },
+    {
+      "name": "ISRO-JD_4hp9c.webp",
+      "size": 302216,
+      "hash": "3da122aef77491a4"
+    },
+    {
+      "name": "logo-CcJg_X-x.svg",
+      "size": 180064,
+      "hash": "e3707bb5096095a5"
+    },
+    {
+      "name": "mobile-DOyYxxYf.png",
+      "size": 22663,
+      "hash": "896ef2f5e3ab6244"
+    },
+    {
+      "name": "motion-DsbHe6Yb.js",
+      "size": 99577,
+      "hash": "17f1674a7a6e19c7"
+    },
+    {
+      "name": "nodejs-Bghxjk7Z.svg",
+      "size": 15327,
+      "hash": "adc3fa63fd6d89e0"
+    },
+    {
+      "name": "ORACLE1-Cpsr1b4N.webp",
+      "size": 64902,
+      "hash": "5541af143fb6d8a2"
+    },
+    {
+      "name": "rolldown-runtime-Dd404Og2.js",
+      "size": 1053,
+      "hash": "461fa4e26ef2f4d9"
+    },
+    {
+      "name": "SAFARI-ByKFlYbK.webp",
+      "size": 289262,
+      "hash": "6f556a556fb0318b"
+    },
+    {
+      "name": "SMARTBRIDGE-BEIHNaEp.webp",
+      "size": 54506,
+      "hash": "d6f4aeabea0210c4"
+    },
+    {
+      "name": "SMARTFARM-BzvuVT58.webp",
+      "size": 352392,
+      "hash": "cf9a2a24c6041138"
+    },
+    {
+      "name": "SPORT-BbciOzOR.webp",
+      "size": 73780,
+      "hash": "96cd00b34d679adf"
+    },
+    {
+      "name": "three-BK4gwDZ7.js",
+      "size": 872121,
+      "hash": "0fe5010f87ea2b35"
+    },
+    {
+      "name": "vendor-C7o_p-gI.js",
+      "size": 151204,
+      "hash": "38d82d6e077265a1"
+    },
+    {
+      "name": "web-08ko_qNY.png",
+      "size": 59042,
+      "hash": "0d05165fd9ffce90"
+    }
+  ],
+  "totalAssetBytes": 4521560,
+  "htmlAssets": [
+    "assets/index-75mr2J8f.js",
+    "assets/rolldown-runtime-Dd404Og2.js",
+    "assets/vendor-C7o_p-gI.js",
+    "assets/motion-DsbHe6Yb.js",
+    "assets/three-BK4gwDZ7.js",
+    "assets/index-BBgF80kv.css"
+  ]
+}

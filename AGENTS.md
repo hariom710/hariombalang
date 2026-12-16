@@ -14,7 +14,7 @@
 **Design direction:** Premium Apple-inspired dark immersive 3D portfolio
 **Production deployment:** Explicit owner approval required
 
-**Document version:** 1.4
+**Document version:** 1.5
 **Creation date:** 2026-12-15
 **Repository baseline commit:** `a7af6ffc2f3fb9d994074609d1bad42278a11597`
 **Baseline repository configuration (verified at `a7af6ff` during Phase 01A/01B, not a live status claim):** branch `main`, remote `origin` = `https://github.com/hariom710/hariombalang.git`. Working tree contains the approved historical relocation (12 tracked original paths deleted; byte-identical untracked copies in `docs/Reports/`) and untracked active documentation. Re-verify Git status before every task.
@@ -592,12 +592,12 @@ Explicitly reject: removing the 3D computer; replacing technology balls with sta
 
 ## 49. Document maintenance and authority
 
-- **Version:** 1.4
+- **Version:** 1.5
 - **Creation date:** 2026-12-15
 - **Baseline commit:** `a7af6ffc2f3fb9d994074609d1bad42278a11597`
 - **Scope:** repository-wide agent instructions.
 - **Related authoritative documentation:** `docs/FRONTEND_MASTER_SPECIFICATION.md`, `docs/MASTER_PROJECT_REQUIREMENTS.md` (PROPOSED draft; superseded clauses marked), `docs/MASTER_IMPLEMENTATION_ROADMAP.md` (active), `docs/OWNER_DECISION_REGISTER.md`. Historical reports: `docs/Reports/`.
-- **Revision history:** 1.0 — initial authoritative repository instructions created 2026-12-15; 1.1 — added Section 51, Context Management and Token Efficiency, without changing any existing requirement; 1.2 — Phase 01B reconciliation: active-roadmap/historical-path references, locked-install guidance, active-documentation cross-references, baseline labels and recorded owner decisions; 1.3 — OD-10 authorizes reviewed commits and normal fast-forward pushes to GitHub `main` at the end of verified implementation phases, subject to Netlify deployment-trigger verification; 1.4 — OD-11 records that the former Netlify site was intentionally deleted, current production URL is not established, GitHub `main` synchronization remains authorized, and future hosting deployment requires a new explicit owner decision; all 51 sections preserved.
+- **Revision history:** 1.0 — initial authoritative repository instructions created 2026-12-15; 1.1 — added Section 51, Context Management and Token Efficiency, without changing any existing requirement; 1.2 — Phase 01B reconciliation: active-roadmap/historical-path references, locked-install guidance, active-documentation cross-references, baseline labels and recorded owner decisions; 1.3 — OD-10 authorizes reviewed commits and normal fast-forward pushes to GitHub `main` at the end of verified implementation phases, subject to Netlify deployment-trigger verification; 1.4 — OD-11 records that the former Netlify site was intentionally deleted, current production URL is not established, GitHub `main` synchronization remains authorized, and future hosting deployment requires a new explicit owner decision; all 51 sections preserved; 1.5 — OD-13 authorizes compatible major-version dependency upgrades when functionality, animations, assets and visual quality are preserved, superseding separate approval solely for crossing a major version; all 51 sections and 12 Section 51 subsections preserved.
 
 **Recorded owner decisions (Phase 01B — authoritative; see `docs/OWNER_DECISION_REGISTER.md`):**
 
@@ -611,6 +611,8 @@ Explicitly reject: removing the 3D computer; replacing technology balls with sta
 - OD-09: production deployment remains unauthorized; no release, hosting change or deployment-triggering action. Netlify automatic deployment behavior is still unverified.
 - OD-10: reviewed commits and normal fast-forward pushes to GitHub `main` are authorized at the end of verified implementation phases. This supersedes prior ordinary commit/push prohibitions but NOT deployment, force-push, branch, destructive Git, unrelated-change or deletion restrictions. Verify origin, branch, remote relationship and Netlify deployment-trigger status before pushing; if trigger status is unverified or unsafe, retain the local commit and stop before pushing.
 - OD-11: the former Netlify site `https://hariombalang.netlify.app/` was intentionally deleted; "Site not found" is expected and not a regression. No current production URL is established. GitHub `main` synchronization remains authorized under OD-10; future hosting deployment or canonical/SEO changes require a new explicit owner decision. Ordinary pushes are not blocked solely by the deleted former site.
+- OD-12: the owner accepted the Phase 03E animation results after enabling Windows Animation effects; reduced-motion behavior and OS/Chrome preferences remain unchanged; A04/A06/A22/A24/A25 and SC 2.2.2 remain open items.
+- OD-13: compatible major-version dependency upgrades are authorized because the owner stated "I dont have problem with upgradation i only want my website working with all animation working". Separate approval is no longer required solely because an upgrade crosses a major version. This does not authorize framework replacement, feature removal, animation degradation, destructive operations or production deployment; every migration must preserve functionality, animations, assets and visual quality.
 
 Do not silently change this file in implementation phases. Owner requirements may be updated only when explicitly authorized. Proposed changes must identify the reason. Do not weaken animation, asset or deployment protection rules without explicit owner authorization.
 

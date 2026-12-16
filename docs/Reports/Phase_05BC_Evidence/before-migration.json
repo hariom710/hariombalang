@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-16",
+  "manifestHashes": {
+    "package": "6bb24e124171e50ac45e455b2dc28e1cec00660b4634847f11b88e51c67db648",
+    "lock": "a6eee87be689cee601962ba59b0c43b772324bf565ae2d497a68297cf9397d6b"
+  },
+  "versions": {
+    "vitest": "0.34.6",
+    "vite": "4.5.14",
+    "@vitejs/plugin-react": "4.0.3",
+    "jsdom": "24.1.3",
+    "@testing-library/react": "14.3.1",
+    "@testing-library/dom": "9.3.4",
+    "@testing-library/jest-dom": "6.6.3",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "assets": [
+    {
+      "name": "backend-565fc01f.png",
+      "size": 28776,
+      "hash": "565fc01f0613153a"
+    },
+    {
+      "name": "CAPGEMINI-18f11062.svg",
+      "size": 3735,
+      "hash": "18f1106266509f5b"
+    },
+    {
+      "name": "close-ad0e0ca6.svg",
+      "size": 1341,
+      "hash": "ad0e0ca69cc545ea"
+    },
+    {
+      "name": "creator-dbbffaec.png",
+      "size": 21772,
+      "hash": "dbbffaecec7d491f"
+    },
+    {
+      "name": "CRYPTO-9cca7818.webp",
+      "size": 344396,
+      "hash": "9cca7818011cba9b"
+    },
+    {
+      "name": "css-79f0f6aa.svg",
+      "size": 493,
+      "hash": "79f0f6aab89e0940"
+    },
+    {
+      "name": "DJANGO-5b96b28c.webp",
+      "size": 24886,
+      "hash": "5b96b28cd76b0cb1"
+    },
+    {
+      "name": "docker-b98435b1.svg",
+      "size": 978,
+      "hash": "b98435b1004ff5fe"
+    },
+    {
+      "name": "EC_COUNCIL-a932e633.webp",
+      "size": 27400,
+      "hash": "a932e633de7be9bc"
+    },
+    {
+      "name": "EDUNET-6fc9c643.webp",
+      "size": 40004,
+      "hash": "6fc9c6431c59b5dd"
+    },
+    {
+      "name": "EVOPTIMA-9ca7b043.webp",
+      "size": 335432,
+      "hash": "9ca7b0431da5faf6"
+    },
+    {
+      "name": "figma-371ef473.svg",
+      "size": 977,
+      "hash": "371ef4738bddbf4f"
+    },
+    {
+      "name": "git-e773f60c.svg",
+      "size": 1020,
+      "hash": "e773f60c91427156"
+    },
+    {
+      "name": "github-3b4e1609.png",
+      "size": 11067,
+      "hash": "3b4e16096277d9fb"
+    },
+    {
+      "name": "HACKERRANK-148a0d86.webp",
+      "size": 32582,
+      "hash": "148a0d86b92dc76a"
+    },
+    {
+      "name": "herobg-ecbfddc8.png",
+      "size": 930529,
+      "hash": "ecbfddc8a4def1fd"
+    },
+    {
+      "name": "html5-482ade7f.svg",
+      "size": 727,
+      "hash": "482ade7f62d3c8e7"
+    },
+    {
+      "name": "index-89f2b0a3.js",
+      "size": 78217,
+      "hash": "60d1222bbea28ce4"
+    },
+    {
+      "name": "index-f582af5b.css",
+      "size": 33588,
+      "hash": "f582af5b61933e87"
+    },
+    {
+      "name": "INFOSYS-6e19cb0d.webp",
+      "size": 52214,
+      "hash": "6e19cb0d813a0fed"
+    },
+    {
+      "name": "INFOSYS-ba9ea726.svg",
+      "size": 3165,
+      "hash": "ba9ea726f089de34"
+    },
+    {
+      "name": "ISRO-3da122ae.webp",
+      "size": 302216,
+      "hash": "3da122aef77491a4"
+    },
+    {
+      "name": "javascript-bc4de72d.svg",
+      "size": 644,
+      "hash": "bc4de72d32511b20"
+    },
+    {
+      "name": "logo-e3707bb5.svg",
+      "size": 180064,
+      "hash": "e3707bb5096095a5"
+    },
+    {
+      "name": "menu-242d80a8.svg",
+      "size": 1089,
+      "hash": "242d80a832f893a2"
+    },
+    {
+      "name": "mobile-896ef2f5.png",
+      "size": 22663,
+      "hash": "896ef2f5e3ab6244"
+    },
+    {
+      "name": "mongodb-a109ba15.svg",
+      "size": 822,
+      "hash": "a109ba15d39bc364"
+    },
+    {
+      "name": "motion-0998615a.js",
+      "size": 96727,
+      "hash": "b9bfb22d8a617f0c"
+    },
+    {
+      "name": "nodejs-adc3fa63.svg",
+      "size": 15327,
+      "hash": "adc3fa63fd6d89e0"
+    },
+    {
+      "name": "ORACLE1-5541af14.webp",
+      "size": 64902,
+      "hash": "5541af143fb6d8a2"
+    },
+    {
+      "name": "reactjs-468c849b.svg",
+      "size": 2257,
+      "hash": "468c849bc85d8520"
+    },
+    {
+      "name": "redux-bfa45a3d.svg",
+      "size": 3305,
+      "hash": "bfa45a3d6f4bb360"
+    },
+    {
+      "name": "SAFARI-6f556a55.webp",
+      "size": 289262,
+      "hash": "6f556a556fb0318b"
+    },
+    {
+      "name": "SMARTBRIDGE-d6f4aeab.webp",
+      "size": 54506,
+      "hash": "d6f4aeabea0210c4"
+    },
+    {
+      "name": "SMARTFARM-cf9a2a24.webp",
+      "size": 352392,
+      "hash": "cf9a2a24c6041138"
+    },
+    {
+      "name": "SPORT-96cd00b3.webp",
+      "size": 73780,
+      "hash": "96cd00b34d679adf"
+    },
+    {
+      "name": "tailwind-9dcfbd9e.svg",
+      "size": 504,
+      "hash": "9dcfbd9e9efe88aa"
+    },
+    {
+      "name": "three-99d4bb74.js",
+      "size": 885197,
+      "hash": "52354734d77cbcf0"
+    },
+    {
+      "name": "threejs-1d0654a8.svg",
+      "size": 688,
+      "hash": "1d0654a8e2c18e4d"
+    },
+    {
+      "name": "typescript-0c9b7280.svg",
+      "size": 3689,
+      "hash": "0c9b7280cfaca7af"
+    },
+    {
+      "name": "vendor-11b0f2c7.js",
+      "size": 153256,
+      "hash": "de66bde231d5242f"
+    },
+    {
+      "name": "web-0d05165f.png",
+      "size": 59042,
+      "hash": "0d05165fd9ffce90"
+    }
+  ],
+  "totalAssetBytes": 4535631,
+  "scripts": {
+    "deploy": "vite build && gh-pages -b main -d dist --repo=https://github.com/hariom710/harry-portfolio.git",
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview",
+    "test": "npm run test:unit && npm run test:e2e",
+    "test:unit": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test"
+  }
+}
