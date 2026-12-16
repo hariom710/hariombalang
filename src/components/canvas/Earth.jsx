@@ -1,6 +1,6 @@
 import React, { Suspense } from "react";
 import { Canvas } from "@react-three/fiber";
-import { useReducedMotion } from "framer-motion";
+import { usePrefersReducedMotion } from "../../utils/usePrefersReducedMotion";
 import { OrbitControls, Preload, useGLTF } from "@react-three/drei";
 
 import { useWebGLRecovery } from "../../utils/webglRecovery";
@@ -22,12 +22,12 @@ const Earth = () => {
 };
 
 const EarthCanvas = () => {
-  const reduceMotion = useReducedMotion();
+  const reduceMotion = usePrefersReducedMotion();
   const { onCreated } = useWebGLRecovery();
   return (
     <Canvas
       shadows
-      frameloop='demand'
+      frameloop='always'
       dpr={[1, 1.5]}
       gl={{ 
         preserveDrawingBuffer: true,

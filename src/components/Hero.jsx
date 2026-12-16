@@ -1,11 +1,12 @@
-import {motion, useReducedMotion} from 'framer-motion'
+import {motion} from 'framer-motion'
+import { usePrefersReducedMotion } from '../utils/usePrefersReducedMotion'
 import { styles } from '../styles'
 import { ComputersCanvas } from './canvas'
 import { SectionWrapper } from '../hoc'
 import { Typewriter } from 'react-simple-typewriter'
 
 const Hero = () => {
-  const reduceMotion = useReducedMotion()
+  const reduceMotion = usePrefersReducedMotion()
   return (
  <section className='relative w-full h-screen mx-auto'>
   <div className={`${styles.paddingX} absolute inset-0 top-[120px] max-w-7xl mx-auto flex flex-row items-start gap-5`}>

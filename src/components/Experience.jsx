@@ -1,4 +1,5 @@
-import { backIn, motion, useReducedMotion } from "framer-motion"
+import { backIn, motion } from "framer-motion"
+import { usePrefersReducedMotion } from "../utils/usePrefersReducedMotion"
 import { VerticalTimeline, VerticalTimelineElement } from "react-vertical-timeline-component"
 import { styles } from "../styles"
 import { experiences } from "../constants"
@@ -50,7 +51,7 @@ const ExperienceCard =({experience})=>{
   )
 }
 const Experience = () => {
-  const reduceMotion = useReducedMotion()
+  const reduceMotion = usePrefersReducedMotion()
   return (
     <>
     

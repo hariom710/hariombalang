@@ -1,6 +1,7 @@
 import { useEffect } from "react"
 import { BrowserRouter } from "react-router-dom"
 import { MotionConfig } from "framer-motion"
+import { usePrefersReducedMotion } from "./utils/usePrefersReducedMotion"
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
@@ -14,6 +15,7 @@ import StarsCanvas from './components/canvas/Stars'
 import Footer from './components/Footer'
 
 const App = () => {
+  const reduceMotion = usePrefersReducedMotion()
   useEffect(() => {
     const hash = window.location.hash
     if (!hash) return undefined
@@ -25,7 +27,7 @@ const App = () => {
 
   return (
     <BrowserRouter>
-      <MotionConfig reducedMotion="user">
+      <MotionConfig reducedMotion={reduceMotion ? 'user' : 'never'}>
         <div className="relative z-0 bg-primary">
           <div className="bg-hero-pattern bg-cover bg-no-repeat bg-center">
             <Navbar />

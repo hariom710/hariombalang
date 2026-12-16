@@ -188,7 +188,7 @@ flowchart TD
     A --> H[Hero → ComputersCanvas]
     A --> AB[About → ServiceCard ×4 + EducationCard ×3]
     A --> EX[Experience → VerticalTimeline ×5]
-    A --> TE[Tech → BallCanvas ×13 / 6 mobile]
+    A --> TE[Tech → BallCanvas ×13 desktop and mobile (Phase 03E)]
     A --> WO[Works → ProjectCard ×3]
     A --> CE[Certificates → CertificateCard ×8]
     A --> CP[CodingProfiles → ProfileCard ×4]
@@ -207,7 +207,7 @@ flowchart TD
 - **Responsive:** Tailwind `xs=450px` (`tailwind.config.js:18–20`), `sm/md/xl` defaults; `matchMedia("(max-width: 768px)")` in `Tech.jsx:11–17` and `Computers.jsx:38–57` with correct listener cleanup.
 - **CSS:** Tailwind directives plus 446 lines of custom CSS in `src/index.css`; 9 CSS keyframes (`edu-node-breathe`, `edu-holographic`, `edu-border-pulse`, `edu-badge-shine`, `edu-float`, `snake-travel`, `timeline-border-shift`, `border-spin`, `mulShdSpin`), gradients, `.hash-span` anchor offset and global smooth scroll.
 - **Animation:** Framer Motion variants in `src/utils/motion.js:1–88` (`textVariant`, `fadeIn`, `zoomIn`, `slideIn`, `staggerContainer`); `SectionWrapper` scroll reveals; 31 animation families inventoried in Section 22.
-- **Graphics:** 16 WebGL contexts measured in Chrome (computer 1 + balls 13 + Earth 1 + stars 1). GLTF data: desktop scene 685 meshes / 1,514 nodes / 86 materials / 54 textures / 51 images / 3,616 accessors / ~88,539 vertices / 0 animation clips; planet scene 2 meshes / 7 nodes / 2 materials / 2 textures / ~33,091 vertices / 1 clip. `frameloop="demand"` on Ball/Earth/Computers; continuous `useFrame` on Stars. `prefers-reduced-motion` is honored since Phase 03D via root `MotionConfig reducedMotion="user"`, a CSS reduce query and scene-specific guards (Stars rotation, Earth autoRotate, Ball Float, Tilt); default no-preference behavior is unchanged.
+- **Graphics:** 16 WebGL contexts measured in Chrome (computer 1 + balls 13 + Earth 1 + stars 1). GLTF data: desktop scene 685 meshes / 1,514 nodes / 86 materials / 54 textures / 51 images / 3,616 accessors / ~88,539 vertices / 0 animation clips; planet scene 2 meshes / 7 nodes / 2 materials / 2 textures / ~33,091 vertices / 1 clip. `frameloop="demand"` on Ball/Computers, `frameloop="always"` on Earth since Phase 03E so autoRotate actually progresses; continuous `useFrame` on Stars. `prefers-reduced-motion` is honored via root `MotionConfig`, a CSS reduce query and scene-specific guards fed by a live matchMedia hook; default no-preference behavior is unchanged.
 - **Asset loading:** static ES imports via `src/assets/index.js`; `useGLTF`/`useTexture` from Drei; `<Suspense fallback={<CanvasLoader/>}>` inside canvas components; `Preload all` in all four canvases; `loading="lazy"` on Works/Certificates card images.
 - **Error handling:** `webglcontextlost` listeners only call `preventDefault()` (`Stars:51–55`, `Computers:72–76`, `Earth:39–43`); no restoration, no error boundary, no disposal. Contact form uses `alert()` for validation/success/failure and `console.error` at `Contact.jsx:56`.
 - **Testing infrastructure:** none. `npm run build` passes (1548 modules, 12.22 s, 879 KB Three chunk warning). `npm run lint` fails with 136 problems (109 errors, 27 warnings). `npm audit` reports 42 vulnerabilities (2 critical, 22 high, 17 moderate, 1 low).
@@ -647,8 +647,8 @@ No hidden component or unused asset may be deleted. Activation of Feedbacks is c
 | A23 | Tilt effects | `About.jsx:200–216`, `Experience:57–66`, `Works:19–25`, `Certificates:16–22` | 4 sections | react-tilt | pointer | max45, scale1, speed450 | rotateX/Y | pointer | pointer/touch | none | low | preserve | move misplaced options in About to `<Tilt>` without visual change | pointer trace |
 | A24 | Project/cert reveal | `Works.jsx:14–18`, `Certificates.jsx:10–14` | cards | Framer | in view | spring, delay (i%3)·.5, .75 s | y up, opacity | once | same | images | low | preserve | none | scroll trace |
 | A25 | 3D computer | `Computers.jsx:25–88` | Hero | R3F/Drei | mount/drag | demand frameloop | camera/lights/OrbitControls | drag | desktop only (mobile hidden currently) | GLTF + 51 textures | high | preserve desktop; mobile change needs approval | shared resources, lazy load without blanking | GLTF load + drag trace |
-| A26 | 13 technology balls | `Ball.jsx:12–33`, `Tech.jsx:19–33` | Tech | R3F/Drei | mount/pointer | Float 1.75/1/2 | float/rotate/decal | continuous | desktop 13; mobile 6 currently | 13 icons | high | preserve count/timing; mobile change needs approval | shared renderer/instancing after PoC | count + Float trace |
-| A27 | Rotating Earth | `Earth.jsx:24–57` | Contact | R3F/Drei | mount | demand frameloop + autoRotate | continuous rotation | continuous | same | GLTF + 2 textures | high | preserve autoRotate + interaction | texture/geometry optimization with A/B | rotation + drag trace |
+| A26 | 13 technology balls | `Ball.jsx`, `Tech.jsx` | Tech | R3F/Drei | mount/pointer | Float 1.75/1/2 + autoInvalidate | float/rotate/decal | continuous | desktop 13; mobile 13 since Phase 03E (OD-06) | 13 icons | high | preserve count/timing | shared renderer/instancing after PoC | rendered-frame traces + count |
+| A27 | Rotating Earth | `Earth.jsx` | Contact | R3F/Drei | mount | continuous frameloop + autoRotate | continuous rotation | continuous | same | GLTF + 2 textures | high | preserve autoRotate + interaction | texture/geometry optimization with A/B | rendered-frame rotation + drag trace |
 | A28 | Animated stars | `Stars.jsx:8–37` | App background | R3F/maath | mount | δ/10, δ/15, 5,000 points | rotation x/y | continuous | same | none | high | preserve 5,000-point density + rotation | fix buffer length: `Float32Array(5000*3)` | point count + rotation + no NaN |
 | A29 | Social hover | `Footer.jsx:17,27,37,47,57` | Footer | CSS | hover | 300 ms | scale 1.25, color | hover | hover/touch | icons | low | preserve | none | hover trace |
 | A30 | Nav hover states | `Navbar.jsx:38,51,92` | Navbar | CSS | hover | transition | color/background | hover | same | none | low | preserve | none | hover trace |
@@ -667,7 +667,7 @@ No hidden component or unused asset may be deleted. Activation of Feedbacks is c
 - Lighting: computer hemisphere .35 + ambient .2 + point 1.5 + spotlight with 1024 shadow map; balls ambient .25 + directional; Earth/stars rely on materials.
 - Materials/geometries: computer primitive GLTF; balls `icosahedronGeometry([1,1])`, `meshStandardMaterial` flatShading with `Decal`; stars `Points`/`PointMaterial` size .002, `sizeAttenuation`, color `#f271c8`.
 - Controls: `OrbitControls` on computer/Earth/balls (`enableZoom=false`, polar clamps on computer/Earth); Earth `autoRotate`.
-- Render loops: computer/Earth/balls `frameloop="demand"`; stars continuous `useFrame`.
+- Render loops: computer/balls `frameloop="demand"` with Float auto-invalidation; Earth `frameloop="always"`; stars continuous `useFrame`.
 - Lifecycle: `Preload all` in all canvases; `useGLTF`/`useTexture` caching; `webglcontextlost` handlers only `preventDefault()`; no `webglcontextrestored`, no `dispose()`, no error boundary.
 - Pointer/touch: OrbitControls handles drag; stars container has `pointerEvents:none`; mobile computer disabled by matchMedia; tech balls capped on mobile.
 

@@ -76,6 +76,8 @@ Phase 03C update: context-loss listeners and one-shot invalidation were added wi
 
 Phase 03D update: explicit visitor reduced-motion preference now pauses CSS keyframes, smooth scrolling, typewriter cycling, continuous 3D rotation and Tilt motion while keeping all content visible and 3D scenes available. Default no-preference mode preserves all 31 families unchanged, verified by the existing animation suite and A28 runtime test. Reduced-motion opacity transitions may remain and are not treated as continuous motion.
 
+**Phase 03E correction — earlier preservation claims were too broad.** Source declarations, canvas counts and passing test counts did not prove visible motion. Runtime pixel sampling found A26 and A27 static at rest because their demand loops never self-invalidated, and found that the seven historical static mobile logos were still present. A20 was verified as running and is not a regression. A01/A02/A19/A21 and the WebGL loops now have frame-level evidence. Live preference changes are now handled by a dedicated matchMedia hook. Full matrix: `docs/Reports/Phase_03E_Evidence/animation-audit-matrix.json`. A04, A06, A22, A24 and A25 remain PARTIAL where only source/unit or loading-phase evidence exists; no animation was removed or degraded to obtain these results.
+
 | ID | Before trace | After trace | Result | Reviewer |
 |---|---|---|---|---|
 | A01 | Pending | Pending | NOT TESTED | — |

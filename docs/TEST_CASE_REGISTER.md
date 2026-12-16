@@ -124,6 +124,23 @@ Baseline at end of Phase 02C: 76 unique tests (10 unit + 66 browser); 58 normal 
 - TA28 originally failed once in the full suite while passing in isolation; the stars canvas selector was made exact and sampling extended to 5×400 ms without weakening the >1 unique matrix assertion.
 - `npm ci --dry-run` PASS; build PASS; lint unchanged at 136 problems. No test or assertion was removed.
 
+### Phase 03E execution summary (2026-12-16)
+
+| ID | Scenario | Result |
+|---|---|---|
+| T055 | Earth rotates automatically without input | PASS — 5 distinct rendered frames after load |
+| T056 | 13 desktop technology balls visible and animated | PASS — sampled balls show changing frames |
+| T057 | Experience travelling light has visible motion | PASS — `snake-travel` top changes in 4 samples |
+| T058 | Typewriter role text progresses | PASS — 5 distinct samples |
+| T059 | 13 mobile technology balls animate | PASS — 0 static logos, 0 lost contexts |
+| T060 | Live preference transitions resume and pause 3D motion | PASS — no reload, Earth/ball/CSS/typewriter resume |
+| T061 | Animation inventory across 10 representative widths | PASS — 13 balls, keyframes running, no overflow |
+| T045 | Visible rendering after WebGL context restoration | PASS — normal pass after 3/3 ball and Earth recovery trials |
+
+- Combined suite: **91 unique tests (11 unit + 80 browser) — 91 normal PASS, 0 expected failures, 0 unexpected failures, 0 skipped**.
+- FE-I-18 expected-failure annotation removed only after visible recovery was verified; T045 now asserts blank-during-loss and changing frames after restore.
+- T060 was made poll-based after one full-suite timing flake; assertion strength unchanged.
+
 ### Phase 02D baseline cases
 
 | ID | Scenario | Result |

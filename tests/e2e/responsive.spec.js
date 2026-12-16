@@ -16,6 +16,6 @@ for (let i = 0; i < responsiveWidths.length; i += 1) {
     expect(g.footerVisible).toBe(true)
     expect(g.bodyHeight).toBeGreaterThan(1000)
     expect(g.navbarHeight).toBeLessThanOrEqual(80)
-    expect(g.canvasCount).toBe(width <= 768 ? 8 : 16)
+    expect(g.canvasCount).toBe(width <= 768 ? 15 : 16)
   })
 }

@@ -1,6 +1,6 @@
-import React, { Suspense, useMemo } from 'react'
-import { Canvas } from "@react-three/fiber"
-import { useReducedMotion } from "framer-motion"
+import React, { Suspense, useMemo, useEffect } from 'react'
+import { Canvas, useThree } from "@react-three/fiber"
+import { usePrefersReducedMotion } from "../../utils/usePrefersReducedMotion"
 import { Decal,Float,OrbitControls,Preload,useTexture } from "@react-three/drei"
 import { LinearFilter } from 'three'
 import { useWebGLRecovery } from '../../utils/webglRecovery'
@@ -8,8 +8,16 @@ import CanvasLoader from '../Loader'
 
 
 
+// demand frameloop has no scheduled frame to resume a preference change from.
+const DemandLoopKick = () => {
+  const active = !usePrefersReducedMotion()
+  const invalidate = useThree((state) => state.invalidate)
+  useEffect(() => { if (active) invalidate(2) }, [active, invalidate])
+  return null
+}
+
 const Ball = (props) => {
-  const reduceMotion = useReducedMotion();
+  const reduceMotion = usePrefersReducedMotion();
   const [decal]=useTexture([props.imgUrl]);
   // Chrome cannot upload an SVG HTMLImageElement directly as a WebGL texture source.
   // Rasterize at the SVG's native dimensions in memory; original assets are untouched.
@@ -37,7 +45,12 @@ const Ball = (props) => {
   }, [decal]);
   return (
     
-    <Float speed={reduceMotion ? 0 : 1.75} rotationIntensity={reduceMotion ? 0 : 1} floatIntensity={reduceMotion ? 0 : 2}>
+    <Float
+      speed={reduceMotion ? 0 : 1.75}
+      rotationIntensity={reduceMotion ? 0 : 1}
+      floatIntensity={reduceMotion ? 0 : 2}
+      autoInvalidate={!reduceMotion}
+    >
       <ambientLight intensity={0.25} />
       <directionalLight position={[0,0,0.05]}/>
       <mesh castShadow receiveShadow scale={2.75}>
@@ -80,6 +93,7 @@ const BallCanvas=({icon}) =>{
           enableZoom={false}/>
 
        <Ball imgUrl={icon}/>
+       <DemandLoopKick />
       </Suspense>
 
       <Preload all />

@@ -31,6 +31,6 @@ test.describe('mobile viewport', () => {
     await expect(page.locator('img[alt="menu"]')).toBeVisible()
     await page.locator('img[alt="menu"]').click()
     await expect(page.getByRole('link', { name: 'About' }).first()).toBeVisible()
-    expect(await page.locator('canvas').count()).toBe(8)
+    expect(await page.locator('canvas').count()).toBe(15)
   })
 })

@@ -1,0 +1,44 @@
+{
+  "generated": "2026-12-16T04:56:24.037Z",
+  "url": "http://localhost:4174/",
+  "method": "Playwright Chromium, 1440x900, real pixel sampling of WebGL canvases via 2D drawImage and getImageData; CSS via getComputedStyle/getAnimations",
+  "no-preference": {
+    "basic": {
+      "reduce": false,
+      "cssRunning": 10,
+      "cssNames": ["border-spin", "edu-badge-shine", "edu-border-pulse", "edu-float", "edu-holographic", "edu-node-breathe", "mulShdSpin", "snake-travel", "spin", "timeline-border-shift"],
+      "roles": ["Dja", "Django", "Django D", "Django Dev", "Django Devel"],
+      "roleChanges": 5,
+      "cues": ["matrix(1, 0, 0, 1, 0, 5.15597)", "matrix(1, 0, 0, 1, 0, 17.7335)", "matrix(1, 0, 0, 1, 0, 23.9552)"],
+      "timelineUniqueTops": 4,
+      "timelineNames": ["snake-travel"],
+      "scrollBehavior": "smooth",
+      "main": 1
+    },
+    "balls": {
+      "count": 13,
+      "res": [{"index": 0, "unique": 3, "ink": "488"}, {"index": 6, "unique": 3, "ink": "556"}, {"index": 12, "unique": 3, "ink": "557"}]
+    },
+    "earth": {"unique": 5, "ink": "1741"}
+  },
+  "reduce": {
+    "basic": {
+      "reduce": true,
+      "cssRunning": 0,
+      "cssNames": [],
+      "roles": ["Django Developer"],
+      "roleChanges": 1,
+      "cues": ["none"],
+      "timelineUniqueTops": 1,
+      "timelineNames": ["none"],
+      "scrollBehavior": "auto",
+      "main": 1
+    },
+    "balls": {
+      "count": 13,
+      "res": [{"index": 0, "unique": 1, "ink": "493"}, {"index": 6, "unique": 1, "ink": "564"}, {"index": 12, "unique": 1, "ink": "564"}]
+    },
+    "earth": {"unique": 1, "ink": "1541"}
+  },
+  "conclusion": "Normal preference: 10 CSS families running, typewriter progressing, scroll cue moving, timeline travelling light moving, 13 animated balls, Earth rotating. Explicit reduce: decorative motion paused, content visible."
+}

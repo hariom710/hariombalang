@@ -1,6 +1,6 @@
 import {useState,Suspense,useRef,useMemo} from 'react'
 import { Canvas,useFrame } from '@react-three/fiber'
-import { useReducedMotion } from 'framer-motion'
+import { usePrefersReducedMotion } from '../../utils/usePrefersReducedMotion'
 import {Points ,PointMaterial,Preload} from '@react-three/drei'
 import { createStarPositions } from '../../utils/stars'
 import { useWebGLRecovery } from '../../utils/webglRecovery'
@@ -9,7 +9,7 @@ import { useWebGLRecovery } from '../../utils/webglRecovery'
 
 const Stars = (props) => {
   const ref=useRef();
-  const reduceMotion = useReducedMotion();
+  const reduceMotion = usePrefersReducedMotion();
   const sphere= useMemo(()=>createStarPositions(),[]);
   useFrame((state,delta)=>{
     if (reduceMotion || !ref.current) return;

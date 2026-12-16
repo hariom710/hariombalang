@@ -1,0 +1,60 @@
+{
+  "phase": "03E",
+  "issues": [
+    {
+      "id": "FE-I-33",
+      "title": "Earth does not rotate automatically",
+      "ownerReport": "Earth is not rotating automatically",
+      "rootCause": "Canvas frameloop='demand' with no self-invalidation at rest; OrbitControls autoRotate never receives continuous updates. Original source had the same demand configuration, so this is a long-standing latent defect rather than a Phase 04A dependency regression. Phase 03D added an extra reduced-motion guard without fixing the loop.",
+      "introduced": "Latent in original a7af6ff; guard added in Phase 03D commit ce24088",
+      "repair": "Earth Canvas frameloop='always'; autoRotate remains gated by explicit preference via the live hook",
+      "before": "0 changing rendered frames over 2.5 s after load",
+      "after": "5 distinct rendered frames over 2 s; 3/3 context-restore trials resume motion",
+      "status": "RESOLVED"
+    },
+    {
+      "id": "FE-I-34",
+      "title": "Technology balls static and seven static mobile logos",
+      "ownerReport": "Some technology balls are missing, with only technology logos displayed",
+      "rootCause": "Ball Canvas frameloop='demand' with drei Float not invalidating; at rest no frames render. Mobile additionally replaced seven of thirteen balls with static <img> logos under the historical max-width:768px rule.",
+      "introduced": "Latent demand-loop behavior in original a7af6ff; mobile static-logo restriction present in original baseline",
+      "repair": "Float autoInvalidate when motion is allowed; DemandLoopKick bootstraps the demand loop after a live preference change; mobile renders all 13 animated balls under OD-06",
+      "before": "1 unique frame per sampled ball at rest; 6 desktop-mobile canvases with 7 static logos",
+      "after": "13 animated canvases on desktop and mobile; 0 static logos; 3/3 sampled balls show changing frames; 0 lost contexts at 390 px",
+      "status": "RESOLVED"
+    },
+    {
+      "id": "FE-I-35",
+      "title": "Reported missing Experience travelling light not reproduced",
+      "ownerReport": "Animated light travelling down Experience timeline no longer visible",
+      "rootCause": "No source or CSS change to snake-travel/timeline-border-shift since original. Under normal preference the pseudo-element animation runs and its top changes. Under explicit reduced-motion preference Phase 03D intentionally disables it.",
+      "introduced": "Not introduced; no regression found",
+      "repair": "None; added T057 runtime assertion so future disappearance is detected",
+      "before": "snake-travel running with changing top under no-preference",
+      "after": "snake-travel running with changing top under no-preference; disabled only when explicitly reduced",
+      "status": "NOT REPRODUCED"
+    },
+    {
+      "id": "FE-I-36",
+      "title": "Live motion-preference changes did not resume animations",
+      "ownerReport": "Other animations may be missing or degraded after preference changes",
+      "rootCause": "Framer Motion 10 useReducedMotion reads the preference once at mount. Switching reduce -> no-preference left Earth rotation, Float and typewriter paused without a reload.",
+      "introduced": "Phase 03D commit ce24088",
+      "repair": "New usePrefersReducedMotion hook with matchMedia change listener; App MotionConfig and all seven scene/component guards use it; DemandLoopKick restarts the ball demand loop",
+      "before": "reduce -> no-preference: Earth 1 unique frame, ball 1, typewriter static, CSS resumed",
+      "after": "reduce -> no-preference: Earth 4, ball 4, typewriter progressing, CSS resumed, 1 navigation entry",
+      "status": "RESOLVED"
+    },
+    {
+      "id": "FE-I-18",
+      "title": "WebGL context restoration did not resume rendering",
+      "ownerReport": "Prior open issue",
+      "rootCause": "Demand loops had no scheduled frame after restore; continuous loop/autoInvalidate now sustains rendering",
+      "introduced": "Historical",
+      "repair": "Resolved as a consequence of FE-I-33/FE-I-34 loop repairs plus existing per-canvas recovery listeners",
+      "before": "events fired but no rendering resumed",
+      "after": "3/3 trials for ball and Earth, 1 trial for stars: blank during loss, changing frames with ink after restore",
+      "status": "RESOLVED - T045 converted to normal pass with pixel evidence"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "phase": "03E",
+  "issue": "FE-I-18",
+  "method": "WEBGL_lose_context on individual canvases; rendered-frame hashes sampled after restore",
+  "ball": {"trials": 3, "allRecovered": true, "uniqueFramesPerTrial": [3, 3, 3], "inkPerTrial": [763, 779, 766], "duringLossInk": 0},
+  "earth": {"trials": 3, "allRecovered": true, "uniqueFramesPerTrial": [3, 3, 3], "inkPerTrial": [652, 692, 652], "duringLossInk": 0},
+  "stars": {"trials": 1, "recovered": true, "uniqueFrames": 4},
+  "events": ["webglcontextlost", "webglcontextrestored"],
+  "marker": "webglRecovered=1",
+  "status": "RESOLVED - T045 converted from expected failure to normal pass with pixel assertion"
+}

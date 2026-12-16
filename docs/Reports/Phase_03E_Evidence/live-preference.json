@@ -1,0 +1,14 @@
+{
+  "phase": "03E",
+  "method": "Playwright emulateMedia on one page, no reload; rendered-frame hashes for Earth and a technology ball",
+  "before": {"reduce": {"earthUnique": 2, "ballUnique": 1, "cssRunning": 0}, "reduceToNoPreference": {"earthUnique": 1, "ballUnique": 1, "cssRunning": 35, "typewriter": "static"}},
+  "rootCause": "Framer Motion 10 useReducedMotion is read once at mount; demand loops had no scheduled frame to resume from",
+  "fix": "usePrefersReducedMotion matchMedia hook used by App MotionConfig and seven components; DemandLoopKick invalidates ball canvases when motion is allowed",
+  "after": {
+    "reduce": {"earthUnique": 2, "ballUnique": 2, "cssRunning": 0},
+    "reduceToNoPreference": {"earthUnique": 4, "ballUnique": 4, "cssRunning": 35, "typewriter": "progressing"},
+    "backToReduce": {"earthUnique": 2, "ballUnique": 1, "cssRunning": 0},
+    "navigationEntries": 1
+  },
+  "status": "RESOLVED - FE-I-36"
+}

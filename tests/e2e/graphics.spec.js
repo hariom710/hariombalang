@@ -67,14 +67,29 @@ test('T043 no WebGL texture warnings', async ({ page }) => {
   }
 })
 
-test('T045 expected: animation resumes after WebGL context restoration', async ({ page }) => {
-  test.fail(true, 'FE-I-18 — remove after verified renderer restoration handling')
+test('T045 visible animation resumes after WebGL context restoration', async ({ page }) => {
   const ctx = await page.context().browser().newContext({ viewport: { width: 1280, height: 720 } })
   try {
     const p = await ctx.newPage()
     await p.goto('http://localhost:4174/', { waitUntil: 'load' })
-    await p.waitForTimeout(1200)
+    await p.locator('.hash-span#tech').scrollIntoViewIfNeeded()
+    await p.waitForTimeout(2500)
     const result = await p.evaluate(async () => {
+      const sample = (canvas) => {
+        const scratch = document.createElement('canvas')
+        scratch.width = 40
+        scratch.height = 40
+        const ctx = scratch.getContext('2d')
+        ctx.drawImage(canvas, 0, 0, 40, 40)
+        const data = ctx.getImageData(0, 0, 40, 40).data
+        let hash = 0
+        let ink = 0
+        for (let i = 0; i < data.length; i += 4) {
+          hash = (hash * 31 + data[i] + data[i + 1] * 3 + data[i + 2] * 7) | 0
+          if (data[i] + data[i + 1] + data[i + 2] > 40) ink += 1
+        }
+        return { hash, ink }
+      }
       const canvas = document.querySelectorAll('.hash-span#tech ~ div canvas')[0]
       const gl = canvas.getContext('webgl2') || canvas.getContext('webgl')
       const ext = gl?.getExtension('WEBGL_lose_context')
@@ -86,25 +101,27 @@ test('T045 expected: animation resumes after WebGL context restoration', async (
       for (let trial = 0; trial < 3; trial += 1) {
         ext.loseContext()
         await new Promise((r) => setTimeout(r, 400))
+        const during = sample(canvas)
         ext.restoreContext()
-        await new Promise((r) => setTimeout(r, 900))
-        const original = gl.uniformMatrix4fv.bind(gl)
-        const hashes = []
-        gl.uniformMatrix4fv = (location, transpose, value) => {
-          let hash = 0
-          for (let i = 0; i < value.length; i += 5) hash = (hash * 31 + Math.round(value[i] * 10000)) | 0
-          hashes.push(hash)
-          return original(location, transpose, value)
+        await new Promise((r) => setTimeout(r, 1800))
+        const frames = []
+        for (let i = 0; i < 3; i += 1) {
+          frames.push(sample(canvas))
+          await new Promise((r) => setTimeout(r, 400))
         }
-        await new Promise((r) => setTimeout(r, 900))
-        recoveries.push(new Set(hashes).size)
+        recoveries.push({
+          duringInk: during.ink,
+          unique: new Set(frames.map((f) => f.hash)).size,
+          ink: frames[0].ink,
+        })
       }
       return { supported: true, events, recoveries }
     })
     if (!result.supported) test.skip(true, 'WEBGL_lose_context unavailable')
     expect(result.events).toContain('lost')
     expect(result.events).toContain('restored')
-    expect(result.recoveries.every((count) => count > 1)).toBe(true)
+    expect(result.recoveries.every((r) => r.duringInk === 0)).toBe(true)
+    expect(result.recoveries.every((r) => r.unique > 1 && r.ink > 100)).toBe(true)
   } finally {
     await ctx.close()
   }
@@ -151,7 +168,7 @@ test('graphics lifecycle: canvas and WebGL context counts across breakpoints', a
   expect(await read()).toMatchObject({ canvases: 16, contexts: 16, navs: 1 })
   await page.setViewportSize({ width: 390, height: 844 })
   await stable(page)
-  expect(await read()).toMatchObject({ canvases: 8, contexts: 8, navs: 1 })
+  expect(await read()).toMatchObject({ canvases: 15, contexts: 15, navs: 1 })
   await page.setViewportSize({ width: 1280, height: 720 })
   await stable(page)
   expect(await read()).toMatchObject({ canvases: 16, contexts: 16, navs: 1 })

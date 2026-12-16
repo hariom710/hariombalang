@@ -1,5 +1,5 @@
 import { Tilt } from "react-tilt"
-import { useReducedMotion } from "framer-motion"
+import { usePrefersReducedMotion } from "../utils/usePrefersReducedMotion"
 import { motion } from "framer-motion"
 import { styles } from "../styles"
 import { SectionWrapper } from "../hoc"
@@ -7,7 +7,7 @@ import { certificates } from "../constants"
 import { fadeIn, textVariant } from "../utils/motion"
 
 const CertificateCard = ({ index, name, issuer, date, description, tags, image, credential_link }) => {
-  const reduceMotion = useReducedMotion()
+  const reduceMotion = usePrefersReducedMotion()
   return (
     <motion.div
       variants={fadeIn("up", "spring", index % 3 * 0.5, 0.75)}
