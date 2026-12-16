@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-16",
+  "servedBundle": "./assets/index-75mr2J8f.js",
+  "viewport": "1280x720 then 390x844, reducedMotion no-preference",
+  "states": {
+    "root": {"hash":"","scroll":0,"sections":9,"balls":13,"main":1},
+    "directAbout": {"hash":"#about","scroll":809,"sections":9,"balls":13,"main":1},
+    "refreshWithHash": {"hash":"#about","scroll":836,"sections":9,"balls":13,"main":1},
+    "clickedWork": {"hash":"#work","scroll":1833,"sections":9,"balls":13,"main":1},
+    "browserBack": {"hash":"#about","scroll":836,"sections":9,"balls":13,"main":1},
+    "browserForward": {"hash":"#work","scroll":1833,"sections":9,"balls":13,"main":1},
+    "mobileMenuToContact": {"hash":"#contact","scroll":3908,"sections":9,"balls":13,"main":1}
+  },
+  "consoleErrorsOrWarnings": [],
+  "note": "Router usage is minimal: BrowserRouter plus Link. No Routes/Route, loaders, actions or data routing."
+}

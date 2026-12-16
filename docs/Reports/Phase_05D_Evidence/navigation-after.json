@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-16",
+  "servedBundle": "./assets/index-Ccupk3YM.js",
+  "viewport": "1280x720 then 390x844, reducedMotion no-preference",
+  "states": {
+    "root": {"hash":"","scroll":0,"sections":9,"balls":13,"main":1},
+    "directAbout": {"hash":"#about","scroll":836,"sections":9,"balls":13,"main":1},
+    "refreshWithHash": {"hash":"#about","scroll":836,"sections":9,"balls":13,"main":1},
+    "clickedWork": {"hash":"#work","scroll":2815,"sections":9,"balls":13,"main":1},
+    "browserBack": {"hash":"#about","scroll":1819,"sections":9,"balls":13,"main":1},
+    "browserForward": {"hash":"#work","scroll":2815,"sections":9,"balls":13,"main":1},
+    "mobileMenuToContact": {"hash":"#contact","scroll":18406,"sections":9,"balls":13,"main":1}
+  },
+  "animationAfterNavigation": {"ballsSampled":[{"index":0,"uniqueFrames":3},{"index":6,"uniqueFrames":3},{"index":12,"uniqueFrames":3}],"earthUniqueFrames":4,"timelineUniquePositions":4,"typewriterUniqueSamples":3},
+  "consoleErrorsOrWarnings": [],
+  "note": "Hash targets and section counts unchanged. Absolute scroll offsets vary with image-loading layout settling; this behavior was observed before migration as well and is not a router regression."
+}

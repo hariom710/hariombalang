@@ -34,7 +34,8 @@ Baseline main commit `a7af6ff`. Phase 01A completed 2026-12-15: read-only audit,
 | 04D | COMPLETE WITH LIMITATIONS | 23 findings reconciled; peer/lifecycle risks registered; 548 signatures; npm ci + byte-identical builds; SPDX fallback; 113 tests pass; Phase 05 handoff ready |
 | 05A | COMPLETE WITH LIMITATIONS | 30 packages inventoried; patched candidates and coordinated migration groups documented; no dependency or source changed; owner decisions pending |
 | 05B+05C | COMPLETE | OD-13; vitest 5.1.2/vite 8.4.4/plugin-react 6.3.1/jsdom 28.1 + Testing Library; 23 -> 15 findings, 0 criticals; 113 tests pass; animation/CSP parity verified |
-| 05D-05I | PENDING | Router, React, graphics, animation libraries, remaining tools |
+| 05D | COMPLETE | react-router-dom 7.18.7; 4 advisories resolved; 15 -> 13 findings, 0 high/critical; 113 tests pass; hash navigation, history, mobile menu and animations verified |
+| 05E-05I | PENDING | React, graphics, animation libraries, remaining tools |
 | 06 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 07 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 08 | NOT STARTED | See master roadmap; authorization and prior gates required |

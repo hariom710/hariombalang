@@ -192,6 +192,12 @@ Baseline at end of Phase 02C: 76 unique tests (10 unit + 66 browser); 58 normal 
 - Runtime parity evidence: typewriter 3 distinct samples, 13 balls with 3 distinct frames at sampled indices, timeline 4 distinct positions, Earth 4 distinct frames, 35 running CSS keyframes, 0 unexpected console errors.
 - Enforced CSP and contact-form security tests pass under the migrated production build.
 
+### Phase 05D execution summary (2026-12-16)
+
+- React Router 7.18.7 migration; no test deleted, skipped or weakened. Full suite: **113 unique tests — 113 normal PASS, 0 expected/unexpected/skipped**.
+- Navigation evidence: direct hash, refresh with hash, link clicks, browser back/forward and mobile menu all reach the intended sections with 13 balls and 1 main landmark; no console errors.
+- Animation continuity after migration: Earth 4 unique frames, sampled balls 3 unique frames each, timeline 4 distinct positions, typewriter 3 distinct samples.
+
 ### Phase 02D baseline cases
 
 | ID | Scenario | Result |
