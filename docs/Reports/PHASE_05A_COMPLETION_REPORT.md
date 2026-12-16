@@ -123,7 +123,7 @@ Completion report, 9 evidence files in `docs/Reports/Phase_05A_Evidence/`; updat
 
 ## 27. Final verification and commit
 
-Recorded below after commit and push.
+Commit: `8ea78005a93b0f8524b0ce4f07ac16833d09a0cf` — `docs: establish technology modernization compatibility and migration plan`. A follow-up documentation commit records final verification. Remote `main` before push was `12c619b2ed2845875f64ae7e14a26577ae84ae59`; fast-forward push succeeded (`12c619b..8ea7800 main -> main`). No dependency, source, configuration or asset changed.
 
 ## 28. Remaining limitations
 
