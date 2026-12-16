@@ -179,6 +179,12 @@ Baseline at end of Phase 02C: 76 unique tests (10 unit + 66 browser); 58 normal 
 
 - Combined suite: **113 unique tests (19 unit/component + 94 browser) — 113 normal PASS, 0 expected failures, 0 unexpected failures, 0 skipped**.
 
+### Phase 04D verification summary (2026-12-16)
+
+- No new test added: no new in-scope application defect was confirmed; existing tests cover contact-form, browser-security, animation and responsive behavior.
+- Re-ran the complete suite without changes: **113 unique tests — 113 normal PASS, 0 expected/unexpected/skipped**.
+- Supply-chain checks: fresh audits, signature verification, isolated `npm ci`, byte-identical build comparison and lock-derived SPDX artifact stored in `docs/Reports/Phase_04D_Evidence/`.
+
 ### Phase 02D baseline cases
 
 | ID | Scenario | Result |

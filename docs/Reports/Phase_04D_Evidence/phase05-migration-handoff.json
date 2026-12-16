@@ -1,0 +1,10 @@
+{
+  "migrationOrder": [
+    {"step":1,"package":"vitest","current":"0.34.6","minimumPatched":"5.1.2","major":true,"implications":["new Vite requirement","test API and config changes","tinypool advisories resolved"],"regression":"full 113-test suite + mocked EmailJS + CSP tests","rollback":"restore package.json/lockfile from current commit"},
+    {"step":2,"package":"vite","current":"4.5.14","minimumPatched":"8.4.4","major":true,"implications":["plugin-react compatibility","rollup manualChunks config","dev-server behavior","CSP local preview server"],"regression":"build, preview, browser security and animation suites","rollback":"restore lockfile and vite.config.js"},
+    {"step":3,"package":"react-router-dom","current":"6.30.6","minimumPatched":"7.18.7","major":true,"implications":["router v7 API migration","BrowserRouteranchor behavior","direct hash navigation"],"regression":"functional navigation and hash tests","rollback":"restore router version and source"},
+    {"step":4,"package":"three + @react-three/drei","current":"three 0.155.0 / drei 9.122.0","minimumPatched":"three >=0.159.0 for gainmap-js peer","major":false,"implications":["peer mismatch SEC-05","model/material behavior","decal rasterization","actor in A25-A28 animations"],"regression":"full graphics and animation runtime evidence","rollback":"restore prior versions"}
+  ],
+  "preserve": ["31 animation families", "reduced-motion live hook", "WebGL recovery", "CSP exceptions justified by runtime", "contact-form protections"],
+  "doNot": ["npm audit fix --force", "blanket upgrades", "remove animation libraries", "change package manager"]
+}

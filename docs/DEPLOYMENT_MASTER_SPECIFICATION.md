@@ -34,4 +34,4 @@ Reviewed commits and normal fast-forward pushes to GitHub `main` are authorized 
 
 ## Status
 
-NOT TESTED: live hosting configuration, auto-deploy behavior, CI and rollback. No deploy authorized.
+NOT TESTED: live hosting configuration, auto-deploy behavior, CI and rollback. No deploy authorized. Phase 04D confirmed no production host, HTTPS state or canonical URL exists; future deployment must apply the Phase 04C header spec, verify HTTPS, re-run report-only and enforced CSP, check MIME types, EmailJS and animations, and assess HSTS/COOP/COEP/CORP. The stale deploy script remains untouched pending a hosting decision.

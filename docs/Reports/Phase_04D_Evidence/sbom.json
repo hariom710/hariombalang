@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "ESBOMPROBLEMS",
+    "summary": "invalid: three@0.155.0, >= 0.159.0 required by @monogrid/gainmap-js@3.7.5",
+    "detail": ""
+  }
+}

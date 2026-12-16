@@ -107,6 +107,8 @@ Phase 04B added unit validation coverage and mocked EmailJS browser tests for in
 
 Phase 04C added report-only and enforced CSP verification against a local production-build header server (`tools/security-preview.mjs`), with tests for resource loading, prohibited inline script/external image, opener isolation, framing, permissions, MIME types and mocked contact submission under policy. Evidence: `docs/Reports/Phase_04C_Evidence/`.
 
+Phase 04D performed verification only: fresh audits, signature check, isolated clean install, byte-for-byte build comparison, SPDX fallback generation and a full 113-test regression rerun. No test was added or weakened. Evidence: `docs/Reports/Phase_04D_Evidence/`.
+
 ## Gate policy
 
 Use TEST_CASE_REGISTER, RESPONSIVE_TEST_REGISTER and ANIMATION_PRESERVATION_REGISTER. PASS requires executed evidence; FAIL is observed mismatch; BLOCKED is an identified obstacle; NOT TESTED is unexecuted; NOT APPLICABLE needs justification. Known baseline defects remain visible, not suppressed. Do not update snapshots simply to conceal regression. CI must not deploy production. Require all mandatory cases before release.

@@ -1,0 +1,8 @@
+{
+  "environment": {"node": "v22.21.1", "npm": "11.11.0", "lockfileVersion": 3, "registry": "https://registry.npmjs.org/", "strictSsl": true},
+  "method": "Copied manifests and source to C:/Users/Hp/AppData/Local/Temp/opencode/phase04d-clean, ran npm ci then npm run build; compared all dist files by SHA-256",
+  "cleanInstall": {"exit": 0, "manifestUnchanged": true, "lockfileUnchanged": true, "warning": "ERESOLVE overriding peer dependency: @monogrid/gainmap-js@3.7.5 requires three >=0.159.0, installed three@0.155.0"},
+  "build": {"exit": 0, "mainDistFiles": 104, "cleanDistFiles": 104, "identicalHashes": 104, "byteForByteReproducible": true},
+  "signatures": {"auditedPackages": 548, "verifiedRegistrySignatures": 548, "verifiedAttestations": 35, "invalid": 0, "missing": 0},
+  "sbom": {"npmSbom": "FAILED: ESBOMPROBLEMS due to the three peer mismatch", "fallback": "SPDX-2.3 JSON derived from package-lock.json", "packages": 570, "missingLicenseMetadata": 305, "nonNpmSources": 0}
+}
