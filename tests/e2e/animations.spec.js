@@ -63,6 +63,8 @@ test('A25 computer scene renders and responds to drag', async ({ page }) => {
   await stable(page)
   const canvas = page.locator('canvas').first()
   await canvas.scrollIntoViewIfNeeded()
+  // Wait for the GLTF scene to replace the loader before sampling the drag baseline.
+  await page.waitForTimeout(1500)
   const before = await pixelHash(page, 'canvas', 0)
   const box = await canvas.boundingBox()
   await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2)

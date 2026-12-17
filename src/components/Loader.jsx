@@ -1,11 +1,17 @@
+import { useMemo } from 'react'
+import { useThree } from '@react-three/fiber'
 import { Html, useProgress } from "@react-three/drei";
 
 const CanvasLoader = () => {
   const { progress } = useProgress();
+  const gl = useThree((state) => state.gl);
+  // Stable portal keeps drei's Html root from unmounting during React 19 commit.
+  const portal = useMemo(() => ({ current: gl.domElement.parentNode }), [gl]);
   return (
     <Html
       as='div'
       center
+      portal={portal}
       style={{
         display: "flex",
         justifyContent: "center",

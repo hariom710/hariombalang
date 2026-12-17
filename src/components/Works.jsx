@@ -1,4 +1,4 @@
-import { Tilt } from "react-tilt"
+﻿import { Tilt } from "./Tilt"
 import { usePrefersReducedMotion } from "../utils/usePrefersReducedMotion"
 import { motion } from 'framer-motion'
 import { styles } from "../styles"
@@ -35,7 +35,7 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link, 
           <div className="absolute inset-0 flex justify-end m-3 card-img_hover gap-2">
             {live_demo_link && (
               <div onClick={() => window.open(live_demo_link, "_blank", "noopener,noreferrer")} className="bg-[#915eff] w-10 h-10 rounded-full justify-center flex items-center cursor-pointer hover:bg-[#7a4ad4] transition-colors">
-                <span className="text-white text-[18px]">🌐</span>
+                <span className="text-white text-[18px]">ðŸŒ</span>
               </div>
             )}
             <div onClick={() => window.open(source_code_link, "_blank", "noopener,noreferrer")} className="black-gradient w-10 h-10 rounded-full justify-center flex items-center cursor-pointer">

@@ -37,9 +37,10 @@ const earthIndex = (page) => page.evaluate(() => {
 test('T055 Earth rotates automatically without input under normal motion', async ({ page }) => {
   await page.goto('/')
   await page.locator('.hash-span#contact').scrollIntoViewIfNeeded()
+  // Resolve the canvas index inside the poll: canvases start at 300x150 before R3F sizes them.
+  await expect.poll(async () => (await sampleCanvas(page, await earthIndex(page))).ink, { timeout: 15000 }).toBeGreaterThan(100)
   const index = await earthIndex(page)
   expect(index).toBeGreaterThanOrEqual(0)
-  await expect.poll(async () => (await sampleCanvas(page, index)).ink, { timeout: 15000 }).toBeGreaterThan(100)
   const frames = await motion(page, () => sampleCanvas(page, index))
   expect(new Set(frames.map((f) => f.hash)).size).toBeGreaterThan(1)
 })
@@ -101,8 +102,9 @@ test('T060 live motion preference changes resume and pause 3D motion without rel
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/')
   await page.locator('.hash-span#contact').scrollIntoViewIfNeeded()
+  // Resolve the canvas index inside the poll: canvases start at 300x150 before R3F sizes them.
+  await expect.poll(async () => (await sampleCanvas(page, await earthIndex(page))).ink, { timeout: 15000 }).toBeGreaterThan(100)
   const index = await earthIndex(page)
-  await expect.poll(async () => (await sampleCanvas(page, index)).ink, { timeout: 15000 }).toBeGreaterThan(100)
   await page.emulateMedia({ reducedMotion: 'no-preference' })
   const earthFrames = async () => motion(page, () => sampleCanvas(page, index), 3, 350)
   await expect.poll(async () => new Set((await earthFrames()).map((f) => f.hash)).size, { timeout: 15000 }).toBeGreaterThan(1)

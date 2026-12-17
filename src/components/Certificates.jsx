@@ -1,4 +1,4 @@
-import { Tilt } from "react-tilt"
+﻿import { Tilt } from "./Tilt"
 import { usePrefersReducedMotion } from "../utils/usePrefersReducedMotion"
 import { motion } from "framer-motion"
 import { styles } from "../styles"
@@ -35,7 +35,7 @@ const CertificateCard = ({ index, name, issuer, date, description, tags, image, 
               onClick={() => window.open(credential_link, "_blank", "noopener,noreferrer")}
               className="black-gradient w-10 h-10 rounded-full justify-center flex items-center cursor-pointer"
             >
-              <span className="text-white text-[16px] font-bold">🔗</span>
+              <span className="text-white text-[16px] font-bold">ðŸ”—</span>
             </div>
           </div>
         </div>
@@ -63,7 +63,7 @@ const CertificateCard = ({ index, name, issuer, date, description, tags, image, 
             rel="noopener noreferrer"
             className="text-[#915eff] text-[14px] underline hover:text-white transition-colors"
           >
-            View Credential →
+            View Credential â†’
           </a>
         </div>
       </Tilt>
