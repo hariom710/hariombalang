@@ -1,4 +1,4 @@
-import React, { Suspense, useMemo, useEffect } from 'react'
+import { Suspense, useMemo, useEffect } from 'react'
 import { Canvas, useThree } from "@react-three/fiber"
 import { usePrefersReducedMotion } from "../../utils/usePrefersReducedMotion"
 import { Decal,Float,OrbitControls,Preload,useTexture } from "@react-three/drei"

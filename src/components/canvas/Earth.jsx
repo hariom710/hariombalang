@@ -1,4 +1,4 @@
-import React, { Suspense } from "react";
+import { Suspense } from "react";
 import { Canvas } from "@react-three/fiber";
 import { usePrefersReducedMotion } from "../../utils/usePrefersReducedMotion";
 import { OrbitControls, Preload, useGLTF } from "@react-three/drei";

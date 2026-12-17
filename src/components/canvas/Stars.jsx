@@ -1,4 +1,4 @@
-import {useState,Suspense,useRef,useMemo} from 'react'
+import {Suspense,useRef,useMemo} from 'react'
 import { Canvas,useFrame } from '@react-three/fiber'
 import { usePrefersReducedMotion } from '../../utils/usePrefersReducedMotion'
 import {Points ,PointMaterial,Preload} from '@react-three/drei'

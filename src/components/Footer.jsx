@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { SectionWrapper } from '../hoc';
 import { FaFacebook, FaTwitter, FaInstagram, FaLinkedin, FaGithub } from 'react-icons/fa';
 

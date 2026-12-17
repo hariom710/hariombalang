@@ -4,7 +4,7 @@ import { motion } from "framer-motion"
 import { styles } from "../styles"
 import { SectionWrapper } from "../hoc"
 import { certificates } from "../constants"
-import { fadeIn, textVariant } from "../utils/motion"
+import { fadeIn } from "../utils/motion"
 
 const CertificateCard = ({ index, name, issuer, date, description, tags, image, credential_link }) => {
   const reduceMotion = usePrefersReducedMotion()

@@ -1,4 +1,4 @@
-﻿import { backIn, motion } from "framer-motion"
+﻿import { motion } from "framer-motion"
 import { usePrefersReducedMotion } from "../utils/usePrefersReducedMotion"
 import { VerticalTimeline, VerticalTimelineElement } from "react-vertical-timeline-component"
 import { styles } from "../styles"

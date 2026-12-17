@@ -1,4 +1,3 @@
-/* global process */
 import { test, expect } from '@playwright/test'
 import { spawn } from 'node:child_process'
 
