@@ -91,3 +91,8 @@ Scripted resize sequences (`1280→390→1280`, repeated), context-count before/
 ## Additional cases
 
 Test each breakpoint ±1px, intermediate widths, short heights, portrait/landscape, DPR 1/2/3 where available, touch/mouse/keyboard, real Chrome zoom 80/90/100/110/125/150/200%, DevTools switching and repeated desktop/mobile transitions. Verify scroll/form/menu state, canvas aspect, animation continuity and context lifecycle. Inspect actual overflow and intentional decorative clipping separately. Capture screenshot and runtime trace per failure. R01–R19 were executed in Phase 00B (see execution summary above); zoom and some additional cases remain `NOT TESTED`/`BLOCKED`. Earlier screenshot/Lighthouse permission failures were revalidated as PASS and are no longer blockers.
+
+Phase 05F-B integration: R01–R19 were re-executed against the active React 19 production build (port 4186) with
+zero new horizontal overflow, navbar overlap, clipped graphics, missing balls or blank sections. Live desktop/mobile
+resizing (T044), navbar-overlap width sweep (T039) and mobile 13-ball rendering (C02/T059) also pass. Native browser
+zoom and physical-device verification remain NOT TESTED.

@@ -98,3 +98,9 @@ Use production preview, same browser/hardware, viewport, DPR, network and CPU pr
 ## Acceptance
 
 Record metric, baseline, candidate, delta, conditions, evidence and decision. Require no unexplained regressions, preserve A01–A31 and original assets. Targets are aspirational, not permission to disable graphics.
+
+Phase 05F-B clean re-measurement (3 runs, loopback, 1280x720, DPR 1, normal motion): FCP median 596 ms
+(raw 516/596/852), CLS 0, long tasks/TBT 0, 86 requests, ~20.36 MB transferred, 16 canvases / 16 WebGL contexts,
+sampled heap 37 MB. Comparable to the verified candidate (584 ms) and baseline (724 ms); no improvement claimed.
+LCP unavailable in this harness. Optimization priorities for Phases 06–09 are recorded in
+`docs/Reports/Phase_05FB_Evidence/performance-handoff.md`.

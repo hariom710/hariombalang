@@ -54,3 +54,5 @@ Preserve every existing animation, feature, original asset and file; no deletion
 ## Change control
 
 Record date, exact owner instruction, affected requirements, phase, impact and superseded decision. Do not treat a recommendation as approval. Do not repeatedly ask for routine decisions already authorized. Explicit deployment and deletion restrictions remain in force.
+
+| OD-14 | Phase 05F-B integration | Authorized by explicit phase instruction (2026-12-17) | Integrate the exact verified Phase 05F-A-R2 candidate into active `main`; compatible dependency modernization under OD-13; no new animation, asset, deployment or hosting permission. Documentation and evidence commits with normal fast-forward push authorized under OD-10. AGENTS.md and OD-01…OD-13 unchanged. |

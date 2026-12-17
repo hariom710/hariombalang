@@ -94,3 +94,9 @@ Status fields: **Provenance** = V (source-confirmed at baseline), H (historical,
 ## Corrections and lifecycle
 
 Provenance V/H/P labels are retained for historical tracking; Phase 00B added independently measured evidence to FE-I-01/02/03/08/18 and created FE-I-27…29. FE-I-03 records an **observed** 16/8 WebGL2 context count, not a verified hardware limit. FE-I-28 is an overall layout FAIL at 2560 px despite zero page-level overflow. FE-I-18 distinguishes intentional renderer disposal from unexpected context loss. FE-I-01 repair requires density confirmation. FE-I-05 domain decision is closed; implementation remains open. FE-I-10 needs owner verification of intended Work/Projects anchors. Native zoom, DPR, frame-time and physical-device limitations remain preserved. 17 issues remain open or retained by policy (FE-I-20); FE-I-27/28/29/30 were resolved in Phase 03A, FE-I-01/02 in Phase 03B, FE-I-08/23/24/31/32 in Phase 03D, and FE-I-18/33/34/36 in Phase 03E with runtime evidence. FE-I-35 was investigated and not reproduced. No other fix is claimed. FE-I-31/32 were added from Phase 02D Lighthouse evidence (contrast, main landmark) and FE-I-24 was updated with the confirmed link-name failure. Record owner, reproduction, commit, test ID, evidence and closure reason. Add new issues without renumbering existing IDs.
+
+Phase 05F-B active-app closure evidence: three/gainmap peer mismatch (three 0.180.0, npm ls valid), BatchedMesh
+build warning (absent), React #525 nested React 18 (0 nested copies), Loader `removeChild` page error
+(stable drei Html portal; T041 zero unexpected entries), react-tilt peer conflict (local Tilt.jsx), timeline
+risky `postinstall` (v4.0.0 has none), SBOM tree failure (474 components generated). Remaining 7 moderate
+development advisories and the lint backlog are carried into Phase 05H/05I; no claim of complete security.

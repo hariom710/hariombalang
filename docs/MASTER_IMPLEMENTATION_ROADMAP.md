@@ -90,3 +90,8 @@ Frontend phase IDs (FE-xx) are a **sub-plan** and do not replace overall phase n
 ## Dependencies and reporting
 
 Use ISSUE_REGISTER, TEST_CASE_REGISTER and IMPLEMENTATION_PROGRESS for traceability. Consult specialist specifications for each phase. Record phase scope, files, test evidence, risks, unresolved decisions, and next action. No dates or completion percentages are guaranteed.
+
+Phase 05F-B completed: verified React 19 / modern graphics candidate integrated into active `main`; 117 tests
+pass on the active build; assets unchanged; documentation and evidence pushed. Phase 05G is now limited to
+genuinely remaining animation-library work (Framer Motion, Timeline and Tilt migrations are complete).
+Phases 05H/05I carry the lint backlog and remaining development advisories. No phase beyond 05F-B was started.

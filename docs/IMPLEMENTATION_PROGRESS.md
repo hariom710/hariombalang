@@ -37,7 +37,8 @@ Baseline main commit `a7af6ff`. Phase 01A completed 2026-12-15: read-only audit,
 | 05D | COMPLETE | react-router-dom 7.18.7; 4 advisories resolved; 15 -> 13 findings, 0 high/critical; 113 tests pass; hash navigation, history, mobile menu and animations verified |
 | 05E | COMPLETE | react/react-dom 18.3.1; no deprecated APIs or dev warnings; 113 tests pass; React 19 readiness and 05F-A PoC plan ready; no React 19 install |
 | 05F-A-R2 | COMPLETE WITH LIMITATIONS | Isolated React 19.3.1 + three 0.180.0 + R3F 9.8.2 + drei 10.7.9 candidate installs/builds/runs; gainmap peer and BatchedMesh warning resolved; timeline 4.0.0 removes nested React 18; local Tilt and stable Html portal fix console errors; 19 unit + 98 browser tests pass; audit 7 moderate/0 prod; active app unchanged; owner visual review pending |
-| 05F-05I | PENDING | Graphics, animation libraries, remaining tools; 05F-B integration requires owner review |
+| 05F-B | COMPLETE WITH LIMITATIONS | Verified React 19.3.1 / three 0.180.0 / R3F 9.8.2 / drei 10.7.9 / Framer Motion 12.43.0 / Timeline 4.0.0 / local Tilt integrated into active main; npm ci PASS, build PASS, 117 tests pass, 112 assets identical, 0 nested React 18, audit 7 moderate/0 prod, SBOM 474 components; README.md owner edit preserved; cross-browser/hosting/LCP NOT TESTED |
+| 05F-05I | PENDING | 05G scope now limited to genuinely remaining animation libraries; 05H/05I carry lint and development advisories |
 | 06 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 07 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 08 | NOT STARTED | See master roadmap; authorization and prior gates required |

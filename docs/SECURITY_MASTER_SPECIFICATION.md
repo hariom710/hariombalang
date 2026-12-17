@@ -29,3 +29,7 @@ Re-run audit and record before/after advisory IDs, build and regression results.
 ## Tracking
 
 FE-I-07, FE-I-13, FE-I-21 and external-link review; Phase 04/05/18. No security remediation executed in this package.
+
+Phase 05F-B active results: `npm audit --json` 7 moderate / 0 high / 0 critical; production audit 0 findings;
+CycloneDX SBOM 474 components; browser-security tests T068–T075 pass under report-only and enforced CSP against
+the integrated build. Seven development advisories remain for Phase 05H/05I; no claim of complete security.

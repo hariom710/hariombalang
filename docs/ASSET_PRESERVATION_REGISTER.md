@@ -59,3 +59,7 @@ git ls-files src/assets public | ForEach-Object { $f = Get-Item -LiteralPath $_;
 ```
 
 Compare original manifest after each phase; any missing or altered original blocks acceptance unless approved. Verify model URI resolution, texture appearance, certificate legibility and network/decode cost. Keep variants alongside originals.
+
+Phase 05F-B verification: 112 files under `public/` and `src/assets/` were SHA-256 hashed before and after the
+React 19 / graphics integration — **112 identical, 0 different, 0 missing**. No model, texture, image, SVG, font,
+resume or certificate asset was modified, deleted or replaced with a static alternative.

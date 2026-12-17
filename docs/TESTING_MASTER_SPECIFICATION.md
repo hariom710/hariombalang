@@ -120,3 +120,8 @@ Phase 05A is research only. It defines migration testing gates for 05B–05I: pe
 ## Gate policy
 
 Use TEST_CASE_REGISTER, RESPONSIVE_TEST_REGISTER and ANIMATION_PRESERVATION_REGISTER. PASS requires executed evidence; FAIL is observed mismatch; BLOCKED is an identified obstacle; NOT TESTED is unexecuted; NOT APPLICABLE needs justification. Known baseline defects remain visible, not suppressed. Do not update snapshots simply to conceal regression. CI must not deploy production. Require all mandatory cases before release.
+
+Phase 05F-B: 117 tests (19 unit + 98 browser) executed against the active production build on port 4186 via a
+temporary config; permanent Playwright config unchanged. Three timing-only test corrections were integrated from
+the verified candidate (Earth index polling in T055/T060, A25 GLTF readiness) with assertions unchanged, plus
+four new regression tests C01–C04. No test was deleted or skipped.

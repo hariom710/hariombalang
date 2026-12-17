@@ -226,3 +226,7 @@ Do **not** invent latest version numbers. Do **not** remove animation libraries 
 ## Implementation gates
 
 Inventory mount/unmount and event ownership; profile React commits before memoizing. Prototype shared renderer separately, checking scissor bounds, camera aspect, pointer routing, stacking and independent scene clocks. Compare A25–A28 under identical inputs. Test context loss/recovery and repeated resizing. Keep original implementation if parity fails; no file deletion. Validate production build, full regression and resource cleanup after each dependency group.
+
+Phase 05F-B state: active architecture is React 19.3.1 / R3F 9.8.2 / drei 10.7.9 / three 0.180.0 with the original
+16 Canvas components unchanged. Local `Tilt.jsx` replaces react-tilt; `Loader.jsx` uses a stable drei Html portal.
+Shared rendering, canvas consolidation and renderer reuse remain unimplemented Phase 07 work.

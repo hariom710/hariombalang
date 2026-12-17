@@ -115,3 +115,13 @@ Phase 05B+05C parity note: after the Vite/Vitest toolchain migration, runtime ev
 | A29 | Pending | Pending | NOT TESTED | — |
 | A30 | Pending | Pending | NOT TESTED | — |
 | A31 | Pending | Pending | NOT TESTED | — |
+
+## Phase 05F-B integration note (2026-12-17)
+
+The React 19 / modern graphics migration was integrated into active `main` from the verified Phase 05F-A-R2
+candidate. All 31 registered families remain implemented; no animation was removed, replaced with a static
+alternative, slowed or restricted on mobile. Active-build runtime evidence: Earth automatic rotation and live
+motion transitions (T055/T060), all 13 desktop and mobile balls (T056/T059/C01/C02), Stars motion (TA28),
+timeline travelling light (T057), typewriter (T058), Tilt (A23/C03/C04), WebGL recovery (T045), and console
+classification with zero unexpected entries (T041). Previously PARTIAL families A04/A06/A22/A24/A25 remain
+PARTIAL; passing the regression suite is not treated as full runtime proof for those families.

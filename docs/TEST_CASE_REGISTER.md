@@ -287,3 +287,15 @@ No new automated browser tests were added in Phase 02D; results are stored as ba
 | TA29 | Animation A29 | Preserve behavior per animation register | NOT TESTED |
 | TA30 | Animation A30 | Preserve behavior per animation register | NOT TESTED |
 | TA31 | Animation A31 | Preserve behavior per animation register | NOT TESTED |
+
+### Phase 05F-B execution summary (integrated React 19 build)
+
+Full suite executed against the active repository production build at `http://localhost:4186/`
+(bundle `index-BK7Gb2Q1.js`): 19 unit/component tests + 98 browser tests = 117 PASS, 0 expected/unexpected
+failures, 0 skipped. T041 console classification PASS with 0 unexpected entries; T045 WebGL recovery PASS;
+T055/T060 Earth rotation and live preference PASS; T056/T059 + C01/C02 all 26 individual ball checks PASS;
+T057 timeline light PASS; R01–R19 responsive PASS; T068–T075 browser security PASS.
+
+New permanent test IDs introduced in Phase 05F-A-R2 and retained here: C01 (13 desktop balls individually),
+C02 (13 mobile balls), C03 (Tilt tracking/reset), C04 (Tilt reduced motion). These remain candidate IDs until
+owner-approved renumbering; traceability is recorded in `docs/Reports/Phase_05FB_Evidence/integration-evidence.md`.
