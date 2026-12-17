@@ -1,0 +1,70 @@
+{
+  "phase": "05F-A-R2",
+  "strategy": "G3 - full modern graphics ecosystem",
+  "candidate_preview": "http://localhost:4174/",
+  "baseline_preview": "http://localhost:4173/",
+  "versions": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.180.0",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/drei": "10.7.9",
+    "maath": "0.10.8",
+    "framer-motion": "12.43.0",
+    "react-vertical-timeline-component": "4.0.0",
+    "react-intersection-observer": "9.16.0",
+    "three-mesh-bvh": "0.8.3",
+    "@monogrid/gainmap-js": "3.7.5",
+    "react-tilt": "REMOVED - replaced by local src/components/Tilt.jsx",
+    "prop-types": "15.8.1 (declared; used by local Tilt)"
+  },
+  "peer_dependencies": {
+    "@monogrid/gainmap-js@3.7.5": { "three": ">= 0.159.0", "satisfied_by": "0.180.0", "result": "RESOLVED" },
+    "@react-three/drei@10.7.9": { "react": "^19", "react-dom": "^19", "three": ">=0.159", "@react-three/fiber": "^9.0.0", "result": "SATISFIED" },
+    "@react-three/fiber@9.8.2": { "react": ">=19 <19.4", "react-dom": ">=19 <19.4", "three": ">=0.156", "result": "SATISFIED" },
+    "react-vertical-timeline-component@4.0.0": { "react": "^16.8.6 || ^17 || ^18 || ^19", "result": "SATISFIED" },
+    "react-intersection-observer@9.16.0": { "react": "^17 || ^18 || ^19", "result": "SATISFIED" }
+  },
+  "resolution_evidence": {
+    "npm_install_exit": 0,
+    "npm_ls_exit": 0,
+    "nested_react_18": "NONE (npm ls react shows only 19.3.1)",
+    "react_tilt_in_lockfile": false,
+    "gainmap_peer_mismatch": "RESOLVED - three upgraded from 0.155.0 to 0.180.0",
+    "batchedmesh_warning": "RESOLVED - no IMPORT_IS_UNDEFINED warning in candidate build",
+    "clock_deprecation_warning": "AVOIDED - three 0.180.0 predates r183 Clock deprecation",
+    "pcfsoft_shadow_warning": "AVOIDED - three 0.180.0 predates r186 PCFSoftShadowMap removal warning"
+  },
+  "source_compatibility": [
+    {
+      "file": "src/components/Tilt.jsx",
+      "reason": "react-tilt has no React 19 peer; local behavior-preserving replacement",
+      "preserved": "max 45deg, scale 1, 450ms transition, perspective(1000px), pointer tracking, reset on leave"
+    },
+    {
+      "file": "src/components/About.jsx, Certificates.jsx, Experience.jsx, Works.jsx",
+      "reason": "Tilt import switched from react-tilt to local ./Tilt",
+      "preserved": "same component API and options"
+    },
+    {
+      "file": "src/components/Loader.jsx",
+      "reason": "drei Html target changed after onCreated under React 19, causing a root unmount during commit and a duplicate removeChild",
+      "preserved": "stable portal target; identical loader markup, progress text and appearance"
+    },
+    {
+      "file": "tests/e2e/animation-restoration.spec.js",
+      "reason": "Earth canvas index was read before R3F sized canvases (300x150 default), yielding -1",
+      "preserved": "identical assertions; index resolution moved inside the poll"
+    },
+    {
+      "file": "tests/e2e/animations.spec.js",
+      "reason": "A25 drag baseline could be captured before the computer GLTF scene replaced its loader",
+      "preserved": "identical before != after assertion; wait added after scroll"
+    },
+    {
+      "file": "tests/e2e/candidate-compat.spec.js",
+      "reason": "new regression tests",
+      "preserved": "all 13 balls individually (desktop+mobile), Tilt tracking/reset/reduced-motion"
+    }
+  ]
+}

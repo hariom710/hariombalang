@@ -1,0 +1,351 @@
+﻿
+diff --git "a/D:\\projets\\hariombalang\\src\\components\\About.jsx" "b/C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase05fa\\src\\components\\About.jsx"
+index 19abda2..400d7a9 100644
+--- "a/D:\\projets\\hariombalang\\src\\components\\About.jsx"
++++ "b/C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase05fa\\src\\components\\About.jsx"
+@@ -1,5 +1,5 @@
+-import React, { useState } from 'react'
+-import { Tilt } from 'react-tilt'
++∩╗┐import React, { useState } from 'react'
++import { Tilt } from "./Tilt"
+ import {motion} from'framer-motion'
+ import { styles } from '../styles'
+ import { services } from '../constants'
+@@ -11,9 +11,9 @@ const education = [
+     degree: "Bachelor of Technology (B.Tech)",
+     field: "Computer Technology",
+     institution: "Yeshwantrao Chavan College of Engineering (YCCE), Nagpur",
+-    year: "2022 ΓÇô 2026",
++    year: "2022 ├óΓé¼ΓÇ£ 2026",
+     score: "CGPA: 8.05 / 10",
+-    icon: "≡ƒÄô",
++    icon: "├░┼╕┼╜ΓÇ£",
+     color: "from-[#4285F4] to-[#34A853]",
+     glowColor: "#4285F4",
+     highlights: ["Computer Technology", "RTMNU University"],
+@@ -22,9 +22,9 @@ const education = [
+     degree: "Higher Secondary Certificate (HSC)",
+     field: "PCM + Computer Science",
+     institution: "Jawahar Navodaya Vidyalaya, Washim",
+-    year: "2019 ΓÇô 2021",
++    year: "2019 ├óΓé¼ΓÇ£ 2021",
+     score: "88%",
+-    icon: "≡ƒôÿ",
++    icon: "├░┼╕ΓÇ£╦£",
+     color: "from-[#EA4335] to-[#FBBC05]",
+     glowColor: "#EA4335",
+     highlights: ["PCM + Computer Science", "CBSE Board"],
+@@ -35,7 +35,7 @@ const education = [
+     institution: "Jawahar Navodaya Vidyalaya, Washim",
+     year: "2019",
+     score: "94.00%",
+-    icon: "≡ƒôù",
++    icon: "├░┼╕ΓÇ£ΓÇö",
+     color: "from-[#FBBC05] to-[#34A853]",
+     glowColor: "#34A853",
+     highlights: ["All Subjects", "CBSE Board"],
+@@ -150,7 +150,7 @@ const EducationCard = ({ edu, index }) => {
+                 viewport={{ once: true }}
+                 transition={{ delay: 0.4 + index * 0.2 }}
+               >
+-                ≡ƒÅ½ {edu.institution}
++                ├░┼╕┬Å┬½ {edu.institution}
+               </motion.p>
+ 
+               <div className="flex flex-wrap items-center justify-between">
+@@ -176,7 +176,7 @@ const EducationCard = ({ edu, index }) => {
+                   viewport={{ once: true }}
+                   transition={{ delay: 0.6 + index * 0.2 }}
+                 >
+-                  ≡ƒôà {edu.year}
++                  ├░┼╕ΓÇ£ΓÇª {edu.year}
+                 </motion.span>
+               </div>
+             </div>
+@@ -257,7 +257,7 @@ const About = () => {
+     transition={{ duration: 1, delay: 0.1 }}
+     className="mt-4 text-secondary text-[16px] max-w-3xl leading-[26px] mb-12"
+   >
+-    My academic journey from Jawahar Navodaya Vidyalaya, Washim to Yeshwantrao Chavan College of Engineering, Nagpur ΓÇö building a strong foundation in technology and computer science.
++    My academic journey from Jawahar Navodaya Vidyalaya, Washim to Yeshwantrao Chavan College of Engineering, Nagpur ├óΓé¼ΓÇ¥ building a strong foundation in technology and computer science.
+   </motion.p>
+ 
+   <div className="flex flex-col gap-10">
+@@ -282,7 +282,7 @@ const About = () => {
+         transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
+       />
+       <span className="relative text-sm text-gray-300 font-medium" style={{ WebkitTextFillColor: 'initial' }}>
+-        ≡ƒÄ» Continuously learning & growing
++        ├░┼╕┼╜┬» Continuously learning & growing
+       </span>
+     </div>
+   </motion.div>
+diff --git "a/D:\\projets\\hariombalang\\src\\components\\Certificates.jsx" "b/C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase05fa\\src\\components\\Certificates.jsx"
+index 0c7788e..fcdf15e 100644
+--- "a/D:\\projets\\hariombalang\\src\\components\\Certificates.jsx"
++++ "b/C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase05fa\\src\\components\\Certificates.jsx"
+@@ -1,4 +1,4 @@
+-import { Tilt } from "react-tilt"
++∩╗┐import { Tilt } from "./Tilt"
+ import { usePrefersReducedMotion } from "../utils/usePrefersReducedMotion"
+ import { motion } from "framer-motion"
+ import { styles } from "../styles"
+@@ -35,7 +35,7 @@ const CertificateCard = ({ index, name, issuer, date, description, tags, image,
+               onClick={() => window.open(credential_link, "_blank", "noopener,noreferrer")}
+               className="black-gradient w-10 h-10 rounded-full justify-center flex items-center cursor-pointer"
+             >
+-              <span className="text-white text-[16px] font-bold">≡ƒöù</span>
++              <span className="text-white text-[16px] font-bold">├░┼╕ΓÇ¥ΓÇö</span>
+             </div>
+           </div>
+         </div>
+@@ -63,7 +63,7 @@ const CertificateCard = ({ index, name, issuer, date, description, tags, image,
+             rel="noopener noreferrer"
+             className="text-[#915eff] text-[14px] underline hover:text-white transition-colors"
+           >
+-            View Credential ΓåÆ
++            View Credential ├óΓÇáΓÇÖ
+           </a>
+         </div>
+       </Tilt>
+diff --git "a/D:\\projets\\hariombalang\\src\\components\\Experience.jsx" "b/C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase05fa\\src\\components\\Experience.jsx"
+index b73e756..3e099d6 100644
+--- "a/D:\\projets\\hariombalang\\src\\components\\Experience.jsx"
++++ "b/C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase05fa\\src\\components\\Experience.jsx"
+@@ -1,4 +1,4 @@
+-import { backIn, motion } from "framer-motion"
++∩╗┐import { backIn, motion } from "framer-motion"
+ import { usePrefersReducedMotion } from "../utils/usePrefersReducedMotion"
+ import { VerticalTimeline, VerticalTimelineElement } from "react-vertical-timeline-component"
+ import { styles } from "../styles"
+@@ -6,7 +6,7 @@ import { experiences } from "../constants"
+ import { SectionWrapper } from "../hoc"
+ import { textVariant } from "../utils/motion"
+ import 'react-vertical-timeline-component/style.min.css'
+-import { Tilt } from "react-tilt"
++import { Tilt } from "./Tilt"
+ 
+ const ExperienceCard =({experience})=>{
+   return (
+diff --git "a/D:\\projets\\hariombalang\\src\\components\\Works.jsx" "b/C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase05fa\\src\\components\\Works.jsx"
+index 9055f46..97e161f 100644
+--- "a/D:\\projets\\hariombalang\\src\\components\\Works.jsx"
++++ "b/C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase05fa\\src\\components\\Works.jsx"
+@@ -1,4 +1,4 @@
+-import { Tilt } from "react-tilt"
++∩╗┐import { Tilt } from "./Tilt"
+ import { usePrefersReducedMotion } from "../utils/usePrefersReducedMotion"
+ import { motion } from 'framer-motion'
+ import { styles } from "../styles"
+@@ -35,7 +35,7 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link,
+           <div className="absolute inset-0 flex justify-end m-3 card-img_hover gap-2">
+             {live_demo_link && (
+               <div onClick={() => window.open(live_demo_link, "_blank", "noopener,noreferrer")} className="bg-[#915eff] w-10 h-10 rounded-full justify-center flex items-center cursor-pointer hover:bg-[#7a4ad4] transition-colors">
+-                <span className="text-white text-[18px]">≡ƒîÉ</span>
++                <span className="text-white text-[18px]">├░┼╕┼Æ┬É</span>
+               </div>
+             )}
+             <div onClick={() => window.open(source_code_link, "_blank", "noopener,noreferrer")} className="black-gradient w-10 h-10 rounded-full justify-center flex items-center cursor-pointer">
+diff --git "a/D:\\projets\\hariombalang\\src\\components\\Loader.jsx" "b/C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase05fa\\src\\components\\Loader.jsx"
+index 00741c6..38354b1 100644
+--- "a/D:\\projets\\hariombalang\\src\\components\\Loader.jsx"
++++ "b/C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase05fa\\src\\components\\Loader.jsx"
+@@ -1,11 +1,17 @@
++import { useMemo } from 'react'
++import { useThree } from '@react-three/fiber'
+ import { Html, useProgress } from "@react-three/drei";
+ 
+ const CanvasLoader = () => {
+   const { progress } = useProgress();
++  const gl = useThree((state) => state.gl);
++  // Stable portal keeps drei's Html root from unmounting during React 19 commit.
++  const portal = useMemo(() => ({ current: gl.domElement.parentNode }), [gl]);
+   return (
+     <Html
+       as='div'
+       center
++      portal={portal}
+       style={{
+         display: "flex",
+         justifyContent: "center",
+warning: in the working copy of 'b/src\components\Tilt.jsx', LF will be replaced by CRLF the next time Git touches it
+diff --git "a/D:\\projets\\hariombalang\\docs\\Reports\\Phase_05FA_Evidence\\_empty_0b8e34" "b/C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase05fa\\src\\components\\Tilt.jsx"
+index 8b13789..cd84a34 100644
+--- "a/D:\\projets\\hariombalang\\docs\\Reports\\Phase_05FA_Evidence\\_empty_0b8e34"
++++ "b/C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase05fa\\src\\components\\Tilt.jsx"
+@@ -1 +1,44 @@
++import { useRef } from 'react'
++import PropTypes from 'prop-types'
+ 
++// Behavior-preserving local replacement for react-tilt (which has no React 19 peer).
++// Preserves max angle, hover scale and transition speed used by portfolio cards.
++Tilt.propTypes = {
++  options: PropTypes.shape({ max: PropTypes.number, scale: PropTypes.number, speed: PropTypes.number }),
++  className: PropTypes.string,
++  style: PropTypes.object,
++  children: PropTypes.node,
++}
++
++export function Tilt({ options = {}, className = '', style, children, ...rest }) {
++  const ref = useRef(null)
++  const { max = 45, scale = 1, speed = 450 } = options
++
++  const apply = (rx, ry) => {
++    if (!ref.current) return
++    ref.current.style.transform = `perspective(1000px) rotateX(${rx}deg) rotateY(${ry}deg) scale3d(${scale},${scale},${scale})`
++  }
++
++  const handleMove = (event) => {
++    if (!max || !ref.current) return
++    const rect = ref.current.getBoundingClientRect()
++    const px = (event.clientX - rect.left) / rect.width - 0.5
++    const py = (event.clientY - rect.top) / rect.height - 0.5
++    apply(-py * max * 2, px * max * 2)
++  }
++
++  const handleLeave = () => apply(0, 0)
++
++  return (
++    <div
++      ref={ref}
++      className={className}
++      style={{ transition: `transform ${speed}ms`, transformStyle: 'preserve-3d', ...style }}
++      onMouseMove={handleMove}
++      onMouseLeave={handleLeave}
++      {...rest}
++    >
++      {children}
++    </div>
++  )
++}
+warning: in the working copy of 'a/tests\e2e\animation-restoration.spec.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'b/tests\e2e\animation-restoration.spec.js', LF will be replaced by CRLF the next time Git touches it
+diff --git "a/D:\\projets\\hariombalang\\tests\\e2e\\animation-restoration.spec.js" "b/C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase05fa\\tests\\e2e\\animation-restoration.spec.js"
+index 022e363..2dd84e6 100644
+--- "a/D:\\projets\\hariombalang\\tests\\e2e\\animation-restoration.spec.js"
++++ "b/C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase05fa\\tests\\e2e\\animation-restoration.spec.js"
+@@ -37,9 +37,10 @@ const earthIndex = (page) => page.evaluate(() => {
+ test('T055 Earth rotates automatically without input under normal motion', async ({ page }) => {
+   await page.goto('/')
+   await page.locator('.hash-span#contact').scrollIntoViewIfNeeded()
++  // Resolve the canvas index inside the poll: canvases start at 300x150 before R3F sizes them.
++  await expect.poll(async () => (await sampleCanvas(page, await earthIndex(page))).ink, { timeout: 15000 }).toBeGreaterThan(100)
+   const index = await earthIndex(page)
+   expect(index).toBeGreaterThanOrEqual(0)
+-  await expect.poll(async () => (await sampleCanvas(page, index)).ink, { timeout: 15000 }).toBeGreaterThan(100)
+   const frames = await motion(page, () => sampleCanvas(page, index))
+   expect(new Set(frames.map((f) => f.hash)).size).toBeGreaterThan(1)
+ })
+@@ -101,8 +102,9 @@ test('T060 live motion preference changes resume and pause 3D motion without rel
+   await page.emulateMedia({ reducedMotion: 'reduce' })
+   await page.goto('/')
+   await page.locator('.hash-span#contact').scrollIntoViewIfNeeded()
++  // Resolve the canvas index inside the poll: canvases start at 300x150 before R3F sizes them.
++  await expect.poll(async () => (await sampleCanvas(page, await earthIndex(page))).ink, { timeout: 15000 }).toBeGreaterThan(100)
+   const index = await earthIndex(page)
+-  await expect.poll(async () => (await sampleCanvas(page, index)).ink, { timeout: 15000 }).toBeGreaterThan(100)
+   await page.emulateMedia({ reducedMotion: 'no-preference' })
+   const earthFrames = async () => motion(page, () => sampleCanvas(page, index), 3, 350)
+   await expect.poll(async () => new Set((await earthFrames()).map((f) => f.hash)).size, { timeout: 15000 }).toBeGreaterThan(1)
+warning: in the working copy of 'a/tests\e2e\animations.spec.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'b/tests\e2e\animations.spec.js', LF will be replaced by CRLF the next time Git touches it
+diff --git "a/D:\\projets\\hariombalang\\tests\\e2e\\animations.spec.js" "b/C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase05fa\\tests\\e2e\\animations.spec.js"
+index bd9216b..4a9f540 100644
+--- "a/D:\\projets\\hariombalang\\tests\\e2e\\animations.spec.js"
++++ "b/C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase05fa\\tests\\e2e\\animations.spec.js"
+@@ -63,6 +63,8 @@ test('A25 computer scene renders and responds to drag', async ({ page }) => {
+   await stable(page)
+   const canvas = page.locator('canvas').first()
+   await canvas.scrollIntoViewIfNeeded()
++  // Wait for the GLTF scene to replace the loader before sampling the drag baseline.
++  await page.waitForTimeout(1500)
+   const before = await pixelHash(page, 'canvas', 0)
+   const box = await canvas.boundingBox()
+   await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2)
+warning: in the working copy of 'b/tests\e2e\candidate-compat.spec.js', LF will be replaced by CRLF the next time Git touches it
+diff --git "a/D:\\projets\\hariombalang\\docs\\Reports\\Phase_05FA_Evidence\\_empty_e62396" "b/C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase05fa\\tests\\e2e\\candidate-compat.spec.js"
+index 8b13789..cfd87bd 100644
+--- "a/D:\\projets\\hariombalang\\docs\\Reports\\Phase_05FA_Evidence\\_empty_e62396"
++++ "b/C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase05fa\\tests\\e2e\\candidate-compat.spec.js"
+@@ -1 +1,81 @@
++import { test, expect } from '@playwright/test'
+ 
++const ballSelector = '.hash-span#tech ~ div canvas'
++const readCanvas = (locator, size = 32) => locator.evaluate((c, size) => {
++  const scratch = document.createElement('canvas')
++  scratch.width = size
++  scratch.height = size
++  const ctx = scratch.getContext('2d')
++  ctx.drawImage(c, 0, 0, size, size)
++  const d = ctx.getImageData(0, 0, size, size).data
++  let hash = 0
++  let ink = 0
++  for (let p = 0; p < d.length; p += 4) {
++    hash = (hash * 31 + d[p] + d[p + 1] * 3 + d[p + 2] * 7) | 0
++    if (d[p] + d[p + 1] + d[p + 2] > 40) ink += 1
++  }
++  return { hash, ink }
++}, size)
++
++test('C01 all 13 technology balls are individually visible and animated (desktop)', async ({ page }) => {
++  await page.goto('/')
++  await page.locator('.hash-span#tech').scrollIntoViewIfNeeded()
++  await expect.poll(async () => page.locator(ballSelector).count(), { timeout: 15000 }).toBe(13)
++  for (let i = 0; i < 13; i += 1) {
++    const canvas = page.locator(ballSelector).nth(i)
++    await expect.poll(async () => (await readCanvas(canvas)).ink, { timeout: 15000 }).toBeGreaterThan(40)
++    const frames = []
++    for (let s = 0; s < 3; s += 1) {
++      frames.push((await readCanvas(canvas)).hash)
++      await page.waitForTimeout(400)
++    }
++    expect(new Set(frames).size, `ball ${i} should change frames`).toBeGreaterThan(1)
++  }
++})
++
++test('C02 all 13 technology balls render on mobile width', async ({ page }) => {
++  await page.setViewportSize({ width: 390, height: 844 })
++  await page.goto('/')
++  await page.locator('.hash-span#tech').scrollIntoViewIfNeeded()
++  await expect.poll(async () => page.locator(ballSelector).count(), { timeout: 15000 }).toBe(13)
++  for (let i = 0; i < 13; i += 1) {
++    const canvas = page.locator(ballSelector).nth(i)
++    // Mobile balls start at the default 300x150 until R3F sizes and renders them.
++    await expect.poll(async () => (await readCanvas(canvas, 24)).ink, { timeout: 15000 }).toBeGreaterThan(10)
++  }
++})
++
++test('C03 Tilt replacement preserves pointer tracking and reset', async ({ page }) => {
++  await page.goto('/')
++  await page.locator('.hash-span#about').scrollIntoViewIfNeeded()
++  const tilt = page.locator('.hash-span#about ~ div div[style*="preserve-3d"]').first()
++  await expect(tilt).toHaveCount(1)
++  await tilt.scrollIntoViewIfNeeded()
++  const before = await tilt.evaluate((el) => el.style.transform)
++  const box = await tilt.boundingBox()
++  await page.mouse.move(box.x + box.width * 0.25, box.y + box.height * 0.25)
++  await page.waitForTimeout(100)
++  const moved = await tilt.evaluate((el) => el.style.transform)
++  expect(moved).not.toBe(before)
++  expect(moved).toContain('rotateX')
++  expect(moved).toContain('scale3d')
++  await page.mouse.move(0, 0)
++  await page.waitForTimeout(100)
++  const reset = await tilt.evaluate((el) => el.style.transform)
++  expect(reset).toContain('rotateX(0deg)')
++  expect(reset).toContain('rotateY(0deg)')
++})
++
++test('C04 Tilt respects reduced motion (max angle zero)', async ({ page }) => {
++  await page.emulateMedia({ reducedMotion: 'reduce' })
++  await page.goto('/')
++  await page.locator('.hash-span#work').scrollIntoViewIfNeeded()
++  const tilt = page.locator('.hash-span#work ~ div div[style*="preserve-3d"]').first()
++  await expect(tilt).toHaveCount(1)
++  await tilt.scrollIntoViewIfNeeded()
++  const box = await tilt.boundingBox()
++  await page.mouse.move(box.x + box.width * 0.2, box.y + box.height * 0.2)
++  await page.waitForTimeout(100)
++  const transform = await tilt.evaluate((el) => el.style.transform)
++  expect(transform === '' || transform.includes('rotateX(0deg)')).toBe(true)
++})
