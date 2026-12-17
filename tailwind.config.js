@@ -21,7 +21,7 @@ module.exports = {
         nav: "820px",
       },
       backgroundImage: {
-        "hero-pattern": "url('/assets/herobg.webp')",
+        "hero-pattern": "url('/src/assets/herobg.png')",
       },
       animation: {
         "spin-slow": "spin 3s linear infinite",
