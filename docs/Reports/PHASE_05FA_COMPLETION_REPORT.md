@@ -158,8 +158,10 @@ changes keep identical assertions.
 ## 48–49. Candidate artifacts and Git
 
 Artifacts: `docs/Reports/Phase_05FA_Evidence/`. Commit message for documentation:
-`docs: validate modern React and graphics ecosystem proof of concept`. Push status: see final Git status section
-below; no force push, new branch, history rewrite, release tag or deployment.
+`docs: validate modern React and graphics ecosystem proof of concept`. Commit hash:
+`a475999e56fb008f0773d6c671d23d81a525fae3`. Normal fast-forward push to `origin main` completed
+(`2fbdb25..a475999 main -> main`); local and remote HEAD both `a475999`. Working tree retains only the
+pre-existing, unstaged `README.md` owner edit. No force push, new branch, history rewrite, release tag or deployment.
 
 ## 50–53. Preview URLs and owner visual review
 
