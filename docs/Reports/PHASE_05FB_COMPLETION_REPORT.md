@@ -124,8 +124,13 @@ performance handoff, active SBOM, and integrated screenshots. Phase 05F-A-R2 evi
 
 ## 40–41. Git and deployment
 
-See final Git section. No production deployment, hosting change, DNS change, Netlify recreation, force push,
-new branch, history rewrite or release tag. No real EmailJS submissions. No private credentials staged.
+Implementation commit `eae60c6` (`feat: integrate verified React 19 and modern graphics ecosystem`, 11 files).
+Documentation commit `a52f567` (`docs: record Phase 05FB integration and verification evidence`, 24 files).
+Normal fast-forward push `f829b7d..a52f567 main -> main`; local and remote HEAD both
+`a52f567b3fb0976c9a6e943dc9fd0258a10cf369`. A small documentation amendment may follow for this record.
+Only the pre-existing `README.md` owner edit remains unstaged. No production deployment, hosting change,
+DNS change, Netlify recreation, force push, new branch, history rewrite or release tag. No real EmailJS
+submissions. Secret scan clean; no private credentials staged.
 
 ## 42. Preview and limitations
 
