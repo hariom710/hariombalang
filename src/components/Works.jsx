@@ -31,6 +31,7 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link, 
             src={image}
             alt={name}
             loading="lazy"
+            decoding="async"
             className="w-full h-full object-cover rounded-2xl " />
           <div className="absolute inset-0 flex justify-end m-3 card-img_hover gap-2">
             {live_demo_link && (
@@ -40,7 +41,7 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link, 
             )}
             <div onClick={() => window.open(source_code_link, "_blank", "noopener,noreferrer")} className="black-gradient w-10 h-10 rounded-full justify-center flex items-center cursor-pointer">
 
-              <img src={github} alt="github" className="w-3/4 h-3/4 object-contain" />
+              <img src={github} alt="github" loading="lazy" decoding="async" className="w-3/4 h-3/4 object-contain" />
 
             </div>
           </div>
