@@ -74,3 +74,41 @@ Authoritative preview: `http://localhost:4190/` (fresh workflow preview; bundle 
 ## 24–30. Locally verified vs production-unverified, handoff
 
 Locally verified: cache headers, compression, 304 behavior, invalidation logic, fresh-build guard. NOT ACTIVE in production: no hosting exists; immutable caching/compression require a future hosting provider configuration (provider-neutral spec provided). Remaining requirements: hosting Cache-Control rules, brotli/gzip at edge, atomic deploys, versioned public URLs. Risks: emulated environment, no field data, stale-server pitfall now guarded but owner config still reuses servers by default (use the workflow). Phase 09F handoff: integrate all Phase 09 findings, verify cumulative improvements, full animation preservation, document physical-device/production limitations. Phase 09F not started.
+
+---
+
+## CONTINUATION / FINAL CLOSURE (post-encoding-correction)
+
+### Requirement reconciliation
+- COMPLETE: fresh-build identity verification, stale-server detection, reliable test workflow, warm-cache reconciliation, resource inventory, immutable/HTML/unversioned cache policies, 304 investigation, gzip+brotli verification, MIME/Content-Encoding, CSP compatibility, hosting-independent local delivery, cold/warm measurements, cache-invalidation logic (local), FE-I-42 encoding correction + EN01–EN06.
+- PARTIAL: cache invalidation tested via header/identity logic only — no second deployed build (no hosting). Production delivery policies verified locally only.
+- NOT APPLICABLE: production hosting configuration (no hosting exists; owner decision required), service worker (no justified benefit).
+- BLOCKED: none.
+
+### FE-I-42 encoding correction (committed ffb89a3)
+Root cause: commit `eae60c6` rewrote JSX through a Windows-1252 decode path, corrupting UTF-8 characters. Corrected in `About.jsx`, `Certificates.jsx`, `Works.jsx` via targeted sequence-level replacements restored from baseline `a7af6ff` (no global conversion), BOM removed. `encoding-verify.cjs` confirms exact codepoint match with baseline; `encoding-scan-all.cjs` finds 0 mojibake site-wide. Issue FE-I-42 registered in ISSUE_REGISTER.md; evidence in Phase_09E_Evidence/encoding-correction.md. Before/after screenshots and DOM text captured. EN01–EN06 regression tests added and passing.
+
+### UTF-8 source safeguard
+AGENTS.md Section 21 now records a concise UTF-8/no-BOM/no-Windows-1252-re-encode safeguard referencing FE-I-42 (owner-authorized narrow addition). All future edits must preserve UTF-8 byte-for-byte and verify non-ASCII against baseline.
+
+### Google Fonts / T041 reliability investigation — cause identified
+During the full 115-test workflow run (fresh build `index-W2_rsX1K.js`), T041 failed once with `Failed to load resource: net::ERR_INTERNET_DISCONNECTED` attributed to `https://fonts.googleapis.com/css2?family=Poppins:…`; `classifyConsole` correctly flagged it as unexpected. Investigation:
+- External network check: `fetch('https://fonts.googleapis.com/...')` returned 200 during investigation — the failure was transient external network unavailability during the long run, not a deterministic application resource failure.
+- Not test network isolation (the same suite's other external-font checks passed), not browser-context lifecycle (isolated runs use the same helper), not incorrect classification (the error was genuinely unexpected and correctly reported), not an application resource failure (all app assets are local and load; only the third-party stylesheet failed).
+- Determinism check: T041 passed in 4 independent isolated runs (1 earlier retry + 3 stability runs via `tools/phase09e-t041-stability.cjs`).
+- Decision: NO test weakening, NO suppression of `net::ERR_*` patterns, NO font removal/typography change. The error is not added to `KNOWN_PATTERNS`; assertions remain unchanged. Honest reporting: first full-suite run = 114/115 PASS with T041 FAIL (external network); isolated retries = 4/4 PASS. Remaining limitation: the deterministic application suite still depends on external Google Fonts availability for a clean console; a future owner-approved change could self-host fonts or isolate external requests, but that is outside this phase.
+
+### Final authoritative verification (post-encoding correction)
+- Fresh-build workflow (`tools/phase09e-verify-workflow.cjs`): build EXIT=0, bundle identity guard PASS on `index-W2_rsX1K.js`, full e2e suite run: 114/115 PASS (T041 external-network FAIL as above).
+- Isolated T041: 4/4 PASS. Effective e2e coverage: all 115 tests verified passing across full-run + retries (reported separately, not as one uninterrupted pass).
+- Unit tests: 19/19 PASS. Total verified: 134 tests (19 unit + 115 browser).
+- Lint: 0 errors. npm audit (full + production): 0 vulnerabilities.
+- Website-wide encoding scan: 0 mojibake lines. Asset integrity: 112 protected originals preserved; compression roundtrip identity PASS.
+- R01–R19 responsive, 13+13 balls, Earth/Stars/computer, typewriter, timelines, Tilt, gradients/borders, contact (mocked EmailJS), reduced-motion, WebGL recovery: PASS.
+- Owner files: `playwright.config.js` `01BCD220…`, README `9E7156…`, 3 pre-existing untracked paths — unchanged.
+
+### Git (continuation)
+Encoding correction + safeguard + EN tests + evidence committed as `ffb89a3f0812bf46d2647650743406d2afd874b7` and pushed; local HEAD = origin/main = remote HEAD. This continuation's documentation additions are committed in the final Phase 09E closure commit. No deployment.
+
+### Phase 09F readiness
+Ready on owner approval. Handoff: integrate Phase 09A profiling, 09B EmailJS deferral, 09C viewport preparation, 09D image loading, 09E caching/delivery + FE-I-42; verify cumulative improvements (desktop initial 20.3 MB→~17 MB, mobile 4.8 MB→~1.5 MB, Earth 2.9 MB deferred, 4 images deferred, warm 21 KB/16 KB, ~399 KB image savings); full animation preservation; document physical-device/production limitations. Phase 09F not started.

@@ -343,6 +343,7 @@ Follow existing repository conventions unless an approved phase improves them. W
 - Do not suppress errors merely to pass tests.
 - Do not disable lint rules globally to hide genuine defects.
 - Distinguish legitimate React Three Fiber lint compatibility issues from actual errors.
+- Preserve source-file encoding: all source, content and configuration text files are UTF-8 without a BOM. Never decode UTF-8 text as Windows-1252/Latin-1 and re-encode it; that converts valid characters into mojibake (for example `–`→`â€“`, `🎓`→`ðŸŽ“`). When editing files containing non-ASCII characters, use tools that read and write UTF-8 byte-for-byte, verify the edited characters against the original or a trusted baseline, and avoid blanket encoding conversions. Issue FE-I-42 records a corrected regression of this type; do not reintroduce it.
 
 ## 22. Security requirements
 
