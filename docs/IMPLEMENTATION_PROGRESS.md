@@ -70,3 +70,13 @@ Phase 00B is COMPLETE WITH LIMITATIONS; screenshot/Lighthouse permission failure
 - Commit/push/deployment status and next recommended action
 
 No completion percentage is inferred from documentation creation. Update only with actual evidence.
+
+## Authoritative status addendum (Phase 10A, 2026-12-18)
+
+The phase table above is a historical baseline and is superseded by actual Git history and phase reports. Verified status through HEAD `a50c2db`:
+- Phases 05I, 06, 07A–07D, 08A/08A-R1/08A-R2, 08B, 08C, 08D: COMPLETE (reports in `docs/Reports/`).
+- Phase 09A–09F: COMPLETE; Phase 09 closed with documented limitations; 134 verified tests (19 unit + 115 browser) in the final uninterrupted authoritative run; 0 lint; 0 audit vulnerabilities; 112 protected assets; 31 animation families (A04/A06/A22/A24/A25 PARTIAL). See `PHASE_09F_COMPLETION_REPORT.md` and `PHASE_09_CONSOLIDATED_CLOSURE_REPORT.md`.
+- **Phase 10A: COMPLETE — research/design documentation only.** Owner clarification: this is a personal Software Engineer portfolio for Hariom Balang, NOT an Apple website; "Apple-inspired" in the frontend specification means transferable design principles only (typography, hierarchy, spacing, refined dark surfaces, motion polish), never brand imitation. The clarification does not relax animation/graphics/asset preservation. Three design directions and a recommendation are PROPOSALS requiring owner approval; no application CSS/JSX/models/fonts changed. See `PHASE_10A_COMPLETION_REPORT.md`.
+- Phase 10B–10G and proposed Phase 10X (custom 3D redesign): NOT STARTED; require owner authorization. No production deployment; no active hosting.
+
+This addendum records actual evidence; it does not itself authorize implementation.

@@ -11,6 +11,8 @@
 
 > **Status legend used throughout:** `[OWNER]` = explicit owner requirement (highest priority) · `[VERIFIED]` = confirmed by direct source/browser/build inspection in this or Phase 00 investigation · `[HISTORICAL]` = claim from the 13 historical documents, not re-measured as current · `[PROPOSED]` = engineering recommendation, not yet approved · `[UNVERIFIED]` = requires measurement or owner confirmation · `[REJECTED]` = conflicts with owner requirements.
 
+> **Owner clarification (Phase 10A, authoritative):** The portfolio is a **personal Software Engineer portfolio for Hariom Balang — not an Apple website or Apple product showcase**. All "Apple-inspired" language in this specification denotes **transferable design principles only**: strong typography, clear hierarchy, consistent spacing, refined dark surfaces, purposeful whitespace, thoughtful motion and high-quality interaction polish. It does **not** authorize Apple logos, product styling, marketing language or brand imitation. The site must retain its **own distinctive identity**. This clarification does **not** relax any preservation requirement (animations, 3D graphics, sections, assets) and does **not** authorize new mobile graphics restrictions or reduced animation quality. See `docs/Reports/PHASE_10A_COMPLETION_REPORT.md` and `Phase_10A_Evidence/visual-identity-proposal.md`.
+
 ---
 
 ## Table of Contents
