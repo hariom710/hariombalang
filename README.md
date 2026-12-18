@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hariom710/harry-portfolio">
+  <a href="https://github.com/hariom710/hariombalang">
     <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="source code" />
   </a>
   <a href="https://github.com/hariom710">
@@ -26,28 +26,29 @@
 
 ## 🌟 Overview
 
-This repository powers a modern developer portfolio that presents education, internships, certifications, coding profiles, and project work in a polished single-page experience. The layout is designed to feel lively and intentional, with animated sections, 3D scenes, gradient borders, and responsive interactions throughout the page.
+A modern, interactive single-page developer portfolio that brings together education, experience, projects, certifications, and coding profiles in one polished experience. Built with React 19 and Three.js, it pairs animated sections and 3D scenes with responsive layouts, gradient accents, and a single dark theme.
 
 ## 🚀 What The Site Includes
 
-- 🔥 Animated hero section with typing effect & 3D computer model  
-- 👨‍🎓 Education timeline with structured cards  
-- 💼 Experience timeline (internships & roles)  
-- 🧠 Skills section with interactive Three.js balls  
-- 📂 Project showcase (EVOptima, GloriousSafari, Crypto Manager)  
-- 📜 Certificates & achievements section  
-- 🧑‍💻 Coding profiles (GitHub, LeetCode, CodeChef, Codeforces)  
-- 📬 Contact form (EmailJS) with 3D Earth scene  
-- 🔗 Footer with social links 
+- 🔥 Animated hero with typewriter roles & interactive 3D computer
+- 🎓 Education and experience timelines with animated connectors
+- 🧠 13 animated technology spheres (Three.js)
+- 📂 Project showcase (EVOptima, GloriousSafari, Crypto Manager)
+- 📜 Certificates, achievements & Kho-Kho recognition
+- 🧑‍💻 Coding profiles (GitHub, LeetCode, CodeChef, Codeforces)
+- 📬 EmailJS contact form with validation
+- 🌍 Automatically rotating 3D Earth & animated Stars
+- 🔗 Footer with social links
 
 ##✨ Highlights
 
-- 🎨 Framer Motion animations (smooth UI/UX)  
-- 🌌 Three.js scenes (Earth, Stars, Computer, Skill Balls)  
-- ⚡ React Tilt for depth interaction  
-- 📱 Fully responsive design  
-- 🧠 Data-driven content architecture  
-- 🚀 Optimized performance & lazy loading
+- 🎨 Modern React architecture (React 19 + Vite)
+- 🌌 Interactive Three.js / React Three Fiber + Drei scenes
+- ✨ Framer Motion animations & custom Tilt interactions
+- 📱 Responsive layouts with live viewport adaptation
+- 🛡️ WebGL recovery & reduced-motion preference support
+- 🧪 Automated unit and browser testing
+- 🔒 Security hardening & a single dark theme
 
 ## 🛠️ Tech Stack
 
@@ -66,63 +67,58 @@ This repository powers a modern developer portfolio that presents education, int
 
 ### 🚗 EVOptima
 
-An intelligent EV charging demand prediction system built with machine learning models such as XGBoost, Random Forest, and Linear Regression. It analyzes historical charging data, forecasts demand, and supports smarter infrastructure planning. A patent has been filed for the system.
+An EV charging demand prediction system built with Python, Django, and machine learning models including XGBoost, Random Forest, and Linear Regression. It analyzes historical charging data to forecast demand and support smarter infrastructure planning. A patent has been filed for the system.
 
 ### 🌍 GloriousSafarii
 
-A visually rich safari travel website built with HTML, CSS, and JavaScript. It focuses on immersive travel discovery, responsive layouts, smooth navigation, and curated travel content.
+A safari travel and booking website built with HTML, CSS, and JavaScript. It showcases curated packages, wildlife destinations, and detailed itineraries with responsive layouts and smooth navigation.
 
 ### 💰 Crypto Manager
 
-A cryptocurrency portfolio management system built with Python. It combines portfolio analytics, risk calculations, rule-based allocation strategies, stress testing, SQLite storage, and automated alerts.
+A Python system for cryptocurrency portfolio management combining financial modeling and predictive analytics. It implements return and risk calculations, rule-based allocation strategies, stress testing, SQLite storage, and a Linear Regression forecast module with automated email alerts.
+
+### 🌱 Smart Farm-to-Market Management System
+
+A Salesforce platform project built during the SmartBridge internship. It uses custom objects, relationships, Flows, and Validation Rules to automate subsidy applications, transport scheduling, and invoice generation, with reports and dashboards for real-time insight.
 
 ## 👨‍💻 Personal Profile
 
-- Current role: Trainee Analyst at Capgemini.
-- Education: B.Tech in Computer Technology at YCCE, Nagpur.
-- Focus areas: backend engineering, AI/ML, cybersecurity, cloud, and full-stack development.
-- Competitive programming profiles: GitHub, LeetCode, CodeChef, and Codeforces.
-- Certifications: ISRO, HackerRank, EC-Council, Oracle, SmartBridge, Udemy, and Infosys Springboard.
+- Role: Trainee Analyst at Capgemini (Jan 2026 – present); earlier internships at Infosys Springboard, SmartBridge, and Edunet Foundation.
+- Education: B.Tech in Computer Technology, YCCE Nagpur (2022 – 2026, CGPA 8.05/10).
+- Focus areas: backend engineering (.NET, Python), AI/ML, cybersecurity, cloud and DevOps, and full-stack development.
+- Coding profiles: GitHub (hariom710), LeetCode, CodeChef, and Codeforces.
+- Certifications: ISRO, HackerRank, EC-Council, Oracle OCI, SmartBridge, Udemy, and Infosys Springboard.
 
 ## Project Structure
 
 ```text
+public/
+  desktop_pc/   # 3D computer model, textures & license
+  planet/       # 3D Earth model, textures & license
 src/
   App.jsx
   components/
-    About.jsx
-    Certificates.jsx
-    CodingProfiles.jsx
-    Contact.jsx
-    Experience.jsx
-    Footer.jsx
-    Hero.jsx
-    Navbar.jsx
-    Tech.jsx
-    Works.jsx
-    canvas/
-      Computers.jsx
-      Earth.jsx
-      Stars.jsx
-  constants/
-    index.js
-  hoc/
-    SectionWrapper.jsx
-  utils/
-    motion.js
+    canvas/     # Computers, Earth, Stars, Ball
+    Hero, About, Experience, Tech, Works
+    Certificates, CodingProfiles, Contact, Footer, Navbar
+  constants/    # site content data
+  hoc/          # SectionWrapper
+  utils/        # motion, reduced-motion, WebGL recovery
+  styles.js, index.css
+index.html
 ```
 
 ## Setup
 
 ### Prerequisites
 
-- Node.js 18 or newer
+- Node.js 20.19+ or 22.12+ (required by Vite 8)
 - npm
 
 ### Install Dependencies
 
 ```bash
-npm install
+npm ci
 ```
 
 ### Start The Dev Server
@@ -149,18 +145,26 @@ npm run preview
 npm run lint
 ```
 
-### Deploy To GitHub Pages
+### Run The Tests
 
 ```bash
-npm run deploy
+npm test          # unit + browser tests
+npm run test:unit # Vitest unit / component tests
+npm run test:e2e  # Playwright browser tests
 ```
 
 ## Animation And Interaction Notes
 
-- Framer Motion controls section entry, stagger timing, hover motion, and scroll-based reveals.
-- Three.js is used for the desktop computer, Earth scene, stars field, and animated skill balls.
-- React Tilt adds depth to cards and section headers.
-- The contact form validates required fields and submits through EmailJS.
+- Framer Motion drives section entrances, stagger timing, hover motion, and scroll reveals.
+- Three.js with React Three Fiber and Drei renders the interactive computer, rotating Earth, Stars field, and 13 technology spheres.
+- A custom local Tilt component adds pointer-based depth to cards; `react-tilt` is no longer used.
+- The hero uses `react-simple-typewriter` for rotating roles; WebGL recovery restores lost contexts, and reduced-motion preferences pause decorative motion.
+- The contact form validates required fields and submits through EmailJS with duplicate-submission protection.
+
+## Credits
+
+- 3D computer model: "Gaming Desktop PC" by Yolala1232 (CC BY 4.0).
+- 3D Earth model: "Stylized planet" by cmzw (CC BY 4.0).
 
 ## Contact
 
