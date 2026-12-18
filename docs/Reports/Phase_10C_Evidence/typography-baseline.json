@@ -1,0 +1,420 @@
+{
+  "320": {
+    "h1": {
+      "size": "40px",
+      "weight": "900",
+      "line": "60px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "sectionHead": {
+      "size": "16px",
+      "weight": "500",
+      "line": "24px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "eyebrow": {
+      "size": "16px",
+      "weight": "500",
+      "line": "24px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "aboutPara": null,
+    "heroSub": {
+      "size": "16px",
+      "weight": "500",
+      "line": "24px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "navLink": {
+      "size": "16px",
+      "weight": "400",
+      "line": "24px",
+      "tracking": "normal",
+      "family": "Poppins"
+    }
+  },
+  "390": {
+    "h1": {
+      "size": "40px",
+      "weight": "900",
+      "line": "60px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "sectionHead": {
+      "size": "16px",
+      "weight": "500",
+      "line": "24px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "eyebrow": {
+      "size": "16px",
+      "weight": "500",
+      "line": "24px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "aboutPara": null,
+    "heroSub": {
+      "size": "16px",
+      "weight": "500",
+      "line": "24px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "navLink": {
+      "size": "16px",
+      "weight": "400",
+      "line": "24px",
+      "tracking": "normal",
+      "family": "Poppins"
+    }
+  },
+  "600": {
+    "h1": {
+      "size": "50px",
+      "weight": "900",
+      "line": "75px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "sectionHead": {
+      "size": "20px",
+      "weight": "500",
+      "line": "30px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "eyebrow": {
+      "size": "20px",
+      "weight": "500",
+      "line": "30px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "aboutPara": null,
+    "heroSub": {
+      "size": "20px",
+      "weight": "500",
+      "line": "30px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "navLink": {
+      "size": "16px",
+      "weight": "400",
+      "line": "24px",
+      "tracking": "normal",
+      "family": "Poppins"
+    }
+  },
+  "768": {
+    "h1": {
+      "size": "60px",
+      "weight": "900",
+      "line": "90px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "sectionHead": {
+      "size": "26px",
+      "weight": "500",
+      "line": "39px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "eyebrow": {
+      "size": "26px",
+      "weight": "500",
+      "line": "39px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "aboutPara": null,
+    "heroSub": {
+      "size": "26px",
+      "weight": "500",
+      "line": "39px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "navLink": {
+      "size": "16px",
+      "weight": "400",
+      "line": "24px",
+      "tracking": "normal",
+      "family": "Poppins"
+    }
+  },
+  "820": {
+    "h1": {
+      "size": "60px",
+      "weight": "900",
+      "line": "90px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "sectionHead": {
+      "size": "26px",
+      "weight": "500",
+      "line": "39px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "eyebrow": {
+      "size": "26px",
+      "weight": "500",
+      "line": "39px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "aboutPara": null,
+    "heroSub": {
+      "size": "26px",
+      "weight": "500",
+      "line": "39px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "navLink": {
+      "size": "16px",
+      "weight": "400",
+      "line": "24px",
+      "tracking": "normal",
+      "family": "Poppins"
+    }
+  },
+  "1024": {
+    "h1": {
+      "size": "80px",
+      "weight": "900",
+      "line": "98px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "sectionHead": {
+      "size": "30px",
+      "weight": "500",
+      "line": "40px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "eyebrow": {
+      "size": "30px",
+      "weight": "500",
+      "line": "40px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "aboutPara": null,
+    "heroSub": {
+      "size": "30px",
+      "weight": "500",
+      "line": "40px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "navLink": {
+      "size": "16px",
+      "weight": "400",
+      "line": "24px",
+      "tracking": "normal",
+      "family": "Poppins"
+    }
+  },
+  "1280": {
+    "h1": {
+      "size": "80px",
+      "weight": "900",
+      "line": "98px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "sectionHead": {
+      "size": "30px",
+      "weight": "500",
+      "line": "40px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "eyebrow": {
+      "size": "30px",
+      "weight": "500",
+      "line": "40px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "aboutPara": null,
+    "heroSub": {
+      "size": "30px",
+      "weight": "500",
+      "line": "40px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "navLink": {
+      "size": "16px",
+      "weight": "400",
+      "line": "24px",
+      "tracking": "normal",
+      "family": "Poppins"
+    }
+  },
+  "1440": {
+    "h1": {
+      "size": "80px",
+      "weight": "900",
+      "line": "98px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "sectionHead": {
+      "size": "30px",
+      "weight": "500",
+      "line": "40px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "eyebrow": {
+      "size": "30px",
+      "weight": "500",
+      "line": "40px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "aboutPara": null,
+    "heroSub": {
+      "size": "30px",
+      "weight": "500",
+      "line": "40px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "navLink": {
+      "size": "16px",
+      "weight": "400",
+      "line": "24px",
+      "tracking": "normal",
+      "family": "Poppins"
+    }
+  },
+  "1920": {
+    "h1": {
+      "size": "80px",
+      "weight": "900",
+      "line": "98px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "sectionHead": {
+      "size": "30px",
+      "weight": "500",
+      "line": "40px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "eyebrow": {
+      "size": "30px",
+      "weight": "500",
+      "line": "40px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "aboutPara": null,
+    "heroSub": {
+      "size": "30px",
+      "weight": "500",
+      "line": "40px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "navLink": {
+      "size": "16px",
+      "weight": "400",
+      "line": "24px",
+      "tracking": "normal",
+      "family": "Poppins"
+    }
+  },
+  "2560": {
+    "h1": {
+      "size": "80px",
+      "weight": "900",
+      "line": "98px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "sectionHead": {
+      "size": "30px",
+      "weight": "500",
+      "line": "40px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "eyebrow": {
+      "size": "30px",
+      "weight": "500",
+      "line": "40px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "aboutPara": null,
+    "heroSub": {
+      "size": "30px",
+      "weight": "500",
+      "line": "40px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "navLink": {
+      "size": "16px",
+      "weight": "400",
+      "line": "24px",
+      "tracking": "normal",
+      "family": "Poppins"
+    }
+  },
+  "3840": {
+    "h1": {
+      "size": "80px",
+      "weight": "900",
+      "line": "98px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "sectionHead": {
+      "size": "30px",
+      "weight": "500",
+      "line": "40px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "eyebrow": {
+      "size": "30px",
+      "weight": "500",
+      "line": "40px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "aboutPara": null,
+    "heroSub": {
+      "size": "30px",
+      "weight": "500",
+      "line": "40px",
+      "tracking": "normal",
+      "family": "Poppins"
+    },
+    "navLink": {
+      "size": "16px",
+      "weight": "400",
+      "line": "24px",
+      "tracking": "normal",
+      "family": "Poppins"
+    }
+  }
+}

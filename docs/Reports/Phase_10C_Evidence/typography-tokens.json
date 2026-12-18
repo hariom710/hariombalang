@@ -1,0 +1,15 @@
+{
+  "--font-sans": "\"Poppins\", sans-serif",
+  "--text-hero": "80px",
+  "--text-section-head": "50px",
+  "--text-body": "16px",
+  "--fluid-hero": "clamp(40px, 6vw, 80px)",
+  "--fluid-section-head": "clamp(30px, 4.2vw, 50px)",
+  "--fluid-body": "clamp(15px, 1.1vw, 18px)",
+  "--space-1": "4px",
+  "--space-6": "24px",
+  "--space-gutter": "24px",
+  "--content-width": "1280px",
+  "--line-body": "1.6",
+  "--tracking-eyebrow": ".05em"
+}
