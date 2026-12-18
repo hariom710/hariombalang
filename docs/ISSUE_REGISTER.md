@@ -100,3 +100,7 @@ build warning (absent), React #525 nested React 18 (0 nested copies), Loader `re
 (stable drei Html portal; T041 zero unexpected entries), react-tilt peer conflict (local Tilt.jsx), timeline
 risky `postinstall` (v4.0.0 has none), SBOM tree failure (474 components generated). Remaining 7 moderate
 development advisories and the lint backlog are carried into Phase 05H/05I; no claim of complete security.
+
+Phase 09E corrective (issue FE-I-42): Education section Unicode corruption was introduced in commit `eae60c6` when JSX files were rewritten through a Windows-1252-decoding path, converting UTF-8 bytes to mojibake (`–`→`â€“`, `🎓`→`ðŸŽ“`, `📘`→`ðŸ“˜`, `📗`→`ðŸ“—`, `🏫`→`ðŸ«`, `📅`→`ðŸ“¦`, `🎯`→`ðŸŽ¯`, `—`→`â€”`, `🔗`→`ðŸ”—`, `🌐`→`ðŸŒ`, `→`→`â†’`). Corrected with targeted sequence-level replacements restored from baseline `a7af6ff`; BOM removed. Original animation/layout untouched. Verified by EN01–EN06 tests, DOM text, and before/after screenshots. RESOLVED Phase 09E.
+
+| FE-I-42 | Content/Encoding | High | P0 | Education + site-wide Unicode mojibake in rendered text | Browser DOM at `#about`; git diff a7af6ff..eae60c6 | About/Certificates/Works | all | corrupted education emoji, dashes, arrow, link/globe icons | JSX rewritten via Windows-1252 decode of UTF-8 bytes in eae60c6 | targeted mojibake→original replacements verified against a7af6ff; BOM stripped; UTF-8 preserved | A01–A31 unchanged | low | 09E | EN01–EN06 + full suite | RESOLVED Phase 09E; source and DOM Unicode match original |

@@ -1,4 +1,4 @@
-﻿import { useState } from 'react'
+import { useState } from 'react'
 import { Tilt } from "./Tilt"
 import {motion} from'framer-motion'
 import { styles } from '../styles'
@@ -11,9 +11,9 @@ const education = [
     degree: "Bachelor of Technology (B.Tech)",
     field: "Computer Technology",
     institution: "Yeshwantrao Chavan College of Engineering (YCCE), Nagpur",
-    year: "2022 â€“ 2026",
+    year: "2022 – 2026",
     score: "CGPA: 8.05 / 10",
-    icon: "ðŸŽ“",
+    icon: "🎓",
     color: "from-[#4285F4] to-[#34A853]",
     glowColor: "#4285F4",
     highlights: ["Computer Technology", "RTMNU University"],
@@ -22,9 +22,9 @@ const education = [
     degree: "Higher Secondary Certificate (HSC)",
     field: "PCM + Computer Science",
     institution: "Jawahar Navodaya Vidyalaya, Washim",
-    year: "2019 â€“ 2021",
+    year: "2019 – 2021",
     score: "88%",
-    icon: "ðŸ“˜",
+    icon: "📘",
     color: "from-[#EA4335] to-[#FBBC05]",
     glowColor: "#EA4335",
     highlights: ["PCM + Computer Science", "CBSE Board"],
@@ -35,7 +35,7 @@ const education = [
     institution: "Jawahar Navodaya Vidyalaya, Washim",
     year: "2019",
     score: "94.00%",
-    icon: "ðŸ“—",
+    icon: "📗",
     color: "from-[#FBBC05] to-[#34A853]",
     glowColor: "#34A853",
     highlights: ["All Subjects", "CBSE Board"],
@@ -150,7 +150,7 @@ const EducationCard = ({ edu, index }) => {
                 viewport={{ once: true }}
                 transition={{ delay: 0.4 + index * 0.2 }}
               >
-                ðŸ« {edu.institution}
+                🏫 {edu.institution}
               </motion.p>
 
               <div className="flex flex-wrap items-center justify-between">
@@ -176,7 +176,7 @@ const EducationCard = ({ edu, index }) => {
                   viewport={{ once: true }}
                   transition={{ delay: 0.6 + index * 0.2 }}
                 >
-                  ðŸ“… {edu.year}
+                  📅 {edu.year}
                 </motion.span>
               </div>
             </div>
@@ -257,7 +257,7 @@ const About = () => {
     transition={{ duration: 1, delay: 0.1 }}
     className="mt-4 text-secondary text-[16px] max-w-3xl leading-[26px] mb-12"
   >
-    My academic journey from Jawahar Navodaya Vidyalaya, Washim to Yeshwantrao Chavan College of Engineering, Nagpur â€” building a strong foundation in technology and computer science.
+    My academic journey from Jawahar Navodaya Vidyalaya, Washim to Yeshwantrao Chavan College of Engineering, Nagpur — building a strong foundation in technology and computer science.
   </motion.p>
 
   <div className="flex flex-col gap-10">
@@ -282,7 +282,7 @@ const About = () => {
         transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
       />
       <span className="relative text-sm text-gray-300 font-medium" style={{ WebkitTextFillColor: 'initial' }}>
-        ðŸŽ¯ Continuously learning & growing
+        🎯 Continuously learning & growing
       </span>
     </div>
   </motion.div>
