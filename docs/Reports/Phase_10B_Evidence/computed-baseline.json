@@ -1,0 +1,9 @@
+{
+  "rootColorScheme": "dark",
+  "appBg": "rgb(5, 8, 22)",
+  "navBg": "rgb(5, 8, 22)",
+  "bodyFont": "Poppins, sans-serif",
+  "heroText": "rgba(0, 0, 0, 0)",
+  "sectionHead": "rgba(0, 0, 0, 0)",
+  "footerBg": "rgb(21, 16, 48)"
+}

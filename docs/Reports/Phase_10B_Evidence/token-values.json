@@ -1,0 +1,12 @@
+{
+  "tokens": {
+    "--color-bg-page": "#050816",
+    "--color-surface-primary": "#151030",
+    "--color-text-primary": "#f3f3f3",
+    "--color-border-focus": "#915eff",
+    "--color-action-primary": "#7a4ad4",
+    "--color-feedback-success": "#34d399",
+    "--color-decor-purple": "#915eff"
+  },
+  "colorScheme": "dark"
+}

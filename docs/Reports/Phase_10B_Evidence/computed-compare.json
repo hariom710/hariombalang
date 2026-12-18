@@ -1,0 +1,15 @@
+{
+  "actual": {
+    "bg-primary": "rgb(5, 8, 22)",
+    "bg-tertiary": "rgb(21, 16, 48)",
+    "text-secondary": "rgb(170, 166, 195)",
+    "text-white-100": "rgba(0, 0, 0, 0)"
+  },
+  "expected": {
+    "bg-primary": "rgb(5, 8, 22)",
+    "bg-tertiary": "rgb(21, 16, 48)",
+    "text-secondary": "rgb(170, 166, 195)",
+    "text-white-100": "rgba(0, 0, 0, 0)"
+  },
+  "pass": true
+}

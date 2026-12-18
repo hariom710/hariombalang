@@ -2,6 +2,73 @@
 @tailwind components;
 @tailwind utilities;
 
+/*
+ * Semantic design tokens — single authoritative source for global colors.
+ * Dark-only. Values mirror the pre-Phase-10B palette so visual appearance and
+ * protected animation colors are unchanged. Candidate palette values from
+ * Phase 10A remain owner-decision proposals and are NOT applied here.
+ */
+:root {
+  color-scheme: dark;
+
+  /* Backgrounds */
+  --color-bg-page: #050816;
+  --color-bg-hero: #050816;
+  --color-bg-section: #050816;
+  --color-bg-elevated: #151030;
+  --color-bg-interactive: #100d25;
+  --color-bg-overlay: #090325;
+
+  /* Surfaces */
+  --color-surface-primary: #151030;
+  --color-surface-secondary: #100d25;
+  --color-surface-elevated: #090325;
+  --color-surface-input: #151030;
+  --color-surface-nav: #050816;
+  --color-surface-hover: #1a1a2e;
+  --color-surface-selected: #151030;
+
+  /* Typography */
+  --color-text-primary: #f3f3f3;
+  --color-text-secondary: #aaa6c3;
+  --color-text-muted: #aaa6c3;
+  --color-text-accent: #00cea8;
+  --color-text-link: #f3f3f3;
+  --color-text-inverse: #050816;
+  --color-text-disabled: #6b7280;
+
+  /* Borders */
+  --color-border-subtle: #232631;
+  --color-border-standard: #374151;
+  --color-border-strong: #4b5563;
+  --color-border-interactive: #00cea8;
+  --color-border-focus: #915eff;
+  --color-border-decorative: #915eff;
+
+  /* Actions */
+  --color-action-primary: #7a4ad4;
+  --color-action-primary-hover: #5f38ad;
+  --color-action-primary-active: #6339ad;
+  --color-action-secondary: #151030;
+  --color-action-secondary-hover: #1d1836;
+  --color-action-disabled: #374151;
+
+  /* Feedback */
+  --color-feedback-success: #34d399;
+  --color-feedback-success-bg: #064e3b;
+  --color-feedback-warning: #fbbf24;
+  --color-feedback-warning-bg: #78350f;
+  --color-feedback-error: #ef4444;
+  --color-feedback-error-bg: #7f1d1d;
+  --color-feedback-info: #22d3ee;
+  --color-feedback-info-bg: #164e63;
+
+  /* Decorative accents (section gradients and 3D scene colors remain in source) */
+  --color-decor-purple: #915eff;
+  --color-decor-cyan: #00cea8;
+  --color-decor-emerald: #34d399;
+}
+
 * {
   margin: 0;
   padding: 0;
