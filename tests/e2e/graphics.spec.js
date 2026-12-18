@@ -1,6 +1,11 @@
 import { test, expect } from '@playwright/test'
 import { watchConsole, classifyConsole, stable, animationNames } from './helpers'
 
+// These tests create their own browser contexts, so they cannot use the page
+// fixture's baseURL. Use an environment-driven base (default 4174) so the
+// verified fresh-build workflow can point them at a non-stale preview.
+const BASE = process.env.E2E_BASE_URL || 'http://localhost:4174'
+
 const allEntries = async (watcher) => [...watcher.log, ...(await watcher.app())]
 
 test('T041 console classification finds no unexpected errors', async ({ page }) => {
@@ -56,7 +61,7 @@ test('T043 no WebGL texture warnings', async ({ page }) => {
   try {
     const p = await ctx.newPage()
     const watcher = await watchConsole(p)
-    await p.goto('http://localhost:4174/', { waitUntil: 'load' })
+    await p.goto(BASE + '/', { waitUntil: 'load' })
     await p.waitForTimeout(1500)
     await p.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
     await p.waitForTimeout(1500)
@@ -71,7 +76,7 @@ test('T045 visible animation resumes after WebGL context restoration', async ({ 
   const ctx = await page.context().browser().newContext({ viewport: { width: 1280, height: 720 } })
   try {
     const p = await ctx.newPage()
-    await p.goto('http://localhost:4174/', { waitUntil: 'load' })
+    await p.goto(BASE + '/', { waitUntil: 'load' })
     await p.locator('.hash-span#tech').scrollIntoViewIfNeeded()
     await p.waitForTimeout(2500)
     const result = await p.evaluate(async () => {
@@ -131,7 +136,7 @@ test('FE-I-18 context listeners are owned per canvas and cleared on unmount', as
   const ctx = await page.context().browser().newContext({ viewport: { width: 1280, height: 720 } })
   try {
     const p = await ctx.newPage()
-    await p.goto('http://localhost:4174/', { waitUntil: 'load' })
+    await p.goto(BASE + '/', { waitUntil: 'load' })
     await p.locator('.hash-span#tech').scrollIntoViewIfNeeded()
     await p.waitForTimeout(1000)
     const before = await p.locator('canvas').count()
