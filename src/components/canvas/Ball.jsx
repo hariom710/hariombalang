@@ -4,6 +4,7 @@ import { usePrefersReducedMotion } from "../../utils/usePrefersReducedMotion"
 import { Decal,Float,OrbitControls,Preload,useTexture } from "@react-three/drei"
 import { LinearFilter } from 'three'
 import { useWebGLRecovery } from '../../utils/webglRecovery'
+import { useNearViewport } from '../../utils/useNearViewport'
 import CanvasLoader from '../Loader'
 
 
@@ -80,24 +81,28 @@ const Ball = (props) => {
 
 const BallCanvas=({icon}) =>{
   const { onCreated } = useWebGLRecovery();
+  // Canvas stays mounted from startup (preserves WebGL context count); the
+  // texture/geometry/shader work starts when the technology section approaches.
+  const [ref, ready] = useNearViewport({ hashId: 'tech', rootMargin: '700px' });
   return(
-    <Canvas
-      frameloop="demand"
-     
-      
-      gl={{ preserveDrawingBuffer: true }}
-      onCreated={onCreated}
-    >
-      <Suspense fallback={<CanvasLoader />}>
-        <OrbitControls
-          enableZoom={false}/>
+    <div ref={ref} className="w-full h-full">
+      <Canvas
+        frameloop="demand"
 
-       <Ball imgUrl={icon}/>
-       <DemandLoopKick />
-      </Suspense>
+        gl={{ preserveDrawingBuffer: true }}
+        onCreated={onCreated}
+      >
+        <Suspense fallback={<CanvasLoader />}>
+          <OrbitControls
+            enableZoom={false}/>
 
-      <Preload all />
-    </Canvas>
+          {ready && <Ball imgUrl={icon}/>}
+          {ready && <DemandLoopKick />}
+        </Suspense>
+
+        {ready && <Preload all />}
+      </Canvas>
+    </div>
   )
 
 }
