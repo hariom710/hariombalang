@@ -1,6 +1,5 @@
 import { useRef, useState } from "react"
 import { motion } from 'framer-motion'
-import emailjs from '@emailjs/browser'
 import { styles } from "../styles"
 import { EarthCanvas } from './canvas'
 import { SectionWrapper } from "../hoc"
@@ -47,6 +46,8 @@ const Contact = () => {
     setLoading(true)
     setNotice({ text: '', error: false })
     try {
+      // Load EmailJS only when a valid submission is actually sent.
+      const { default: emailjs } = await import('@emailjs/browser')
       await emailjs.send(
         EMAILJS_SERVICE_ID,
         EMAILJS_TEMPLATE_ID,
