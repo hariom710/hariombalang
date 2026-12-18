@@ -1,0 +1,73 @@
+[
+  {
+    "scenario": "direct_hash_contact",
+    "requestsBefore": 86,
+    "requestsAfter": 93,
+    "newRequests": 7,
+    "newUrls": [
+      "/logo.svg",
+      "/assets/HACKERRANK-Bm-9vpD0.webp",
+      "/assets/EC_COUNCIL-Dr_p6pxs.webp",
+      "/assets/ORACLE1-Cpsr1b4N.webp",
+      "/assets/DJANGO-BRU7xO_v.webp",
+      "/assets/SPORT-BbciOzOR.webp",
+      "/assets/INFOSYS-D9FMyPDm.webp"
+    ],
+    "canvasCount": 16
+  },
+  {
+    "scenario": "direct_hash_tech",
+    "requestsBefore": 86,
+    "requestsAfter": 90,
+    "newRequests": 4,
+    "newUrls": [
+      "/logo.svg",
+      "/assets/EVOPTIMA-BA-GRC3q.webp",
+      "/assets/SAFARI-ByKFlYbK.webp",
+      "/assets/CRYPTO-DfB_C_Vr.webp"
+    ],
+    "canvasCount": 16
+  },
+  {
+    "scenario": "rapid_scroll_bottom",
+    "requestsBefore": 86,
+    "requestsAfter": 95,
+    "newRequests": 9,
+    "newUrls": [
+      "/assets/EVOPTIMA-BA-GRC3q.webp",
+      "/assets/SAFARI-ByKFlYbK.webp",
+      "/assets/CRYPTO-DfB_C_Vr.webp",
+      "/assets/HACKERRANK-Bm-9vpD0.webp",
+      "/assets/EC_COUNCIL-Dr_p6pxs.webp",
+      "/assets/ORACLE1-Cpsr1b4N.webp",
+      "/assets/DJANGO-BRU7xO_v.webp",
+      "/assets/SPORT-BbciOzOR.webp",
+      "/assets/INFOSYS-D9FMyPDm.webp"
+    ],
+    "canvasCount": 16
+  },
+  {
+    "scenario": "navbar_section_click",
+    "requestsBefore": 86,
+    "requestsAfter": 86,
+    "newRequests": 0,
+    "newUrls": [],
+    "canvasCount": 16
+  },
+  {
+    "scenario": "live_resize_desktop_mobile",
+    "requestsBefore": 86,
+    "requestsAfter": 86,
+    "newRequests": 0,
+    "newUrls": [],
+    "canvasCount": 15
+  },
+  {
+    "scenario": "live_resize_mobile_desktop",
+    "requestsBefore": 86,
+    "requestsAfter": 86,
+    "newRequests": 0,
+    "newUrls": [],
+    "canvasCount": 16
+  }
+]

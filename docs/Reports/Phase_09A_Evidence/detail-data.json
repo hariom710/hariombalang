@@ -1,0 +1,1236 @@
+{
+  "desktop_cold": {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "dpr": 1,
+    "throttle": null,
+    "nav": {
+      "ttfb": 13.100000023841858,
+      "dcl": 484.2000000476837,
+      "load": 488.2000000476837
+    },
+    "marks": {
+      "lcp": 920,
+      "lcpEl": "DIV.sm:px-16 px-6 absolute inset-0 top-[120p",
+      "cls": 0.0029353851192772634,
+      "longMs": 2930,
+      "webglContexts": 16,
+      "firstWebglMs": 856.3000000119209,
+      "firstH1Ms": 569.8000000119209,
+      "firstCanvasMs": 569.8000000119209
+    },
+    "heaps": 37265716,
+    "canvases": 16,
+    "byCat": {
+      "font": {
+        "count": 1,
+        "transfer": 881,
+        "encoded": 581,
+        "transferKB": 0.9,
+        "encodedKB": 0.6
+      },
+      "js": {
+        "count": 5,
+        "transfer": 415723,
+        "encoded": 414223,
+        "transferKB": 406,
+        "encodedKB": 404.5
+      },
+      "css": {
+        "count": 1,
+        "transfer": 7434,
+        "encoded": 7134,
+        "transferKB": 7.3,
+        "encodedKB": 7
+      },
+      "image": {
+        "count": 12,
+        "transfer": 1541160,
+        "encoded": 1537560,
+        "transferKB": 1505,
+        "encodedKB": 1501.5
+      },
+      "model": {
+        "count": 4,
+        "transfer": 7729713,
+        "encoded": 7728513,
+        "transferKB": 7548.5,
+        "encodedKB": 7547.4
+      },
+      "texture": {
+        "count": 53,
+        "transfer": 11115250,
+        "encoded": 11099350,
+        "transferKB": 10854.7,
+        "encodedKB": 10839.2
+      }
+    },
+    "offscreenRequests": 57,
+    "offscreenTransferKB": 18403.3,
+    "resources": [
+      {
+        "name": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap",
+        "type": "link",
+        "start": 135.6,
+        "dur": 270.5,
+        "transfer": 881,
+        "encoded": 581,
+        "decoded": 7272
+      },
+      {
+        "name": "//assets/index-H2yu9r8w.js",
+        "type": "script",
+        "start": 136,
+        "dur": 29.8,
+        "transfer": 34552,
+        "encoded": 34252,
+        "decoded": 97676
+      },
+      {
+        "name": "//assets/rolldown-runtime-Dd404Og2.js",
+        "type": "other",
+        "start": 136.1,
+        "dur": 25.9,
+        "transfer": 878,
+        "encoded": 578,
+        "decoded": 1053
+      },
+      {
+        "name": "//assets/vendor-Ysn8LwUg.js",
+        "type": "other",
+        "start": 136.3,
+        "dur": 47.9,
+        "transfer": 80003,
+        "encoded": 79703,
+        "decoded": 254204
+      },
+      {
+        "name": "//assets/motion--4TosrR-.js",
+        "type": "other",
+        "start": 136.6,
+        "dur": 38.7,
+        "transfer": 39018,
+        "encoded": 38718,
+        "decoded": 120512
+      },
+      {
+        "name": "//assets/index-nks9mvy2.css",
+        "type": "link",
+        "start": 136.7,
+        "dur": 30.7,
+        "transfer": 7434,
+        "encoded": 7134,
+        "decoded": 31897
+      },
+      {
+        "name": "//assets/three-Dr5Q3jIs.js",
+        "type": "other",
+        "start": 136.7,
+        "dur": 77.2,
+        "transfer": 261272,
+        "encoded": 260972,
+        "decoded": 976868
+      },
+      {
+        "name": "//assets/herobg-CSqWnoE3.png",
+        "type": "css",
+        "start": 548.9,
+        "dur": 44.7,
+        "transfer": 930829,
+        "encoded": 930529,
+        "decoded": 930529
+      },
+      {
+        "name": "//assets/logo-CcJg_X-x.svg",
+        "type": "img",
+        "start": 570,
+        "dur": 31.2,
+        "transfer": 58893,
+        "encoded": 58593,
+        "decoded": 180064
+      },
+      {
+        "name": "//assets/SMARTBRIDGE-BEIHNaEp.webp",
+        "type": "img",
+        "start": 576.3,
+        "dur": 15.5,
+        "transfer": 54806,
+        "encoded": 54506,
+        "decoded": 54506
+      },
+      {
+        "name": "//assets/ISRO-JD_4hp9c.webp",
+        "type": "img",
+        "start": 576.5,
+        "dur": 21.3,
+        "transfer": 302516,
+        "encoded": 302216,
+        "decoded": 302216
+      },
+      {
+        "name": "//assets/EDUNET-97ZTrj2f.webp",
+        "type": "img",
+        "start": 576.6,
+        "dur": 22.3,
+        "transfer": 40304,
+        "encoded": 40004,
+        "decoded": 40004
+      },
+      {
+        "name": "//assets/github-BUfx7uqA.png",
+        "type": "img",
+        "start": 576.8,
+        "dur": 22.1,
+        "transfer": 11367,
+        "encoded": 11067,
+        "decoded": 11067
+      },
+      {
+        "name": "//assets/mobile-DOyYxxYf.png",
+        "type": "img",
+        "start": 737,
+        "dur": 13.1,
+        "transfer": 22963,
+        "encoded": 22663,
+        "decoded": 22663
+      },
+      {
+        "name": "//assets/web-08ko_qNY.png",
+        "type": "img",
+        "start": 737.1,
+        "dur": 14.9,
+        "transfer": 59342,
+        "encoded": 59042,
+        "decoded": 59042
+      },
+      {
+        "name": "//assets/backend-hTXvHAtb.png",
+        "type": "img",
+        "start": 737.3,
+        "dur": 14.7,
+        "transfer": 29076,
+        "encoded": 28776,
+        "decoded": 28776
+      },
+      {
+        "name": "//assets/creator-B3dXWOt8.png",
+        "type": "img",
+        "start": 737.7,
+        "dur": 14.6,
+        "transfer": 22072,
+        "encoded": 21772,
+        "decoded": 21772
+      },
+      {
+        "name": "//logo.svg",
+        "type": "other",
+        "start": 765.7,
+        "dur": 6.1,
+        "transfer": 4103,
+        "encoded": 3803,
+        "decoded": 10637
+      },
+      {
+        "name": "//desktop_pc/scene.gltf",
+        "type": "fetch",
+        "start": 995.5,
+        "dur": 101.8,
+        "transfer": 1787371,
+        "encoded": 1787071,
+        "decoded": 1787071
+      },
+      {
+        "name": "//assets/nodejs-Bghxjk7Z.svg",
+        "type": "img",
+        "start": 1333.3,
+        "dur": 12.5,
+        "transfer": 4889,
+        "encoded": 4589,
+        "decoded": 15327
+      },
+      {
+        "name": "//desktop_pc/scene.bin",
+        "type": "fetch",
+        "start": 1416.3,
+        "dur": 230.2,
+        "transfer": 4282340,
+        "encoded": 4282040,
+        "decoded": 4282040
+      },
+      {
+        "name": "//desktop_pc/textures/Material_baseColor.jpeg",
+        "type": "fetch",
+        "start": 1447.3,
+        "dur": 154.4,
+        "transfer": 2927479,
+        "encoded": 2927179,
+        "decoded": 2927179
+      },
+      {
+        "name": "//desktop_pc/textures/Material_metallicRoughness.png",
+        "type": "fetch",
+        "start": 1447.7,
+        "dur": 52.5,
+        "transfer": 655220,
+        "encoded": 654920,
+        "decoded": 654920
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_baseColor.png",
+        "type": "fetch",
+        "start": 1447.9,
+        "dur": 79.4,
+        "transfer": 563294,
+        "encoded": 562994,
+        "decoded": 562994
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_0_baseColor.png",
+        "type": "fetch",
+        "start": 1448.4,
+        "dur": 59.7,
+        "transfer": 28722,
+        "encoded": 28422,
+        "decoded": 28422
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_1_baseColor.jpeg",
+        "type": "fetch",
+        "start": 1448.7,
+        "dur": 73.5,
+        "transfer": 59178,
+        "encoded": 58878,
+        "decoded": 58878
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_2_baseColor.jpeg",
+        "type": "fetch",
+        "start": 1449.1,
+        "dur": 86.4,
+        "transfer": 404203,
+        "encoded": 403903,
+        "decoded": 403903
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_3_baseColor.png",
+        "type": "fetch",
+        "start": 1449.5,
+        "dur": 87.9,
+        "transfer": 104713,
+        "encoded": 104413,
+        "decoded": 104413
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_4_baseColor.png",
+        "type": "fetch",
+        "start": 1449.8,
+        "dur": 93.2,
+        "transfer": 19768,
+        "encoded": 19468,
+        "decoded": 19468
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_4_emissive.png",
+        "type": "fetch",
+        "start": 1450.1,
+        "dur": 93.8,
+        "transfer": 14781,
+        "encoded": 14481,
+        "decoded": 14481
+      },
+      {
+        "name": "//desktop_pc/textures/Material.023_baseColor.jpeg",
+        "type": "fetch",
+        "start": 1450.4,
+        "dur": 95.3,
+        "transfer": 6732,
+        "encoded": 6432,
+        "decoded": 6432
+      },
+      {
+        "name": "//desktop_pc/textures/Material.024_baseColor.jpeg",
+        "type": "fetch",
+        "start": 1450.7,
+        "dur": 95.9,
+        "transfer": 22920,
+        "encoded": 22620,
+        "decoded": 22620
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_5_baseColor.png",
+        "type": "fetch",
+        "start": 1450.9,
+        "dur": 101.4,
+        "transfer": 213779,
+        "encoded": 213479,
+        "decoded": 213479
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_6_baseColor.png",
+        "type": "fetch",
+        "start": 1451.2,
+        "dur": 98.2,
+        "transfer": 11712,
+        "encoded": 11412,
+        "decoded": 11412
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_7_baseColor.png",
+        "type": "fetch",
+        "start": 1451.6,
+        "dur": 101.5,
+        "transfer": 92410,
+        "encoded": 92110,
+        "decoded": 92110
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_8_baseColor.png",
+        "type": "fetch",
+        "start": 1452.3,
+        "dur": 101.7,
+        "transfer": 79989,
+        "encoded": 79689,
+        "decoded": 79689
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_9_baseColor.png",
+        "type": "fetch",
+        "start": 1452.6,
+        "dur": 103,
+        "transfer": 14868,
+        "encoded": 14568,
+        "decoded": 14568
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_9_emissive.png",
+        "type": "fetch",
+        "start": 1452.9,
+        "dur": 104.6,
+        "transfer": 11670,
+        "encoded": 11370,
+        "decoded": 11370
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_10_baseColor.jpeg",
+        "type": "fetch",
+        "start": 1453.3,
+        "dur": 104.9,
+        "transfer": 18782,
+        "encoded": 18482,
+        "decoded": 18482
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_11_baseColor.png",
+        "type": "fetch",
+        "start": 1453.6,
+        "dur": 106.5,
+        "transfer": 1212,
+        "encoded": 912,
+        "decoded": 912
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_12_baseColor.jpeg",
+        "type": "fetch",
+        "start": 1454.2,
+        "dur": 109.2,
+        "transfer": 44530,
+        "encoded": 44230,
+        "decoded": 44230
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_13_baseColor.png",
+        "type": "fetch",
+        "start": 1454.5,
+        "dur": 118.5,
+        "transfer": 237865,
+        "encoded": 237565,
+        "decoded": 237565
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_14_baseColor.png",
+        "type": "fetch",
+        "start": 1454.7,
+        "dur": 113.7,
+        "transfer": 2146,
+        "encoded": 1846,
+        "decoded": 1846
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_15_baseColor.png",
+        "type": "fetch",
+        "start": 1455.2,
+        "dur": 119.6,
+        "transfer": 104117,
+        "encoded": 103817,
+        "decoded": 103817
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_16_baseColor.png",
+        "type": "fetch",
+        "start": 1455.6,
+        "dur": 124.5,
+        "transfer": 226052,
+        "encoded": 225752,
+        "decoded": 225752
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_17_baseColor.png",
+        "type": "fetch",
+        "start": 1455.8,
+        "dur": 125.8,
+        "transfer": 311022,
+        "encoded": 310722,
+        "decoded": 310722
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_18_baseColor.png",
+        "type": "fetch",
+        "start": 1456.2,
+        "dur": 126.9,
+        "transfer": 172021,
+        "encoded": 171721,
+        "decoded": 171721
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_18_emissive.png",
+        "type": "fetch",
+        "start": 1456.5,
+        "dur": 127.7,
+        "transfer": 135138,
+        "encoded": 134838,
+        "decoded": 134838
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_19_baseColor.png",
+        "type": "fetch",
+        "start": 1456.9,
+        "dur": 129.4,
+        "transfer": 24350,
+        "encoded": 24050,
+        "decoded": 24050
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_20_baseColor.png",
+        "type": "fetch",
+        "start": 1457.3,
+        "dur": 130,
+        "transfer": 25447,
+        "encoded": 25147,
+        "decoded": 25147
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_21_baseColor.png",
+        "type": "fetch",
+        "start": 1457.6,
+        "dur": 133,
+        "transfer": 170665,
+        "encoded": 170365,
+        "decoded": 170365
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_22_baseColor.png",
+        "type": "fetch",
+        "start": 1458,
+        "dur": 132.2,
+        "transfer": 50643,
+        "encoded": 50343,
+        "decoded": 50343
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_23_baseColor.png",
+        "type": "fetch",
+        "start": 1458.7,
+        "dur": 141.7,
+        "transfer": 170076,
+        "encoded": 169776,
+        "decoded": 169776
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_24_baseColor.png",
+        "type": "fetch",
+        "start": 1458.9,
+        "dur": 145.8,
+        "transfer": 3787,
+        "encoded": 3487,
+        "decoded": 3487
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_24_emissive.png",
+        "type": "fetch",
+        "start": 1459.2,
+        "dur": 146.5,
+        "transfer": 2825,
+        "encoded": 2525,
+        "decoded": 2525
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_25_baseColor.jpeg",
+        "type": "fetch",
+        "start": 1459.4,
+        "dur": 165.4,
+        "transfer": 1732697,
+        "encoded": 1732397,
+        "decoded": 1732397
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_26_baseColor.png",
+        "type": "fetch",
+        "start": 1460.1,
+        "dur": 151.8,
+        "transfer": 150997,
+        "encoded": 150697,
+        "decoded": 150697
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_27_baseColor.png",
+        "type": "fetch",
+        "start": 1460.8,
+        "dur": 156.4,
+        "transfer": 153970,
+        "encoded": 153670,
+        "decoded": 153670
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_27_emissive.png",
+        "type": "fetch",
+        "start": 1461.2,
+        "dur": 157.3,
+        "transfer": 131530,
+        "encoded": 131230,
+        "decoded": 131230
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_28_baseColor.png",
+        "type": "fetch",
+        "start": 1462,
+        "dur": 172.8,
+        "transfer": 11348,
+        "encoded": 11048,
+        "decoded": 11048
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_29_baseColor.png",
+        "type": "fetch",
+        "start": 1462.3,
+        "dur": 177.5,
+        "transfer": 11461,
+        "encoded": 11161,
+        "decoded": 11161
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_30_baseColor.png",
+        "type": "fetch",
+        "start": 1462.5,
+        "dur": 180.6,
+        "transfer": 389094,
+        "encoded": 388794,
+        "decoded": 388794
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_31_baseColor.png",
+        "type": "fetch",
+        "start": 1462.7,
+        "dur": 179,
+        "transfer": 11153,
+        "encoded": 10853,
+        "decoded": 10853
+      },
+      {
+        "name": "//desktop_pc/textures/Material.002_baseColor.png",
+        "type": "fetch",
+        "start": 1463,
+        "dur": 186.6,
+        "transfer": 529,
+        "encoded": 229,
+        "decoded": 229
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_32_baseColor.jpeg",
+        "type": "fetch",
+        "start": 1463.6,
+        "dur": 190.8,
+        "transfer": 2124,
+        "encoded": 1824,
+        "decoded": 1824
+      },
+      {
+        "name": "//desktop_pc/textures/Tasten_2_baseColor.jpeg",
+        "type": "fetch",
+        "start": 1463.9,
+        "dur": 192.8,
+        "transfer": 21634,
+        "encoded": 21334,
+        "decoded": 21334
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_33_baseColor.png",
+        "type": "fetch",
+        "start": 1464.1,
+        "dur": 194.1,
+        "transfer": 399,
+        "encoded": 99,
+        "decoded": 99
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_34_baseColor.jpeg",
+        "type": "fetch",
+        "start": 1464.3,
+        "dur": 194.7,
+        "transfer": 98993,
+        "encoded": 98693,
+        "decoded": 98693
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_35_baseColor.png",
+        "type": "fetch",
+        "start": 1464.7,
+        "dur": 193.8,
+        "transfer": 399,
+        "encoded": 99,
+        "decoded": 99
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_36_baseColor.jpeg",
+        "type": "fetch",
+        "start": 1465,
+        "dur": 193.7,
+        "transfer": 48411,
+        "encoded": 48111,
+        "decoded": 48111
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_39_baseColor.jpeg",
+        "type": "fetch",
+        "start": 1465.6,
+        "dur": 195.5,
+        "transfer": 40956,
+        "encoded": 40656,
+        "decoded": 40656
+      },
+      {
+        "name": "//desktop_pc/textures/Material.074_40_baseColor.png",
+        "type": "fetch",
+        "start": 1474.6,
+        "dur": 187.4,
+        "transfer": 19600,
+        "encoded": 19300,
+        "decoded": 19300
+      },
+      {
+        "name": "//planet/scene.gltf",
+        "type": "fetch",
+        "start": 1571.3,
+        "dur": 91.7,
+        "transfer": 10526,
+        "encoded": 10226,
+        "decoded": 10226
+      },
+      {
+        "name": "//planet/scene.bin",
+        "type": "fetch",
+        "start": 1809.5,
+        "dur": 16.4,
+        "transfer": 1649476,
+        "encoded": 1649176,
+        "decoded": 1649176
+      },
+      {
+        "name": "//planet/textures/Clouds_baseColor.png",
+        "type": "fetch",
+        "start": 1810.5,
+        "dur": 20.6,
+        "transfer": 730486,
+        "encoded": 730186,
+        "decoded": 730186
+      },
+      {
+        "name": "//planet/textures/Planet_baseColor.png",
+        "type": "fetch",
+        "start": 1810.8,
+        "dur": 12.4,
+        "transfer": 627353,
+        "encoded": 627053,
+        "decoded": 627053
+      }
+    ]
+  },
+  "mobile_cold": {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "dpr": 2,
+    "throttle": null,
+    "nav": {
+      "ttfb": 6.800000011920929,
+      "dcl": 368.89999997615814,
+      "load": 369.39999997615814
+    },
+    "marks": {
+      "lcp": 668,
+      "lcpEl": "DIV.sm:px-16 px-6 absolute inset-0 top-[120p",
+      "cls": 0.00508794327432056,
+      "longMs": 1300,
+      "webglContexts": 15,
+      "firstWebglMs": 783.3000000119209,
+      "firstH1Ms": 455.39999997615814,
+      "firstCanvasMs": 455.39999997615814
+    },
+    "heaps": 21616878,
+    "canvases": 15,
+    "byCat": {
+      "font": {
+        "count": 1,
+        "transfer": 881,
+        "encoded": 581,
+        "transferKB": 0.9,
+        "encodedKB": 0.6
+      },
+      "js": {
+        "count": 5,
+        "transfer": 415723,
+        "encoded": 414223,
+        "transferKB": 406,
+        "encodedKB": 404.5
+      },
+      "css": {
+        "count": 1,
+        "transfer": 7434,
+        "encoded": 7134,
+        "transferKB": 7.3,
+        "encodedKB": 7
+      },
+      "image": {
+        "count": 10,
+        "transfer": 1490012,
+        "encoded": 1487012,
+        "transferKB": 1455.1,
+        "encodedKB": 1452.2
+      },
+      "model": {
+        "count": 2,
+        "transfer": 1660002,
+        "encoded": 1659402,
+        "transferKB": 1621.1,
+        "encodedKB": 1620.5
+      },
+      "texture": {
+        "count": 2,
+        "transfer": 1357839,
+        "encoded": 1357239,
+        "transferKB": 1326,
+        "encodedKB": 1325.4
+      }
+    },
+    "offscreenRequests": 4,
+    "offscreenTransferKB": 2947.1,
+    "resources": [
+      {
+        "name": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap",
+        "type": "link",
+        "start": 14.3,
+        "dur": 277.1,
+        "transfer": 881,
+        "encoded": 581,
+        "decoded": 7272
+      },
+      {
+        "name": "//assets/index-H2yu9r8w.js",
+        "type": "script",
+        "start": 14.7,
+        "dur": 26.8,
+        "transfer": 34552,
+        "encoded": 34252,
+        "decoded": 97676
+      },
+      {
+        "name": "//assets/rolldown-runtime-Dd404Og2.js",
+        "type": "other",
+        "start": 14.9,
+        "dur": 19.9,
+        "transfer": 878,
+        "encoded": 578,
+        "decoded": 1053
+      },
+      {
+        "name": "//assets/vendor-Ysn8LwUg.js",
+        "type": "other",
+        "start": 14.9,
+        "dur": 38.4,
+        "transfer": 80003,
+        "encoded": 79703,
+        "decoded": 254204
+      },
+      {
+        "name": "//assets/motion--4TosrR-.js",
+        "type": "other",
+        "start": 15.1,
+        "dur": 29.3,
+        "transfer": 39018,
+        "encoded": 38718,
+        "decoded": 120512
+      },
+      {
+        "name": "//assets/three-Dr5Q3jIs.js",
+        "type": "other",
+        "start": 15.2,
+        "dur": 67.8,
+        "transfer": 261272,
+        "encoded": 260972,
+        "decoded": 976868
+      },
+      {
+        "name": "//assets/index-nks9mvy2.css",
+        "type": "link",
+        "start": 15.3,
+        "dur": 24.9,
+        "transfer": 7434,
+        "encoded": 7134,
+        "decoded": 31897
+      },
+      {
+        "name": "//assets/herobg-CSqWnoE3.png",
+        "type": "css",
+        "start": 430.5,
+        "dur": 55.7,
+        "transfer": 930829,
+        "encoded": 930529,
+        "decoded": 930529
+      },
+      {
+        "name": "//assets/logo-CcJg_X-x.svg",
+        "type": "img",
+        "start": 455.6,
+        "dur": 39.5,
+        "transfer": 58893,
+        "encoded": 58593,
+        "decoded": 180064
+      },
+      {
+        "name": "//assets/SMARTBRIDGE-BEIHNaEp.webp",
+        "type": "img",
+        "start": 462.6,
+        "dur": 17.6,
+        "transfer": 54806,
+        "encoded": 54506,
+        "decoded": 54506
+      },
+      {
+        "name": "//assets/ISRO-JD_4hp9c.webp",
+        "type": "img",
+        "start": 462.6,
+        "dur": 23.3,
+        "transfer": 302516,
+        "encoded": 302216,
+        "decoded": 302216
+      },
+      {
+        "name": "//assets/EDUNET-97ZTrj2f.webp",
+        "type": "img",
+        "start": 462.7,
+        "dur": 26.8,
+        "transfer": 40304,
+        "encoded": 40004,
+        "decoded": 40004
+      },
+      {
+        "name": "//assets/github-BUfx7uqA.png",
+        "type": "img",
+        "start": 462.9,
+        "dur": 26.9,
+        "transfer": 11367,
+        "encoded": 11067,
+        "decoded": 11067
+      },
+      {
+        "name": "//assets/mobile-DOyYxxYf.png",
+        "type": "img",
+        "start": 654.6,
+        "dur": 14.1,
+        "transfer": 22963,
+        "encoded": 22663,
+        "decoded": 22663
+      },
+      {
+        "name": "//assets/web-08ko_qNY.png",
+        "type": "img",
+        "start": 654.8,
+        "dur": 14.9,
+        "transfer": 59342,
+        "encoded": 59042,
+        "decoded": 59042
+      },
+      {
+        "name": "//logo.svg",
+        "type": "other",
+        "start": 683.9,
+        "dur": 5.9,
+        "transfer": 4103,
+        "encoded": 3803,
+        "decoded": 10637
+      },
+      {
+        "name": "//planet/scene.gltf",
+        "type": "fetch",
+        "start": 1261.6,
+        "dur": 27.5,
+        "transfer": 10526,
+        "encoded": 10226,
+        "decoded": 10226
+      },
+      {
+        "name": "//assets/nodejs-Bghxjk7Z.svg",
+        "type": "img",
+        "start": 1273.8,
+        "dur": 17.2,
+        "transfer": 4889,
+        "encoded": 4589,
+        "decoded": 15327
+      },
+      {
+        "name": "//planet/scene.bin",
+        "type": "fetch",
+        "start": 1361.9,
+        "dur": 23.7,
+        "transfer": 1649476,
+        "encoded": 1649176,
+        "decoded": 1649176
+      },
+      {
+        "name": "//planet/textures/Clouds_baseColor.png",
+        "type": "fetch",
+        "start": 1363.9,
+        "dur": 19.6,
+        "transfer": 730486,
+        "encoded": 730186,
+        "decoded": 730186
+      },
+      {
+        "name": "//planet/textures/Planet_baseColor.png",
+        "type": "fetch",
+        "start": 1364,
+        "dur": 17.6,
+        "transfer": 627353,
+        "encoded": 627053,
+        "decoded": 627053
+      }
+    ]
+  },
+  "throttled_mobile_cold": {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "dpr": 2,
+    "throttle": {
+      "download": 200000,
+      "upload": 93750,
+      "latency": 150,
+      "cpu": 4
+    },
+    "nav": {
+      "ttfb": 154.39999997615814,
+      "dcl": 2951.300000011921,
+      "load": 2959.199999988079
+    },
+    "marks": {
+      "lcp": 4032,
+      "lcpEl": "DIV.sm:px-16 px-6 absolute inset-0 top-[120p",
+      "cls": 0.004980220098524523,
+      "longMs": 3343,
+      "webglContexts": 15,
+      "firstWebglMs": 4440.800000011921,
+      "firstH1Ms": 3327.300000011921,
+      "firstCanvasMs": 3327.300000011921
+    },
+    "heaps": 20268923,
+    "canvases": 15,
+    "byCat": {
+      "font": {
+        "count": 1,
+        "transfer": 881,
+        "encoded": 581,
+        "transferKB": 0.9,
+        "encodedKB": 0.6
+      },
+      "js": {
+        "count": 5,
+        "transfer": 415723,
+        "encoded": 414223,
+        "transferKB": 406,
+        "encodedKB": 404.5
+      },
+      "css": {
+        "count": 1,
+        "transfer": 7434,
+        "encoded": 7134,
+        "transferKB": 7.3,
+        "encodedKB": 7
+      },
+      "image": {
+        "count": 8,
+        "transfer": 256667,
+        "encoded": 254267,
+        "transferKB": 250.7,
+        "encodedKB": 248.3
+      },
+      "model": {
+        "count": 1,
+        "transfer": 10526,
+        "encoded": 10226,
+        "transferKB": 10.3,
+        "encodedKB": 10
+      }
+    },
+    "offscreenRequests": 1,
+    "offscreenTransferKB": 10.3,
+    "resources": [
+      {
+        "name": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap",
+        "type": "link",
+        "start": 200.9,
+        "dur": 396.8,
+        "transfer": 881,
+        "encoded": 581,
+        "decoded": 7272
+      },
+      {
+        "name": "//assets/index-H2yu9r8w.js",
+        "type": "script",
+        "start": 203.1,
+        "dur": 937.4,
+        "transfer": 34552,
+        "encoded": 34252,
+        "decoded": 97676
+      },
+      {
+        "name": "//assets/rolldown-runtime-Dd404Og2.js",
+        "type": "other",
+        "start": 203.7,
+        "dur": 200.1,
+        "transfer": 878,
+        "encoded": 578,
+        "decoded": 1053
+      },
+      {
+        "name": "//assets/vendor-Ysn8LwUg.js",
+        "type": "other",
+        "start": 204.2,
+        "dur": 1435.8,
+        "transfer": 80003,
+        "encoded": 79703,
+        "decoded": 254204
+      },
+      {
+        "name": "//assets/motion--4TosrR-.js",
+        "type": "other",
+        "start": 205.1,
+        "dur": 1028.7,
+        "transfer": 39018,
+        "encoded": 38718,
+        "decoded": 120512
+      },
+      {
+        "name": "//assets/three-Dr5Q3jIs.js",
+        "type": "other",
+        "start": 205.8,
+        "dur": 2361.3,
+        "transfer": 261272,
+        "encoded": 260972,
+        "decoded": 976868
+      },
+      {
+        "name": "//assets/index-nks9mvy2.css",
+        "type": "link",
+        "start": 206.2,
+        "dur": 375.4,
+        "transfer": 7434,
+        "encoded": 7134,
+        "decoded": 31897
+      },
+      {
+        "name": "//assets/logo-CcJg_X-x.svg",
+        "type": "img",
+        "start": 3328,
+        "dur": 2191.3,
+        "transfer": 58893,
+        "encoded": 58593,
+        "decoded": 180064
+      },
+      {
+        "name": "//assets/SMARTBRIDGE-BEIHNaEp.webp",
+        "type": "img",
+        "start": 3353.2,
+        "dur": 2039.1,
+        "transfer": 54806,
+        "encoded": 54506,
+        "decoded": 54506
+      },
+      {
+        "name": "//assets/EDUNET-97ZTrj2f.webp",
+        "type": "img",
+        "start": 3354.4,
+        "dur": 1649.4,
+        "transfer": 40304,
+        "encoded": 40004,
+        "decoded": 40004
+      },
+      {
+        "name": "//assets/github-BUfx7uqA.png",
+        "type": "img",
+        "start": 3355,
+        "dur": 710.5,
+        "transfer": 11367,
+        "encoded": 11067,
+        "decoded": 11067
+      },
+      {
+        "name": "//assets/mobile-DOyYxxYf.png",
+        "type": "img",
+        "start": 4022.9,
+        "dur": 1010.2,
+        "transfer": 22963,
+        "encoded": 22663,
+        "decoded": 22663
+      },
+      {
+        "name": "//assets/web-08ko_qNY.png",
+        "type": "img",
+        "start": 4023.4,
+        "dur": 2511.8,
+        "transfer": 59342,
+        "encoded": 59042,
+        "decoded": 59042
+      },
+      {
+        "name": "//logo.svg",
+        "type": "other",
+        "start": 4176.6,
+        "dur": 1090.3,
+        "transfer": 4103,
+        "encoded": 3803,
+        "decoded": 10637
+      },
+      {
+        "name": "//assets/nodejs-Bghxjk7Z.svg",
+        "type": "img",
+        "start": 4989.1,
+        "dur": 590.8,
+        "transfer": 4889,
+        "encoded": 4589,
+        "decoded": 15327
+      },
+      {
+        "name": "//planet/scene.gltf",
+        "type": "fetch",
+        "start": 5472.2,
+        "dur": 388,
+        "transfer": 10526,
+        "encoded": 10226,
+        "decoded": 10226
+      }
+    ]
+  }
+}
