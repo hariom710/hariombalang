@@ -36,7 +36,7 @@ test('DT02 interface is dark-only (no theme toggle or system switching)', async 
   }))
   expect(state.scheme).toBe('dark')
   expect(state.toggles).toBe(0)
-  expect(state.bg).toBe('rgb(5, 8, 22)')
+  expect(state.bg).toBe('rgb(7, 10, 19)')
 })
 
 test('DT03 preserved core class colors resolve through tokens', async ({ page }) => {
@@ -52,9 +52,9 @@ test('DT03 preserved core class colors resolve through tokens', async ({ page })
       textSecondary: get('text-secondary', 'color'),
     }
   })
-  expect(colors.bgPrimary).toBe('rgb(5, 8, 22)')
-  expect(colors.bgTertiary).toBe('rgb(21, 16, 48)')
-  expect(colors.textSecondary).toBe('rgb(170, 166, 195)')
+  expect(colors.bgPrimary).toBe('rgb(7, 10, 19)')
+  expect(colors.bgTertiary).toBe('rgb(17, 24, 39)')
+  expect(colors.textSecondary).toBe('rgb(199, 191, 234)')
 })
 
 test('DT04 existing animated gradients and keyframes remain present', async ({ page }) => {

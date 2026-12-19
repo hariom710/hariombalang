@@ -58,6 +58,25 @@ const Hero = () => {
       </div>
       
 
+       <div className='absolute right-0 top-0 flex flex-col items-end gap-4 pt-4'>
+        <a
+          href='https://drive.google.com/file/d/1TuRVhUbJ5A7uhiCzmYMH6hK_aVup206Y/view?usp=sharing'
+          target='_blank'
+          rel='noopener noreferrer'
+          className='bg-[#8B5CF6] text-white px-4 py-2 rounded-full text-[14px] font-medium hover:bg-[#A78BFA] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-border-focus)]'
+          aria-label='Resume'
+        >
+          Resume
+        </a>
+        <a
+          href='#contact'
+          className='bg-[#22D3EE] text-white px-4 py-2 rounded-full text-[14px] font-medium hover:bg-[#1D9BF0] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-border-focus)]'
+          aria-label='Contact'
+        >
+          Contact
+        </a>
+      </div>
+      
  </section>
   )
 }
