@@ -82,8 +82,8 @@ const Certificates = () => {
         viewport={{ once: true, amount: 0.1 }}
         transition={{ type: "spring", duration: 1.25 }}
       >
-        <p className={styles.sectionSubText}>My Achievements</p>
-        <h2 className={styles.sectionHeadText}>Certificates.</h2>
+        <p className={styles.sectionSubText}>What I&apos;ve earned</p>
+        <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px] font-semibold leading-tight tracking-tight`}>Certifications.</h2>
       </motion.div>
 
       <div className="w-full flex">

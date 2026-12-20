@@ -214,7 +214,7 @@ const About = () => {
   return (
   <>
   <motion.div variants={textVariant()}>
-    <p className={styles.sectionSubText}>Introduction</p>
+    <p className={styles.sectionSubText}>Get to know me</p>
     <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px] font-semibold leading-tight tracking-tight`}>Overview.</h2>
   </motion.div>
 
@@ -240,7 +240,7 @@ const About = () => {
     viewport={{ once: true, amount: 0.1 }}
     transition={{ type: "spring", duration: 1.25 }}
   >
-    <p className={styles.sectionSubText}>What I have studied</p>
+    <p className={styles.sectionSubText}>Where I learned</p>
     <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px] font-semibold leading-tight tracking-tight`}>Education.</h2>
   </motion.div>
 

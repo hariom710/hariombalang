@@ -77,7 +77,7 @@ const Works = () => {
     <>
 
       <motion.div variants={textVariant()} initial="hidden" whileInView="show" viewport={{ once: true, amount: 0.5 }}>
-        <p className={styles.sectionSubText}>My Work</p>
+        <p className={styles.sectionSubText}>What I&apos;ve built</p>
         <h2 className={styles.sectionHeadText} >Projects.</h2>
 
       </motion.div>

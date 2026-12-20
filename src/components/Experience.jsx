@@ -65,8 +65,8 @@ const Experience = () => {
         speed:450
       }}  className="bg-none p-4  sm:w-[360px] w-full"
       >
-    <p className={`${styles.sectionSubText}`} >What I have done so far</p>
-    <h2 className={`${styles.sectionHeadText} `} >Experience</h2>
+    <p className={styles.sectionSubText}>Where I&apos;ve worked</p>
+    <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px] font-semibold leading-tight tracking-tight`}>Experience.</h2>
     </Tilt>
 
     </motion.div>
