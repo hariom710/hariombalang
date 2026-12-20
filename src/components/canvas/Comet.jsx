@@ -28,6 +28,11 @@ const Comet = () => {
     }
   }, [])
 
+  // Schedule next comet appearance on mount
+  useEffect(() => {
+    scheduleNext()
+  }, [])
+
   // Schedule next comet appearance
   const scheduleNext = () => {
     if (!COMET_CONFIG.enabled) return
