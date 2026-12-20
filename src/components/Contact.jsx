@@ -89,9 +89,17 @@ const Contact = () => {
         </div>
 
         <div className="relative bg-black-100 p-8 rounded-2xl z-10">
-          <p className={styles.sectionSubText}>Currently Seeking. Looking for Software Engineer / ML Engineer roles where I can build scalable backend systems and AI-driven applications.</p>
-          <p className={styles.sectionSubText}>Get in  touch</p>
-          <h4 className={styles.heroHeadText}>Contact.</h4>
+          <p className={styles.sectionSubText}>What I&apos;m looking for</p>
+          <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px] font-semibold leading-tight tracking-tight`}>
+            Currently Seeking.
+          </h2>
+          <p className="mt-2 text-secondary text-[17px] max-w-3xl leading-[30px]">
+            Seeking Software Engineer and ML Engineer roles where I can build scalable backend systems, develop intelligent applications, and solve meaningful real-world problems.
+          </p>
+          <p className={styles.sectionSubText}>Let&apos;s connect</p>
+          <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px] font-semibold leading-tight tracking-tight`}>
+            Contact.
+          </h2>
           <form
             ref={formRef}
             onSubmit={handleSubmit}

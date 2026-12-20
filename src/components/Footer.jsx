@@ -1,23 +1,23 @@
 
 import { SectionWrapper } from '../hoc';
-import { FaFacebook, FaTwitter, FaInstagram, FaLinkedin, FaGithub } from 'react-icons/fa';
+import { FaTwitter, FaInstagram, FaLinkedin, FaGithub } from 'react-icons/fa';
 
 const Footer = () => {
   return (
-    <footer className="py-8 bg-tertiary">
+    <footer className="py-12 bg-tertiary">
       
       {/* Social Icons */}
-      <div className="container mx-auto flex justify-center items-center">
+      <div className="mx-auto flex flex-wrap items-center justify-center gap-6 sm:gap-8 md:gap-10">
 
-        {/* Facebook icon → Instagram link */}
+        {/* Instagram */}
         <a
           href="https://www.instagram.com/hariom_itself/"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Instagram profile"
-          className="text-blue-400 hover:text-blue-700 mr-5 hover:scale-125 transition-transform duration-300"
+          className="text-pink-400 hover:text-pink-300 transition-transform duration-300 hover:scale-110"
         >
-          <FaFacebook size={24} />
+          <FaInstagram size={24} />
         </a>
 
         {/* GitHub */}
@@ -26,7 +26,7 @@ const Footer = () => {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="GitHub profile"
-          className="text-gray-300 hover:text-white mr-5 hover:scale-125 transition-transform duration-300"
+          className="text-gray-300 hover:text-white transition-transform duration-300 hover:scale-110"
         >
           <FaGithub size={24} />
         </a>
@@ -37,20 +37,9 @@ const Footer = () => {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="X (Twitter) profile"
-          className="text-blue-400 hover:text-blue-600 mr-5 hover:scale-125 transition-transform duration-300"
+          className="text-blue-400 hover:text-blue-300 transition-transform duration-300 hover:scale-110"
         >
           <FaTwitter size={24} />
-        </a>
-
-        {/* Instagram */}
-        <a
-          href="https://www.instagram.com/hariom_itself/"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Instagram profile (alternate icon)"
-          className="text-pink-400 hover:text-orange-500 mr-5 hover:scale-125 transition-transform duration-300"
-        >
-          <FaInstagram size={24} />
         </a>
 
         {/* LinkedIn */}
@@ -59,7 +48,7 @@ const Footer = () => {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="LinkedIn profile"
-          className="text-blue-400 hover:text-blue-600 hover:scale-125 transition-transform duration-300"
+          className="text-blue-400 hover:text-blue-300 transition-transform duration-300 hover:scale-110"
         >
           <FaLinkedin size={24} />
         </a>
@@ -67,12 +56,12 @@ const Footer = () => {
       </div>
 
       {/* Footer Text */}
-      <div className="mt-4 text-center text-secondary">
-        <p className="mb-2">
+      <div className="mt-8 text-center text-secondary space-y-2">
+        <p className="text-white font-medium">
           © {new Date().getFullYear()} Hariom Balang. All rights reserved.
         </p>
 
-        <p className="text-sm">
+        <p className="text-sm text-gray-400">
           Built with React, Tailwind & Three.js 🚀
         </p>
       </div>
