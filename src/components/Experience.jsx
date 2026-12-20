@@ -25,24 +25,24 @@ const ExperienceCard =({experience})=>{
         alt={experience.company_name}
         loading="lazy"
         decoding="async"
-        className="w-[90%] h-[90%] object-contain rounded-full"
+        className="w-[80%] h-[80%] object-contain rounded-full border-2 border-gray-700"
         />
       </div>
      } >
 
       <div>
-        <h3 className="text-white text-[24px] font-bold blue-text-gradient" >{experience.title}</h3>
-        <p className=" text-secondary text-[16px] font-semibold" style={{margin :0}}> {experience.company_name}</p>
+        <h3 className="text-white text-[22px] font-bold blue-text-gradient" >{experience.title}</h3>
+        <p className=" text-secondary text-[15px] font-medium" style={{margin :0}}> {experience.company_name}</p>
         
       </div>
 
 
-      <ul className="mt-5 list-disc ml-5 space-y-2">
+      <ul className="mt-4 list-disc ml-4 space-y-1.5">
         {experience.points.map((point,index)=>(
         
         <li 
             key={`experience-point-${index}`} 
-            className="text-white-100 text-[14px] pl-1 tracking-wider">
+            className="text-white-100 text-[13px] leading-relaxed pl-2">
           {point}
         </li>
        ) )}

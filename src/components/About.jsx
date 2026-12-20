@@ -72,7 +72,7 @@ const EducationCard = ({ edu, index }) => {
       <div className="flex items-start gap-5 relative z-10">
         {/* Timeline node */}
         <motion.div
-          className={`edu-timeline-node flex-shrink-0 w-[60px] h-[60px] rounded-full bg-gradient-to-br ${edu.color} flex items-center justify-center text-2xl shadow-lg relative`}
+          className={`edu-timeline-node flex-shrink-0 w-[60px] h-[60px] rounded-full bg-gradient-to-br ${edu.color} flex items-center justify-center text-2xl shadow-lg relative pointer-events-auto whileHover={{ scale: 1.2 }}`}
           whileHover={{ scale: 1.2, rotate: 360 }}
           transition={{ type: "spring", stiffness: 200 }}
           animate={isHovered ? { boxShadow: `0 0 30px ${edu.glowColor}` } : { boxShadow: `0 0 10px ${edu.glowColor}44` }}
@@ -115,7 +115,7 @@ const EducationCard = ({ edu, index }) => {
             <div className="relative z-10">
               <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                 <motion.h3
-                  className="text-white text-[20px] sm:text-[24px] font-bold"
+                  className="text-white text-[22px] sm:text-[26px] font-semibold"
                   initial={{ opacity: 0, x: -20 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
@@ -124,7 +124,7 @@ const EducationCard = ({ edu, index }) => {
                   {edu.degree}
                 </motion.h3>
                 <motion.span
-                  className={`edu-score-badge px-4 py-1.5 rounded-full text-sm font-bold bg-gradient-to-r ${edu.color} text-black shadow-lg`}
+                  className={`edu-score-badge px-4 py-2 rounded-full text-base font-bold bg-gradient-to-r ${edu.color} text-black shadow-lg`}
                   whileHover={{ scale: 1.1 }}
                   animate={{ boxShadow: [`0 0 10px ${edu.glowColor}66`, `0 0 25px ${edu.glowColor}99`, `0 0 10px ${edu.glowColor}66`] }}
                   transition={{ duration: 2, repeat: Infinity }}
@@ -134,7 +134,7 @@ const EducationCard = ({ edu, index }) => {
               </div>
 
               <motion.p
-                className="text-secondary text-[15px] sm:text-[16px] font-semibold mb-1"
+                className="text-secondary text-[15px] sm:text-[16px] leading-relaxed font-medium mb-2"
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
                 viewport={{ once: true }}
@@ -144,7 +144,7 @@ const EducationCard = ({ edu, index }) => {
               </motion.p>
 
               <motion.p
-                className="text-gray-400 text-[13px] sm:text-[14px] mb-3"
+                className="text-gray-300 text-[13px] sm:text-[14px] mb-4"
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
                 viewport={{ once: true }}
@@ -197,20 +197,14 @@ const EducationCard = ({ edu, index }) => {
 
 const ServiceCard =({index,title,icon}) =>{
   return (
-    <Tilt className="xs:w-[250px] w-full">
-      <motion.div variants={fadeIn("right","spring",0.5 * index,0.7)} className='w-full green-pink-gradient p-[1px] rounded-[20px] shadow-card'>
-        <div 
-          options={{
-          max:45,
-          scale:1,
-          speed:450,
-        }} className='bg-tertiary rounded-[40px] py-5 px-12 min-h-[280px] flex justify-evenly items-center flex-col'>
-            <img src={icon} alt={title} className='w-16 h-16 object-contain' loading='lazy'/>
-            <h3 className=' text-gray-100    hover:first-letter:text-orange-500 px-1 py-2 rounded-full text-[20px] font-bold font-mono text-center'>
+    <Tilt className="xs:w-[260px] w-full options={{max: reduceMotion ? 0 : 45, scale:1, speed:450}}">
+      <motion.div variants={fadeIn("right","spring",0.5 * index,0.7)} className='w-full rounded-2xl p-8 bg-tertiary shadow-lg transition-all hover:shadow-xl hover:-translate-y-1 cursor-pointer'>
+        <div className='flex flex-col items-start gap-4'>
+            <img src={icon} alt={title} className='w-14 h-14 object-contain mb-3' loading='lazy'/>
+            <h3 className='text-gray-100 hover:first-letter:text-orange-500 text-xl font-bold font-mono text-center'>
              {title}
             </h3>
         </div>
-     
       </motion.div>
 
     </Tilt>
@@ -221,11 +215,11 @@ const About = () => {
   <>
   <motion.div variants={textVariant()}>
     <p className={styles.sectionSubText}>Introduction</p>
-    <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px]`}>Overview.</h2>
+    <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px] font-semibold leading-tight tracking-tight`}>Overview.</h2>
   </motion.div>
 
-  <motion.p variants={fadeIn(" "," ",0.1,1)} 
-    className='mt-3  text-[17px] max-w-3xl leading-[21px]  text-gray-200 '>
+  <motion.p variants={fadeIn("normal","normal",0.1,1)} 
+    className='mt-3 text-[17px] leading-relaxed max-w-2xl text-gray-200'>
     I am Hariom Balang, I am dedicated to creating innovative and efficient software solutions. With a strong foundation in multiple programming languages and development methodologies, I have a proven track record of delivering high-quality code and successful projects. My expertise in both front-end and back-end development enables me to design seamless user experiences and robust system architectures. I am an enthusiastic collaborator, adept at working in cross-functional teams to transform complex ideas into practical and scalable applications. A keen problem solver and continuous learner, I stay up-to-date with the latest technologies to drive continuous improvement in my work. I am passionate about leveraging my skills and creativity to make a positive impact in the digital landscape.
 
 </motion.p>
@@ -247,7 +241,7 @@ const About = () => {
     transition={{ type: "spring", duration: 1.25 }}
   >
     <p className={styles.sectionSubText}>What I have studied</p>
-    <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px]`}>Education.</h2>
+    <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px] font-semibold leading-tight tracking-tight`}>Education.</h2>
   </motion.div>
 
   <motion.p
