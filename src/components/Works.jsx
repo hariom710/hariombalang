@@ -18,14 +18,16 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link, 
       initial="hidden"
       whileInView="show"
       viewport={{ once: true, amount: 0.1 }}
-    >      <Tilt
-      options={{
-        max: reduceMotion ? 0 : 45,
-        scale: 1,
-        speed: 450
-      }}
-      className="bg-[var(--color-bg-tertiary)]  p-5 rounded-2xl gradient-border-hover flex-initial basis-full max-w-[380px] min-w-0 sm:basis-[calc((100%-24px)/2)] lg:basis-[calc((100%-64px)/3)]"
+      className="w-full min-w-0 max-w-[380px] sm:w-[calc((100%-24px)/2)] lg:w-[calc((100%-64px)/3)]"
     >
+      <Tilt
+        options={{
+          max: reduceMotion ? 0 : 45,
+          scale: 1,
+          speed: 450
+        }}
+        className="bg-[var(--color-bg-tertiary)]  p-5 rounded-2xl gradient-border-hover w-full h-full min-w-0"
+      >
         <div className="relative w-full h-[230px]">
           <img
             src={image}

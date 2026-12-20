@@ -14,6 +14,7 @@ const CertificateCard = ({ index, name, issuer, date, description, tags, image, 
       initial="hidden"
       whileInView="show"
       viewport={{ once: true, amount: 0.1 }}
+      className="w-full min-w-0 max-w-[380px] sm:w-[calc((100%-24px)/2)] lg:w-[calc((100%-64px)/3)]"
     >
       <Tilt
         options={{
@@ -21,7 +22,7 @@ const CertificateCard = ({ index, name, issuer, date, description, tags, image, 
           scale: 1,
           speed: 450,
         }}
-        className="bg-ternary p-5 rounded-2xl gradient-border-hover flex-initial basis-full max-w-[380px] min-w-0 sm:basis-[calc((100%-24px)/2)] lg:basis-[calc((100%-64px)/3)]"
+        className="bg-ternary p-5 rounded-2xl gradient-border-hover w-full h-full min-w-0"
       >
         <div className="relative w-full h-[230px]">
           <img
