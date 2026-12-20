@@ -10,7 +10,7 @@ export default defineConfig({
   workers: 1,
   reporter: [['list']],
   use: {
-    baseURL: 'http://localhost:4174',
+    baseURL: 'http://localhost:4199',
     channel: 'chrome',
     viewport: { width: 1280, height: 720 },
     trace: 'off',
@@ -19,8 +19,8 @@ export default defineConfig({
     navigationTimeout: 20000,
   },
   webServer: {
-    command: 'npm run build && npx vite preview --port 4174 --strictPort',
-    url: 'http://localhost:4174',
+    command: 'npm run build && npx vite preview --port 4199 --strictPort',
+    url: 'http://localhost:4199',
     reuseExistingServer: !process.env.CI,
     timeout: 120000,
   },

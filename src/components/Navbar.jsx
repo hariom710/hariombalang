@@ -57,7 +57,7 @@ const Navbar = () => {
               href="https://drive.google.com/file/d/1TuRVhUbJ5A7uhiCzmYMH6hK_aVup206Y/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-[#7a4ad4] text-white px-4 py-2 rounded-full text-[14px] font-medium hover:bg-[#5f38ad] transition"
+              className="bg-[#7a4ad4] text-white px-4 py-2 rounded-full text-[14px] font-medium hover:bg-[#5f38ad] transition pointer-events-auto"
             >
               Resume
             </a>
@@ -71,18 +71,18 @@ const Navbar = () => {
           <img
             src={toggle ? close : menu}
             alt='menu'
-            className='w-[27px] h-[27px] object-contain cursor-pointer'
+            className='w-[27px] h-[27px] object-contain cursor-pointer pointer-events-auto'
             onClick={() => setToggle(!toggle)}
           />
 
-          <div className={`${!toggle ? 'hidden' : 'flex'} p-6 black-gradient absolute top-20 right-0 mx-4 my-2 min-w-[160px] z-10 rounded-xl`}>
+          <div className={`${!toggle ? 'hidden' : 'flex'} p-6 black-gradient absolute top-20 right-0 mx-4 my-2 min-w-[160px] z-10 rounded-xl pointer-events-auto`}>
 
             <ul className='list-none flex flex-col gap-4'>
 
               {navLinks.map((nav) => (
                 <li
                   key={nav.id}
-                  className={`${active === nav.title ? "text-white" : "text-secondary"} font-medium text-[15px] cursor-pointer`}
+                  className={`${active === nav.title ? "text-white" : "text-secondary"} font-medium text-[15px] cursor-pointer pointer-events-auto`}
                   onClick={() => {
                     setToggle(false)
                     setActive(nav.title)
@@ -98,7 +98,7 @@ const Navbar = () => {
                   href="https://drive.google.com/file/d/1TuRVhUbJ5A7uhiCzmYMH6hK_aVup206Y/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-[#7a4ad4] text-white px-4 py-2 rounded-full text-[14px] font-medium hover:bg-[#5f38ad] transition"
+                  className="bg-[#7a4ad4] text-white px-4 py-2 rounded-full text-[14px] font-medium hover:bg-[#5f38ad] transition pointer-events-auto"
                 >
                   Resume
                 </a>

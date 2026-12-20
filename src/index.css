@@ -69,6 +69,13 @@
   --color-decor-purple: #8B5CF6;   /* Primary purple accent — approved */
   --color-decor-cyan: #22D3EE;     /* Secondary cyan accent — approved */
   --color-decor-emerald: #34D399;  /* Supporting emerald accent — approved */
+  /* Shadow and elevation system */
+  --shadow-subtle: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-standard: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.1);
+  --shadow-elevated: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-hover: 0 4px 14px rgba(139, 92, 246, 0.4);
+  --shadow-focus: 0 0 0 2px var(--color-border-focus);
+
 
   /* Phase 10C typography — current values mirrored; no visual change.
      Fluid clamp() variants are available for a later owner-approved redesign. */
@@ -134,12 +141,12 @@
 }
 
 .violet-gradient {
-  background: #804dee;
-  background: linear-gradient(-90deg, #804dee 0%, rgba(60, 51, 80, 0) 100%);
+  /* Primary purple accent gradient — approved palette */
+  background: linear-gradient(-90deg, #8B5CF6 0%, rgba(139, 92, 246, 0) 100%);
   background: -webkit-linear-gradient(
     -90deg,
-    #804dee 0%,
-    rgba(60, 51, 80, 0) 100%
+    #8B5CF6 0%,
+    rgba(139, 92, 246, 0) 100%
   );
 }
 
@@ -168,39 +175,38 @@
 }
 
 .green-text-gradient {
-  background: #11998e; /* fallback for old browsers */
+  /* Emerald accent gradient — approved palette */
+  background: #34D399; /* fallback for old browsers */
   background: -webkit-linear-gradient(
     to top,
-    #11998e,
-    #38ef7d
+    #34D399,
+    rgba(52, 211, 153, 0.8)
   ); /* Chrome 10-25, Safari 5.1-6 */
   background: linear-gradient(
     to top,
-    #11998e,
-    #38ef7d
+    #34D399,
+    rgba(52, 211, 153, 0.8)
   ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
   -webkit-background-clip: text;
   background-clip: text;
-  -webkit-text-fill-color: transparent;
   color: transparent;
 }
 
 .blue-text-gradient {
-  /* background: -webkit-linear-gradient(#eee, #333); */
-  background: #56ccf2; /* fallback for old browsers */
+  /* Cyan accent gradient — approved palette */
+  background: #22D3EE; /* fallback for old browsers */
   background: -webkit-linear-gradient(
     to top,
-    #2f80ed,
-    #56ccf2
+    #22D3EE,
+    rgba(34, 211, 238, 0.8)
   ); /* Chrome 10-25, Safari 5.1-6 */
   background: linear-gradient(
     to top,
-    #2f80ed,
-    #56ccf2
+    #22D3EE,
+    rgba(34, 211, 238, 0.8)
   ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
   -webkit-background-clip: text;
   background-clip: text;
-  -webkit-text-fill-color: transparent;
   color: transparent;
 }
 

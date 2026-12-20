@@ -17,7 +17,7 @@ const Hero = () => {
         </div>
         
         <div > 
-          <h1 className={`${styles.heroHeadText} text-white`}>Hi ,I&apos;m <span className='text-[#915eff]'>Hariom</span></h1>
+          <h1 className={`${styles.heroHeadText} text-white`}>Hi, I'm <span className='text-[#915eff]'>Hariom</span> — Software Engineer</h1>
            
           <p className={`${styles.heroSubText} mt-2 text-white-100`}>
             <span>
@@ -63,14 +63,14 @@ const Hero = () => {
           href='https://drive.google.com/file/d/1TuRVhUbJ5A7uhiCzmYMH6hK_aVup206Y/view?usp=sharing'
           target='_blank'
           rel='noopener noreferrer'
-          className='bg-[#8B5CF6] text-white px-4 py-2 rounded-full text-[14px] font-medium hover:bg-[#A78BFA] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-border-focus)]'
+          className='bg-[var(--color-action-primary)] text-white px-4 py-2 rounded-full text-[14px] font-medium hover:bg-[var(--color-action-primary-hover)] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-border-focus)]'
           aria-label='Resume'
         >
           Resume
         </a>
         <a
           href='#contact'
-          className='bg-[#22D3EE] text-white px-4 py-2 rounded-full text-[14px] font-medium hover:bg-[#1D9BF0] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-border-focus)]'
+          className='bg-[var(--color-action-secondary)] text-white px-4 py-2 rounded-full text-[14px] font-medium hover:bg-[var(--color-action-secondary-hover)] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-border-focus)]'
           aria-label='Contact'
         >
           Contact

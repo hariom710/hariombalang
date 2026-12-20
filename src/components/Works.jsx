@@ -24,7 +24,7 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link, 
         scale: 1,
         speed: 450
       }}
-      className="bg-ternary  p-5 rounded-2xl gradient-border-hover sm:w-[360px] w-full"
+      className="bg-[var(--color-bg-tertiary)]  p-5 rounded-2xl gradient-border-hover sm:w-[360px] w-full"
     >
         <div className="relative w-full h-[230px]">
           <img
@@ -35,7 +35,7 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link, 
             className="w-full h-full object-cover rounded-2xl " />
           <div className="absolute inset-0 flex justify-end m-3 card-img_hover gap-2">
             {live_demo_link && (
-              <div onClick={() => window.open(live_demo_link, "_blank", "noopener,noreferrer")} className="bg-[#915eff] w-10 h-10 rounded-full justify-center flex items-center cursor-pointer hover:bg-[#7a4ad4] transition-colors">
+              <div onClick={() => window.open(live_demo_link, "_blank", "noopener,noreferrer")} className="bg-[var(--color-border-focus)] w-10 h-10 rounded-full justify-center flex items-center cursor-pointer hover:bg-[#7a4ad4] transition-colors">
                 <span className="text-white text-[18px]">🌐</span>
               </div>
             )}

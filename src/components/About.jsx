@@ -221,7 +221,7 @@ const About = () => {
   <>
   <motion.div variants={textVariant()}>
     <p className={styles.sectionSubText}>Introduction</p>
-    <h2 className={styles.sectionHeadText}  >Overview.</h2>
+    <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px]`}>Overview.</h2>
   </motion.div>
 
   <motion.p variants={fadeIn(" "," ",0.1,1)} 
@@ -247,7 +247,7 @@ const About = () => {
     transition={{ type: "spring", duration: 1.25 }}
   >
     <p className={styles.sectionSubText}>What I have studied</p>
-    <h2 className={styles.sectionHeadText}>Education.</h2>
+    <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px]`}>Education.</h2>
   </motion.div>
 
   <motion.p
