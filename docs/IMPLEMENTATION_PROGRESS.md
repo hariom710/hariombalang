@@ -44,7 +44,7 @@ Baseline main commit `a7af6ff`. Phase 01A completed 2026-12-15: read-only audit,
 | 08 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 09 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 10 | NOT STARTED | See master roadmap; authorization and prior gates required |
-| 11 | NOT STARTED | See master roadmap; authorization and prior gates required |
+| 11 | COMPLETE | Phase 11E section headings, Coding Profiles, Contact, Footer refinements; card geometry verified; reports in docs/Reports/ |
 | 12 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 13 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 14 | NOT STARTED | See master roadmap; authorization and prior gates required |
