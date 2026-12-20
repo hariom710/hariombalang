@@ -1,0 +1,70 @@
+/* Comet animation layer — experimental feature */
+.comet-layer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+  /* Sit above background, below interactive contact content */
+}
+
+/* Comet flight animation — moves diagonally, fades in/out */
+@keyframes comet-flight {
+  0% {
+    opacity: 0;
+    transform: translate3d(var(--comet-start-x, -100%), var(--comet-start-y, -100%), 0) rotate(var(--comet-angle, 0deg));
+  }
+
+  10% {
+    opacity: 1;
+  }
+
+  80% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--comet-end-x, 110%), var(--comet-end-y, 110%), 0) rotate(var(--comet-angle, 0deg));
+  }
+}
+
+/* Active comet — applies the flight animation */
+.comet-flight.active {
+  animation: comet-flight
+    var(--comet-duration, 2000ms)
+    linear
+    forwards;
+}
+
+/* The comet body — head + tail rendered via CSS gradients */
+.comet-body {
+  position: absolute;
+  width: var(--comet-tail-length, 100px);
+  height: var(--comet-tail-length, 100px);
+  border-radius: 50%;
+  /* Head: small bright center with subtle glow */
+  background:
+    /* Head — small white core */
+    radial-gradient(circle at 50% 40%, #F8FAFC var(--comet-head-size, 3px), transparent 50%),
+    /* Inner glow — soft cyan */
+    radial-gradient(circle at 50% 60%, #22D3EE44 20%, transparent 30%),
+    /* Outer accent — purple */
+    radial-gradient(circle at 30% 70%, #8B5CF622 20%, transparent 35%),
+    /* Tail — linear gradient from inner to outer color */
+    linear-gradient(
+      to bottom right,
+      #22D3EE 0px,
+      #8B5CF6 40px,
+      transparent 80px
+    );
+  background-size: var(--comet-tail-length, 100px) auto;
+  /* The body itself has no intrinsic size — the gradients define it */
+  opacity: 0;
+  /* Positioning is handled by the parent's --comet-start-x/y and --comet-end-x/y */
+}
+
+/* When the comet is active, show the body */
+.comet-layer.active .comet-body {
+  opacity: 1;
+}

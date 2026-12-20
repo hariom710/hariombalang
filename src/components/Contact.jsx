@@ -2,6 +2,7 @@ import { useRef, useState } from "react"
 import { motion } from 'framer-motion'
 import { styles } from "../styles"
 import { EarthCanvas } from './canvas'
+import Comet from './canvas/Comet'
 import { SectionWrapper } from "../hoc"
 import { slideIn } from "../utils/motion"
 import { validateContactInput } from "../utils/contactValidation"
@@ -152,9 +153,10 @@ const Contact = () => {
       </motion.div>
       <motion.div
         variants={slideIn("right", "tween", 0.2, 1)}
-        className="xl:flex-1 xl:h-auto md:h-[550px] h-[350px] min-w-0 max-w-full"
+        className="xl:flex-1 xl:h-auto md:h-[550px] h-[350px] min-w-0 max-w-full relative"
       >
         <EarthCanvas />
+        <Comet />
       </motion.div>
     </div>
   )
