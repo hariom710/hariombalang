@@ -1,4 +1,5 @@
 import { BallCanvas } from "./canvas"
+import { motion } from "framer-motion"
 import { SectionWrapper } from "../hoc"
 import { technologies } from "../constants"
 import { fadeIn } from "../utils/motion"
