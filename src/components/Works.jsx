@@ -24,7 +24,7 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link, 
         scale: 1,
         speed: 450
       }}
-      className="bg-[var(--color-bg-tertiary)]  p-5 rounded-2xl gradient-border-hover flex basis-[calc((100%-48px)/3)] max-w-[380px] min-w-0"
+      className="bg-[var(--color-bg-tertiary)]  p-5 rounded-2xl gradient-border-hover flex-initial basis-full max-w-[380px] min-w-0 sm:flex-initial sm:basis-[calc((100%-24px)/2)] lg:flex-initial lg:basis-[calc((100%-48px)/3)]"
     >
         <div className="relative w-full h-[230px]">
           <img
