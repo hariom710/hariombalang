@@ -18,7 +18,7 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link, 
       initial="hidden"
       whileInView="show"
       viewport={{ once: true, amount: 0.1 }}
-      className="w-full min-w-0 max-w-[380px] sm:w-[calc((100%-24px)/2)] lg:w-[calc((100%-64px)/3)]"
+      className="responsive-portfolio-card min-w-0"
     >
       <Tilt
         options={{

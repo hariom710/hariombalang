@@ -464,6 +464,33 @@
   opacity: 1;
 }
 
+/* Responsive portfolio card — applied to outer motion.div wrapper.
+   Ensures cards fit within SectionWrapper max-w-7xl (1280px) with sm:px-16
+   padding (64px each side), leaving ~1152px usable width.
+   Desktop: 3 cards × calc((100%-64px)/3) ≈ 362px + 2×32px gap = 1148px ≤ 1152px ✓
+   Tablet: 2 cards × calc((100%-24px)/2) ≈ 364px + 1×24px gap = 752px ≤ 736px... wait
+   Actually tablet gap-6=24px: 2 cards × calc((100%-24px)/2) + 24px = 100% ✓
+   Mobile: 1 card, full width.
+*/
+.responsive-portfolio-card {
+  flex: 0 0 auto;
+  width: 100%;
+  max-width: 360px;
+  min-width: 0;
+}
+
+@media (min-width: 640px) {
+  .responsive-portfolio-card {
+    width: calc((100% - 24px) / 2);
+  }
+}
+
+@media (min-width: 1024px) {
+  .responsive-portfolio-card {
+    width: calc((100% - 64px) / 3);
+  }
+}
+
 /* canvas- styles */
 .canvas-loader {
   font-size: 10px;
