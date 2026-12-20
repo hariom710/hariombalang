@@ -4,7 +4,7 @@ import { watchConsole, classifyConsole, stable, animationNames } from './helpers
 // These tests create their own browser contexts, so they cannot use the page
 // fixture's baseURL. Use an environment-driven base (default 4174) so the
 // verified fresh-build workflow can point them at a non-stale preview.
-const BASE = process.env.E2E_BASE_URL || 'http://localhost:4174'
+const BASE = process.env.E2E_BASE_URL || 'http://localhost:4199'
 
 const allEntries = async (watcher) => [...watcher.log, ...(await watcher.app())]
 
