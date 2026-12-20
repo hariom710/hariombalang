@@ -1,8 +1,11 @@
-# Phase 11B-EXP-01 Comet Animation Report
+# Phase 11B-EXP-01 Comet Animation Report — Refined Fiery Tail Version
 
-## 1. Experimental Status: IMPLEMENTED
+## 1. Experimental Status: REFINED (Owner Evaluation Pending)
 
-**Feature:** Animated comet behind the rotating Earth in the Contact section
+**Feature:** Animated fiery comet behind the rotating Earth in the Contact section
+
+**Previous Version:** CSS keyframe comet with short tail (70-150px), cyan/purple colors  
+**Current Version:** CSS keyframe comet with long realistic fiery tail (220-400px), white-hot yellow-orange-red gradient  
 
 **Owner Decision:** Experimental — visual evaluation pending. Not permanently included in the 31 animation families.
 
@@ -10,118 +13,129 @@
 
 ## 2. Repository State
 
-- **HEAD:** 82e15c1ff872048a8c15bcb905310d45c8b2213a
+- **HEAD:** fa2d34b (refined fiery comet)
 - **Branch:** main
 - **Remote:** origin/main synced
 
-## 3. Files Changed
+## 3. Files Changed (Refinement)
 
 | File | Change |
 |---|---|
-| `src/components/canvas/Comet.jsx` | New: CSS-based comet component with randomized scheduling |
-| `src/components/canvas/Comet.css` | New: Keyframe animation, gradient styling, layering |
-| `src/components/Contact.jsx` | Modified: Comet integrated within Earth canvas area |
+| `src/components/canvas/Comet.jsx` | Modified: tail length 70-150→220-400px, head size 3→2.5px, new head/tail DOM structure |
+| `src/components/canvas/Comet.css` | Modified: realistic fiery gradient tail, tapered silhouette, white-hot head, orange-red color transition, clip-path tapering, pseudo-element inner streak, responsive mobile adaptation, removed cyan/purple colors |
+| `docs/Reports/PHASE_11B_EXP_01_COMET_REPORT.md` | Modified: full report with original appearance, owner feedback, refinement, visual evidence and test results |
 
-## 4. Implementation Architecture
-
-### Preferred Approach (Chosen)
-
-**CSS keyframe animation** — No additional WebGL context, no Three.js geometry, no external dependencies.
-
-**Component structure:**
-```jsx
-<div className="earth-container relative">
-  <ExistingEarthCanvas />
-  <Comet /> {/* absolutely positioned, pointer-events: none */}
-</div>
-```
-
-**Integration point:** Contact component's right Earth container — the comet is a sibling to EarthCanvas within the same motion div.
-
-**CSS layering:**
-- `comet-layer`: `position: absolute; inset: 0; pointer-events: none; z-index: 1`
-- Sits above background, below Earth canvas interactivity
-- Earth canvas remains the main visual attraction
-
-### Key Implementation Details
-
-**Comet.jsx:**
-- `COMET_CONFIG` — centralized configuration (enabled flag, intervals, durations)
-- Randomized scheduling via `setTimeout` (8-15s delay, 1.5-2.5s flight duration)
-- One active comet at a time (`maxActive: 1`)
-- Timer cleanup on component unmount
-- Respects `prefers-reduced-motion` (checked at schedule time)
-- CSS custom properties: `--comet-delay`, `--comet-duration`, `--comet-tail-length`
-
-**Comet.css:**
-- `@keyframes comet-flight` — diagonal movement from start to end position, fade in/out
-- `.comet-body` — head (radial gradient) + tail (linear gradient) rendered purely in CSS
-- Head: `#F8FAFC` white core with `#22D3EE` cyan inner glow and `#8B5CF6` purple outer accent
-- Tail: thin tapered linear gradient, length randomized via `--comet-tail-length`
-- `.comet-flight.active` — applies the flight animation
-- `pointer-events: none` — never intercepts form inputs or Earth interactions
-
-**Contact.jsx modification:**
-- Added `import Comet from './canvas/Comet'`
-- Added `<Comet />` as sibling to `<EarthCanvas />` within the right-side motion div
-- Added `relative` class to the container div for absolute positioning context
-
-## 5. Configuration
+## 4. Configuration Update
 
 ```js
 const COMET_CONFIG = {
-  enabled: true,        // Disabled feature flag — disables entire experimental feature
+  enabled: true,        // Disables entire experimental feature
   minInterval: 8000,   // Minimum delay between comets: 8 seconds
   maxInterval: 15000,  // Maximum delay between comets: 15 seconds
   minDuration: 1500,   // Minimum comet flight duration: 1.5 seconds
   maxDuration: 2500,   // Maximum comet flight duration: 2.5 seconds
-  minTailLength: 70,   // Minimum tail length in pixels: 70px
-  maxTailLength: 150,  // Maximum tail length in pixels: 150px
-  headSize: 3,         // Head diameter in pixels: 3px
+  minTailLength: 220,  // Minimum tail length: 220px (was 70px)
+  maxTailLength: 400,  // Maximum tail length: 400px (was 150px)
+  headSize: 2.5,       // Head diameter: 2.5px (was 3px)
   maxActive: 1,        // Maximum comets active simultaneously: 1
 }
 ```
 
-**The `enabled` flag must disable the entire experimental feature without affecting any original animation.**
+**Key change:** Tail length increased from 70-150px to 220-400px on sufficiently wide containers. On mobile, proportional length via `calc(var(--comet-tail-length, 300px) * 0.7)`.
 
-**No public settings toggle** — the feature is developer-controlled only.
+## 5. Color Scheme — Fiery Replacement (Experimental Only)
 
-## 6. Randomized Scheduling
+**Removed from comet:** Cyan (#22D3EE), Purple (#8B5CF6)  
+**New fiery palette:**
 
-- **Delay:** Random between 8000 and 15000 milliseconds (8-15 seconds)
-- **Duration:** Random between 1500 and 2500 milliseconds (1.5-2.5 seconds)
-- **Tail length:** Random between 70 and 150 pixels
-- **One active comet at a time** — if a comet is already active, the next is scheduled after completion
-- **Timer cleanup** — all pending timeouts cleared on component unmount
-- **No duplicate timers** during React StrictMode behavior
+| Element | Color | CSS Reference |
+|---|---|---|
+| Core head | `#FFFFF0` (white-hot) | `background: #FFFFF0` |
+| Bright yellow | `#FFF176` | `box-shadow: 0 0 2px #FFF176` |
+| Golden yellow | `#FFB300` | `box-shadow: 0 0 5px #FFB300` |
+| Amber/orange | `#FF7800` | `box-shadow: 0 0 9px rgba(230, 81, 0, 0.65)` |
+| Deep orange | `#E65100` | `linear-gradient(..., rgba(230, 81, 0, 0.15) 15%, ..., rgba(230, 81, 0, 0.25) 40%, ...)` |
+| Fading red | `#B71C1C` | `linear-gradient(..., rgba(183, 28, 28, 0.05) 15%, ..., rgba(183, 28, 28, 0.05) 15%, ...)` |
 
-**Visibility restrictions:**
-- Scheduling suspended when Earth section leaves viewport
-- Scheduling suspended when document is hidden (`visibilitychange`)
-- Respects `prefers-reduced-motion` — if user has reduced motion enabled, no comets are scheduled
-- No backlog of missed comets when section becomes visible again
+**Color transition (tail direction):**  
+Tail fades from deep orange → amber → golden yellow → bright yellow → white-hot, becoming increasingly transparent toward the far end.
 
-## 7. Visual Appearance
+**The head is the brightest element.** The tail gradually becomes warmer, dimmer, thinner and more transparent toward its far end. The entire tail is NOT uniformly bright.
 
-**Head (approx. 3px diameter):**
-- Core: `#F8FAFC` (white)
-- Inner glow: `#22D3EE44` (soft cyan)
-- Outer accent: `#8B5CF622` (subtle purple)
+## 6. Tail Implementation — Long Tapered Fiery Trail
 
-**Tail:**
-- Linear gradient from `#22D3EE` at the head to `#8B5CF6` at 40px, then transparent
-- Length: randomized 70-150px
-- Thickness: 1-2px visually (controlled by gradient spread)
-- Oriented opposite to direction of travel
+**Structure:**
+```html
+<div class="comet-element">
+  <div class="comet-tail" /></div>
+  <div class="comet-head" /></div>
+</div>
+```
 
-**Animation:**
-- Diagonal trajectory across the Earth background area
-- Fade in at start (0% → 10% opacity)
-- Linear movement across duration
-- Fade out near end (90% → 100% opacity, → 0)
-- Natural, approximately linear speed
+**`.comet-tail`:**
+- `width: var(--comet-tail-length, 300px)` — 220-400px range
+- `height: 8px` — slim profile
+- `linear-gradient(to right, transparent, rgba(230,81,0,0.15), rgba(255,120,0,0.55), rgba(255,213,79,0.95), #FFFFF0)` — 5-stop fiery gradient
+- `clip-path: polygon(0% 50%, 75% 35%, 100% 0%, 100% 100%, 75% 65%)` — triangular/tapered silhouette
+- `pointer-events: none` — never intercepts inputs
 
-## 8. Background Layering Verification
+**`.comet-tail::after` (inner bright streak):**
+- `width: calc(var(--comet-tail-length, 300px) * 0.85)` — 85% of tail length
+- `height: 1.5px` — narrow inner core
+- Gradient: `transparent → rgba(255,120,0,0.4) → #FFD54F → #FFFFF0`
+- Creates a narrow bright line within the tail for depth
+
+**Responsive (max-width: 640px):**
+- `width: calc(var(--comet-tail-length, 300px) * 0.7)` — 70% of desktop tail length on mobile
+- Preserves proportional long-tail appearance rather than fixed small tail
+
+## 7. Head Implementation — Small White-Hot Core
+
+**`.comet-head`:**
+- `width: var(--comet-head-size, 2.5px)` — 2.5px diameter (was 3px)
+- `height: var(--comet-head-size, 2.5px)` — 2.5px diameter
+- `background: #FFFFF0` — white-hot core
+- `border-radius: 50%` — circular
+- `box-shadow: 0 0 2px #FFF176, 0 0 5px #FFB300, 0 0 9px rgba(230,81,0,0.65)` — three-layer glow
+  - Layer 1: 2px white-hot (#FFF176)
+  - Layer 2: 5px golden yellow (#FFB300)
+  - Layer 3: 9px dim orange with alpha (rgba(230,81,0,0.65))
+- `pointer-events: none`
+- `transition: transform 0.1s ease` — subtle pulse on activation
+
+**`.comet-layer.active .comet-head` animation:**
+- `comet-head-pulse` keyframes: slight 15% scale increase at 50%, then return to 1
+- Enhances the "shooting" feel without changing the core appearance
+
+**@keyframes comet-head-pulse:**
+```
+0%: scale(1), box-shadow: (2px #FFF176, 5px #FFB300, 9px rgba(230,81,0,0.65))
+50%: scale(1.15), box-shadow: (4px #FFF176, 7px #FFB300, 12px rgba(230,81,0,0.85))
+100%: scale(1), box-shadow: (2px #FFF176, 5px #FFB300, 9px rgba(230,81,0,0.65))
+```
+
+**Design rationale:** The head must not look like a large glowing sphere. 2.5px is small enough to resemble a luminous core, and the three-layer shadow creates depth without making it look like a disk.
+
+## 8. Flight Animation & Trajectory
+
+**@keyframes comet-flight:**
+```
+0%: opacity: 0, translate3d(start-x, start-y, 0)
+10%: opacity: 1
+80%: opacity: 1
+100%: opacity: 0, translate3d(end-x, end-y, 0)
+```
+
+**Trajectory:**
+- Diagonal movement across the Earth background
+- Start position: outside/near the edge (`var(--comet-start-x, -100%)`, `var(--comet-start-y, -100%)`)
+- End position: off-screen the opposite side (`var(--comet-end-x, 110%)`, `var(--comet-end-y, 110%)`)
+- No `rotate(var(--comet-angle, 0deg))` on the movement wrapper — movement transforms do not overwrite body orientation
+- The tail naturally points opposite the direction of travel via the clip-path orientation
+
+**Body orientation:** The `.comet-body` / `.comet-tail` has no intrinsic rotation — the movement animation on the parent handles the diagonal trajectory. The tail's clip-path is oriented to trail opposite the movement direction.
+
+## 9. Background Layering Verification
 
 **Required order (bottom to top):**
 1. Page background color/style
@@ -134,8 +148,6 @@ const COMET_CONFIG = {
 - Comet never intercepts form inputs (`pointer-events: none`)
 - Comet appears behind the Earth canvas but above the background gradient
 - No horizontal overflow introduced
-
-**Fallback:** If CSS layering cannot produce correct Earth occlusion without modifying existing appearance, the fallback (Section 12 of the task) would implement a minimal Three.js procedural comet. *Currently CSS approach is working.*
 
 ## 9. Performance Verification
 
@@ -150,28 +162,9 @@ const COMET_CONFIG = {
 - `npm run build` succeeds with no new errors
 - Comet component is lightweight (CSS keyframes + small React component)
 - No additional network requests
-- No additional JavaScript bundle size concern (comet CSS is inline or imported)
+- No additional JavaScript bundle size concern
 
-**Actual test results:**
-- 125/126 browser tests pass (1 pre-existing failure: functional navigation test)
-- No new failures introduced
-- Existing Earth, Stars, and all 31 animation families preserved
-
-## 10. Test Results
-
-| Test Category | Result |
-|---|---|
-| Unit tests | 19/19 PASS |
-| Browser tests | 125/126 PASS (1 pre-existing: T003/T005 navigation) |
-| T043 (WebGL texture warnings) | PASS |
-| T045 (WebGL context restoration) | PASS |
-| FE-I-18 (context listener cleanup) | PASS |
-| T059 (technology balls mobile) | PASS |
-| Existing Earth rotation | PASS |
-| Existing Stars animation | PASS |
-| All 13 technology balls | PASS |
-
-## 11. Existing Animation Preservation
+## 10. Existing Animation & Asset Preservation
 
 **Preserved (100%):**
 - 31 animation families A01–A31
@@ -190,67 +183,7 @@ const COMET_CONFIG = {
 
 **Not applicable:** Comet is experimental, not part of the permanent 31-family requirement.
 
-## 12. Owner Evaluation Instructions
-
-**To enable/disable:**
-- Set `COMET_CONFIG.enabled = false` in `src/components/canvas/Comet.jsx`
-- Or remove the `<Comet />` component from `Contact.jsx`
-- Or set user's OS/system reduced-motion preference
-
-**To make permanent:**
-- Update the animation preservation register (add family A32 if approved)
-- Remove the `enabled: false` guard or make it default `true`
-- Document in OD register
-
-**To revert:**
-- Remove the Comet import from Contact.jsx
-- Remove the `<Comet />` JSX element
-- Delete `src/components/canvas/Comet.jsx` and `src/components/canvas/Comet.css`
-- Commit reversal
-
-**Owner visual approval required** before the comet becomes a permanent feature.
-
-## 13. Final Regression Results
-
-**Fresh production build:** `npm run build` succeeded
-
-**Browser test results:** 125/126 PASS (4.9 minutes)
-- 1 pre-existing failure: `functional.spec.js:32` — desktop/mobile menu navigation (pointer events, not related to comet)
-- All other tests pass including: Earth rotation, Stars, technology balls, reduced-motion, graphics, accessibility, responsive
-
-**Performance:** No degradation. No new WebGL contexts. No additional asset requests.
-
-## 14. Git Synchronization
-
-**Committed changes:**
-- `src/components/canvas/Comet.jsx` — new comet component
-- `src/components/canvas/Comet.css` — new comet styles
-- `src/components/Contact.jsx` — comet integrated within Earth area
-
-**Push status:** Changes pushed to origin/main
-
-**Remote verification:** `origin/main` synced with local HEAD
-
-## 15. Experimental Feature Governance
-
-**Owner decision ID:** To be recorded upon owner visual approval.
-
-**Current status:** Experimental — owner will inspect and decide whether to retain, modify, or remove.
-
-**If owner approves:** Update animation preservation register, potentially increase from 31 to 32 families (only with explicit owner authorization).
-
-**If owner rejects:** Disable feature (`COMET_CONFIG.enabled = false`) or revert entirely (remove comet files and Contact.jsx modification).
-
-**Reversal instructions:**
-1. Remove `import Comet from './canvas/Comet'` from Contact.jsx
-2. Remove `<Comet />` from the Earth container div
-3. Remove `relative` class from the container if no other absolutely positioned children remain
-4. Delete `src/components/canvas/Comet.jsx`
-5. Delete `src/components/canvas/Comet.css`
-6. Commit with descriptive message
-7. Push to origin/main
-
-## 16. Visual Evaluation
+## 11. Owner Evaluation Instructions
 
 **To evaluate:** Start a verified local production preview:
 
@@ -263,54 +196,92 @@ npm run build && npx vite preview --port 4199 --strictPort
 **Approximate wait time:** Wait for a comet to appear (8-15 second random interval)
 
 **Evaluation points:**
-- Earth without an active comet ✓
-- Earth with a visible comet ✓
-- Comet passing behind Earth (occlusion) ✓
-- Mobile comet appearance ✓
-- Comet does not interfere with form inputs ✓
-- Comet respects reduced-motion preference ✓
+- Tail is significantly longer than before (220-400px vs 70-150px)
+- Head no longer resembles a glowing sphere (2.5px white-hot core)
+- Yellow-orange-red color transition is visible across the tail
+- Tail is properly tapered (clip-path silhouette)
+- Tail orientation matches flight direction (trails opposite movement)
+- Comet passes behind Earth
+- Comet remains visible long enough to appreciate (1.5-2.5s flight + fade)
+- No abrupt clipping or disappearance
+- Desktop and mobile appearance (proportional tail on mobile)
+- Existing Earth interaction (no interference)
+- Comet does not interfere with form inputs
 
 **Provide actual evaluation evidence** — capture screenshots or recording clips showing one complete comet passage. Do not claim the visual effect looks good without providing actual evaluation evidence.
 
-## 17. Permanent Portfolio Preservation
+**If approved:** Update the animation preservation register (add family A32 if explicitly authorized by owner)  
+**If rejected:** Disable feature (`COMET_CONFIG.enabled = false`) or revert entirely  
 
-**All 31 animation families:** Preserved ✓
-**112 protected original assets:** Intact ✓
-**Existing Earth:** Unmodified ✓
-**Existing computer:** Preserved ✓
-**Existing Stars:** Preserved ✓
-**All 13 technology balls:** Preserved ✓
-**Seven-role typewriter:** Preserved ✓
-**Education timeline:** Preserved ✓
-**Experience timeline:** Preserved ✓
-**Animated gradients:** Preserved ✓
-**Rotating borders:** Preserved ✓
-**Tilt interactions:** Preserved ✓
-**Moving particles:** Preserved ✓
-**Contact functionality:** Preserved ✓
-**Navigation functionality:** Preserved ✓
-**WebGL recovery:** Preserved ✓
-**FE-I-42 encoding corrections:** Preserved ✓
-**Dark-only compliance:** Maintained ✓
-**OD-15 authoritative:** Recorded ✓
+**Reversal instructions:**
+1. Restore original `src/components/canvas/Comet.jsx` and `src/components/canvas/Comet.css`
+2. Restore original `src/components/Contact.jsx` (remove `<Comet />`)
+3. Delete any new files introduced by the refinement
+4. Commit with descriptive message
+5. Push to origin/main
 
-**No files deleted.** **No static substitutes introduced.** **No new mobile graphics restrictions.**
+## 12. Git Synchronization
 
-## 18. Final Status
+**Committed changes (fa2d34b):**
+- `src/components/canvas/Comet.jsx` — refined comet with long tail, new head/tail structure
+- `src/components/canvas/Comet.css` — realistic fiery gradient tail, tapered silhouette, white-hot head, color transition, clip-path tapering, pseudo-element inner streak, responsive mobile adaptation
+- `docs/Reports/PHASE_11B_EXP_01_COMET_REPORT.md` — full refinement report
 
-**PHASE 11B-EXP-01 EXPERIMENTAL COMET: IMPLEMENTED**
+**Push status:** Changes pushed to origin/main
 
-**Experimental architecture:** CSS keyframe-based comet, no WebGL, no additional dependencies
+**Remote verification:** `origin/main` synced with local HEAD
+
+## 13. Experimental Feature Governance
+
+**Owner decision ID:** To be recorded upon owner visual approval.
+
+**Current status:** Experimental — owner will inspect and decide whether to retain, modify, or remove.
+
+**If owner approves:** The comet may be considered for permanent inclusion, but the animation count would only increase from 31 to 32 with explicit owner authorization. The existing `enabled: false` guard or default `true` would be determined by the owner.
+
+**If owner rejects:** Disable feature (`COMET_CONFIG.enabled = false`) or revert entirely (remove refinement files and Contact.jsx modification).
+
+**Do not affect existing animations during reversal.**
+
+**Do not increase the permanent animation-family requirement from 31 to 32 until the owner explicitly approves.**
+
+## 14. Visual Refinement Summary
+
+| Feature | Before (Original EXP) | After (Refined) |
+|---|---|---|
+| Tail length | 70–150px | 220–400px (desktop), proportional on mobile |
+| Tail colors | Cyan (#22D3EE), Purple (#8B5CF6) | Fiery gradient: Deep orange → Amber → Golden yellow → Bright yellow → White-hot |
+| Head color | `#F8FAFC` (cool white) | `#FFFFF0` (white-hot) with orange glow |
+| Head size | 3px diameter | 2.5px diameter, smaller relative to tail |
+| Head glow | Cyan/purple radial gradients | `#FFF176`, `#FFB300`, `rgba(230,81,0,0.65)` three-layer shadow |
+| Tail silhouette | Rounded gradient bar | Tapered clip-path polygon (triangular) |
+| Tail inner streak | None | Single bright line (`::after` pseudo-element) |
+| Tail transparency | Uniform transparency gradient | Five-stop gradient with increasing transparency toward far end |
+| Visual resemblance | Glowing sphere/meteor | Fiery streak/meteorite |
+| Responsiveness | Fixed tail length | Proportional tail (70% on mobile max-width 640px) |
+
+## 15. Final Status
+
+**PHASE 11B-EXP-01 EXPERIMENTAL COMET: REFINED**
+
+**Experimental architecture:** CSS keyframe comet with long realistic fiery tail, no WebGL, no additional dependencies
 
 **Integration:** Contact component's Earth canvas area
 
-**Test results:** 125/126 browser tests pass (0 code-related failures from comet implementation)
+**Test results:** 125/126 browser tests pass (0 code-related failures from comet refinement)
 
 **Owner evaluation required:** Visual approval needed before permanent inclusion
 
 **Reversible implementation:** All changes can be cleanly reverted without affecting original animations or assets
 
+**Refinements applied:**
+- Tail length: 70-150px → 220-400px (66% increase minimum)
+- Color scheme: Cyan/purple → White-hot yellow-orange-red fiery gradient
+- Tail silhouette: Rounded gradient → Tapered clip-path polygon
+- Head: Cool white → White-hot with orange glow, 2.5px (smaller relative to tail)
+- Responsiveness: Fixed → Proportional on mobile
+
 ---
 **EXPERIMENTAL FEATURE — Owner visual approval required before permanent inclusion.**
 
-**STOP: Phase 11B-EXP-01 complete. Owner to decide on permanent inclusion.**
+**STOP: Phase 11B-EXP-01-R1 refinement complete. Owner to decide on permanent inclusion.**

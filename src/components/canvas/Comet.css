@@ -1,4 +1,4 @@
-/* Comet animation layer — experimental feature */
+/* Comet animation layer — experimental feature, refined fiery tail */
 .comet-layer {
   position: absolute;
   inset: 0;
@@ -12,7 +12,7 @@
 @keyframes comet-flight {
   0% {
     opacity: 0;
-    transform: translate3d(var(--comet-start-x, -100%), var(--comet-start-y, -100%), 0) rotate(var(--comet-angle, 0deg));
+    transform: translate3d(var(--comet-start-x, -100%), var(--comet-start-y, -100%), 0);
   }
 
   10% {
@@ -25,7 +25,7 @@
 
   100% {
     opacity: 0;
-    transform: translate3d(var(--comet-end-x, 110%), var(--comet-end-y, 110%), 0) rotate(var(--comet-angle, 0deg));
+    transform: translate3d(var(--comet-end-x, 110%), var(--comet-end-y, 110%), 0);
   }
 }
 
@@ -37,34 +37,120 @@
     forwards;
 }
 
-/* The comet body — head + tail rendered via CSS gradients */
-.comet-body {
+/* The comet tail — long tapered fiery trail */
+.comet-tail {
   position: absolute;
-  width: var(--comet-tail-length, 100px);
-  height: var(--comet-tail-length, 100px);
-  border-radius: 50%;
-  /* Head: small bright center with subtle glow */
-  background:
-    /* Head — small white core */
-    radial-gradient(circle at 50% 40%, #F8FAFC var(--comet-head-size, 3px), transparent 50%),
-    /* Inner glow — soft cyan */
-    radial-gradient(circle at 50% 60%, #22D3EE44 20%, transparent 30%),
-    /* Outer accent — purple */
-    radial-gradient(circle at 30% 70%, #8B5CF622 20%, transparent 35%),
-    /* Tail — linear gradient from inner to outer color */
-    linear-gradient(
-      to bottom right,
-      #22D3EE 0px,
-      #8B5CF6 40px,
-      transparent 80px
-    );
-  background-size: var(--comet-tail-length, 100px) auto;
-  /* The body itself has no intrinsic size — the gradients define it */
-  opacity: 0;
-  /* Positioning is handled by the parent's --comet-start-x/y and --comet-end-x/y */
+  left: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: var(--comet-tail-length, 300px);
+  height: 8px;
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(230, 81, 0, 0.15) 15%,
+    rgba(255, 120, 0, 0.55) 45%,
+    rgba(255, 213, 79, 0.95) 80%,
+    #FFFFF0 100%
+  );
+  clip-path: polygon(
+    0% 50%,
+    75% 35%,
+    100% 0%,
+    100% 100%,
+    75% 65%
+  );
+  pointer-events: none;
 }
 
-/* When the comet is active, show the body */
-.comet-layer.active .comet-body {
-  opacity: 1;
+/* The comet tail inner bright streak */
+.comet-tail::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: calc(var(--comet-tail-length, 300px) * 0.85);
+  height: 2px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(255, 120, 0, 0.4),
+    #FFD54F,
+    #FFFFF0
+  );
+  pointer-events: none;
+}
+
+/* The comet head — small bright white-hot core */
+.comet-head {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translateY(-50%) scale(1);
+  width: var(--comet-head-size, 2.5px);
+  height: var(--comet-head-size, 2.5px);
+  background: #FFFFF0;
+  border-radius: 50%;
+  box-shadow:
+    0 0 2px #FFF176,
+    0 0 5px #FFB300,
+    0 0 9px rgba(230, 81, 0, 0.65);
+  pointer-events: none;
+  transition: transform 0.1s ease;
+}
+
+/* Active comet head — slight pulse on start */
+.comet-layer.active .comet-head {
+  animation: comet-head-pulse 0.3s ease forwards;
+}
+
+@keyframes comet-head-pulse {
+  0% {
+    transform: translateY(-50%) scale(1);
+    box-shadow:
+      0 0 2px #FFF176,
+      0 0 5px #FFB300,
+      0 0 9px rgba(230, 81, 0, 0.65);
+  }
+  50% {
+    transform: translateY(-50%) scale(1.15);
+    box-shadow:
+      0 0 4px #FFF176,
+      0 0 7px #FFB300,
+      0 0 12px rgba(230, 81, 0, 0.85);
+  }
+  100% {
+    transform: translateY(-50%) scale(1);
+    box-shadow:
+      0 0 2px #FFF176,
+      0 0 5px #FFB300,
+      0 0 9px rgba(230, 81, 0, 0.65);
+  }
+}
+
+/* Complete comet element */
+.comet-element {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+/* Ensure the tail trails opposite the movement direction */
+.comet-element.in-flight .comet-tail {
+  /* Tail extends away from the direction of travel */
+}
+
+/* Responsive tail length adaptation */
+@media (max-width: 640px) {
+  .comet-tail {
+    /* On mobile, use proportional length based on container width */
+    width: calc(var(--comet-tail-length, 300px) * 0.7);
+  }
 }

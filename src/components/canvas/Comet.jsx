@@ -7,9 +7,9 @@ const COMET_CONFIG = {
   maxInterval: 15000,
   minDuration: 1500,
   maxDuration: 2500,
-  minTailLength: 70,
-  maxTailLength: 150,
-  headSize: 3,
+  minTailLength: 220,
+  maxTailLength: 400,
+  headSize: 2.5,
   maxActive: 1,
 }
 
@@ -96,8 +96,11 @@ const Comet = () => {
     >
       <div
         ref={cometRef}
-        className="comet-body"
-      />
+        className="comet-element"
+      >
+        <div className="comet-tail" />
+        <div className="comet-head" />
+      </div>
     </div>
   )
 }
