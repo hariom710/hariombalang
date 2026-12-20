@@ -17,7 +17,13 @@ const Hero = () => {
         </div>
         
         <div > 
-          <h1 className={`${styles.heroHeadText} text-white`}>Hi, I'm <span className='text-[#915eff]'>Hariom</span> — Software Engineer</h1>
+          <h1 className={`${styles.heroHeadText} text-white`}>
+  Hi, I'm <span className='text-[#915eff]'>Hariom</span>
+</h1>
+
+<p className='text-[18px] sm:text-[22px] lg:text-[26px] font-semibold leading-tight text-white'>
+  Software Engineer
+</p>
            
           <p className={`${styles.heroSubText} mt-2 text-white-100`}>
             <span>
@@ -58,25 +64,6 @@ const Hero = () => {
       </div>
       
 
-       <div className='absolute right-0 top-0 flex flex-col items-end gap-4 pt-4'>
-        <a
-          href='https://drive.google.com/file/d/1TuRVhUbJ5A7uhiCzmYMH6hK_aVup206Y/view?usp=sharing'
-          target='_blank'
-          rel='noopener noreferrer'
-          className='bg-[var(--color-action-primary)] text-white px-4 py-2 rounded-full text-[14px] font-medium hover:bg-[var(--color-action-primary-hover)] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-border-focus)]'
-          aria-label='Resume'
-        >
-          Resume
-        </a>
-        <a
-          href='#contact'
-          className='bg-[var(--color-action-secondary)] text-white px-4 py-2 rounded-full text-[14px] font-medium hover:bg-[var(--color-action-secondary-hover)] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-border-focus)]'
-          aria-label='Contact'
-        >
-          Contact
-        </a>
-      </div>
-      
  </section>
   )
 }

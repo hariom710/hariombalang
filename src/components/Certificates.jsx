@@ -99,7 +99,7 @@ const Certificates = () => {
         </motion.p>
       </div>
 
-      <div className="mt-20 flex flex-wrap gap-7">
+      <div className="mt-20 flex flex-wrap justify-center items-stretch gap-6 lg:gap-8">
         {certificates.map((cert, index) => (
           <CertificateCard
             key={`certificate-${index}`}
