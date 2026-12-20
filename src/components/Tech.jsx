@@ -3,6 +3,7 @@ import { motion } from "framer-motion"
 import { SectionWrapper } from "../hoc"
 import { technologies } from "../constants"
 import { fadeIn } from "../utils/motion"
+import { styles } from "../styles"
 
 const Tech = () => {
   return (
@@ -13,11 +14,18 @@ const Tech = () => {
         whileInView="show"
         viewport={{ once: true, amount: 0.2 }}
       >
-        <p className="mb-2 text-secondary text-sm text-center">Technologies</p>
-        <h2 className="text-[30px] font-semibold leading-tight tracking-tight text-white mb-6">Technology Stack</h2>
+        <p className={styles.sectionSubText}>
+          What I work with
+        </p>
+
+        <h2
+          className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px] font-semibold leading-tight tracking-tight`}
+        >
+          Tech Stack.
+        </h2>
       </motion.div>
 
-      <div className="flex flex-row flex-wrap justify-center items-center gap-6 sm:gap-8 lg:gap-10">
+      <div className="mt-6 flex flex-row flex-wrap justify-center items-center gap-6 sm:gap-8 lg:gap-10">
         {technologies.map((technology) => (
           <div
             className="w-28 h-28 flex items-center justify-center"
@@ -27,9 +35,8 @@ const Tech = () => {
           </div>
         ))}
       </div>
-
     </div>
   )
 }
 
-export default SectionWrapper(Tech,"tech")
+export default SectionWrapper(Tech, "tech")
