@@ -1,7 +1,7 @@
 // Maintained verification config — points at a dedicated, freshly-built preview.
 // Does NOT modify the owner's playwright.config.js. Set VERIFY_PORT to override.
 const { defineConfig } = require('@playwright/test')
-const port = process.env.VERIFY_PORT || '4190'
+const port = process.env.VERIFY_PORT || '4199'
 module.exports = defineConfig({
   testDir: './tests/e2e',
   timeout: 30000,
