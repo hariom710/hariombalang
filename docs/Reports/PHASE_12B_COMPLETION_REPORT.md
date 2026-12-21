@@ -166,6 +166,7 @@ See final message for full hashes. Separate commits: infra/lint fix, canvas comp
 - Experimental comet pending permanent owner approval.
 - Browser zoom and full live-transition verification remain Phase 12C; comprehensive regression Phase 12D.
 - GPU/frame-rate and memory-leak claims not made (not measured).
+- **Owner modification observed during session (not made by this agent):** `src/components/Contact.jsx` heading markup changed mid-session (OD-16 subtitles "What I'm looking for" / "Let's connect" commented out; "What I'm looking for" promoted to an H2). This came through `git add src/components/Contact.jsx` with the Earth fix. It was preserved per "preserve owner modifications" but **diverges from OD-16**. Owner confirmation requested; no functional regression (tests pass).
 
 ---
 
