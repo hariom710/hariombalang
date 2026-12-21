@@ -2,10 +2,10 @@ import { EarthCanvas, BallCanvas, ComputersCanvas, StarsCanvas } from './canvas'
 import Hero from './Hero';
 import Navbar from './Navbar';
 import About from './About';
-import Tech from './Tech';
+import TechStack from './TechStack';
 import Experience from './Experience';
-import Works from './Works';
-import Certificates from './Certificates';
+import Projects from './Projects';
+import Certifications from './Certifications';
 import CodingProfiles from './CodingProfiles';
 import Contact from './Contact';
 import Footer from './Footer'
@@ -14,10 +14,10 @@ export {
   Hero,
   Navbar,
   About,
-  Tech,
+  TechStack,
   Experience,
-  Works,
-  Certificates,
+  Projects,
+  Certifications,
   CodingProfiles,
   Contact,
   Footer,

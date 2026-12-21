@@ -6,9 +6,9 @@ import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
 import Experience from './components/Experience'
-import Tech from './components/Tech'
-import Works from './components/Works'
-import Certificates from './components/Certificates'
+import TechStack from './components/TechStack'
+import Projects from './components/Projects'
+import Certifications from './components/Certifications'
 import CodingProfiles from './components/CodingProfiles'
 import Contact from './components/Contact'
 import StarsCanvas from './components/canvas/Stars'
@@ -36,9 +36,9 @@ const App = () => {
           <main>
             <About />
             <Experience />
-            <Tech />
-            <Works />
-            <Certificates />
+            <TechStack />
+            <Projects />
+            <Certifications />
             <CodingProfiles />
             <div className="relative z-0">
               <StarsCanvas />

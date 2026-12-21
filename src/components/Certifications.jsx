@@ -4,7 +4,7 @@ import { SectionWrapper } from "../hoc"
 import { certificates } from "../constants"
 import CertificateCard from "./cards/CertificateCard"
 
-const Certificates = () => {
+const Certifications = () => {
   return (
     <>
       <motion.div
@@ -44,4 +44,4 @@ const Certificates = () => {
   )
 }
 
-export default SectionWrapper(Certificates, "certificates")
+export default SectionWrapper(Certifications, "certificates")

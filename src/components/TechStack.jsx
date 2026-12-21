@@ -5,7 +5,7 @@ import { technologies } from "../constants"
 import { fadeIn } from "../utils/motion"
 import { styles } from "../styles"
 
-const Tech = () => {
+const TechStack = () => {
   return (
     <div className="relative">
       <motion.div
@@ -39,4 +39,4 @@ const Tech = () => {
   )
 }
 
-export default SectionWrapper(Tech, "tech")
+export default SectionWrapper(TechStack, "tech")

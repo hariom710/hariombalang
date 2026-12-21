@@ -5,7 +5,7 @@ import { projects } from "../constants"
 import { fadeIn, textVariant } from "../utils/motion"
 import ProjectCard from "./cards/ProjectCard"
 
-const Works = () => {
+const Projects = () => {
   return (
     <>
 
@@ -44,4 +44,4 @@ const Works = () => {
   )
 }
 
-export default SectionWrapper(Works, "works")
+export default SectionWrapper(Projects, "works")

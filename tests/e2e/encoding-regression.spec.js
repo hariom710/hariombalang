@@ -9,7 +9,7 @@ import path from 'path'
 const MOJIBAKE = ['â€“', 'â€”', 'â€•', 'ðŸ', 'â†’', 'â€˜', 'â€™']
 
 test('EN01 source files contain no confirmed mojibake patterns', () => {
-  const files = ['src/components/About.jsx', 'src/components/Certificates.jsx', 'src/components/Works.jsx']
+  const files = ['src/components/About.jsx', 'src/components/Certifications.jsx', 'src/components/Projects.jsx']
   for (const f of files) {
     const s = fs.readFileSync(path.join(process.cwd(), f), 'utf8')
     for (const bad of MOJIBAKE) expect(s.includes(bad), `${f} must not contain ${bad}`).toBe(false)
@@ -17,7 +17,9 @@ test('EN01 source files contain no confirmed mojibake patterns', () => {
 })
 
 test('EN02 education source has exact verified Unicode characters', () => {
-  const s = fs.readFileSync(path.join(process.cwd(), 'src/components/About.jsx'), 'utf8')
+  // Education source was split across constants/education.js and components/Education.jsx (12E-B/12E-C).
+  const s = fs.readFileSync(path.join(process.cwd(), 'src/constants/education.js'), 'utf8')
+    + fs.readFileSync(path.join(process.cwd(), 'src/components/Education.jsx'), 'utf8')
   for (const ch of ['🎓', '📘', '📗', '🏫', '📅', '–', '—', '🎯']) expect(s).toContain(ch)
   expect(s).toContain('year: "2022 – 2026"')
   expect(s).toContain('year: "2019 – 2021"')
