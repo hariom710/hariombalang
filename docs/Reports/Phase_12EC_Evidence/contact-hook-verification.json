@@ -1,0 +1,28 @@
+{
+  "h2s": [
+    "Overview.",
+    "Education.",
+    "Experience.",
+    "Tech Stack.",
+    "Projects.",
+    "Certifications.",
+    "Coding Profiles.",
+    "What I'm looking for",
+    "Contact."
+  ],
+  "careerOnce": 1,
+  "contactOnce": 1,
+  "seekingOnce": 0,
+  "letsConnect": 0,
+  "orderOk": true,
+  "fields": {
+    "name": true,
+    "email": true,
+    "message": true
+  },
+  "canvasCount": 16,
+  "overflow": 0,
+  "emailjsAtLoad": 0,
+  "emailjsAfterView": 0,
+  "runtimeErrors": []
+}

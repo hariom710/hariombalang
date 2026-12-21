@@ -10,6 +10,14 @@ Preserve every existing animation, feature, original asset and file; no deletion
 
 ## Execution ledger
 
+### Phase 12E-C additions
+
+- **Contact hook verification** (`contact-hook-verification.json`): OD-20 ordering (Coding Profiles → What I'm looking for → Contact) confirmed, each heading once, no Currently Seeking/Let's connect, all 3 fields present, 0 EmailJS requests at load or after viewport entry, 0 runtime errors.
+- **Card/DOM verification** (`card-extraction-verification.json`): 3 projects, 8 certifications, 4 profiles, 4 service cards, 5 experience items, 9 anchors unchanged, DOM 671 (identical to 12EB), 16 canvases, overflow 0.
+- **Data integrity**: `profile-data-verification.json` — extracted profile records byte-identical (4651 chars).
+- **Asset reconciliation** (`asset-reconciliation.json`): 113/113 path+SHA-256 identical to 12EA baseline, 0 mismatches, 0 added/removed; historical 112 hashes were not stored (count only), so 112→113 explained by 4 non-media files counted in 12EA.
+- **Fresh totals**: 24 unit PASS (6 files), 66 browser PASS (22 + 44 in two clean runs), encoding 4 PASS / 2 FAIL (FE-I-44 stale, deferred 12D), 0 lint errors/warnings. T059 passed.
+
 ### Phase 12E-B additions
 
 - **SC-12EB-01–05 (ServiceCard Tilt/FE-I-43)**: `tests/component/ServiceCard.test.jsx` (5 tests) — renders title/icon with no error; className contains no malformed `options=`/`reduceMotion` text and equals `xs:w-[260px] w-full`; normal-motion pointer tilt produces perspective/rotateX; explicit reduced-motion yields no non-zero tilt; live preference changes apply. All 5 PASS. jsdom rect mocked to nonzero size; no production instrumentation.

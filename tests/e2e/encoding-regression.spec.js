@@ -27,7 +27,7 @@ test('EN02 education source has exact verified Unicode characters', () => {
 })
 
 test('EN03 UTF-8 source files have no BOM', () => {
-  for (const f of ['src/components/About.jsx', 'src/components/Certificates.jsx', 'src/components/Works.jsx']) {
+  for (const f of ['src/components/About.jsx', 'src/components/Certifications.jsx', 'src/components/Projects.jsx']) {
     const b = fs.readFileSync(path.join(process.cwd(), f))
     expect(b[0] === 0xEF && b[1] === 0xBB && b[2] === 0xBF, `${f} must not start with a UTF-8 BOM`).toBe(false)
   }

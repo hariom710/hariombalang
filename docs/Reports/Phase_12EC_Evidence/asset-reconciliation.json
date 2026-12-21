@@ -1,0 +1,16 @@
+{
+  "note": "Historical 112 hashes were not stored as a manifest (only count + procedure in ASSET_PRESERVATION_REGISTER.md), so exact comparison against 112 is impossible. This compares the preserved 12EA 113-file hash baseline against current files, with exact path+SHA-256 sets.",
+  "baseline12EACount": 113,
+  "currentCount": 113,
+  "intersection": 113,
+  "onlyIn12EABaseline": [],
+  "onlyInCurrent": [],
+  "sha256Mismatches": [],
+  "verifiedIdentical": 113,
+  "nonMediaFilesInInventory": [
+    "public/desktop_pc/license.txt",
+    "public/googlec99cac2a095c58d9.html",
+    "public/planet/license.txt",
+    "src/assets/index.js"
+  ]
+}

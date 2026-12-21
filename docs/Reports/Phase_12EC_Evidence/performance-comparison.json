@@ -1,0 +1,24 @@
+{
+  "note": "All median sets are actual measured outputs from the preserved perf-supplement-12eb.cjs script under equivalent conditions (same browser/hardware/DPR, CDP 150ms latency / 1.6Mbps down / 750Kbps up + 4x CPU for throttled). FCP/LCP are PerformanceObserver measures, NOT Lighthouse; longTaskDuration is a custom measure, NOT TBT. 12EC was measured after all three extraction commits (final build 1078 modules, index-CC8u8abk.js).",
+  "original_baseline_12EA": {
+    "desktop-warm": { "dcl": 414, "fcp": 736, "lcp": 736, "longTaskCount": 6, "canvasCount": 16, "requests": 67 },
+    "mobile-warm": { "dcl": 342, "fcp": 640, "lcp": 640, "longTaskCount": 3, "canvasCount": 15, "requests": 12 },
+    "throttled": { "dcl": 2872, "fcp": 4108, "longTaskCount": 5, "canvasCount": 16, "requests": 12 }
+  },
+  "phase_12EB": {
+    "desktop-warm": { "dcl": 426, "fcp": 784, "lcp": 784, "longTaskCount": 7, "canvasCount": 16, "requests": 67 },
+    "mobile-warm": { "dcl": 439, "fcp": 788, "lcp": 788, "longTaskCount": 4, "canvasCount": 15, "requests": 12 },
+    "throttled": { "dcl": 3037, "fcp": null, "longTaskCount": 4, "canvasCount": 16, "requests": 11 }
+  },
+  "phase_12EC": {
+    "desktop-warm": { "dcl": 374, "fcp": 760, "lcp": 760, "longTaskCount": 7, "canvasCount": 16, "requests": 67 },
+    "mobile-warm": { "dcl": 333, "fcp": 624, "lcp": 624, "longTaskCount": 3, "canvasCount": 15, "requests": 12 },
+    "throttled": { "dcl": 2869, "fcp": 4032, "longTaskCount": 6, "canvasCount": 16, "requests": 12 }
+  },
+  "build": {
+    "12EA_original": { "modules": 1068, "jsBytes": 1455535, "jsGzip": 415813, "cssBytes": 36445, "jsChunks": 6 },
+    "12EB": { "modules": 1072, "jsBytes": 1455554, "jsGzip": 415806, "cssBytes": 36445, "jsChunks": 6 },
+    "12EC": { "modules": 1078, "jsBytes": 1455718, "jsGzip": 415863, "cssBytes": 36445, "jsChunks": 6 }
+  },
+  "assessment": "12EC vs 12EA original: JS +183 bytes (+0.013%), gzip +50 bytes, CSS unchanged, 6 chunks in all. Loading: desktop FCP 736 -> 760 ms (+24), mobile FCP 640 -> 624 ms (-16), throttled DCL 2872 -> 2869 ms, throttled FCP 4108 -> 4032 ms (-76). 12EC vs 12EB: desktop FCP 784 -> 760 ms, mobile 788 -> 624 ms — the earlier 12EB increases were not reproduced and are attributable to natural variance. Requests unchanged (67 desktop / 12 mobile), canvases unchanged (16/15). No reproducible cumulative material regression detected; no feature/animation reduction used."
+}

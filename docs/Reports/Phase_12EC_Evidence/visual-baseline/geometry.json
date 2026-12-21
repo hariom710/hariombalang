@@ -1,0 +1,114 @@
+[
+  {
+    "width": 390,
+    "section": "projects",
+    "sectionW": 390,
+    "sectionH": 3064,
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "section": "certifications",
+    "sectionW": 390,
+    "sectionH": 5380,
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "section": "profiles",
+    "sectionW": 390,
+    "sectionH": 1358,
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "section": "contact",
+    "sectionW": 390,
+    "sectionH": 1431,
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "section": "projects",
+    "sectionW": 768,
+    "sectionH": 2355,
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "section": "certifications",
+    "sectionW": 768,
+    "sectionH": 3157,
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "section": "profiles",
+    "sectionW": 768,
+    "sectionH": 863,
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "section": "contact",
+    "sectionW": 768,
+    "sectionH": 1669,
+    "overflow": 0
+  },
+  {
+    "width": 1366,
+    "section": "projects",
+    "sectionW": 1280,
+    "sectionH": 1367,
+    "overflow": 0
+  },
+  {
+    "width": 1366,
+    "section": "certifications",
+    "sectionW": 1280,
+    "sectionH": 2318,
+    "overflow": 0
+  },
+  {
+    "width": 1366,
+    "section": "profiles",
+    "sectionW": 1280,
+    "sectionH": 605,
+    "overflow": 0
+  },
+  {
+    "width": 1366,
+    "section": "contact",
+    "sectionW": 1280,
+    "sectionH": 1065,
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "section": "projects",
+    "sectionW": 1280,
+    "sectionH": 1367,
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "section": "certifications",
+    "sectionW": 1280,
+    "sectionH": 2318,
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "section": "profiles",
+    "sectionW": 1280,
+    "sectionH": 605,
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "section": "contact",
+    "sectionW": 1280,
+    "sectionH": 1065,
+    "overflow": 0
+  }
+]
