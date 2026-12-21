@@ -15,7 +15,7 @@ const Footer = () => {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Instagram profile"
-          className="text-pink-400 hover:text-pink-300 transition-transform duration-300 hover:scale-110"
+          className="text-pink-400 hover:text-pink-300 transition-transform duration-300 hover:scale-125"
         >
           <FaInstagram size={24} />
         </a>
@@ -26,7 +26,7 @@ const Footer = () => {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="GitHub profile"
-          className="text-gray-300 hover:text-white transition-transform duration-300 hover:scale-110"
+          className="text-gray-300 hover:text-white transition-transform duration-300 hover:scale-125"
         >
           <FaGithub size={24} />
         </a>
@@ -37,7 +37,7 @@ const Footer = () => {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="X (Twitter) profile"
-          className="text-blue-400 hover:text-blue-300 transition-transform duration-300 hover:scale-110"
+          className="text-blue-400 hover:text-blue-300 transition-transform duration-300 hover:scale-125"
         >
           <FaTwitter size={24} />
         </a>
@@ -48,7 +48,7 @@ const Footer = () => {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="LinkedIn profile"
-          className="text-blue-400 hover:text-blue-300 transition-transform duration-300 hover:scale-110"
+          className="text-blue-400 hover:text-blue-300 transition-transform duration-300 hover:scale-125"
         >
           <FaLinkedin size={24} />
         </a>

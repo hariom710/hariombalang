@@ -16,7 +16,8 @@ test('application renders expected content and links (T005/T007/T008/T009)', asy
   await page.goto('/')
   await stable(page)
   await expect(page.getByText('Hariom', { exact: false }).first()).toBeVisible()
-  for (const heading of ['Overview.', 'Education.', 'Experience', 'Projects.', 'Certificates.', 'Coding Profiles.', 'Contact.']) {
+  // OD-16 approved headings; Certificates section displays "Certifications."
+  for (const heading of ['Overview.', 'Education.', 'Experience.', 'Projects.', 'Certifications.', 'Coding Profiles.', 'Contact.']) {
     await expect(page.getByRole('heading', { name: heading, exact: false }).first()).toBeVisible()
   }
   await expect(page.locator('.hash-span')).toHaveCount(9)

@@ -464,13 +464,11 @@
   opacity: 1;
 }
 
-/* Responsive portfolio card — applied to outer motion.div wrapper.
-   Ensures cards fit within SectionWrapper max-w-7xl (1280px) with sm:px-16
-   padding (64px each side), leaving ~1152px usable width.
-   Desktop: 3 cards × calc((100%-64px)/3) ≈ 362px + 2×32px gap = 1148px ≤ 1152px ✓
-   Tablet: 2 cards × calc((100%-24px)/2) ≈ 364px + 1×24px gap = 752px ≤ 736px... wait
-   Actually tablet gap-6=24px: 2 cards × calc((100%-24px)/2) + 24px = 100% ✓
-   Mobile: 1 card, full width.
+/* Responsive portfolio card — applied to the outer motion.div wrapper, the
+   actual direct child of the Flexbox container. SectionWrapper max-w-7xl
+   (1280px) with sm:px-16 padding leaves ~1152px usable width.
+   Mobile: 1 card. Tablet (gap-6=24px): 2 cards. Desktop (gap-8=32px): 3 cards.
+   Desktop: 3 × calc((100% - 64px)/3) ≈ 362px + 2×32px gaps = 100% ✓
 */
 .responsive-portfolio-card {
   flex: 0 0 auto;
@@ -489,6 +487,16 @@
   .responsive-portfolio-card {
     width: calc((100% - 64px) / 3);
   }
+}
+
+/* Coding profile card — fixed preferred width lets Flexbox wrap at the
+   maximum practical capacity. Four 250px cards + three 32px gaps = 1096px,
+   which fits the ~1152px usable desktop content width in one centered row.
+   Applied to the actual direct child (motion.a) of the wrapping container. */
+.coding-profile-card {
+  flex: 0 0 auto;
+  width: min(100%, 250px);
+  min-width: 0;
 }
 
 /* canvas- styles */

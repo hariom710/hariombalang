@@ -57,7 +57,7 @@ const ProfileCard = ({ index, name, username, url, color, icon }) => {
       target="_blank"
       rel="noopener noreferrer"
       variants={fadeIn("up", "spring", index * 0.2, 0.75)}
-      className="relative w-full min-w-0 rounded-2xl p-[2px] cursor-pointer group sm:w-[calc((100%-28px)/2)] lg:w-[calc((100%-56px)/3)] max-w-[250px]"
+      className="coding-profile-card relative rounded-2xl p-[2px] cursor-pointer group"
     >
       {/* Rotating gradient border */}
       <div className="absolute inset-0 rounded-2xl overflow-hidden">
@@ -103,7 +103,7 @@ const CodingProfiles = () => {
         programming contests. Here are my profiles across various platforms.
       </motion.p>
 
-      <div className="mt-10 flex flex-wrap justify-center items-stretch gap-7 lg:gap-8">
+      <div className="mt-10 flex flex-wrap justify-center items-stretch gap-6 lg:gap-8">
         {profiles.map((profile, index) => (
           <ProfileCard key={profile.name} index={index} {...profile} />
         ))}

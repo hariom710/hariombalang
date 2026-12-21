@@ -1,0 +1,841 @@
+{
+  "results": {
+    "320": {
+      "viewportWidth": 320,
+      "docOverflow": {
+        "scrollWidth": 320,
+        "clientWidth": 320,
+        "overflow": 0
+      },
+      "sectionWrapper": {
+        "width": 320,
+        "maxWidth": "1280px",
+        "padL": "24px",
+        "padR": "24px"
+      },
+      "projects": {
+        "containerWidth": 272,
+        "usableWidth": 272,
+        "padL": 0,
+        "padR": 0,
+        "gap": 24,
+        "totalCards": 3,
+        "rows": [
+          {
+            "count": 1,
+            "cardWidth": 272,
+            "cardHeight": 906,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 272,
+            "cardHeight": 806,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 272,
+            "cardHeight": 1110,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "272px"
+      },
+      "certificates": {
+        "containerWidth": 272,
+        "usableWidth": 272,
+        "padL": 0,
+        "padR": 0,
+        "gap": 24,
+        "totalCards": 8,
+        "rows": [
+          {
+            "count": 1,
+            "cardWidth": 272,
+            "cardHeight": 724,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 272,
+            "cardHeight": 595,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 272,
+            "cardHeight": 681,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 272,
+            "cardHeight": 731,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 272,
+            "cardHeight": 680,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 272,
+            "cardHeight": 710,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 272,
+            "cardHeight": 680,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 272,
+            "cardHeight": 667,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "272px"
+      },
+      "codingProfiles": {
+        "containerWidth": 272,
+        "usableWidth": 272,
+        "padL": 0,
+        "padR": 0,
+        "gap": 24,
+        "totalCards": 4,
+        "rows": [
+          {
+            "count": 1,
+            "cardWidth": 250,
+            "cardHeight": 234.5,
+            "leftSpace": 11,
+            "rightSpace": 11,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 250,
+            "cardHeight": 234.5,
+            "leftSpace": 11,
+            "rightSpace": 11,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 250,
+            "cardHeight": 234.5,
+            "leftSpace": 11,
+            "rightSpace": 11,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 250,
+            "cardHeight": 234.5,
+            "leftSpace": 11,
+            "rightSpace": 11,
+            "gap": 24
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "250px"
+      },
+      "techCanvasCount": 0,
+      "runtimeErrors": []
+    },
+    "390": {
+      "viewportWidth": 390,
+      "docOverflow": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "overflow": 0
+      },
+      "sectionWrapper": {
+        "width": 390,
+        "maxWidth": "1280px",
+        "padL": "24px",
+        "padR": "24px"
+      },
+      "projects": {
+        "containerWidth": 342,
+        "usableWidth": 342,
+        "padL": 0,
+        "padR": 0,
+        "gap": 24,
+        "totalCards": 3,
+        "rows": [
+          {
+            "count": 1,
+            "cardWidth": 342,
+            "cardHeight": 757,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 342,
+            "cardHeight": 707,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 342,
+            "cardHeight": 898,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "342px"
+      },
+      "certificates": {
+        "containerWidth": 342,
+        "usableWidth": 342,
+        "padL": 0,
+        "padR": 0,
+        "gap": 24,
+        "totalCards": 8,
+        "rows": [
+          {
+            "count": 1,
+            "cardWidth": 342,
+            "cardHeight": 638,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 342,
+            "cardHeight": 524,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 342,
+            "cardHeight": 610,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 342,
+            "cardHeight": 653,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 342,
+            "cardHeight": 623,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 342,
+            "cardHeight": 617,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 342,
+            "cardHeight": 581,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 342,
+            "cardHeight": 560,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "342px"
+      },
+      "codingProfiles": {
+        "containerWidth": 342,
+        "usableWidth": 342,
+        "padL": 0,
+        "padR": 0,
+        "gap": 24,
+        "totalCards": 4,
+        "rows": [
+          {
+            "count": 1,
+            "cardWidth": 250,
+            "cardHeight": 234.5,
+            "leftSpace": 46,
+            "rightSpace": 46,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 250,
+            "cardHeight": 234.5,
+            "leftSpace": 46,
+            "rightSpace": 46,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 250,
+            "cardHeight": 234.5,
+            "leftSpace": 46,
+            "rightSpace": 46,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 250,
+            "cardHeight": 234.5,
+            "leftSpace": 46,
+            "rightSpace": 46,
+            "gap": 24
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "250px"
+      },
+      "techCanvasCount": 0,
+      "runtimeErrors": []
+    },
+    "768": {
+      "viewportWidth": 768,
+      "docOverflow": {
+        "scrollWidth": 768,
+        "clientWidth": 768,
+        "overflow": 0
+      },
+      "sectionWrapper": {
+        "width": 768,
+        "maxWidth": "1280px",
+        "padL": "64px",
+        "padR": "64px"
+      },
+      "projects": {
+        "containerWidth": 640,
+        "usableWidth": 640,
+        "padL": 0,
+        "padR": 0,
+        "gap": 24,
+        "totalCards": 3,
+        "rows": [
+          {
+            "count": 2,
+            "cardWidth": 308,
+            "cardHeight": 778,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 1,
+            "cardWidth": 308,
+            "cardHeight": 997,
+            "leftSpace": 166,
+            "rightSpace": 166,
+            "gap": 24
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "308px"
+      },
+      "certificates": {
+        "containerWidth": 640,
+        "usableWidth": 640,
+        "padL": 0,
+        "padR": 0,
+        "gap": 24,
+        "totalCards": 8,
+        "rows": [
+          {
+            "count": 2,
+            "cardWidth": 308,
+            "cardHeight": 688,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 2,
+            "cardWidth": 308,
+            "cardHeight": 710,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 2,
+            "cardWidth": 308,
+            "cardHeight": 653,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          },
+          {
+            "count": 2,
+            "cardWidth": 308,
+            "cardHeight": 610,
+            "leftSpace": 0,
+            "rightSpace": 0,
+            "gap": 24
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "308px"
+      },
+      "codingProfiles": {
+        "containerWidth": 640,
+        "usableWidth": 640,
+        "padL": 0,
+        "padR": 0,
+        "gap": 24,
+        "totalCards": 4,
+        "rows": [
+          {
+            "count": 2,
+            "cardWidth": 250,
+            "cardHeight": 234.5,
+            "leftSpace": 58,
+            "rightSpace": 58,
+            "gap": 24
+          },
+          {
+            "count": 2,
+            "cardWidth": 250,
+            "cardHeight": 234.5,
+            "leftSpace": 58,
+            "rightSpace": 58,
+            "gap": 24
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "250px"
+      },
+      "techCanvasCount": 0,
+      "runtimeErrors": []
+    },
+    "1024": {
+      "viewportWidth": 1024,
+      "docOverflow": {
+        "scrollWidth": 1024,
+        "clientWidth": 1024,
+        "overflow": 0
+      },
+      "sectionWrapper": {
+        "width": 1024,
+        "maxWidth": "1280px",
+        "padL": "64px",
+        "padR": "64px"
+      },
+      "projects": {
+        "containerWidth": 896,
+        "usableWidth": 896,
+        "padL": 0,
+        "padR": 0,
+        "gap": 32,
+        "totalCards": 3,
+        "rows": [
+          {
+            "count": 3,
+            "cardWidth": 277.33,
+            "cardHeight": 1089,
+            "leftSpace": 0,
+            "rightSpace": 0.01,
+            "gap": 32
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "277.328px"
+      },
+      "certificates": {
+        "containerWidth": 896,
+        "usableWidth": 896,
+        "padL": 0,
+        "padR": 0,
+        "gap": 32,
+        "totalCards": 8,
+        "rows": [
+          {
+            "count": 3,
+            "cardWidth": 277.33,
+            "cardHeight": 724,
+            "leftSpace": 0,
+            "rightSpace": 0.01,
+            "gap": 32
+          },
+          {
+            "count": 3,
+            "cardWidth": 277.33,
+            "cardHeight": 710,
+            "leftSpace": 0,
+            "rightSpace": 0.01,
+            "gap": 32
+          },
+          {
+            "count": 2,
+            "cardWidth": 277.33,
+            "cardHeight": 667,
+            "leftSpace": 154.67,
+            "rightSpace": 154.67,
+            "gap": 32
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "277.328px"
+      },
+      "codingProfiles": {
+        "containerWidth": 896,
+        "usableWidth": 896,
+        "padL": 0,
+        "padR": 0,
+        "gap": 32,
+        "totalCards": 4,
+        "rows": [
+          {
+            "count": 3,
+            "cardWidth": 250,
+            "cardHeight": 234.5,
+            "leftSpace": 41,
+            "rightSpace": 41,
+            "gap": 32
+          },
+          {
+            "count": 1,
+            "cardWidth": 250,
+            "cardHeight": 234.5,
+            "leftSpace": 323,
+            "rightSpace": 323,
+            "gap": 32
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "250px"
+      },
+      "techCanvasCount": 0,
+      "runtimeErrors": []
+    },
+    "1366": {
+      "viewportWidth": 1366,
+      "docOverflow": {
+        "scrollWidth": 1366,
+        "clientWidth": 1366,
+        "overflow": 0
+      },
+      "sectionWrapper": {
+        "width": 1280,
+        "maxWidth": "1280px",
+        "padL": "64px",
+        "padR": "64px"
+      },
+      "projects": {
+        "containerWidth": 1152,
+        "usableWidth": 1152,
+        "padL": 0,
+        "padR": 0,
+        "gap": 32,
+        "totalCards": 3,
+        "rows": [
+          {
+            "count": 3,
+            "cardWidth": 360,
+            "cardHeight": 841,
+            "leftSpace": 4,
+            "rightSpace": 4,
+            "gap": 32
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "360px"
+      },
+      "certificates": {
+        "containerWidth": 1152,
+        "usableWidth": 1152,
+        "padL": 0,
+        "padR": 0,
+        "gap": 32,
+        "totalCards": 8,
+        "rows": [
+          {
+            "count": 3,
+            "cardWidth": 360,
+            "cardHeight": 617,
+            "leftSpace": 4,
+            "rightSpace": 4,
+            "gap": 32
+          },
+          {
+            "count": 3,
+            "cardWidth": 360,
+            "cardHeight": 653,
+            "leftSpace": 4,
+            "rightSpace": 4,
+            "gap": 32
+          },
+          {
+            "count": 2,
+            "cardWidth": 360,
+            "cardHeight": 560,
+            "leftSpace": 200,
+            "rightSpace": 200,
+            "gap": 32
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "360px"
+      },
+      "codingProfiles": {
+        "containerWidth": 1152,
+        "usableWidth": 1152,
+        "padL": 0,
+        "padR": 0,
+        "gap": 32,
+        "totalCards": 4,
+        "rows": [
+          {
+            "count": 4,
+            "cardWidth": 250,
+            "cardHeight": 234.5,
+            "leftSpace": 28,
+            "rightSpace": 28,
+            "gap": 32
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "250px"
+      },
+      "techCanvasCount": 0,
+      "runtimeErrors": []
+    },
+    "1440": {
+      "viewportWidth": 1440,
+      "docOverflow": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "overflow": 0
+      },
+      "sectionWrapper": {
+        "width": 1280,
+        "maxWidth": "1280px",
+        "padL": "64px",
+        "padR": "64px"
+      },
+      "projects": {
+        "containerWidth": 1152,
+        "usableWidth": 1152,
+        "padL": 0,
+        "padR": 0,
+        "gap": 32,
+        "totalCards": 3,
+        "rows": [
+          {
+            "count": 3,
+            "cardWidth": 360,
+            "cardHeight": 841,
+            "leftSpace": 4,
+            "rightSpace": 4,
+            "gap": 32
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "360px"
+      },
+      "certificates": {
+        "containerWidth": 1152,
+        "usableWidth": 1152,
+        "padL": 0,
+        "padR": 0,
+        "gap": 32,
+        "totalCards": 8,
+        "rows": [
+          {
+            "count": 3,
+            "cardWidth": 360,
+            "cardHeight": 617,
+            "leftSpace": 4,
+            "rightSpace": 4,
+            "gap": 32
+          },
+          {
+            "count": 3,
+            "cardWidth": 360,
+            "cardHeight": 653,
+            "leftSpace": 4,
+            "rightSpace": 4,
+            "gap": 32
+          },
+          {
+            "count": 2,
+            "cardWidth": 360,
+            "cardHeight": 560,
+            "leftSpace": 200,
+            "rightSpace": 200,
+            "gap": 32
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "360px"
+      },
+      "codingProfiles": {
+        "containerWidth": 1152,
+        "usableWidth": 1152,
+        "padL": 0,
+        "padR": 0,
+        "gap": 32,
+        "totalCards": 4,
+        "rows": [
+          {
+            "count": 4,
+            "cardWidth": 250,
+            "cardHeight": 234.5,
+            "leftSpace": 28,
+            "rightSpace": 28,
+            "gap": 32
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "250px"
+      },
+      "techCanvasCount": 0,
+      "runtimeErrors": []
+    },
+    "2560": {
+      "viewportWidth": 2560,
+      "docOverflow": {
+        "scrollWidth": 2560,
+        "clientWidth": 2560,
+        "overflow": 0
+      },
+      "sectionWrapper": {
+        "width": 1280,
+        "maxWidth": "1280px",
+        "padL": "64px",
+        "padR": "64px"
+      },
+      "projects": {
+        "containerWidth": 1152,
+        "usableWidth": 1152,
+        "padL": 0,
+        "padR": 0,
+        "gap": 32,
+        "totalCards": 3,
+        "rows": [
+          {
+            "count": 3,
+            "cardWidth": 360,
+            "cardHeight": 841,
+            "leftSpace": 4,
+            "rightSpace": 4,
+            "gap": 32
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "360px"
+      },
+      "certificates": {
+        "containerWidth": 1152,
+        "usableWidth": 1152,
+        "padL": 0,
+        "padR": 0,
+        "gap": 32,
+        "totalCards": 8,
+        "rows": [
+          {
+            "count": 3,
+            "cardWidth": 360,
+            "cardHeight": 617,
+            "leftSpace": 4,
+            "rightSpace": 4,
+            "gap": 32
+          },
+          {
+            "count": 3,
+            "cardWidth": 360,
+            "cardHeight": 653,
+            "leftSpace": 4,
+            "rightSpace": 4,
+            "gap": 32
+          },
+          {
+            "count": 2,
+            "cardWidth": 360,
+            "cardHeight": 560,
+            "leftSpace": 200,
+            "rightSpace": 200,
+            "gap": 32
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "360px"
+      },
+      "codingProfiles": {
+        "containerWidth": 1152,
+        "usableWidth": 1152,
+        "padL": 0,
+        "padR": 0,
+        "gap": 32,
+        "totalCards": 4,
+        "rows": [
+          {
+            "count": 4,
+            "cardWidth": 250,
+            "cardHeight": 234.5,
+            "leftSpace": 28,
+            "rightSpace": 28,
+            "gap": 32
+          }
+        ],
+        "sampleFlexBasis": "auto",
+        "sampleWidth": "250px"
+      },
+      "techCanvasCount": 0,
+      "runtimeErrors": []
+    }
+  },
+  "allRuntimeErrors": []
+}
