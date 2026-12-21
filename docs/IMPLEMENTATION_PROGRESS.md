@@ -48,7 +48,9 @@ Baseline main commit `a7af6ff`. Phase 01A completed 2026-12-15: read-only audit,
 | 12A | COMPLETE | Fluid layout/refined responsive architecture; measured card geometry (projects 3/row, certifications 3+3+2, coding profiles 4/row at desktop); Footer hover restored; black-screen regression test added; report in docs/Reports/ |
 | 12B | COMPLETE | Responsive 3D/canvas composition verified; graphics test baseURL repair; lint clean (0/0); desktop Earth framing corrected (`xl:h-[620px]`); 15/16 canvas inventory; 51 browser + 19 unit tests PASS; report in docs/Reports/ |
 | 12C | COMPLETE | Live viewport transitions verified with no reload (timeOrigin/nav-count proof), breakpoint boundaries, navbar/form state/orientation/repeated cycles; 6 new live-responsive tests PASS; owner Contact layout reconciliation (OD-20); actual browser zoom BLOCKED (CDP page-scale != browser zoom) with labeled viewport-equivalent evidence; report in docs/Reports/ |
-| 12D | NOT STARTED | Full comprehensive regression and encoding assertion resolution remain authorized future phase |
+| 12E-A | COMPLETE | Component architecture audit + performance baseline; 35 source files inventoried, 0 circular deps; OD-21 no-performance-regression requirement recorded in AGENTS.md and 5 governance docs; production build 4.59 s / 1068 modules / JS 1,455,355 B (415,813 gzip); cold/warm loading medians captured; 113 assets hashed; 0 lint errors/warnings; 61 browser + 19 unit tests PASS; evidence in docs/Reports/Phase_12EA_Evidence/ |
+| 12E-B…12E-E | NOT STARTED | About/Education, cards/sections/data/contact, folders/imports, final verification — per OD-21 |
+| 12D | DEFERRED | Comprehensive responsive verification of final architecture + encoding assertion resolution (OD-21); not cancelled |
 | 13 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 14 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 15 | NOT STARTED | See master roadmap; authorization and prior gates required |

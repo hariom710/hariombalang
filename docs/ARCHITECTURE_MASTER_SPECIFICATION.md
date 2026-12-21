@@ -8,6 +8,8 @@ Repository: `hariom710/hariombalang`, branch `main`; owner-confirmed production 
 
 Preserve every existing animation, feature, original asset and file; no deletion, static 3D substitution, new mobile restrictions, quality reduction or light/theme switching. Reduced motion only on explicit visitor preference. No production deployment or deployment-triggering push without approval. Record before/after evidence, failures and rollback.
 
+**Owner-approved architecture refactor (OD-21, Phase 12E-A):** Component separation, dedicated card components (`components/cards/`), folder restructuring (`components/{layout,sections,cards,canvas,ui}`, `hooks/useContactForm.js`, `constants/{education.js,codingProfiles.jsx}`), and approved section renames (Works→Projects, Certificates→Certifications, Tech→TechStack with anchors unchanged) are approved. Revised sequence: 12C → 12E-A (audit/baseline) → 12E-B (About/Education) → 12E-C (cards/sections/data/contact logic) → 12E-D (folders/imports) → 12E-E (verification) → 12D (deferred, not cancelled) → 13 → 14–20. Permanent requirement: no loading-performance regression; separation must not become runtime fragmentation (no React.lazy per section/card, no new chunks, no new WebGL contexts, static imports preserved). Preserve all 31 animation families, 112 protected assets, .bak files, section anchors and the OD-20 Contact career block. No BaseCard abstraction, no duplicate implementations.
+
 ## SECTION 03 — Existing frontend baseline
 
 ### 3.1 Installed technology stack `[VERIFIED]`

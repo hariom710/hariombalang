@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test'
-import { stable, layoutGeometry, navbarGeometry, earthGeometry, animationNames } from './helpers'
+import { stable, navbarGeometry } from './helpers'
 
 // Phase 12C: live viewport transitions on a single loaded document.
 // No page.goto()/reload() occurs between viewport changes within a scenario.
@@ -27,7 +27,6 @@ async function probe(page) {
   return page.evaluate(() => {
     const de = document.documentElement
     const h1 = document.querySelector('h1')
-    const hero = document.querySelector('.hash-span#hero')?.closest('section')
     const timeOrigin = performance.timeOrigin
     const canvasEls = [...document.querySelectorAll('canvas')]
     const heroVisible = !!h1 && h1.getBoundingClientRect().height > 0
@@ -202,7 +201,7 @@ test('five repeated desktop/mobile cycles retain canvas identity and animation',
   const runtimeErrors = []
   page.on('pageerror', (error) => runtimeErrors.push(error.message))
 
-  const identities = await page.evaluate(() => {
+  await page.evaluate(() => {
     window.__canvasIds = new WeakMap()
     let n = 0
     for (const c of document.querySelectorAll('canvas')) window.__canvasIds.set(c, ++n)

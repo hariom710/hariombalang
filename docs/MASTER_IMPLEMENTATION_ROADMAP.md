@@ -8,6 +8,8 @@ Version 1.0 | 2026-12-15 | Planning baseline `a7af6ffc2f3fb9d994074609d1bad42278
 
 **Phase 01B outcome:** documentation reconciliation complete; no source implementation started.
 
+**Owner-approved roadmap revision (OD-21, Phase 12E-A):** Revised execution sequence: `12C (complete) → 12E-A (architecture audit + performance baseline) → 12E-B (About/Education separation) → 12E-C (cards, sections, data, contact logic separation) → 12E-D (folder restructuring + imports) → 12E-E (architecture/animation/performance verification) → 12D (comprehensive responsive verification of final architecture) → 13 (animation preservation/optimization) → 14–20 (existing approved roadmap)`. Phase 12D is deferred, not cancelled; no existing roadmap requirements are removed. Permanent requirement: no loading-performance regression from refactoring (OD-21).
+
 **Phase 02D / Git authorization (OD-10):** reviewed commits and normal fast-forward pushes to GitHub `main` are authorized at the end of verified implementation phases. Pushes require origin/branch/remote verification and a completed Netlify deployment-trigger safety check; unverified trigger status blocks the push while retaining the local commit. No force push, branch creation, destructive Git operation, unrelated change, deployment or hosting change is authorized.
 
 ## Authority and evidence

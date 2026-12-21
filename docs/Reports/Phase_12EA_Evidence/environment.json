@@ -1,0 +1,22 @@
+{
+  "node": "v22.21.1",
+  "npm": "11.11.0",
+  "platform": "win32",
+  "arch": "x64",
+  "cpus": 12,
+  "cpuModel": "AMD Ryzen 5 5600H with Radeon Graphics         ",
+  "totalMemoryGB": 7.3,
+  "osRelease": "10.0.26300",
+  "packageVersions": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "vite": "8.4.4",
+    "three": "ERR: Package subpath './package.json' is not defined by \"exports\" in D:\\projets\\hariombalang\\node_modules\\three\\package.json",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/drei": "10.7.9",
+    "framer-motion": "12.43.0",
+    "react-router-dom": "7.18.8",
+    "vitest": "5.1.2",
+    "@playwright/test": "1.66.0"
+  }
+}

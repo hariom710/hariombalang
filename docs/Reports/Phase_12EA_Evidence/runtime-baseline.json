@@ -1,0 +1,310 @@
+{
+  "generatedAt": "2026-12-21T10:15:49.446Z",
+  "base": "http://127.0.0.1:4199/",
+  "viewports": {
+    "390": {
+      "width": 390,
+      "height": 844,
+      "sections": {
+        "hero": {
+          "domElements": 668,
+          "canvasCount": 15,
+          "activeGL": 15,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "about": {
+          "domElements": 668,
+          "canvasCount": 15,
+          "activeGL": 15,
+          "runningAnimations": 59,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "work": {
+          "domElements": 668,
+          "canvasCount": 15,
+          "activeGL": 15,
+          "runningAnimations": 57,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "tech": {
+          "domElements": 668,
+          "canvasCount": 15,
+          "activeGL": 15,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "works": {
+          "domElements": 668,
+          "canvasCount": 15,
+          "activeGL": 15,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "certificates": {
+          "domElements": 668,
+          "canvasCount": 15,
+          "activeGL": 15,
+          "runningAnimations": 57,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "profiles": {
+          "domElements": 668,
+          "canvasCount": 15,
+          "activeGL": 15,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "contact": {
+          "domElements": 668,
+          "canvasCount": 15,
+          "activeGL": 15,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        }
+      }
+    },
+    "768": {
+      "width": 768,
+      "height": 1024,
+      "sections": {
+        "hero": {
+          "domElements": 668,
+          "canvasCount": 15,
+          "activeGL": 15,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "about": {
+          "domElements": 668,
+          "canvasCount": 15,
+          "activeGL": 15,
+          "runningAnimations": 59,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "work": {
+          "domElements": 668,
+          "canvasCount": 15,
+          "activeGL": 15,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "tech": {
+          "domElements": 668,
+          "canvasCount": 15,
+          "activeGL": 15,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "works": {
+          "domElements": 668,
+          "canvasCount": 15,
+          "activeGL": 15,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "certificates": {
+          "domElements": 668,
+          "canvasCount": 15,
+          "activeGL": 15,
+          "runningAnimations": 57,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "profiles": {
+          "domElements": 668,
+          "canvasCount": 15,
+          "activeGL": 15,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "contact": {
+          "domElements": 668,
+          "canvasCount": 15,
+          "activeGL": 15,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        }
+      }
+    },
+    "1366": {
+      "width": 1366,
+      "height": 768,
+      "sections": {
+        "hero": {
+          "domElements": 671,
+          "canvasCount": 16,
+          "activeGL": 16,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "about": {
+          "domElements": 671,
+          "canvasCount": 16,
+          "activeGL": 16,
+          "runningAnimations": 59,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "work": {
+          "domElements": 671,
+          "canvasCount": 16,
+          "activeGL": 16,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "tech": {
+          "domElements": 671,
+          "canvasCount": 16,
+          "activeGL": 16,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "works": {
+          "domElements": 671,
+          "canvasCount": 16,
+          "activeGL": 16,
+          "runningAnimations": 57,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "certificates": {
+          "domElements": 671,
+          "canvasCount": 16,
+          "activeGL": 16,
+          "runningAnimations": 57,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "profiles": {
+          "domElements": 671,
+          "canvasCount": 16,
+          "activeGL": 16,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "contact": {
+          "domElements": 671,
+          "canvasCount": 16,
+          "activeGL": 16,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        }
+      }
+    },
+    "1440": {
+      "width": 1440,
+      "height": 900,
+      "sections": {
+        "hero": {
+          "domElements": 671,
+          "canvasCount": 16,
+          "activeGL": 16,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "about": {
+          "domElements": 671,
+          "canvasCount": 16,
+          "activeGL": 16,
+          "runningAnimations": 60,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "work": {
+          "domElements": 671,
+          "canvasCount": 16,
+          "activeGL": 16,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "tech": {
+          "domElements": 671,
+          "canvasCount": 16,
+          "activeGL": 16,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "works": {
+          "domElements": 671,
+          "canvasCount": 16,
+          "activeGL": 16,
+          "runningAnimations": 57,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "certificates": {
+          "domElements": 671,
+          "canvasCount": 16,
+          "activeGL": 16,
+          "runningAnimations": 57,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "profiles": {
+          "domElements": 671,
+          "canvasCount": 16,
+          "activeGL": 16,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        },
+        "contact": {
+          "domElements": 671,
+          "canvasCount": 16,
+          "activeGL": 16,
+          "runningAnimations": 56,
+          "dpr": 1,
+          "overflow": 0
+        }
+      }
+    }
+  },
+  "sectionOrder": [
+    "Hi, I'm Hariom",
+    "Overview.",
+    "Education.",
+    "Experience.",
+    "Tech Stack.",
+    "Projects.",
+    "Certifications.",
+    "Coding Profiles.",
+    "What I'm looking for",
+    "Contact."
+  ],
+  "anchors": [
+    "hero",
+    "about",
+    "work",
+    "tech",
+    "works",
+    "certificates",
+    "profiles",
+    "contact",
+    "footer"
+  ],
+  "runtimeErrors": []
+}

@@ -1,0 +1,192 @@
+{
+  "src/App.jsx": [
+    "./utils/usePrefersReducedMotion",
+    "./components/Navbar",
+    "./components/Hero",
+    "./components/About",
+    "./components/Experience",
+    "./components/Tech",
+    "./components/Works",
+    "./components/Certificates",
+    "./components/CodingProfiles",
+    "./components/Contact",
+    "./components/canvas/Stars",
+    "./components/Footer"
+  ],
+  "src/assets/index.js": [
+    "./logo.svg",
+    "./icons/backend.png",
+    "./icons/creator.png",
+    "./icons/mobile.png",
+    "./icons/web.png",
+    "./github.png",
+    "./menu.svg",
+    "./close.svg",
+    "./tech/css.svg",
+    "./tech/docker.svg",
+    "./tech/figma.svg",
+    "./tech/git.svg",
+    "./tech/html5.svg",
+    "./tech/javascript.svg",
+    "./tech/mongodb.svg",
+    "./tech/nodejs.svg",
+    "./tech/reactjs.svg",
+    "./tech/redux.svg",
+    "./tech/tailwind.svg",
+    "./tech/typescript.svg",
+    "./tech/threejs.svg",
+    "./company/CAPGEMINI.svg",
+    "./company/INFOSYS.svg",
+    "./projects/EVOPTIMA.webp",
+    "./projects/SAFARI.webp",
+    "./projects/CRYPTO.webp",
+    "./projects/SMARTFARM.webp",
+    "./certificates/ISRO.webp",
+    "./certificates/HACKERRANK.webp",
+    "./certificates/EC_COUNCIL.webp",
+    "./certificates/ORACLE1.webp",
+    "./certificates/SMARTBRIDGE.webp",
+    "./certificates/EDUNET.webp",
+    "./certificates/DJANGO.webp",
+    "./certificates/SPORT.webp",
+    "./certificates/INFOSYS.webp"
+  ],
+  "src/components/About.jsx": [
+    "./Tilt",
+    "../styles",
+    "../constants",
+    "../utils/motion",
+    "../hoc"
+  ],
+  "src/components/canvas/Ball.jsx": [
+    "../../utils/usePrefersReducedMotion",
+    "../../utils/webglRecovery",
+    "../../utils/useNearViewport",
+    "../Loader"
+  ],
+  "src/components/canvas/Comet.jsx": [
+    "./Comet.css"
+  ],
+  "src/components/canvas/Computers.jsx": [
+    "../../utils/webglRecovery",
+    "../Loader"
+  ],
+  "src/components/canvas/Earth.jsx": [
+    "../../utils/usePrefersReducedMotion",
+    "../../utils/webglRecovery",
+    "../../utils/useNearViewport",
+    "../Loader"
+  ],
+  "src/components/canvas/index.js": [
+    "./Earth",
+    "./Ball",
+    "./Computers",
+    "./Stars"
+  ],
+  "src/components/canvas/Stars.jsx": [
+    "../../utils/usePrefersReducedMotion",
+    "../../utils/stars",
+    "../../utils/webglRecovery"
+  ],
+  "src/components/Certificates.jsx": [
+    "./Tilt",
+    "../utils/usePrefersReducedMotion",
+    "../styles",
+    "../hoc",
+    "../constants",
+    "../utils/motion"
+  ],
+  "src/components/CodingProfiles.jsx": [
+    "../styles",
+    "../hoc",
+    "../utils/motion"
+  ],
+  "src/components/Contact.jsx": [
+    "../styles",
+    "./canvas",
+    "./canvas/Comet",
+    "../hoc",
+    "../utils/motion",
+    "../utils/contactValidation"
+  ],
+  "src/components/Experience.jsx": [
+    "../utils/usePrefersReducedMotion",
+    "../styles",
+    "../constants",
+    "../hoc",
+    "../utils/motion",
+    "./Tilt"
+  ],
+  "src/components/Feedbacks.jsx": [
+    "../styles",
+    "../hoc",
+    "../utils/motion",
+    "../constants"
+  ],
+  "src/components/Footer.jsx": [
+    "../hoc"
+  ],
+  "src/components/Hero.jsx": [
+    "../utils/usePrefersReducedMotion",
+    "../styles",
+    "./canvas",
+    "../hoc"
+  ],
+  "src/components/index.js": [
+    "./canvas",
+    "./Hero",
+    "./Navbar",
+    "./About",
+    "./Tech",
+    "./Experience",
+    "./Works",
+    "./Certificates",
+    "./CodingProfiles",
+    "./Contact",
+    "./Footer"
+  ],
+  "src/components/Loader.jsx": [],
+  "src/components/Navbar.jsx": [
+    "../styles",
+    "../assets",
+    "../constants"
+  ],
+  "src/components/Tech.jsx": [
+    "./canvas",
+    "../hoc",
+    "../constants",
+    "../utils/motion",
+    "../styles"
+  ],
+  "src/components/Tilt.jsx": [],
+  "src/components/Works.jsx": [
+    "./Tilt",
+    "../utils/usePrefersReducedMotion",
+    "../styles",
+    "../assets",
+    "../hoc",
+    "../constants",
+    "../utils/motion"
+  ],
+  "src/constants/index.js": [
+    "../assets"
+  ],
+  "src/hoc/index.js": [
+    "./SectionWrapper"
+  ],
+  "src/hoc/SectionWrapper.jsx": [
+    "../styles",
+    "../utils/motion"
+  ],
+  "src/main.jsx": [
+    "./App.jsx",
+    "./index.css"
+  ],
+  "src/styles.js": [],
+  "src/utils/contactValidation.js": [],
+  "src/utils/motion.js": [],
+  "src/utils/stars.js": [],
+  "src/utils/useNearViewport.js": [],
+  "src/utils/usePrefersReducedMotion.js": [],
+  "src/utils/webglRecovery.js": []
+}

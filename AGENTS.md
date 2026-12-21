@@ -282,6 +282,8 @@ Proposed engineering targets (not achieved measurements or unconditional guarant
 
 Do not sacrifice protected animations to achieve these targets. Record trade-offs and limitations honestly.
 
+**Permanent no-performance-regression requirement (OD-21, Phase 12E-A):** Component separation, dedicated card components and folder restructuring must NOT increase loading time. Architecture refactors must preserve or improve initial loading, cold-cache and warm-cache loading, JavaScript transfer size, initial network requests, CPU/GPU utilization, memory, animation smoothness, WebGL initialization, React rendering efficiency, layout stability and responsive behavior. Natural measurement variance is not automatically a regression; a reproducible material regression is unacceptable and must be investigated and corrected or reverted before acceptance. Do not compensate for a performance regression by reducing animation quality, removing features or adding device-based restrictions. Do not claim unmeasured metrics as PASS.
+
 ## 17. Performance measurement standards
 
 Before and after major performance changes, measure under comparable conditions and record: operating system, browser version, hardware, viewport, device pixel ratio, network conditions, CPU throttling, cache conditions, build mode, test duration, number of measurements, median results and relevant outliers.

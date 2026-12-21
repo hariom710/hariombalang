@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2026-12-21T10:12:19.150Z",
+  "command": "npm run build",
+  "buildDurationMs": 4590,
+  "modulesTransformed": 1068,
+  "buildOutputTail": "dist/assets/SMARTFARM-BzvuVT58.webp       352.39 kB\ndist/assets/herobg-CSqWnoE3.png           930.52 kB\ndist/assets/index-COG43H3r.css             36.44 kB │ gzip:   8.44 kB\ndist/assets/rolldown-runtime-Dd404Og2.js    1.05 kB │ gzip:   0.57 kB\ndist/assets/es-DoHG4M1B.js                  1.46 kB │ gzip:   0.75 kB\ndist/assets/index-CC237fJw.js             101.43 kB │ gzip:  35.28 kB\ndist/assets/motion--4TosrR-.js            120.51 kB │ gzip:  38.99 kB\ndist/assets/vendor-Ysn8LwUg.js            254.20 kB │ gzip:  80.54 kB\ndist/assets/three-Dr5Q3jIs.js             976.86 kB │ gzip: 263.28 kB\n\n✓ built in 3.03s\n",
+  "servedHtmlRefs": {
+    "script": "index-CC237fJw.js",
+    "css": "index-COG43H3r.css",
+    "modulePreloads": [
+      "rolldown-runtime-Dd404Og2.js",
+      "vendor-Ysn8LwUg.js",
+      "motion--4TosrR-.js",
+      "three-Dr5Q3jIs.js"
+    ]
+  },
+  "totals": {
+    "allAssets": 29,
+    "jsBytes": 1455535,
+    "jsGzip": 415813,
+    "jsBrotli": 348053,
+    "cssBytes": 36445,
+    "cssGzip": 8372
+  },
+  "jsChunks": [
+    {
+      "name": "es-DoHG4M1B.js",
+      "bytes": 1460,
+      "gzip": 759,
+      "brotli": 610
+    },
+    {
+      "name": "index-CC237fJw.js",
+      "bytes": 101438,
+      "gzip": 35083,
+      "brotli": 29680
+    },
+    {
+      "name": "motion--4TosrR-.js",
+      "bytes": 120512,
+      "gzip": 38718,
+      "brotli": 34664
+    },
+    {
+      "name": "rolldown-runtime-Dd404Og2.js",
+      "bytes": 1053,
+      "gzip": 578,
+      "brotli": 518
+    },
+    {
+      "name": "three-Dr5Q3jIs.js",
+      "bytes": 976868,
+      "gzip": 260972,
+      "brotli": 213686
+    },
+    {
+      "name": "vendor-Ysn8LwUg.js",
+      "bytes": 254204,
+      "gzip": 79703,
+      "brotli": 68895
+    }
+  ],
+  "cssChunks": [
+    {
+      "name": "index-COG43H3r.css",
+      "bytes": 36445,
+      "gzip": 8372,
+      "brotli": 7364
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "generatedAt": "2026-12-21T10:14:24.959Z",
+  "identity": {
+    "httpStatus": 200,
+    "servedScript": "index-CC237fJw.js",
+    "servedCss": "index-COG43H3r.css",
+    "buildScript": "index-CC237fJw.js",
+    "buildCss": "index-COG43H3r.css",
+    "match": true
+  },
+  "note": "Cold = fresh isolated context per run; Warm = reused context. LCP/TBT/long tasks NOT measured (no Lighthouse CDP capture). CPU/network throttling NOT applied in this harness.",
+  "results": {
+    "desktop-warm": {
+      "config": {
+        "label": "desktop-warm",
+        "w": 1440,
+        "h": 900,
+        "dpr": 1,
+        "runs": 5,
+        "cold": false
+      },
+      "runs": 5,
+      "median": {
+        "domContentLoaded": 155,
+        "load": 157,
+        "heroMs": 481,
+        "glMs": 490,
+        "requestCount": 20,
+        "jsRequestCount": 5,
+        "modelRequestCount": 5,
+        "fontRequestCount": 6
+      },
+      "range": {
+        "domContentLoaded": {
+          "min": 127,
+          "max": 415
+        },
+        "load": {
+          "min": 127,
+          "max": 416
+        },
+        "fcp": {
+          "min": null,
+          "max": null
+        },
+        "heroMs": {
+          "min": 373,
+          "max": 707
+        },
+        "glMs": {
+          "min": 380,
+          "max": 722
+        }
+      },
+      "runtimeErrors": [],
+      "lcp": "NOT MEASURED",
+      "tbt": "NOT MEASURED",
+      "longTasks": "NOT MEASURED"
+    },
+    "mobile-warm": {
+      "config": {
+        "label": "mobile-warm",
+        "w": 390,
+        "h": 844,
+        "dpr": 1,
+        "runs": 5,
+        "cold": false
+      },
+      "runs": 5,
+      "median": {
+        "domContentLoaded": 167,
+        "load": 169,
+        "heroMs": 469,
+        "glMs": 479,
+        "requestCount": 18,
+        "jsRequestCount": 5,
+        "modelRequestCount": 3,
+        "fontRequestCount": 6
+      },
+      "range": {
+        "domContentLoaded": {
+          "min": 146,
+          "max": 478
+        },
+        "load": {
+          "min": 147,
+          "max": 480
+        },
+        "fcp": {
+          "min": null,
+          "max": null
+        },
+        "heroMs": {
+          "min": 437,
+          "max": 806
+        },
+        "glMs": {
+          "min": 445,
+          "max": 816
+        }
+      },
+      "runtimeErrors": [],
+      "lcp": "NOT MEASURED",
+      "tbt": "NOT MEASURED",
+      "longTasks": "NOT MEASURED"
+    },
+    "desktop-cold": [
+      {
+        "config": {
+          "label": "desktop-cold",
+          "w": 1440,
+          "h": 900,
+          "dpr": 1,
+          "runs": 1,
+          "cold": true
+        },
+        "runs": 1,
+        "median": {
+          "domContentLoaded": 409,
+          "load": 410,
+          "heroMs": 701,
+          "glMs": 710,
+          "requestCount": 20,
+          "jsRequestCount": 5,
+          "modelRequestCount": 5,
+          "fontRequestCount": 6
+        },
+        "range": {
+          "domContentLoaded": {
+            "min": 409,
+            "max": 409
+          },
+          "load": {
+            "min": 410,
+            "max": 410
+          },
+          "fcp": {
+            "min": null,
+            "max": null
+          },
+          "heroMs": {
+            "min": 701,
+            "max": 701
+          },
+          "glMs": {
+            "min": 710,
+            "max": 710
+          }
+        },
+        "runtimeErrors": [],
+        "lcp": "NOT MEASURED",
+        "tbt": "NOT MEASURED",
+        "longTasks": "NOT MEASURED"
+      },
+      {
+        "config": {
+          "label": "desktop-cold",
+          "w": 1440,
+          "h": 900,
+          "dpr": 1,
+          "runs": 1,
+          "cold": true
+        },
+        "runs": 1,
+        "median": {
+          "domContentLoaded": 453,
+          "load": 454,
+          "heroMs": 726,
+          "glMs": 733,
+          "requestCount": 20,
+          "jsRequestCount": 5,
+          "modelRequestCount": 5,
+          "fontRequestCount": 6
+        },
+        "range": {
+          "domContentLoaded": {
+            "min": 453,
+            "max": 453
+          },
+          "load": {
+            "min": 454,
+            "max": 454
+          },
+          "fcp": {
+            "min": null,
+            "max": null
+          },
+          "heroMs": {
+            "min": 726,
+            "max": 726
+          },
+          "glMs": {
+            "min": 733,
+            "max": 733
+          }
+        },
+        "runtimeErrors": [],
+        "lcp": "NOT MEASURED",
+        "tbt": "NOT MEASURED",
+        "longTasks": "NOT MEASURED"
+      },
+      {
+        "config": {
+          "label": "desktop-cold",
+          "w": 1440,
+          "h": 900,
+          "dpr": 1,
+          "runs": 1,
+          "cold": true
+        },
+        "runs": 1,
+        "median": {
+          "domContentLoaded": 502,
+          "load": 506,
+          "heroMs": 794,
+          "glMs": 802,
+          "requestCount": 20,
+          "jsRequestCount": 5,
+          "modelRequestCount": 5,
+          "fontRequestCount": 6
+        },
+        "range": {
+          "domContentLoaded": {
+            "min": 502,
+            "max": 502
+          },
+          "load": {
+            "min": 506,
+            "max": 506
+          },
+          "fcp": {
+            "min": null,
+            "max": null
+          },
+          "heroMs": {
+            "min": 794,
+            "max": 794
+          },
+          "glMs": {
+            "min": 802,
+            "max": 802
+          }
+        },
+        "runtimeErrors": [],
+        "lcp": "NOT MEASURED",
+        "tbt": "NOT MEASURED",
+        "longTasks": "NOT MEASURED"
+      }
+    ]
+  }
+}

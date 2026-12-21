@@ -6,6 +6,8 @@
 > **Source documents:** DOC-01…DOC-06 (historical investigation records). This document converts those findings into implementation requirements.  
 > **Authority rule:** After approval, this file supersedes conflicting recommendations in DOC-01…DOC-06. Historical evidence remains preserved but is not automatically executable.
 >
+> **OD-21 permanent requirement (Phase 12E-A):** Component separation and folder restructuring must NOT increase loading time. Refactors must preserve or improve loading (initial/cold/warm), JS transfer, requests, CPU/GPU, memory, animation smoothness, WebGL init, React efficiency, layout stability and responsiveness. Natural variance is not a regression; reproducible material regression must be corrected/reverted, never compensated by animation/feature reduction. Owner approved architecture refactor and revised sequence (12E-A/B/C/D/E, then 12D deferred, then 13–20).
+>
 > **Phase 01B authority notice (OD-03):** This draft remains PROPOSED and is not executable. Conflicting historical clauses below are SUPERSEDED by `AGENTS.md` v1.4 and owner decisions OD-01…OD-11. Original historical text is preserved unchanged. OD-10 authorizes reviewed commits and normal fast-forward pushes to GitHub `main` at verified phase boundaries; OD-11 records that the former Netlify site is deleted, so no current production URL exists and future deployment requires a new owner decision. Neither decision authorizes deployment, force pushes, branches, destructive Git operations or unrelated changes.
 >
 > **Superseded-requirements mapping (historical clauses not executable):**

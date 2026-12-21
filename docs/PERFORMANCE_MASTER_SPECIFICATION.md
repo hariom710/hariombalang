@@ -8,6 +8,8 @@ Repository: `hariom710/hariombalang`, branch `main`; owner-confirmed production 
 
 Preserve every existing animation, feature, original asset and file; no deletion, static 3D substitution, new mobile restrictions, quality reduction or light/theme switching. Reduced motion only on explicit visitor preference. No production deployment or deployment-triggering push without approval. Record before/after evidence, failures and rollback.
 
+**Permanent no-performance-regression requirement (OD-21, Phase 12E-A):** Component separation, dedicated cards and folder restructuring must not increase loading time. Preserve or improve initial/cold/warm loading, JS transfer, initial requests, CPU/GPU, memory, animation smoothness, WebGL init, React efficiency, layout stability and responsive behavior. Natural measurement variance is not a regression; a reproducible material regression is unacceptable, must be corrected or reverted before acceptance, and must never be offset by reducing animations, features or adding device restrictions. Do not claim unmeasured metrics as PASS. Phase 12E-A establishes the cumulative baseline (`docs/Reports/Phase_12EA_Evidence/`); compare each later subphase against it.
+
 ## SECTION 24 — 3D model and texture optimization
 
 | Model | Path | Size | Meshes | Vertices | Materials | Textures | Notes |

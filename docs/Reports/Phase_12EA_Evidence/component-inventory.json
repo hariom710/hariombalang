@@ -1,0 +1,865 @@
+{
+  "generatedAt": "2026-12-21T10:10:55.793Z",
+  "versions": {
+    "three": "0.180.0"
+  },
+  "fileCount": 35,
+  "totalBytes": 115322,
+  "totalLines": 3512,
+  "files": [
+    {
+      "path": "src/App.jsx",
+      "bytes": 1932,
+      "lines": 57,
+      "imports": 15,
+      "localImports": [
+        "./utils/usePrefersReducedMotion",
+        "./components/Navbar",
+        "./components/Hero",
+        "./components/About",
+        "./components/Experience",
+        "./components/Tech",
+        "./components/Works",
+        "./components/Certificates",
+        "./components/CodingProfiles",
+        "./components/Contact",
+        "./components/canvas/Stars",
+        "./components/Footer"
+      ],
+      "thirdParty": [
+        "react",
+        "react-router-dom",
+        "framer-motion"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": false,
+      "usesEffect": true,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": true,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/assets/index.js",
+      "bytes": 2066,
+      "lines": 81,
+      "imports": 36,
+      "localImports": [
+        "./logo.svg",
+        "./icons/backend.png",
+        "./icons/creator.png",
+        "./icons/mobile.png",
+        "./icons/web.png",
+        "./github.png",
+        "./menu.svg",
+        "./close.svg",
+        "./tech/css.svg",
+        "./tech/docker.svg",
+        "./tech/figma.svg",
+        "./tech/git.svg",
+        "./tech/html5.svg",
+        "./tech/javascript.svg",
+        "./tech/mongodb.svg",
+        "./tech/nodejs.svg",
+        "./tech/reactjs.svg",
+        "./tech/redux.svg",
+        "./tech/tailwind.svg",
+        "./tech/typescript.svg",
+        "./tech/threejs.svg",
+        "./company/CAPGEMINI.svg",
+        "./company/INFOSYS.svg",
+        "./projects/EVOPTIMA.webp",
+        "./projects/SAFARI.webp",
+        "./projects/CRYPTO.webp",
+        "./projects/SMARTFARM.webp",
+        "./certificates/ISRO.webp",
+        "./certificates/HACKERRANK.webp",
+        "./certificates/EC_COUNCIL.webp",
+        "./certificates/ORACLE1.webp",
+        "./certificates/SMARTBRIDGE.webp",
+        "./certificates/EDUNET.webp",
+        "./certificates/DJANGO.webp",
+        "./certificates/SPORT.webp",
+        "./certificates/INFOSYS.webp"
+      ],
+      "thirdParty": [],
+      "exports": [
+        "logo"
+      ],
+      "defaultExport": false,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/components/About.jsx",
+      "bytes": 12713,
+      "lines": 289,
+      "imports": 6,
+      "localImports": [
+        "./Tilt",
+        "../styles",
+        "../constants",
+        "../utils/motion",
+        "../hoc"
+      ],
+      "thirdParty": [
+        "react"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": true,
+      "usesEffect": false,
+      "usesMotion": true,
+      "usesTilt": true,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": true
+    },
+    {
+      "path": "src/components/canvas/Ball.jsx",
+      "bytes": 3491,
+      "lines": 109,
+      "imports": 8,
+      "localImports": [
+        "../../utils/usePrefersReducedMotion",
+        "../../utils/webglRecovery",
+        "../../utils/useNearViewport",
+        "../Loader"
+      ],
+      "thirdParty": [
+        "react",
+        "@react-three/fiber",
+        "@react-three/drei",
+        "three"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": false,
+      "usesEffect": true,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": true,
+      "usesReducedMotion": true,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/components/canvas/Comet.css",
+      "bytes": 3341,
+      "lines": 156,
+      "imports": 0,
+      "localImports": [],
+      "thirdParty": [],
+      "exports": [],
+      "defaultExport": false,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/components/canvas/Comet.jsx",
+      "bytes": 2858,
+      "lines": 98,
+      "imports": 2,
+      "localImports": [
+        "./Comet.css"
+      ],
+      "thirdParty": [
+        "react"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": true,
+      "usesEffect": true,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/components/canvas/Computers.jsx",
+      "bytes": 2410,
+      "lines": 100,
+      "imports": 5,
+      "localImports": [
+        "../../utils/webglRecovery",
+        "../Loader"
+      ],
+      "thirdParty": [
+        "react",
+        "@react-three/fiber",
+        "@react-three/drei"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": true,
+      "usesEffect": true,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": true,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/components/canvas/Earth.jsx",
+      "bytes": 1744,
+      "lines": 67,
+      "imports": 7,
+      "localImports": [
+        "../../utils/usePrefersReducedMotion",
+        "../../utils/webglRecovery",
+        "../../utils/useNearViewport",
+        "../Loader"
+      ],
+      "thirdParty": [
+        "react",
+        "@react-three/fiber",
+        "@react-three/drei"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": true,
+      "usesReducedMotion": true,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/components/canvas/index.js",
+      "bytes": 219,
+      "lines": 7,
+      "imports": 4,
+      "localImports": [
+        "./Earth",
+        "./Ball",
+        "./Computers",
+        "./Stars"
+      ],
+      "thirdParty": [],
+      "exports": [
+        "EarthCanvas"
+      ],
+      "defaultExport": false,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/components/canvas/Stars.jsx",
+      "bytes": 1668,
+      "lines": 69,
+      "imports": 6,
+      "localImports": [
+        "../../utils/usePrefersReducedMotion",
+        "../../utils/stars",
+        "../../utils/webglRecovery"
+      ],
+      "thirdParty": [
+        "react",
+        "@react-three/fiber",
+        "@react-three/drei"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": true,
+      "usesReducedMotion": true,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/components/Certificates.jsx",
+      "bytes": 3967,
+      "lines": 116,
+      "imports": 7,
+      "localImports": [
+        "./Tilt",
+        "../utils/usePrefersReducedMotion",
+        "../styles",
+        "../hoc",
+        "../constants",
+        "../utils/motion"
+      ],
+      "thirdParty": [
+        "framer-motion"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": true,
+      "usesTilt": true,
+      "usesCanvas": false,
+      "usesReducedMotion": true,
+      "usesSectionWrapper": true
+    },
+    {
+      "path": "src/components/CodingProfiles.jsx",
+      "bytes": 7158,
+      "lines": 116,
+      "imports": 4,
+      "localImports": [
+        "../styles",
+        "../hoc",
+        "../utils/motion"
+      ],
+      "thirdParty": [
+        "framer-motion"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": true,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": true
+    },
+    {
+      "path": "src/components/Contact.jsx",
+      "bytes": 6998,
+      "lines": 181,
+      "imports": 8,
+      "localImports": [
+        "../styles",
+        "./canvas",
+        "./canvas/Comet",
+        "../hoc",
+        "../utils/motion",
+        "../utils/contactValidation"
+      ],
+      "thirdParty": [
+        "react",
+        "framer-motion"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": true,
+      "usesEffect": false,
+      "usesMotion": true,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": true
+    },
+    {
+      "path": "src/components/Experience.jsx",
+      "bytes": 2715,
+      "lines": 92,
+      "imports": 9,
+      "localImports": [
+        "../utils/usePrefersReducedMotion",
+        "../styles",
+        "../constants",
+        "../hoc",
+        "../utils/motion",
+        "./Tilt"
+      ],
+      "thirdParty": [
+        "framer-motion",
+        "react-vertical-timeline-component"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": true,
+      "usesTilt": true,
+      "usesCanvas": false,
+      "usesReducedMotion": true,
+      "usesSectionWrapper": true
+    },
+    {
+      "path": "src/components/Feedbacks.jsx",
+      "bytes": 2149,
+      "lines": 73,
+      "imports": 5,
+      "localImports": [
+        "../styles",
+        "../hoc",
+        "../utils/motion",
+        "../constants"
+      ],
+      "thirdParty": [
+        "framer-motion"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": true,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": true
+    },
+    {
+      "path": "src/components/Footer.jsx",
+      "bytes": 2264,
+      "lines": 73,
+      "imports": 2,
+      "localImports": [
+        "../hoc"
+      ],
+      "thirdParty": [
+        "react-icons"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": true
+    },
+    {
+      "path": "src/components/Hero.jsx",
+      "bytes": 2490,
+      "lines": 71,
+      "imports": 6,
+      "localImports": [
+        "../utils/usePrefersReducedMotion",
+        "../styles",
+        "./canvas",
+        "../hoc"
+      ],
+      "thirdParty": [
+        "framer-motion",
+        "react-simple-typewriter"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": true,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": true,
+      "usesSectionWrapper": true
+    },
+    {
+      "path": "src/components/index.js",
+      "bytes": 633,
+      "lines": 28,
+      "imports": 11,
+      "localImports": [
+        "./canvas",
+        "./Hero",
+        "./Navbar",
+        "./About",
+        "./Tech",
+        "./Experience",
+        "./Works",
+        "./Certificates",
+        "./CodingProfiles",
+        "./Contact",
+        "./Footer"
+      ],
+      "thirdParty": [],
+      "exports": [
+        "Hero"
+      ],
+      "defaultExport": false,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/components/Loader.jsx",
+      "bytes": 951,
+      "lines": 37,
+      "imports": 3,
+      "localImports": [],
+      "thirdParty": [
+        "react",
+        "@react-three/fiber",
+        "@react-three/drei"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": true,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/components/Navbar.jsx",
+      "bytes": 3984,
+      "lines": 117,
+      "imports": 5,
+      "localImports": [
+        "../styles",
+        "../assets",
+        "../constants"
+      ],
+      "thirdParty": [
+        "react",
+        "react-router-dom"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": true,
+      "usesEffect": true,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/components/Tech.jsx",
+      "bytes": 1264,
+      "lines": 42,
+      "imports": 6,
+      "localImports": [
+        "./canvas",
+        "../hoc",
+        "../constants",
+        "../utils/motion",
+        "../styles"
+      ],
+      "thirdParty": [
+        "framer-motion"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": true,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": true
+    },
+    {
+      "path": "src/components/Tilt.jsx",
+      "bytes": 1417,
+      "lines": 45,
+      "imports": 2,
+      "localImports": [],
+      "thirdParty": [
+        "react",
+        "prop-types"
+      ],
+      "exports": [
+        "Tilt"
+      ],
+      "defaultExport": false,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": false,
+      "usesTilt": true,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/components/Works.jsx",
+      "bytes": 4016,
+      "lines": 114,
+      "imports": 8,
+      "localImports": [
+        "./Tilt",
+        "../utils/usePrefersReducedMotion",
+        "../styles",
+        "../assets",
+        "../hoc",
+        "../constants",
+        "../utils/motion"
+      ],
+      "thirdParty": [
+        "framer-motion"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": true,
+      "usesTilt": true,
+      "usesCanvas": false,
+      "usesReducedMotion": true,
+      "usesSectionWrapper": true
+    },
+    {
+      "path": "src/constants/index.js",
+      "bytes": 14777,
+      "lines": 450,
+      "imports": 1,
+      "localImports": [
+        "../assets"
+      ],
+      "thirdParty": [],
+      "exports": [
+        "navLinks",
+        "services"
+      ],
+      "defaultExport": false,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/hoc/index.js",
+      "bytes": 75,
+      "lines": 4,
+      "imports": 1,
+      "localImports": [
+        "./SectionWrapper"
+      ],
+      "thirdParty": [],
+      "exports": [
+        "SectionWrapper"
+      ],
+      "defaultExport": false,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": true
+    },
+    {
+      "path": "src/hoc/SectionWrapper.jsx",
+      "bytes": 651,
+      "lines": 26,
+      "imports": 3,
+      "localImports": [
+        "../styles",
+        "../utils/motion"
+      ],
+      "thirdParty": [
+        "framer-motion"
+      ],
+      "exports": [],
+      "defaultExport": true,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": true,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": true
+    },
+    {
+      "path": "src/index.css",
+      "bytes": 18608,
+      "lines": 603,
+      "imports": 0,
+      "localImports": [],
+      "thirdParty": [],
+      "exports": [],
+      "defaultExport": false,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": true,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": true
+    },
+    {
+      "path": "src/main.jsx",
+      "bytes": 245,
+      "lines": 11,
+      "imports": 4,
+      "localImports": [
+        "./App.jsx",
+        "./index.css"
+      ],
+      "thirdParty": [
+        "react",
+        "react-dom"
+      ],
+      "exports": [],
+      "defaultExport": false,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/styles.js",
+      "bytes": 675,
+      "lines": 17,
+      "imports": 0,
+      "localImports": [],
+      "thirdParty": [],
+      "exports": [
+        "styles"
+      ],
+      "defaultExport": false,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/utils/contactValidation.js",
+      "bytes": 1262,
+      "lines": 29,
+      "imports": 0,
+      "localImports": [],
+      "thirdParty": [],
+      "exports": [
+        "validateContactInput"
+      ],
+      "defaultExport": false,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/utils/motion.js",
+      "bytes": 1929,
+      "lines": 88,
+      "imports": 0,
+      "localImports": [],
+      "thirdParty": [],
+      "exports": [
+        "textVariant",
+        "fadeIn",
+        "zoomIn",
+        "slideIn",
+        "staggerContainer"
+      ],
+      "defaultExport": false,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/utils/stars.js",
+      "bytes": 378,
+      "lines": 10,
+      "imports": 1,
+      "localImports": [],
+      "thirdParty": [
+        "maath"
+      ],
+      "exports": [
+        "STAR_VERTEX_COUNT",
+        "STAR_RADIUS",
+        "createStarPositions"
+      ],
+      "defaultExport": false,
+      "usesState": false,
+      "usesEffect": false,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/utils/useNearViewport.js",
+      "bytes": 1917,
+      "lines": 65,
+      "imports": 1,
+      "localImports": [],
+      "thirdParty": [
+        "react"
+      ],
+      "exports": [
+        "useNearViewport"
+      ],
+      "defaultExport": false,
+      "usesState": true,
+      "usesEffect": true,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/utils/usePrefersReducedMotion.js",
+      "bytes": 756,
+      "lines": 24,
+      "imports": 1,
+      "localImports": [],
+      "thirdParty": [
+        "react"
+      ],
+      "exports": [
+        "usePrefersReducedMotion"
+      ],
+      "defaultExport": false,
+      "usesState": true,
+      "usesEffect": true,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": true,
+      "usesSectionWrapper": false
+    },
+    {
+      "path": "src/utils/webglRecovery.js",
+      "bytes": 1601,
+      "lines": 47,
+      "imports": 1,
+      "localImports": [],
+      "thirdParty": [
+        "react"
+      ],
+      "exports": [
+        "useWebGLRecovery"
+      ],
+      "defaultExport": false,
+      "usesState": false,
+      "usesEffect": true,
+      "usesMotion": false,
+      "usesTilt": false,
+      "usesCanvas": false,
+      "usesReducedMotion": false,
+      "usesSectionWrapper": false
+    }
+  ]
+}
