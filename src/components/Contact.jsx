@@ -105,7 +105,6 @@ const Contact = () => {
         </div>
 
         <div className="relative bg-black-100 p-8 rounded-2xl z-10">
-          <p className={styles.sectionSubText}>Let&apos;s connect</p>
           <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px] font-semibold leading-tight tracking-tight`}>
             Contact.
           </h2>
