@@ -46,7 +46,8 @@ Baseline main commit `a7af6ff`. Phase 01A completed 2026-12-15: read-only audit,
 | 10 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 11 | COMPLETE | Phase 11E section headings, Coding Profiles, Contact, Footer refinements; card geometry verified; reports in docs/Reports/ |
 | 12A | COMPLETE | Fluid layout/refined responsive architecture; measured card geometry (projects 3/row, certifications 3+3+2, coding profiles 4/row at desktop); Footer hover restored; black-screen regression test added; report in docs/Reports/ |
-| 12B–12D | NOT STARTED | Responsive 3D, live transitions and full verification remain authorized future phases |
+| 12B | COMPLETE | Responsive 3D/canvas composition verified; graphics test baseURL repair; lint clean (0/0); desktop Earth framing corrected (`xl:h-[620px]`); 15/16 canvas inventory; 51 browser + 19 unit tests PASS; report in docs/Reports/ |
+| 12C–12D | NOT STARTED | Live transitions and full comprehensive verification remain authorized future phases |
 | 13 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 14 | NOT STARTED | See master roadmap; authorization and prior gates required |
 | 15 | NOT STARTED | See master roadmap; authorization and prior gates required |
