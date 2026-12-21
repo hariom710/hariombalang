@@ -18,7 +18,7 @@ const Hero = () => {
 
         <div >
           <h1 className={`${styles.heroHeadText} text-white`}>
-            Hi, I'm <span className='text-[#915eff]'>Hariom</span>
+            Hi, I&apos;m <span className='text-[#915eff]'>Hariom</span>
           </h1>
 
           <p className='text-[18px] sm:text-[22px] lg:text-[26px] font-semibold leading-tight text-white'>

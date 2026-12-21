@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import './Comet.css'
 
 const COMET_CONFIG = {
@@ -17,30 +17,18 @@ const Comet = () => {
   const [active, setActive] = useState(false)
   const cometRef = useRef(null)
   const timerRef = useRef(null)
+  const cleanupTimerRef = useRef(null)
+  const activeRef = useRef(false)
 
-  // Cancel any pending timer on unmount
-  useEffect(() => {
-    return () => {
-      if (timerRef.current) {
-        clearTimeout(timerRef.current)
-        timerRef.current = null
-      }
-    }
-  }, [])
-
-  // Schedule next comet appearance on mount
-  useEffect(() => {
-    scheduleNext()
-  }, [])
-
-  // Schedule next comet appearance
-  const scheduleNext = () => {
+  // Stable scheduler. The guard uses a ref instead of render state so the
+  // callback identity never changes: one scheduling chain per mount, and no
+  // timer restart on re-render. Randomized parameters, CSS variables, flight
+  // duration and visibility behavior are unchanged.
+  const scheduleNext = useCallback(() => {
     if (!COMET_CONFIG.enabled) return
-    if (active) return // wait for current comet to finish
+    if (activeRef.current) return // wait for the current comet to finish
+    activeRef.current = true
 
-    setActive(true)
-
-    // Calculate randomized parameters
     const delay =
       COMET_CONFIG.minInterval +
       Math.random() * (COMET_CONFIG.maxInterval - COMET_CONFIG.minInterval)
@@ -51,40 +39,36 @@ const Comet = () => {
       COMET_CONFIG.minTailLength +
       Math.random() * (COMET_CONFIG.maxTailLength - COMET_CONFIG.minTailLength)
 
-    // Store parameters as CSS custom properties for the animation
     if (cometRef.current) {
       cometRef.current.style.setProperty('--comet-delay', `${delay}ms`)
       cometRef.current.style.setProperty('--comet-duration', `${duration}ms`)
       cometRef.current.style.setProperty('--comet-tail-length', `${tailLength}px`)
     }
 
-    // Schedule the comet fade-in and flight, then cleanup
+    setActive(true)
+
+    // Schedule the fade-in/flight, then clean up and schedule the next comet.
     timerRef.current = setTimeout(() => {
       setActive(true)
-
-      // Schedule cleanup after animation completes
-      const cleanupTimeout = setTimeout(() => {
+      cleanupTimerRef.current = setTimeout(() => {
+        activeRef.current = false
         setActive(false)
-        // Schedule next comet after a brief pause
         scheduleNext()
       }, duration + 300)
-
-      // Clear the timeout if component unmounts before cleanup
-      return () => {
-        clearTimeout(cleanupTimeout)
-      }
-    }, 50) // small delay to ensure state update is processed
-  }
-
-  // Cancel pending timer on unmount
-  useEffect(() => {
-    return () => {
-      if (timerRef.current) {
-        clearTimeout(timerRef.current)
-        timerRef.current = null
-      }
-    }
+    }, 50) // small delay to ensure the state update is processed
   }, [])
+
+  useEffect(() => {
+    scheduleNext()
+    return () => {
+      clearTimeout(timerRef.current)
+      clearTimeout(cleanupTimerRef.current)
+      timerRef.current = null
+      cleanupTimerRef.current = null
+      // Reset the guard so a StrictMode remount schedules exactly one chain.
+      activeRef.current = false
+    }
+  }, [scheduleNext])
 
   return (
     <div
