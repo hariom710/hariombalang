@@ -73,7 +73,23 @@ const Contact = () => {
     }
   }
   return (
-    <div className="xl:mt-4 xl:flex-row flex-col-reverse flex gap-10 overflow-hidden ">
+    <div className="flex flex-col gap-10">
+
+      {/* Career Opportunities */}
+      <motion.div
+        variants={slideIn("left", "tween", 0.2, 1)}
+        className="w-full"
+      >
+        <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px] font-semibold leading-tight tracking-tight`}>
+          What I&apos;m looking for
+        </h2>
+
+        <p className="mt-4 text-secondary text-[17px] max-w-4xl leading-[30px]">
+          Seeking Software Engineer and ML Engineer roles where I can build scalable backend systems, develop intelligent applications, and solve meaningful real-world problems.
+        </p>
+      </motion.div>
+
+      <div className="xl:mt-4 xl:flex-row flex-col-reverse flex gap-10 overflow-hidden ">
       <motion.div
         variants={slideIn("left", "tween", 0.2, 1)}
         className="flex-[0.75] relative rounded-2xl p-[2px]"
@@ -89,12 +105,7 @@ const Contact = () => {
         </div>
 
         <div className="relative bg-black-100 p-8 rounded-2xl z-10">
-          {/* <p className={styles.sectionSubText}>What I&apos;m looking for</p> */}
-          <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px] font-semibold leading-tight tracking-tight`}>What I&apos;m looking for</h2>
-          <p className="mt-2 text-secondary text-[17px] max-w-3xl leading-[30px]">
-            Seeking Software Engineer and ML Engineer roles where I can build scalable backend systems, develop intelligent applications, and solve meaningful real-world problems.
-          </p>
-          {/* <p className={styles.sectionSubText}>Let&apos;s connect</p> */}
+          <p className={styles.sectionSubText}>Let&apos;s connect</p>
           <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px] font-semibold leading-tight tracking-tight`}>
             Contact.
           </h2>
@@ -164,6 +175,7 @@ const Contact = () => {
         <EarthCanvas />
         <Comet />
       </motion.div>
+      </div>
     </div>
   )
 }
