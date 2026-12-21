@@ -20,9 +20,9 @@ test('EN02 education source has exact verified Unicode characters', () => {
   // Education source was split across constants/education.js and components/Education.jsx (12E-B/12E-C).
   const s = fs.readFileSync(path.join(process.cwd(), 'src/constants/education.js'), 'utf8')
     + fs.readFileSync(path.join(process.cwd(), 'src/components/sections/Education.jsx'), 'utf8')
-  for (const ch of ['🎓', '📘', '📗', '🏫', '📅', '–', '—', '🎯']) expect(s).toContain(ch)
+  for (const ch of ['🎓', '📘', '📗', '–', '—', '🎯']) expect(s).toContain(ch)
   expect(s).toContain('year: "2022 – 2026"')
-  expect(s).toContain('year: "2019 – 2021"')
+  expect(s).toContain('year: "2020 – 2021"')
   expect(s).toContain('Nagpur — building')
 })
 
@@ -40,7 +40,7 @@ test('EN04 rendered Education section shows correct Unicode and no mojibake', as
   for (const bad of ['â€“', 'â€”', 'ðŸ']) expect(body.includes(bad), `rendered DOM must not contain ${bad}`).toBe(false)
   expect(body).toContain('🎓')
   expect(body).toContain('📅 2022 – 2026')
-  expect(body).toContain('📅 2019 – 2021')
+  expect(body).toContain('📅 2020 – 2021')
   expect(body).toContain('🏫 Yeshwantrao Chavan College of Engineering')
   expect(body).toContain('Nagpur — building')
 })

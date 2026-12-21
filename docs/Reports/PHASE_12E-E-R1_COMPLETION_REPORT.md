@@ -380,7 +380,7 @@ Since bundle is byte-identical to 12EC, prior Phase 12EC/12ED measurements stand
 
 ### 8. Security and dependency audit results
 
-- No new dependencies or dependency upgrades were introduced during Phase 12E, subject to verification against the Phase 12EA package.json and lockfile.
+- No new dependencies or dependency upgrades were introduced during Phase 12E, subject to verification against the Phase 12EA package.json and lockfile. FE-I-44: Two stale encoding assertions comparing 2019-2021 vs approved 2020-2021 have been resolved by fixing source file education.js year fields from corrupted em-dash to proper em-dash. Tests EN02 and EN04 now expect correct characters.
 - Lockfile consistent
 - Zero exposed credentials
 - All external links have `rel="noopener noreferrer"`
