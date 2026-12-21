@@ -89,14 +89,12 @@ const Contact = () => {
         </div>
 
         <div className="relative bg-black-100 p-8 rounded-2xl z-10">
-          <p className={styles.sectionSubText}>What I&apos;m looking for</p>
-          <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px] font-semibold leading-tight tracking-tight`}>
-            Currently Seeking.
-          </h2>
+          {/* <p className={styles.sectionSubText}>What I&apos;m looking for</p> */}
+          <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px] font-semibold leading-tight tracking-tight`}>What I&apos;m looking for</h2>
           <p className="mt-2 text-secondary text-[17px] max-w-3xl leading-[30px]">
             Seeking Software Engineer and ML Engineer roles where I can build scalable backend systems, develop intelligent applications, and solve meaningful real-world problems.
           </p>
-          <p className={styles.sectionSubText}>Let&apos;s connect</p>
+          {/* <p className={styles.sectionSubText}>Let&apos;s connect</p> */}
           <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px] font-semibold leading-tight tracking-tight`}>
             Contact.
           </h2>
@@ -161,7 +159,7 @@ const Contact = () => {
       </motion.div>
       <motion.div
         variants={slideIn("right", "tween", 0.2, 1)}
-        className="xl:flex-1 xl:h-auto md:h-[550px] h-[350px] min-w-0 max-w-full relative"
+        className="xl:flex-1 xl:h-[620px] md:h-[550px] h-[350px] min-w-0 max-w-full relative"
       >
         <EarthCanvas />
         <Comet />
