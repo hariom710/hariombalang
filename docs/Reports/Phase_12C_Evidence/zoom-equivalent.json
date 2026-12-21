@@ -1,0 +1,83 @@
+{
+  "note": "CSS-viewport equivalents, NOT actual browser zoom",
+  "results": [
+    {
+      "requestedZoom": 80,
+      "equivalentCssWidth": 1600,
+      "innerWidth": 1600,
+      "dpr": 1,
+      "visualScale": 1,
+      "overflow": 0,
+      "canvases": 16,
+      "heroVisible": true,
+      "navLinks": 8
+    },
+    {
+      "requestedZoom": 90,
+      "equivalentCssWidth": 1422,
+      "innerWidth": 1422,
+      "dpr": 1,
+      "visualScale": 1,
+      "overflow": 0,
+      "canvases": 16,
+      "heroVisible": true,
+      "navLinks": 8
+    },
+    {
+      "requestedZoom": 100,
+      "equivalentCssWidth": 1280,
+      "innerWidth": 1280,
+      "dpr": 1,
+      "visualScale": 1,
+      "overflow": 0,
+      "canvases": 16,
+      "heroVisible": true,
+      "navLinks": 8
+    },
+    {
+      "requestedZoom": 110,
+      "equivalentCssWidth": 1164,
+      "innerWidth": 1164,
+      "dpr": 1,
+      "visualScale": 1,
+      "overflow": 0,
+      "canvases": 16,
+      "heroVisible": true,
+      "navLinks": 8
+    },
+    {
+      "requestedZoom": 125,
+      "equivalentCssWidth": 1024,
+      "innerWidth": 1024,
+      "dpr": 1,
+      "visualScale": 1,
+      "overflow": 0,
+      "canvases": 16,
+      "heroVisible": true,
+      "navLinks": 8
+    },
+    {
+      "requestedZoom": 150,
+      "equivalentCssWidth": 853,
+      "innerWidth": 853,
+      "dpr": 1,
+      "visualScale": 1,
+      "overflow": 0,
+      "canvases": 16,
+      "heroVisible": true,
+      "navLinks": 8
+    },
+    {
+      "requestedZoom": 200,
+      "equivalentCssWidth": 640,
+      "innerWidth": 640,
+      "dpr": 1,
+      "visualScale": 1,
+      "overflow": 0,
+      "canvases": 15,
+      "heroVisible": true,
+      "navLinks": 8
+    }
+  ],
+  "runtimeErrors": []
+}

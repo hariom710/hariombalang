@@ -1,0 +1,46 @@
+{
+  "originalTimeOrigin": 1797846742619.3,
+  "views": [
+    {
+      "label": "initial-desktop",
+      "requested": "1440x900",
+      "innerWidth": 1440,
+      "timeOrigin": 1797846742619.3,
+      "overflow": 0,
+      "canvases": 16
+    },
+    {
+      "label": "tablet",
+      "requested": "820x1180",
+      "innerWidth": 820,
+      "timeOrigin": 1797846742619.3,
+      "overflow": 0,
+      "canvases": 16
+    },
+    {
+      "label": "mobile",
+      "requested": "390x844",
+      "innerWidth": 390,
+      "timeOrigin": 1797846742619.3,
+      "overflow": 0,
+      "canvases": 15
+    },
+    {
+      "label": "landscape-mobile",
+      "requested": "844x390",
+      "innerWidth": 844,
+      "timeOrigin": 1797846742619.3,
+      "overflow": 0,
+      "canvases": 16
+    },
+    {
+      "label": "restored-desktop",
+      "requested": "1440x900",
+      "innerWidth": 1440,
+      "timeOrigin": 1797846742619.3,
+      "overflow": 0,
+      "canvases": 16
+    }
+  ],
+  "runtimeErrors": []
+}
