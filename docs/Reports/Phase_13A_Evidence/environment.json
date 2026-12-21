@@ -1,0 +1,16 @@
+{
+  "repository": "hariom710/hariombalang",
+  "branch": "main",
+  "head": "bfc27b44b9144803973a94dc8d71eb42ab4891fe",
+  "head_origin_main": "bfc27b44b9144803973a94dc8d71eb42ab4891fe",
+  "node_version": "v22.21.1",
+  "npm_version": "11.11.0",
+  "vite_version": "8.4.4",
+  "vitest_version": "5.1.2",
+  "playwright_version": "1.66.0",
+  "build_command": "npm run build",
+  "build_result": "success in 4.98s",
+  "production_build": "verified (dist/index.html serves correctly)",
+  "chrome_available": "yes (Chromium launch tested)",
+  "npm_audit": "0 vulnerabilities"
+}
