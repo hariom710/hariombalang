@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Tilt } from "../Tilt"
+import { Tilt } from "../ui/Tilt"
 import { fadeIn } from "../../utils/motion"
 import { usePrefersReducedMotion } from "../../utils/usePrefersReducedMotion"
 

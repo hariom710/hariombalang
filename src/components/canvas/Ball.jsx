@@ -5,7 +5,7 @@ import { Decal,Float,OrbitControls,Preload,useTexture } from "@react-three/drei"
 import { LinearFilter } from 'three'
 import { useWebGLRecovery } from '../../utils/webglRecovery'
 import { useNearViewport } from '../../utils/useNearViewport'
-import CanvasLoader from '../Loader'
+import CanvasLoader from './Loader'
 
 
 

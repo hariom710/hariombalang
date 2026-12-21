@@ -1,8 +1,8 @@
 import { motion } from "framer-motion"
-import { styles } from "../styles"
-import { SectionWrapper } from "../hoc"
-import { certificates } from "../constants"
-import CertificateCard from "./cards/CertificateCard"
+import { styles } from "../../styles"
+import { SectionWrapper } from "../../hoc"
+import { certificates } from "../../constants"
+import CertificateCard from "../cards/CertificateCard"
 
 const Certifications = () => {
   return (

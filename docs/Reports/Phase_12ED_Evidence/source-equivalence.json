@@ -1,0 +1,118 @@
+{
+  "generatedAt": "2026-12-21T12:32:41.439Z",
+  "rows": [
+    {
+      "oldPath": "src/components/Navbar.jsx",
+      "newPath": "src/components/layout/Navbar.jsx",
+      "originalFileHash": "5c89dc97760e5e3b1e56d012407feab5dcb8d3ae1fee2a6bc9215e79a545005d",
+      "finalFileHash": "d17c53a37bdeb75375114966cef1ab366534349e7ccd185f104f1a02fe1d1eca",
+      "importStrippedBodyIdentical": true,
+      "nonImportChanges": "none"
+    },
+    {
+      "oldPath": "src/components/Footer.jsx",
+      "newPath": "src/components/layout/Footer.jsx",
+      "originalFileHash": "e6655df77ff0d91cddf7e68d099fa4a8174c2c15808287587850446ec1756ac6",
+      "finalFileHash": "a15b06575ea44534ab1816d6bd0ca8c39287d8c53c0a9e82d2c7b56007076d77",
+      "importStrippedBodyIdentical": true,
+      "nonImportChanges": "none"
+    },
+    {
+      "oldPath": "src/components/Hero.jsx",
+      "newPath": "src/components/sections/Hero.jsx",
+      "originalFileHash": "0c8091210cc7fcff3d9d68ab8dcab7b26276a208fd997c33d18f02f0bd72fcb5",
+      "finalFileHash": "c2cd366d421c3b780af33411737da0cfb593864dabfc9d098a22bc2e5699b0df",
+      "importStrippedBodyIdentical": true,
+      "nonImportChanges": "none"
+    },
+    {
+      "oldPath": "src/components/About.jsx",
+      "newPath": "src/components/sections/About.jsx",
+      "originalFileHash": "531c74c82de832c7096b2646a9a1d8bf739c183d02028b14ae750f3429ba48af",
+      "finalFileHash": "612e7923d2248246ff22fe7ccd2f016302e1736d53d324fda28a5cdde53bfff0",
+      "importStrippedBodyIdentical": true,
+      "nonImportChanges": "none"
+    },
+    {
+      "oldPath": "src/components/Education.jsx",
+      "newPath": "src/components/sections/Education.jsx",
+      "originalFileHash": "e4fa0acbe831016dff402b07d775b40442e370a1f63e3cf5a781b9f6d39653db",
+      "finalFileHash": "d83a9440ffca6773ec3a43409c053205bc8c9d170e0dbce5d6e8f36110c97582",
+      "importStrippedBodyIdentical": true,
+      "nonImportChanges": "none"
+    },
+    {
+      "oldPath": "src/components/Experience.jsx",
+      "newPath": "src/components/sections/Experience.jsx",
+      "originalFileHash": "c300f273aa5462faf4437313149878f5fc86d68da24fd71c36f8087d81f4ebd5",
+      "finalFileHash": "e4f87b5a24ceef5afe9133cb5dbc83a2a98464abe7330b376f4d641dfaa190f5",
+      "importStrippedBodyIdentical": true,
+      "nonImportChanges": "none"
+    },
+    {
+      "oldPath": "src/components/TechStack.jsx",
+      "newPath": "src/components/sections/TechStack.jsx",
+      "originalFileHash": "9c6f0968557d7e5fc57a8f1f240d7d0a7d47b2ad07094627414cccd9d0e67017",
+      "finalFileHash": "c2f0208860fd8db5c7304ab3973e8342e6d86a93d0f5d93e2e490bc4e6a5b946",
+      "importStrippedBodyIdentical": true,
+      "nonImportChanges": "none"
+    },
+    {
+      "oldPath": "src/components/Projects.jsx",
+      "newPath": "src/components/sections/Projects.jsx",
+      "originalFileHash": "03928570630c03aa0cd8451b7e2e2a317ac8b916c6ddd26d1ef56e737fde736a",
+      "finalFileHash": "e4c2b9c166e949d51c0a955a9afe39d75a2f908e391ba6bc22235ecd450020f3",
+      "importStrippedBodyIdentical": true,
+      "nonImportChanges": "none"
+    },
+    {
+      "oldPath": "src/components/Certifications.jsx",
+      "newPath": "src/components/sections/Certifications.jsx",
+      "originalFileHash": "08eeaac3c32b1de716a7ccc1353843bcb53d6894cd3b5d43d4c136792b797efd",
+      "finalFileHash": "51f100ae126fbe8687a907af1b38b1b10a074c24667e4f09a4f9115566ea97b9",
+      "importStrippedBodyIdentical": true,
+      "nonImportChanges": "none"
+    },
+    {
+      "oldPath": "src/components/CodingProfiles.jsx",
+      "newPath": "src/components/sections/CodingProfiles.jsx",
+      "originalFileHash": "669937944bc0eb0fa233c1b59fde455b527e40d844a34f364da784bbe92ea2fd",
+      "finalFileHash": "1addfe97b18fcb7ccefa28dcbf613e5d0cf6290a4e73cfb3269e5edb6035697f",
+      "importStrippedBodyIdentical": true,
+      "nonImportChanges": "none"
+    },
+    {
+      "oldPath": "src/components/Contact.jsx",
+      "newPath": "src/components/sections/Contact.jsx",
+      "originalFileHash": "c837bedb329204230977075bf6bfa89734e8e53cd214f5498a92e000b16b714f",
+      "finalFileHash": "ab80be07c301b843d52d63451b5211c9b47fdb2210f4d1aa188bc8d9262299f5",
+      "importStrippedBodyIdentical": true,
+      "nonImportChanges": "none"
+    },
+    {
+      "oldPath": "src/components/Feedbacks.jsx",
+      "newPath": "src/components/sections/Feedbacks.jsx",
+      "originalFileHash": "c19907f8e6c7f8e000a7cbfa044d7cb3a7c6fbce2714ebfa9d934da3f19e4248",
+      "finalFileHash": "f401c6275f7a31bf4a33990dbb651e07ae3fec3472c5facfe1e369167538d251",
+      "importStrippedBodyIdentical": true,
+      "nonImportChanges": "none"
+    },
+    {
+      "oldPath": "src/components/Loader.jsx",
+      "newPath": "src/components/canvas/Loader.jsx",
+      "originalFileHash": "79ef416dc8fb863cd0fb37bc95b9cbb1a89c5d65e319b40c9452ed29632b2bdc",
+      "finalFileHash": "79ef416dc8fb863cd0fb37bc95b9cbb1a89c5d65e319b40c9452ed29632b2bdc",
+      "importStrippedBodyIdentical": true,
+      "nonImportChanges": "none"
+    },
+    {
+      "oldPath": "src/components/Tilt.jsx",
+      "newPath": "src/components/ui/Tilt.jsx",
+      "originalFileHash": "c286699cbbf5a5663b21fe8e8f6fc617d8a7747d89bd77c050a1d72cf9684872",
+      "finalFileHash": "c286699cbbf5a5663b21fe8e8f6fc617d8a7747d89bd77c050a1d72cf9684872",
+      "importStrippedBodyIdentical": true,
+      "nonImportChanges": "none"
+    }
+  ],
+  "allIdentical": true
+}

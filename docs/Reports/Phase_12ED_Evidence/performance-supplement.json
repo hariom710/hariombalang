@@ -1,0 +1,294 @@
+{
+  "generatedAt": "2026-12-21T12:35:23.106Z",
+  "base": "http://127.0.0.1:4199/",
+  "results": {
+    "desktop-warm": {
+      "config": {
+        "label": "desktop-warm",
+        "w": 1440,
+        "h": 900,
+        "throttle": false,
+        "runs": 3
+      },
+      "runs": [
+        {
+          "dcl": 495,
+          "load": 499,
+          "fcp": 1276,
+          "lcp": 1276,
+          "longTaskCount": 7,
+          "longTaskDurationMs": 2908,
+          "layoutShiftCount": 4,
+          "canvasCount": 16,
+          "requests": 67,
+          "runtimeErrors": []
+        },
+        {
+          "dcl": 357,
+          "load": 358,
+          "fcp": 688,
+          "lcp": 688,
+          "longTaskCount": 7,
+          "longTaskDurationMs": 1436,
+          "layoutShiftCount": 4,
+          "canvasCount": 16,
+          "requests": 67,
+          "runtimeErrors": []
+        },
+        {
+          "dcl": 391,
+          "load": 393,
+          "fcp": 792,
+          "lcp": 792,
+          "longTaskCount": 6,
+          "longTaskDurationMs": 1991,
+          "layoutShiftCount": 5,
+          "canvasCount": 16,
+          "requests": 67,
+          "runtimeErrors": []
+        }
+      ],
+      "median": {
+        "dcl": 391,
+        "load": 393,
+        "fcp": 792,
+        "lcp": 792,
+        "longTaskCount": 7,
+        "longTaskDurationMs": 1991,
+        "layoutShiftCount": 4,
+        "canvasCount": 16,
+        "requests": 67
+      },
+      "range": {
+        "dcl": {
+          "min": 357,
+          "max": 495
+        },
+        "load": {
+          "min": 358,
+          "max": 499
+        },
+        "fcp": {
+          "min": 688,
+          "max": 1276
+        },
+        "lcp": {
+          "min": 688,
+          "max": 1276
+        },
+        "longTaskCount": {
+          "min": 6,
+          "max": 7
+        },
+        "longTaskDurationMs": {
+          "min": 1436,
+          "max": 2908
+        },
+        "layoutShiftCount": {
+          "min": 4,
+          "max": 5
+        },
+        "canvasCount": {
+          "min": 16,
+          "max": 16
+        },
+        "requests": {
+          "min": 67,
+          "max": 67
+        }
+      }
+    },
+    "mobile-warm": {
+      "config": {
+        "label": "mobile-warm",
+        "w": 390,
+        "h": 844,
+        "throttle": false,
+        "runs": 3
+      },
+      "runs": [
+        {
+          "dcl": 370,
+          "load": 370,
+          "fcp": 712,
+          "lcp": 712,
+          "longTaskCount": 3,
+          "longTaskDurationMs": 502,
+          "layoutShiftCount": 2,
+          "canvasCount": 15,
+          "requests": 12,
+          "runtimeErrors": []
+        },
+        {
+          "dcl": 322,
+          "load": 322,
+          "fcp": 668,
+          "lcp": 668,
+          "longTaskCount": 4,
+          "longTaskDurationMs": 596,
+          "layoutShiftCount": 3,
+          "canvasCount": 15,
+          "requests": 12,
+          "runtimeErrors": []
+        },
+        {
+          "dcl": 382,
+          "load": 385,
+          "fcp": 736,
+          "lcp": 736,
+          "longTaskCount": 5,
+          "longTaskDurationMs": 595,
+          "layoutShiftCount": 3,
+          "canvasCount": 15,
+          "requests": 12,
+          "runtimeErrors": []
+        }
+      ],
+      "median": {
+        "dcl": 370,
+        "load": 370,
+        "fcp": 712,
+        "lcp": 712,
+        "longTaskCount": 4,
+        "longTaskDurationMs": 595,
+        "layoutShiftCount": 3,
+        "canvasCount": 15,
+        "requests": 12
+      },
+      "range": {
+        "dcl": {
+          "min": 322,
+          "max": 382
+        },
+        "load": {
+          "min": 322,
+          "max": 385
+        },
+        "fcp": {
+          "min": 668,
+          "max": 736
+        },
+        "lcp": {
+          "min": 668,
+          "max": 736
+        },
+        "longTaskCount": {
+          "min": 3,
+          "max": 5
+        },
+        "longTaskDurationMs": {
+          "min": 502,
+          "max": 596
+        },
+        "layoutShiftCount": {
+          "min": 2,
+          "max": 3
+        },
+        "canvasCount": {
+          "min": 15,
+          "max": 15
+        },
+        "requests": {
+          "min": 12,
+          "max": 12
+        }
+      }
+    },
+    "desktop-throttled-4x-cpu-fast3g": {
+      "config": {
+        "label": "desktop-throttled-4x-cpu-fast3g",
+        "w": 1440,
+        "h": 900,
+        "throttle": true,
+        "runs": 3
+      },
+      "runs": [
+        {
+          "dcl": 2900,
+          "load": 2909,
+          "fcp": null,
+          "lcp": null,
+          "longTaskCount": 4,
+          "longTaskDurationMs": 2278,
+          "layoutShiftCount": 1,
+          "canvasCount": 16,
+          "requests": 8,
+          "runtimeErrors": []
+        },
+        {
+          "dcl": 3031,
+          "load": 3039,
+          "fcp": null,
+          "lcp": null,
+          "longTaskCount": 4,
+          "longTaskDurationMs": 1960,
+          "layoutShiftCount": 1,
+          "canvasCount": 16,
+          "requests": 8,
+          "runtimeErrors": []
+        },
+        {
+          "dcl": 2974,
+          "load": 2981,
+          "fcp": null,
+          "lcp": null,
+          "longTaskCount": 4,
+          "longTaskDurationMs": 2219,
+          "layoutShiftCount": 1,
+          "canvasCount": 16,
+          "requests": 8,
+          "runtimeErrors": []
+        }
+      ],
+      "median": {
+        "dcl": 2974,
+        "load": 2981,
+        "fcp": null,
+        "lcp": null,
+        "longTaskCount": 4,
+        "longTaskDurationMs": 2219,
+        "layoutShiftCount": 1,
+        "canvasCount": 16,
+        "requests": 8
+      },
+      "range": {
+        "dcl": {
+          "min": 2900,
+          "max": 3031
+        },
+        "load": {
+          "min": 2909,
+          "max": 3039
+        },
+        "fcp": {
+          "min": null,
+          "max": null
+        },
+        "lcp": {
+          "min": null,
+          "max": null
+        },
+        "longTaskCount": {
+          "min": 4,
+          "max": 4
+        },
+        "longTaskDurationMs": {
+          "min": 1960,
+          "max": 2278
+        },
+        "layoutShiftCount": {
+          "min": 1,
+          "max": 1
+        },
+        "canvasCount": {
+          "min": 16,
+          "max": 16
+        },
+        "requests": {
+          "min": 8,
+          "max": 8
+        }
+      }
+    }
+  }
+}

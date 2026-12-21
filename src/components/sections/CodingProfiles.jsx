@@ -1,9 +1,9 @@
 import { motion } from "framer-motion";
-import { styles } from "../styles";
-import { SectionWrapper } from "../hoc";
-import { fadeIn, textVariant } from "../utils/motion";
-import { profiles } from "../constants/codingProfiles";
-import ProfileCard from "./cards/ProfileCard";
+import { styles } from "../../styles";
+import { SectionWrapper } from "../../hoc";
+import { fadeIn, textVariant } from "../../utils/motion";
+import { profiles } from "../../constants/codingProfiles";
+import ProfileCard from "../cards/ProfileCard";
 
 const CodingProfiles = () => {
   return (

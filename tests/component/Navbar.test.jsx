@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest'
 import { render, screen } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
-import Navbar from '../../src/components/Navbar'
+import Navbar from '../../src/components/layout/Navbar'
 
 describe('Navbar smoke', () => {
   it('renders branding, navigation links and resume access', () => {

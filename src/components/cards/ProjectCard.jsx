@@ -1,4 +1,4 @@
-import { Tilt } from "../Tilt"
+import { Tilt } from "../ui/Tilt"
 import { usePrefersReducedMotion } from "../../utils/usePrefersReducedMotion"
 import { motion } from 'framer-motion'
 import { github } from "../../assets"

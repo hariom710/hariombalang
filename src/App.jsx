@@ -2,17 +2,17 @@ import { useEffect } from "react"
 import { BrowserRouter } from "react-router-dom"
 import { MotionConfig } from "framer-motion"
 import { usePrefersReducedMotion } from "./utils/usePrefersReducedMotion"
-import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import About from './components/About'
-import Experience from './components/Experience'
-import TechStack from './components/TechStack'
-import Projects from './components/Projects'
-import Certifications from './components/Certifications'
-import CodingProfiles from './components/CodingProfiles'
-import Contact from './components/Contact'
+import Navbar from './components/layout/Navbar'
+import Hero from './components/sections/Hero'
+import About from './components/sections/About'
+import Experience from './components/sections/Experience'
+import TechStack from './components/sections/TechStack'
+import Projects from './components/sections/Projects'
+import Certifications from './components/sections/Certifications'
+import CodingProfiles from './components/sections/CodingProfiles'
+import Contact from './components/sections/Contact'
 import StarsCanvas from './components/canvas/Stars'
-import Footer from './components/Footer'
+import Footer from './components/layout/Footer'
 
 const App = () => {
   const reduceMotion = usePrefersReducedMotion()

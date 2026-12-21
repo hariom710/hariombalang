@@ -5,7 +5,7 @@ vi.mock('@emailjs/browser', () => ({ default: { send: vi.fn() } }))
 vi.mock('../../src/components/canvas', () => ({ EarthCanvas: () => null }))
 
 import emailjs from '@emailjs/browser'
-import Contact from '../../src/components/Contact'
+import Contact from '../../src/components/sections/Contact'
 
 describe('Contact form (mocked EmailJS)', () => {
   beforeEach(() => {

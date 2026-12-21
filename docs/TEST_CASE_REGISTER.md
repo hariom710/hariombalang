@@ -10,6 +10,15 @@ Preserve every existing animation, feature, original asset and file; no deletion
 
 ## Execution ledger
 
+### Phase 12E-D additions
+
+- **Import integrity** (`import-integrity.json`): 44 source files, 0 unresolved local imports, 0 circular dependencies, 0 stale old paths.
+- **Source equivalence** (`source-equivalence.json`): all 14 relocated components have byte-identical implementation bodies after stripping import statements — zero non-import changes.
+- **DOM verification** (`dom-verification.json`): at 390/768/1366 — heading order unchanged, 9 anchors, 3 projects, 8 certs, 4 profiles, 4 service cards, 5 experience items, Education inside About, DOM 668/668/671, canvases 15/15/16, overflow 0, 0 runtime errors.
+- **Asset verification** (`asset-verification.json`): 113/113 path+SHA-256 identical to 12EA baseline, 0 mismatches/added/removed.
+- **Build**: bundle byte-identical to 12EC (`index-CC8u8abk.js`, 1,455,718 B / 415,863 gzip, CSS 36,445 B, 6 chunks, 1078 modules).
+- **Fresh totals**: 24 unit PASS, 66 browser PASS, encoding 4 PASS / 2 FAIL (FE-I-44 stale, deferred 12D), 0 lint errors/warnings. T059 passed.
+
 ### Phase 12E-C additions
 
 - **Contact hook verification** (`contact-hook-verification.json`): OD-20 ordering (Coding Profiles → What I'm looking for → Contact) confirmed, each heading once, no Currently Seeking/Let's connect, all 3 fields present, 0 EmailJS requests at load or after viewport entry, 0 runtime errors.

@@ -5,7 +5,7 @@ import { OrbitControls, Preload, useGLTF } from "@react-three/drei";
 
 import { useWebGLRecovery } from "../../utils/webglRecovery";
 import { useNearViewport } from "../../utils/useNearViewport";
-import CanvasLoader from "../Loader";
+import CanvasLoader from "./Loader";
 
 const Earth = () => {
   const earth = useGLTF("./planet/scene.gltf");

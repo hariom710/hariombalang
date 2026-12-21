@@ -1,13 +1,13 @@
 ﻿import { motion } from "framer-motion"
-import { usePrefersReducedMotion } from "../utils/usePrefersReducedMotion"
+import { usePrefersReducedMotion } from "../../utils/usePrefersReducedMotion"
 import { VerticalTimeline } from "react-vertical-timeline-component"
-import { styles } from "../styles"
-import { experiences } from "../constants"
-import { SectionWrapper } from "../hoc"
-import { textVariant } from "../utils/motion"
+import { styles } from "../../styles"
+import { experiences } from "../../constants"
+import { SectionWrapper } from "../../hoc"
+import { textVariant } from "../../utils/motion"
 import 'react-vertical-timeline-component/style.min.css'
-import { Tilt } from "./Tilt"
-import ExperienceCard from "./cards/ExperienceCard"
+import { Tilt } from "../ui/Tilt"
+import ExperienceCard from "../cards/ExperienceCard"
 
 const Experience = () => {
   const reduceMotion = usePrefersReducedMotion()

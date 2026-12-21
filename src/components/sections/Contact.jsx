@@ -1,10 +1,10 @@
 import { motion } from 'framer-motion'
-import { styles } from "../styles"
-import { EarthCanvas } from './canvas'
-import Comet from './canvas/Comet'
-import { SectionWrapper } from "../hoc"
-import { slideIn } from "../utils/motion"
-import useContactForm from "../hooks/useContactForm"
+import { styles } from "../../styles"
+import { EarthCanvas } from '../canvas'
+import Comet from '../canvas/Comet'
+import { SectionWrapper } from "../../hoc"
+import { slideIn } from "../../utils/motion"
+import useContactForm from "../../hooks/useContactForm"
 
 const Contact = () => {
   const {

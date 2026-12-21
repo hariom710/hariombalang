@@ -1,14 +1,14 @@
 import { EarthCanvas, BallCanvas, ComputersCanvas, StarsCanvas } from './canvas';
-import Hero from './Hero';
-import Navbar from './Navbar';
-import About from './About';
-import TechStack from './TechStack';
-import Experience from './Experience';
-import Projects from './Projects';
-import Certifications from './Certifications';
-import CodingProfiles from './CodingProfiles';
-import Contact from './Contact';
-import Footer from './Footer'
+import Hero from './sections/Hero';
+import Navbar from './layout/Navbar';
+import About from './sections/About';
+import TechStack from './sections/TechStack';
+import Experience from './sections/Experience';
+import Projects from './sections/Projects';
+import Certifications from './sections/Certifications';
+import CodingProfiles from './sections/CodingProfiles';
+import Contact from './sections/Contact';
+import Footer from './layout/Footer'
 
 export {
   Hero,

@@ -1,8 +1,8 @@
 import { motion } from 'framer-motion'
-import { usePrefersReducedMotion } from '../utils/usePrefersReducedMotion'
-import { styles } from '../styles'
-import { ComputersCanvas } from './canvas'
-import { SectionWrapper } from '../hoc'
+import { usePrefersReducedMotion } from '../../utils/usePrefersReducedMotion'
+import { styles } from '../../styles'
+import { ComputersCanvas } from '../canvas'
+import { SectionWrapper } from '../../hoc'
 import { Typewriter } from 'react-simple-typewriter'
 
 const Hero = () => {

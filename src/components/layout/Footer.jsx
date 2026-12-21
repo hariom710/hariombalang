@@ -1,5 +1,5 @@
 
-import { SectionWrapper } from '../hoc';
+import { SectionWrapper } from '../../hoc';
 import { FaTwitter, FaInstagram, FaLinkedin, FaGithub } from 'react-icons/fa';
 
 const Footer = () => {

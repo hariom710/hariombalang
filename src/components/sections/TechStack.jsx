@@ -1,9 +1,9 @@
-import { BallCanvas } from "./canvas"
+import { BallCanvas } from "../canvas"
 import { motion } from "framer-motion"
-import { SectionWrapper } from "../hoc"
-import { technologies } from "../constants"
-import { fadeIn } from "../utils/motion"
-import { styles } from "../styles"
+import { SectionWrapper } from "../../hoc"
+import { technologies } from "../../constants"
+import { fadeIn } from "../../utils/motion"
+import { styles } from "../../styles"
 
 const TechStack = () => {
   return (

@@ -1,7 +1,7 @@
 import { motion } from "framer-motion"
-import { styles } from "../styles"
-import { education } from "../constants/education"
-import EducationCard from "./cards/EducationCard"
+import { styles } from "../../styles"
+import { education } from "../../constants/education"
+import EducationCard from "../cards/EducationCard"
 
 const Education = () => {
   return (

@@ -1,9 +1,9 @@
 import {motion} from 'framer-motion'
-import { styles } from '../styles'
-import { SectionWrapper } from '../hoc'
-import { textVariant } from '../utils/motion'
-import { testimonials } from '../constants'
-import FeedbackCard from './cards/FeedbackCard'
+import { styles } from '../../styles'
+import { SectionWrapper } from '../../hoc'
+import { textVariant } from '../../utils/motion'
+import { testimonials } from '../../constants'
+import FeedbackCard from '../cards/FeedbackCard'
 
 const Feedbacks = () => {
   return (

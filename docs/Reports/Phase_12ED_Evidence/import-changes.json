@@ -1,0 +1,133 @@
+{
+  "src/components/layout/Navbar.jsx": [
+    "../styles -> ../../styles",
+    "../assets -> ../../assets",
+    "../constants -> ../../constants"
+  ],
+  "src/components/layout/Footer.jsx": [
+    "../hoc -> ../../hoc"
+  ],
+  "src/components/sections/Hero.jsx": [
+    "../utils/usePrefersReducedMotion -> ../../utils/usePrefersReducedMotion",
+    "../styles -> ../../styles",
+    "./canvas -> ../canvas",
+    "../hoc -> ../../hoc"
+  ],
+  "src/components/sections/About.jsx": [
+    "../styles -> ../../styles",
+    "../constants -> ../../constants",
+    "../utils/motion -> ../../utils/motion",
+    "../hoc -> ../../hoc",
+    "./cards/ServiceCard -> ../cards/ServiceCard"
+  ],
+  "src/components/sections/Education.jsx": [
+    "../styles -> ../../styles",
+    "../constants/education -> ../../constants/education",
+    "./cards/EducationCard -> ../cards/EducationCard"
+  ],
+  "src/components/sections/Experience.jsx": [
+    "../utils/usePrefersReducedMotion -> ../../utils/usePrefersReducedMotion",
+    "../styles -> ../../styles",
+    "../constants -> ../../constants",
+    "../hoc -> ../../hoc",
+    "../utils/motion -> ../../utils/motion",
+    "./Tilt -> ../ui/Tilt",
+    "./cards/ExperienceCard -> ../cards/ExperienceCard"
+  ],
+  "src/components/sections/TechStack.jsx": [
+    "./canvas -> ../canvas",
+    "../hoc -> ../../hoc",
+    "../constants -> ../../constants",
+    "../utils/motion -> ../../utils/motion",
+    "../styles -> ../../styles"
+  ],
+  "src/components/sections/Projects.jsx": [
+    "../styles -> ../../styles",
+    "../hoc -> ../../hoc",
+    "../constants -> ../../constants",
+    "../utils/motion -> ../../utils/motion",
+    "./cards/ProjectCard -> ../cards/ProjectCard"
+  ],
+  "src/components/sections/Certifications.jsx": [
+    "../styles -> ../../styles",
+    "../hoc -> ../../hoc",
+    "../constants -> ../../constants",
+    "./cards/CertificateCard -> ../cards/CertificateCard"
+  ],
+  "src/components/sections/CodingProfiles.jsx": [
+    "../styles -> ../../styles",
+    "../hoc -> ../../hoc",
+    "../utils/motion -> ../../utils/motion",
+    "../constants/codingProfiles -> ../../constants/codingProfiles",
+    "./cards/ProfileCard -> ../cards/ProfileCard"
+  ],
+  "src/components/sections/Contact.jsx": [
+    "../styles -> ../../styles",
+    "./canvas -> ../canvas",
+    "./canvas/Comet -> ../canvas/Comet",
+    "../hoc -> ../../hoc",
+    "../utils/motion -> ../../utils/motion",
+    "../hooks/useContactForm -> ../../hooks/useContactForm"
+  ],
+  "src/components/sections/Feedbacks.jsx": [
+    "../styles -> ../../styles",
+    "../hoc -> ../../hoc",
+    "../utils/motion -> ../../utils/motion",
+    "../constants -> ../../constants",
+    "./cards/FeedbackCard -> ../cards/FeedbackCard"
+  ],
+  "src/components/cards/ServiceCard.jsx": [
+    "../Tilt -> ../ui/Tilt"
+  ],
+  "src/components/cards/ProjectCard.jsx": [
+    "../Tilt -> ../ui/Tilt"
+  ],
+  "src/components/cards/CertificateCard.jsx": [
+    "../Tilt -> ../ui/Tilt"
+  ],
+  "src/components/canvas/Ball.jsx": [
+    "../Loader -> ./Loader"
+  ],
+  "src/components/canvas/Computers.jsx": [
+    "../Loader -> ./Loader"
+  ],
+  "src/components/canvas/Earth.jsx": [
+    "../Loader -> ./Loader"
+  ],
+  "src/App.jsx": [
+    "./components/Navbar -> ./components/layout/Navbar",
+    "./components/Hero -> ./components/sections/Hero",
+    "./components/About -> ./components/sections/About",
+    "./components/Experience -> ./components/sections/Experience",
+    "./components/TechStack -> ./components/sections/TechStack",
+    "./components/Projects -> ./components/sections/Projects",
+    "./components/Certifications -> ./components/sections/Certifications",
+    "./components/CodingProfiles -> ./components/sections/CodingProfiles",
+    "./components/Contact -> ./components/sections/Contact",
+    "./components/Footer -> ./components/layout/Footer"
+  ],
+  "src/components/index.js": [
+    "./Hero -> ./sections/Hero",
+    "./Navbar -> ./layout/Navbar",
+    "./About -> ./sections/About",
+    "./TechStack -> ./sections/TechStack",
+    "./Experience -> ./sections/Experience",
+    "./Projects -> ./sections/Projects",
+    "./Certifications -> ./sections/Certifications",
+    "./CodingProfiles -> ./sections/CodingProfiles",
+    "./Contact -> ./sections/Contact",
+    "./Footer -> ./layout/Footer"
+  ],
+  "tests/component/Navbar.test.jsx": [
+    "../../src/components/Navbar -> ../../src/components/layout/Navbar"
+  ],
+  "tests/component/Contact.test.jsx": [
+    "../../src/components/Contact -> ../../src/components/sections/Contact"
+  ],
+  "tests/e2e/encoding-regression.spec.js": [
+    "src/components/About.jsx -> src/components/sections/About.jsx",
+    "src/components/Certifications.jsx -> src/components/sections/Certifications.jsx",
+    "src/components/Projects.jsx -> src/components/sections/Projects.jsx",
+    "src/components/Education.jsx -> src/components/sections/Education.jsx"
+  ]
+}
