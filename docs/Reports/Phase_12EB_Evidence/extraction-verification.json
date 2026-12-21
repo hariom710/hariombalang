@@ -1,0 +1,34 @@
+{
+  "h2s": [
+    "Overview.",
+    "Education.",
+    "Experience.",
+    "Tech Stack.",
+    "Projects.",
+    "Certifications.",
+    "Coding Profiles.",
+    "What I'm looking for",
+    "Contact."
+  ],
+  "anchors": [
+    "hero",
+    "about",
+    "work",
+    "tech",
+    "works",
+    "certificates",
+    "profiles",
+    "contact",
+    "footer"
+  ],
+  "aboutHeadingOnce": 1,
+  "educationHeadingOnce": 1,
+  "educationInsideAbout": true,
+  "educationRecords": 3,
+  "serviceTitles": 4,
+  "completionBadge": true,
+  "domElements": 671,
+  "canvasCount": 16,
+  "overflow": 0,
+  "runtimeErrors": []
+}

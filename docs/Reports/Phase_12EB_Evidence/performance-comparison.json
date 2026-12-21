@@ -1,0 +1,18 @@
+{
+  "note": "Both median sets are actual measured outputs from tests/perf-supplement-12eb.cjs. Baseline = run before ServiceCard extraction/fix (HEAD 0ab516b). After = run after final extraction + FE-I-43 fix. The script's raw per-run file was overwritten by the second run; only medians were retained for the baseline in this record (ranges not preserved). FCP/LCP are PerformanceObserver-based, NOT Lighthouse. longTaskDuration is a custom measure, NOT TBT. Throttled = CDP 150ms latency / 1.6Mbps down / 750Kbps up + 4x CPU.",
+  "baseline": {
+    "desktop-warm": { "dcl": 414, "load": 415, "fcp": 736, "lcp": 736, "longTaskCount": 6, "longTaskDurationMs": 1661, "layoutShiftCount": 4, "canvasCount": 16, "requests": 67 },
+    "mobile-warm": { "dcl": 342, "load": 342, "fcp": 640, "lcp": 640, "longTaskCount": 3, "longTaskDurationMs": 400, "layoutShiftCount": 3, "canvasCount": 15, "requests": 12 },
+    "desktop-throttled-4x-cpu-fast3g": { "dcl": 2872, "load": 2877, "fcp": 4108, "lcp": 4108, "longTaskCount": 5, "longTaskDurationMs": 2230, "layoutShiftCount": 1, "canvasCount": 16, "requests": 12 }
+  },
+  "after": {
+    "desktop-warm": { "dcl": 426, "load": 427, "fcp": 784, "lcp": 784, "longTaskCount": 7, "longTaskDurationMs": 1924, "layoutShiftCount": 4, "canvasCount": 16, "requests": 67 },
+    "mobile-warm": { "dcl": 439, "load": 439, "fcp": 788, "lcp": 788, "longTaskCount": 4, "longTaskDurationMs": 614, "layoutShiftCount": 2, "canvasCount": 15, "requests": 12 },
+    "desktop-throttled-4x-cpu-fast3g": { "dcl": 3037, "load": 3045, "fcp": null, "lcp": null, "longTaskCount": 4, "longTaskDurationMs": 2340, "layoutShiftCount": 1, "canvasCount": 16, "requests": 11 }
+  },
+  "build": {
+    "before": { "modules": 1068, "jsBytes": 1455535, "jsGzip": 415813, "cssBytes": 36445, "script": "index-CC237fJw.js" },
+    "after": { "modules": 1072, "jsBytes": 1455554, "jsGzip": 415806, "cssBytes": 36445, "cssGzip": 8372, "jsChunks": 6, "script": "index-wVimLno_.js", "jsRawChunkKB": 101.45, "jsGzipChunkKB": 35.27 }
+  },
+  "assessment": "Bundle: +4 source modules (splitting), total JS 1,455,535 -> 1,455,554 bytes (+19, +0.0013%), gzip 415,813 -> 415,806 (-7), CSS unchanged (36,445 B); 6 JS chunks in both; no new dynamic chunks. Loading medians rose modestly (desktop FCP 736->784 ms, DCL 414->426 ms; mobile FCP 640->788 ms) with no added requests/chunks/canvases; throttled FCP null on final run (observer did not capture) so not comparable. No reproducible material regression established from these runs; the small median increases require further runs before a firm conclusion, and no animation/feature reduction was used."
+}

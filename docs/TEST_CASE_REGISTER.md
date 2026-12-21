@@ -10,6 +10,12 @@ Preserve every existing animation, feature, original asset and file; no deletion
 
 ## Execution ledger
 
+### Phase 12E-B additions
+
+- **SC-12EB-01–05 (ServiceCard Tilt/FE-I-43)**: `tests/component/ServiceCard.test.jsx` (5 tests) — renders title/icon with no error; className contains no malformed `options=`/`reduceMotion` text and equals `xs:w-[260px] w-full`; normal-motion pointer tilt produces perspective/rotateX; explicit reduced-motion yields no non-zero tilt; live preference changes apply. All 5 PASS. jsdom rect mocked to nonzero size; no production instrumentation.
+- **Extraction verification**: `docs/Reports/Phase_12EB_Evidence/extraction-verification.json` — heading order/anchors unchanged, education inside About with 3 records, 4 service cards, completion badge, no overflow/runtime errors. `education-data-verification.json` — extracted records byte-identical to original (1047 chars).
+- Fresh totals: 24 unit PASS (6 files), 61 browser PASS across render/functional/graphics/smoke/live-responsive/animations/responsive; encoding 4 PASS / 2 FAIL (stale, deferred 12D).
+
 Baseline status: all cases are planned; Phase 00B executed a subset in the production preview. Record commit, browser/environment, actual result, artifact and issue link on execution. Unexecuted cases remain NOT TESTED.
 
 ### Phase 00B execution summary (2026-12-15)
