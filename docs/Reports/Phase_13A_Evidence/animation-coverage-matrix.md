@@ -92,7 +92,7 @@ Note: earlier "PARTIAL" designations for A04, A06, A22, A24, A25 were a pre-Phas
 - Additional touch and input configurations — BLOCKED
 - Comprehensive intermediate-width and height geometry measurements — BLOCKED
 - Independent runtime verification of remaining partial animation families — BLOCKED
-- Experimental comet owner visual acceptance — PENDING
+- Experimental comet — `src/components/canvas/Comet.jsx`, rendered in `Contact.jsx:119`; separate from A01–A31; preserved and not modified; owner visual acceptance PENDING (no Phase 13B changes authorized)
 - Controlled cumulative architecture performance comparison — CARRIED FORWARD (OD-21)
 - Exact per-chunk bundle hash reconciliation — BLOCKED
 - Physical-device verification — BLOCKED
