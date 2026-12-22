@@ -38,6 +38,27 @@ export const validateDistArtifacts = (distDir) => {
     if (/rel="modulepreload"[^>]*three-/i.test(indexHtml)) {
       errors.push('dist/index.html eagerly modulepreloads lazy three bundle')
     }
+    if (/<link[^>]+rel="canonical"[^>]+href="[^"]*\.git[^"]*"/i.test(indexHtml)) {
+      errors.push('dist/index.html contains invalid .git repository URL in canonical tag')
+    }
+    if (!/<meta[^>]+property="og:image"/i.test(indexHtml)) {
+      errors.push('dist/index.html is missing og:image metadata')
+    }
+    const jsonLdMatch = indexHtml.match(
+      /<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/i,
+    )
+    if (!jsonLdMatch) {
+      errors.push('dist/index.html is missing JSON-LD structured data')
+    } else {
+      try {
+        const parsed = JSON.parse(jsonLdMatch[1])
+        if (parsed['@type'] !== 'Person' || parsed.name !== 'Hariom Balang') {
+          errors.push('dist/index.html JSON-LD Person metadata is incomplete or inconsistent')
+        }
+      } catch {
+        errors.push('dist/index.html JSON-LD structured data is invalid JSON')
+      }
+    }
     if (!/assets\/[^"']+\.js/i.test(indexHtml)) {
       errors.push('dist/index.html does not reference a built JS bundle under assets/')
     }
@@ -85,6 +106,8 @@ export const validateDistArtifacts = (distDir) => {
   const requiredPublicAssets = [
     path.join('desktop_pc', 'scene.glb'),
     path.join('planet', 'scene.glb'),
+    'og-image.png',
+    'robots.txt',
   ]
 
   for (const relAsset of requiredPublicAssets) {

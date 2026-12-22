@@ -2,6 +2,13 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { build } from 'vite'
+import {
+  SITE_METADATA,
+  normalizeSiteUrl,
+  buildPersonJsonLd,
+  buildRobotsTxt,
+  buildSitemapXml,
+} from '../src/seo/metadata.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const projectRoot = path.resolve(__dirname, '..')
@@ -67,18 +74,65 @@ export const prerenderDistHtml = async () => {
       }
     }
 
-    const template = fs.readFileSync(indexHtmlPath, 'utf8')
+    let html = fs.readFileSync(indexHtmlPath, 'utf8')
     const rootPlaceholder = '<div id="root"></div>'
-    if (!template.includes(rootPlaceholder)) {
+    if (!html.includes(rootPlaceholder)) {
       throw new Error('Could not find <div id="root"></div> placeholder in dist/index.html')
     }
 
-    const hydratedHtml = template.replace(
+    const siteUrl = normalizeSiteUrl(process.env.VITE_SITE_URL || '')
+    const allowIndexing =
+      process.env.CONTEXT !== 'deploy-preview' && process.env.VITE_NOINDEX !== 'true'
+
+    if (!allowIndexing) {
+      html = html.replace(
+        /<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/i,
+        '<meta name="robots" content="noindex, nofollow" />',
+      )
+    }
+
+    if (siteUrl) {
+      html = html.replace(
+        '<!-- SEO_CANONICAL_SLOT -->',
+        `<link rel="canonical" href="${siteUrl}/" />\n    <meta property="og:url" content="${siteUrl}/" />`,
+      )
+      html = html
+        .replace(
+          '<meta property="og:image" content="/og-image.png" />',
+          `<meta property="og:image" content="${siteUrl}${SITE_METADATA.ogImagePath}" />`,
+        )
+        .replace(
+          '<meta name="twitter:image" content="/og-image.png" />',
+          `<meta name="twitter:image" content="${siteUrl}${SITE_METADATA.ogImagePath}" />`,
+        )
+    } else {
+      html = html.replace('<!-- SEO_CANONICAL_SLOT -->', '')
+    }
+
+    const jsonLdString = JSON.stringify(buildPersonJsonLd({ siteUrl }))
+    html = html.replace(
+      /<!-- SEO_JSONLD_SLOT_START -->[\s\S]*?<!-- SEO_JSONLD_SLOT_END -->/,
+      `<script type="application/ld+json">${jsonLdString}</script>`,
+    )
+
+    html = html.replace(
       rootPlaceholder,
       `<div id="root" data-prerendered="true" data-hydrated="false">${appHtml}</div>`,
     )
-    fs.writeFileSync(indexHtmlPath, hydratedHtml, 'utf8')
-    return { bytes: Buffer.byteLength(appHtml, 'utf8') }
+    fs.writeFileSync(indexHtmlPath, html, 'utf8')
+
+    // Write policy-aware robots.txt and optional single-URL sitemap.xml
+    fs.writeFileSync(
+      path.join(distDir, 'robots.txt'),
+      buildRobotsTxt({ siteUrl, allowIndexing }),
+      'utf8',
+    )
+    if (siteUrl && allowIndexing) {
+      fs.writeFileSync(path.join(distDir, 'sitemap.xml'), buildSitemapXml(siteUrl), 'utf8')
+    }
+
+    const htmlBytes = Buffer.byteLength(appHtml, 'utf8')
+    console.log(`Static prerender PASSED: injected ${htmlBytes} B of SSR HTML into dist/index.html.`)
   } finally {
     fs.rmSync(ssrOutDir, { recursive: true, force: true })
   }
@@ -87,12 +141,8 @@ export const prerenderDistHtml = async () => {
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)
 
 if (isMain) {
-  prerenderDistHtml()
-    .then(({ bytes }) => {
-      console.log(`Static prerender PASSED: injected ${bytes} B of SSR HTML into dist/index.html.`)
-    })
-    .catch((err) => {
-      console.error('Static prerender FAILED:', err)
-      process.exit(1)
-    })
+  prerenderDistHtml().catch((err) => {
+    console.error('Static prerender FAILED:', err)
+    process.exit(1)
+  })
 }
