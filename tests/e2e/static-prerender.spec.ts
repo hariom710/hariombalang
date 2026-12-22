@@ -24,6 +24,23 @@ test.describe('Phase 05 Static Rendering Architecture (AT-058 / ADR-001)', () =>
     }
     expect(html).toContain('https://drive.google.com/file/d/')
     expect(html).toContain('hariombalang')
+    expect(html).not.toMatch(/<link[^>]+rel="canonical"[^>]+harry-portfolio\.git/i)
+    expect(html).toContain('property="og:image"')
+    expect(html).toContain('name="google-site-verification"')
+
+    const jsonLdMatch = html.match(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/i)
+    expect(jsonLdMatch).not.toBeNull()
+    const jsonLd = JSON.parse(jsonLdMatch![1])
+    expect(jsonLd['@type']).toBe('Person')
+    expect(jsonLd.name).toBe('Hariom Balang')
+    expect(jsonLd.worksFor?.name).toBe('Capgemini')
+    expect(jsonLd.sameAs).toContain('https://github.com/hariom710')
+
+    const ogImgRes = await request.get('/og-image.png')
+    expect(ogImgRes.status()).toBe(200)
+    const robotsRes = await request.get('/robots.txt')
+    expect(robotsRes.status()).toBe(200)
+    expect(await robotsRes.text()).toContain('User-agent:')
   })
 
   test('renders visible essential portfolio content with JavaScript completely disabled', async ({ browser }) => {

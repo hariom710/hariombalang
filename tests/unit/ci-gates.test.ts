@@ -17,12 +17,14 @@ describe('Phase 02C CI quality gate helpers', () => {
     fs.mkdirSync(path.join(dir, 'planet'))
     fs.writeFileSync(
       path.join(dir, 'index.html'),
-      '<!doctype html><html><body><div id="root" data-prerendered="true" data-hydrated="false"><h1>Hariom</h1><h2>Overview.</h2><h2>Education.</h2><h2>Experience</h2><h2>Projects.</h2><h2>Certificates.</h2><h4>Contact.</h4></div><link rel="stylesheet" href="assets/index.css"><script src="assets/index.js"></script></body></html>',
+      '<!doctype html><html><head><meta property="og:image" content="/og-image.png"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Hariom Balang"}</script></head><body><div id="root" data-prerendered="true" data-hydrated="false"><h1>Hariom</h1><h2>Overview.</h2><h2>Education.</h2><h2>Experience</h2><h2>Projects.</h2><h2>Certificates.</h2><h2>Contact.</h2></div><link rel="stylesheet" href="assets/index.css"><script src="assets/index.js"></script></body></html>',
     )
     fs.writeFileSync(path.join(dir, 'assets', 'index.js'), 'console.log("ok");')
     fs.writeFileSync(path.join(dir, 'assets', 'index.css'), 'body{margin:0}')
     fs.writeFileSync(path.join(dir, 'desktop_pc', 'scene.glb'), 'glTF')
     fs.writeFileSync(path.join(dir, 'planet', 'scene.glb'), 'glTF')
+    fs.writeFileSync(path.join(dir, 'og-image.png'), 'PNG')
+    fs.writeFileSync(path.join(dir, 'robots.txt'), 'User-agent: *\nAllow: /\n')
     return dir
   }
 
