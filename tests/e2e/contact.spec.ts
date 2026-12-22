@@ -30,8 +30,11 @@ test.describe('Contact form mocked integration (no real submissions)', () => {
     await form.locator('textarea[name="message"]').fill('Test message')
     await form.locator('button[type="submit"]').click()
 
-    await expect.poll(() => dialogs.length).toBe(1)
-    expect(dialogs[0]).toContain('Please fill all fields')
+    await expect(form.locator('[data-testid="contact-status"]')).toBeVisible()
+    await expect(form.locator('[data-testid="contact-status"]')).toHaveAttribute('role', 'alert')
+    await expect(form.locator('[data-testid="contact-status"]')).toContainText('Please fill all fields')
+    await expect(form.locator('input[name="name"]')).toHaveAttribute('aria-invalid', 'true')
+    expect(dialogs).toEqual([])
     expect(emailRequests).toEqual([])
 
     // 2. Invalid email blocked by native type="email" constraint validation
@@ -85,7 +88,7 @@ test.describe('Contact form mocked integration (no real submissions)', () => {
     await submitBtn.click()
 
     await expect.poll(() => Boolean(releaseRequest)).toBe(true)
-    await expect(submitBtn).toHaveText('sending...')
+    await expect(submitBtn).toHaveText('Sending...')
     await expect(submitBtn).toBeDisabled()
     await expect(form.locator('[data-testid="contact-status"]')).toContainText('Sending message')
     // Duplicate submission prevented while request is in flight
@@ -95,10 +98,11 @@ test.describe('Contact form mocked integration (no real submissions)', () => {
     releaseRequest!()
     releaseRequest = null
 
-    await expect.poll(() => dialogs.length).toBe(1)
-    expect(dialogs[0]).toContain('Message could not be sent')
+    await expect(form.locator('[data-testid="contact-status"]')).toHaveAttribute('role', 'alert')
+    await expect(form.locator('[data-testid="contact-status"]')).toContainText('Message could not be sent')
     await expect(submitBtn).toHaveText('Send')
     await expect(submitBtn).toBeEnabled()
+    expect(dialogs).toEqual([])
 
     // Preserves form values on failure for recovery
     await expect(form.locator('input[name="name"]')).toHaveValue('Automated Test')
@@ -109,15 +113,15 @@ test.describe('Contact form mocked integration (no real submissions)', () => {
     await submitBtn.click()
 
     await expect.poll(() => Boolean(releaseRequest)).toBe(true)
-    await expect(submitBtn).toHaveText('sending...')
+    await expect(submitBtn).toHaveText('Sending...')
     releaseRequest!()
     releaseRequest = null
 
-    await expect.poll(() => dialogs.length).toBe(2)
-    expect(dialogs[1]).toContain('Thank you! Your message has been sent.')
+    await expect(form.locator('[data-testid="contact-status"]')).toHaveAttribute('role', 'status')
+    await expect(form.locator('[data-testid="contact-status"]')).toContainText('Thank you! Your message has been sent.')
+    expect(dialogs).toEqual([])
 
     await expect(submitBtn).toHaveText('Send')
-    await expect(form.locator('[data-testid="contact-status"]')).toContainText('Thank you! Your message has been sent.')
     await expect(form.locator('input[name="name"]')).toHaveValue('')
     await expect(form.locator('input[name="email"]')).toHaveValue('')
     await expect(form.locator('textarea[name="message"]')).toHaveValue('')

@@ -108,5 +108,23 @@ test.describe('Accessibility scans (axe-core) & reduced-motion behavioral checks
         item!.animationName === 'none' || item!.animationDuration === '0s'
       expect(disabled).toBe(true)
     }
+
+    // Verify key mobile touch targets meet >= 44px goal (AT-009)
+    await page.setViewportSize({ width: 390, height: 844 })
+    const touchRects = await page.evaluate(() => {
+      const els = [
+        document.querySelector('button[aria-controls="mobile-navigation-menu"]'),
+        document.querySelector('button[type="submit"]'),
+        ...Array.from(document.querySelectorAll('footer a')),
+      ].filter(Boolean) as HTMLElement[]
+      return els.map((el) => {
+        const r = el.getBoundingClientRect()
+        return { tag: el.tagName, w: Math.round(r.width), h: Math.round(r.height) }
+      })
+    })
+    expect(touchRects.length).toBeGreaterThanOrEqual(7)
+    for (const rect of touchRects) {
+      expect(rect.h).toBeGreaterThanOrEqual(44)
+    }
   })
 })
