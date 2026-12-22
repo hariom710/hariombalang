@@ -88,3 +88,18 @@ The phase table above is a historical baseline and is superseded by actual Git h
 - Phase 10B–10G and proposed Phase 10X (custom 3D redesign): NOT STARTED; require owner authorization. No production deployment; no active hosting.
 
 This addendum records actual evidence; it does not itself authorize implementation.
+
+## Phase 13A addendum (2026-12-22)
+
+Phase 13A (inventory, runtime baseline, bottleneck profiling) is **CONDITIONALLY COMPLETE**.
+Profiling infrastructure is complete and executed: `scripts/profile-animations.mjs` produced
+`docs/Reports/Phase_13A_Evidence/baseline-measurements.json` (753,110 bytes) with 5 desktop and
+5 mobile runs, 5 scenarios each, 25,484 valid frame samples, 0 errors, at source commit
+`7fc9951`. Validation record: `docs/Reports/Phase_13A_Evidence/baseline-validation.md`.
+Animation classification reconciled programmatically: 22 Runtime PASS, 5 Declaration PASS
+only, 3 NOT TESTED runtime, 1 PRESENCE/COUNT ONLY, 0 expected failure. All 31 families and
+13 technology balls preserved (13 verified on both desktop and mobile). No production source
+or dependency changes. Outstanding supplementary requirements (Chrome zoom, DPR/input
+variants, intermediate geometry, GPU/memory, Lighthouse/TBT, physical-device, controlled
+OD-21 comparison, comet visual acceptance) remain assigned to later phases. Phase 13B is
+NOT STARTED and requires explicit owner authorization.

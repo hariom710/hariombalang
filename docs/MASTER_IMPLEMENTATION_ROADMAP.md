@@ -97,3 +97,10 @@ Phase 05F-B completed: verified React 19 / modern graphics candidate integrated 
 pass on the active build; assets unchanged; documentation and evidence pushed. Phase 05G is now limited to
 genuinely remaining animation-library work (Framer Motion, Timeline and Tilt migrations are complete).
 Phases 05H/05I carry the lint backlog and remaining development advisories. No phase beyond 05F-B was started.
+
+Phase 13A (animation inventory, runtime baseline, bottleneck profiling) is CONDITIONALLY COMPLETE as of
+2026-12-22: executed profiling utility and validated 5+5 measured runs at source commit `7fc9951`
+(`docs/Reports/Phase_13A_Evidence/baseline-measurements.json`, `baseline-validation.md`). All 31 families
+and 13 balls preserved; no production changes. Phase 13B (AN-P01 typewriter investigation, AN-P03
+Motion-scheduler investigation) is NOT STARTED pending explicit owner authorization; AN-P02 Three.js
+orchestration is assigned to Phase 13C. Supplementary verification items remain carried forward.

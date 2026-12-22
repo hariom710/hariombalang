@@ -322,3 +322,10 @@ T057 timeline light PASS; R01–R19 responsive PASS; T068–T075 browser securit
 New permanent test IDs introduced in Phase 05F-A-R2 and retained here: C01 (13 desktop balls individually),
 C02 (13 mobile balls), C03 (Tilt tracking/reset), C04 (Tilt reduced motion). These remain candidate IDs until
 owner-approved renumbering; traceability is recorded in `docs/Reports/Phase_05FB_Evidence/integration-evidence.md`.
+
+Phase 13A profiling utility acceptance (2026-12-22): `scripts/profile-animations.mjs` is an independent
+instrumentation utility, not a regression test. Validation evidence: syntax check PASS; smoke run
+(1 desktop run, 3 s, 5 scenarios, 401 samples) PASS; full baseline (5 desktop + 5 mobile runs,
+15 s scenarios, 25,484 samples) PASS with 0 errors. Output schema and measurements validated in
+`docs/Reports/Phase_13A_Evidence/baseline-validation.md`. T042 (no NaN geometry) and TA28 (stars
+changing matrices) both PASS in the 157/157 suite; no animation family is an expected failure.

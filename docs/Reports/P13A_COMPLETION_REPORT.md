@@ -125,18 +125,18 @@ Synchronization: Local HEAD = origin/main = remote HEAD ✅
 
 **Source-level inventory**: 31 families A01–A31 — ALL inventoried ✅
 
-| Verification Level | Count | Families |
+| Verification Level (Phase 13A-R3 reconciled) | Count | Families |
 |---|---|---|
-| Runtime PASS (observable motion/interaction) | 16 | A01, A02, A08–A19, A21, A23, A25, A26, A27, A29, A30, A31 |
-| Declaration PASS only (runtime NOT tested) | 5 | A20, A22, A24, A26, A28 |
-| Presence/count only (motion NOT tested) | 2 | A24 (supplement), A28 (supplement) |
-| Expected FAIL (reduced-motion) | 1 | A28 |
-| Previously partial (re-verification needed) | 5 | A04, A06, A22, A24, A25 |
+| Runtime PASS (observable or verified motion) | 22 | A01, A02, A08–A19, A21, A23, A25–A31 |
+| Declaration PASS only (runtime NOT tested) | 5 | A03, A04, A05, A06, A07 |
+| NOT TESTED (runtime) | 3 | A14, A20, A22 |
+| PRESENCE/COUNT ONLY (motion NOT fully tested) | 1 | A24 |
+| Expected FAIL (animation family) | 0 | none — T042 and TA28 PASS |
 | **Total** | **31** | **A01–A31** |
 
-**Source-level vs runtime-verified**: 16/31 families (52%) previously verified through observable runtime checks; 15/31 (48%) gaps documented with clear etiology
+**Source-level vs runtime-verified**: 22/31 families (71%) have observable or verified motion evidence; 9/31 (29%) have a single primary classification outside Runtime PASS (5 Declaration PASS only, 3 NOT TESTED runtime, 1 PRESENCE/COUNT ONLY). Totals computed programmatically from `animation-inventory.json`.
 
-**Previously partial families** (A04, A06, A22, A24, A25): re-verified as source-level present; runtime trigger status remains NOT TESTED in this harness. No production behavior changed.
+**A28 reconciliation**: Earlier drafts listed A28 as "Expected FAIL (FE-I-01/T042)". This was incorrect: T042 (`graphics.spec.js:27-34`) passes with zero NaN geometry errors, and TA28 (`graphics.spec.js:36-60`) passes with unique changing matrices. All 157/157 regression tests pass. No animation family is an expected failure; the only graphics expected-failure annotation is FE-I-18/T045 (WebGL context restoration), a test-infrastructure condition. A28 is reclassified as Runtime PASS.
 
 **Animation coverage matrix**: 16 families with runtime PASS evidence; 15 families with documented gaps (source-level present, runtime NOT tested in this harness).
 
@@ -414,7 +414,7 @@ function sampleFrameIntervals(durationMs = 15000) {
 - **Computers (A25)**: `ComputersCanvas` — R3F/Drei; useFrame demand loop; camera/lights/OrbitControls; 51 GLTF textures; desktop only (mobile hidden per OD-05)
 - **Balls (A26)**: `BallCanvas` — R3F/Drei; Float component; 13 technology icons; float/rotate/decal animation; desktop 13, mobile 6 currently (OD-06)
 - **Earth (A27)**: `EarthCanvas` — R3F/Drei; demand frameloop + autoRotate; continuous rotation; GLTF + 2 textures; preserve autoRotate + interaction
-- **Stars (A28)**: `Stars` — R3F/maath; δ/10, δ/15, 5,000 points; rotation x/y; preserve 5,000-point density + rotation; NaN geometry issue confirmed (FE-I-01/T042)
+- **Stars (A28)**: `Stars` — R3F/maath; δ/10, δ/15, 5,000 points; rotation x/y; preserve 5,000-point density + rotation; NaN geometry issue resolved and T042 passes; TA28 rotation verified with changing matrices
 
 **Actual recorded**:
 - Canvas counts: A25 (1 desktop), A26 (13 desktop / 6 mobile), A27 (1), A28 (1)

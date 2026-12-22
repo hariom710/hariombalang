@@ -1,16 +1,16 @@
 # Phase 13A Animation Coverage Matrix
 
-## Coverage Status Summary
-- **Total families**: A01–A31 (31 families)
-- **Source-level PASS**: 24 families (declaration and implementation present)
-- **Runtime PASS (observable)**: 16 families (A01, A02, A08–A19, A21, A23, A25, A26, A27, A29, A30, A31)
-- **Declaration PASS only**: 5 families (A20, A22, A24 — CSS keyframes present; runtime motion NOT tested)
-- **Presence/count only**: 2 families (A24, A28 — card reveal motion and star rotation NOT tested)
-- **Expected FAIL (reduced-motion)**: A28 geometry (FE-I-01/T042)
-- **PARTIAL (source/unit only)**: A04, A06, A22, A24, A25
-- **NOT TESTED**: remaining families without runtime evidence
+## Coverage Status Summary (Phase 13A-R3 reconciled)
+- **Total families**: A01–A31 (31 families), one primary classification each
+- **Runtime PASS (observable or verified motion)**: 22 families
+- **Declaration PASS only**: 5 families (A03–A07 — variant keyframes present; runtime motion NOT tested in harness)
+- **NOT TESTED (runtime)**: 3 families (A14, A20, A22)
+- **PRESENCE/COUNT ONLY**: 1 family (A24)
+- **Expected FAIL (animation family)**: NONE — T042 and TA28 both PASS within the 157/157 regression suite
+- **Outside Runtime PASS**: 9 families (not 15)
+- Primary classifications sum to 31; computed programmatically from `animation-inventory.json` (`verificationStatus` field).
 
-## Runtime PASS Families (16)
+## Runtime PASS Families (22)
 - **A01**: Typewriter — text/transform/pixel/hover/scroll assertions (tests/e2e/animations.spec.js)
 - **A02**: Scroll cue dot — transform keyframes trace
 - **A08**: Education entrance — scroll trace
@@ -28,39 +28,41 @@
 - **A25**: 3D computer — GLTF load + drag trace
 - **A26**: 13 technology balls — count + Float trace
 - **A27**: Rotating Earth — rotation + drag trace
+- **A28**: Animated stars — TA28 changing-matrix test PASS (`tests/e2e/graphics.spec.js:36-60`); T042 no-NaN PASS; star canvas observed active in profiling smoke run
 - **A29**: Social hover — hover trace
 - **A30**: Nav hover states — hover trace
+- **A31**: Global smooth scroll — anchor timing check
 
 ## Declaration PASS Only (5) — Runtime NOT Tested
-- **A20**: Timeline snake + border shift — CSSOM keyframes present; runtime motion NOT tested
-- **A22**: Canvas loader spinner — CSSOM keyframes present; loader motion NOT tested
-- **A24**: Project/cert reveal — card reveal motion PASS (e2e tilt interaction); scroll motion NOT tested
-- **A26**: 13 technology balls — count + Float trace (already counted in Runtime PASS); additional motion NOT fully tested
-- **A28**: Animated stars — presence/context only with rotation unmeasured; star rotation NOT tested
+- **A03**: Section reveal — variant keyframes present; runtime motion NOT tested
+- **A04**: textVariant — variant keyframes present; runtime trigger NOT tested
+- **A05**: fadeIn — variant keyframes present; runtime trigger NOT tested
+- **A06**: zoomIn — variant keyframes present; runtime trigger NOT tested
+- **A07**: slideIn — variant keyframes present; runtime trigger NOT tested
 
-## Presence/Count Only (2) — Motion NOT Tested
-- **A24**: Project/cert reveal — card reveal motion PASS (e2e); star rotation NOT tested
-- **A28**: Animated stars — presence/context only; star rotation NaN issue confirmed; density unverified
+## NOT TESTED (runtime) (3)
+- **A14**: Floating particles — particle count known; animation behavior NOT measured
+- **A20**: Experience travelling light — CSS keyframes present; runtime motion NOT tested
+- **A22**: Canvas loader spinner — `mulShdSpin` keyframe present; loader motion NOT tested
 
-## Expected FAIL (reduced-motion)
-- **A28**: Star geometry NaN issue (FE-I-01/T042); reduced-motion behavior changes
+## PRESENCE/COUNT ONLY (1) — Motion NOT Fully Tested
+- **A24**: Project/cert reveal — card reveal motion PASS (e2e); scroll-triggered motion NOT tested
 
-## Previously Partial Families (5) — Re-verification Needed
-- **A04**: textVariant — source/unit only; runtime trigger NOT tested
-- **A06**: zoomIn — source/unit only; runtime trigger NOT tested
-- **A22**: Canvas loader spinner — declaration PASS (mulShdSpin keyframe); loader motion NOT tested
-- **A24**: Project/cert reveal — already in Runtime PASS list for card reveal motion; additional motion NOT tested
-- **A25**: 3D computer — already in Runtime PASS list (GLTF load + drag trace); additional motion NOT fully tested
+## Expected FAIL — NONE
+- No animation family is an expected failure. T042 (`tests/e2e/graphics.spec.js:27-34`) and TA28 (`tests/e2e/graphics.spec.js:36-60`) both PASS within the 157/157 suite.
+- The only graphics expected-failure annotation is FE-I-18/T045 (WebGL context restoration), a test-infrastructure condition, not an animation-family failure.
 
 ## Coverage Gap Summary
 | Category | Count | Families |
 |---|---|---|
-| Runtime PASS (observable motion/interaction) | 16 | A01, A02, A08–A19, A21, A23, A25, A26, A27, A29, A30, A31 |
-| Declaration PASS only (runtime NOT tested) | 5 | A20, A22, A24, A26, A28 |
-| Presence/count only (motion NOT tested) | 2 | A24 (supplement), A28 (supplement) |
-| Expected FAIL (reduced-motion) | 1 | A28 |
-| Previously partial (re-verification needed) | 5 | A04, A06, A22, A24, A25 |
+| Runtime PASS (observable or verified motion) | 22 | A01, A02, A08–A19, A21, A23, A25–A31 |
+| Declaration PASS only (runtime NOT tested) | 5 | A03, A04, A05, A06, A07 |
+| NOT TESTED (runtime) | 3 | A14, A20, A22 |
+| PRESENCE/COUNT ONLY (motion NOT fully tested) | 1 | A24 |
+| Expected FAIL (animation family) | 0 | none — T042/TA28 PASS |
 | **Total** | **31** | **A01–A31** |
+
+Note: earlier "PARTIAL" designations for A04, A06, A22, A24, A25 were a pre-Phase-13A methodology. Under the primary single-classification scheme, A04/A06 are Declaration PASS only, A22 is NOT TESTED runtime, A24 is PRESENCE/COUNT ONLY, and A25 is Runtime PASS (GLTF load + drag trace).
 
 ## Coverage Decisions for Phase 13A
 1. **Do not weaken existing assertions** — all existing test assertions remain unchanged
@@ -73,7 +75,7 @@
 
 ## Phase 13A Coverage Goal
 - **Source-level inventory**: 31/31 families inventoried (COMPLETE)
-- **Source-level versus runtime-verified**: 16/31 families (52%) previously verified; 15/31 (48%) gaps documented
+- **Source-level versus runtime-verified**: 22/31 families (71%) with observable or verified motion evidence; 9/31 (29%) outside Runtime PASS (5 Declaration PASS only, 3 NOT TESTED runtime, 1 PRESENCE/COUNT ONLY)
 - **Primary desktop baseline**: captured via frame timing instrumentation (refer to baseline-measurements.json)
 - **Primary mobile baseline**: captured via frame timing instrumentation (refer to baseline-measurements.json)
 - **Frame timing measurements**: recorded for normal-motion baseline (15s windows, 5 runs each config)

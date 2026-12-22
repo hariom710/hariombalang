@@ -106,3 +106,18 @@ Phase 05F-B clean re-measurement (3 runs, loopback, 1280x720, DPR 1, normal moti
 sampled heap 37 MB. Comparable to the verified candidate (584 ms) and baseline (724 ms); no improvement claimed.
 LCP unavailable in this harness. Optimization priorities for Phases 06–09 are recorded in
 `docs/Reports/Phase_05FB_Evidence/performance-handoff.md`.
+
+## Phase 13A production baseline (2026-12-22)
+
+Measured with `scripts/profile-animations.mjs` against `vite preview` on localhost:4199,
+source commit `7fc9951`, Chrome 160.0.8195.19, desktop 1366x768 / mobile 390x844, DPR 1,
+normal motion, 5 runs x 5 scenarios x 2 profiles, 15,002–15,055 ms observed per
+steady-state window. Full data: `docs/Reports/Phase_13A_Evidence/baseline-measurements.json`;
+validation: `baseline-validation.md`. Desktop hero median frame interval 16.7 ms
+(~59 rAF callbacks/s); desktop techStack P95 50 ms; desktop contact and full-page scroll
+medians 50.0 ms and 33.4 ms with the highest Long Tasks API counts (contact 68–222 per run).
+Mobile hero median 16.7 ms; mobile contact/scroll medians 16.7 ms with occasional 33 ms
+runs. 16 desktop / 15 mobile canvases, 13 technology balls on both. Zero page/console errors.
+These are laboratory browser observations, not field Core Web Vitals or Lighthouse scores.
+GPU renderer string, JS heap and hardware/software rendering classification were not collected;
+current bundle hashes do not establish historical OD-21 architecture equivalence.

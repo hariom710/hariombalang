@@ -17,7 +17,8 @@
       "perf": "low",
       "preservation": "keep words, order, speeds",
       "optimization": "reserve width to stop overflow",
-      "regression_test": "assert 7 words + speeds + loop"
+      "regression_test": "assert 7 words + speeds + loop",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A02",
@@ -36,7 +37,8 @@
       "perf": "low",
       "preservation": "keep path/duration",
       "optimization": "none",
-      "regression_test": "trace y keyframes"
+      "regression_test": "trace y keyframes",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A03",
@@ -55,7 +57,8 @@
       "perf": "medium",
       "preservation": "keep viewport once/amount",
       "optimization": "none",
-      "regression_test": "scroll test per section"
+      "regression_test": "scroll test per section",
+      "verificationStatus": "Declaration PASS only"
     },
     {
       "id": "A04",
@@ -73,7 +76,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "variant snapshot"
+      "regression_test": "variant snapshot",
+      "verificationStatus": "Declaration PASS only"
     },
     {
       "id": "A05",
@@ -91,7 +95,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "variant snapshot"
+      "regression_test": "variant snapshot",
+      "verificationStatus": "Declaration PASS only"
     },
     {
       "id": "A06",
@@ -109,7 +114,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "variant snapshot"
+      "regression_test": "variant snapshot",
+      "verificationStatus": "Declaration PASS only"
     },
     {
       "id": "A07",
@@ -127,7 +133,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "variant snapshot"
+      "regression_test": "variant snapshot",
+      "verificationStatus": "Declaration PASS only"
     },
     {
       "id": "A08",
@@ -145,7 +152,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "scroll trace"
+      "regression_test": "scroll trace",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A09",
@@ -163,7 +171,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "height animation check"
+      "regression_test": "height animation check",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A10",
@@ -181,7 +190,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "hover/tap trace"
+      "regression_test": "hover/tap trace",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A11",
@@ -199,7 +209,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "pause only per visitor preference",
-      "regression_test": "rAF/animation check"
+      "regression_test": "rAF/animation check",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A12",
@@ -217,7 +228,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "hover trace"
+      "regression_test": "hover trace",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A13",
@@ -235,7 +247,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "computed style check"
+      "regression_test": "computed style check",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A14",
@@ -253,7 +266,8 @@
       "perf": "medium",
       "preservation": "6 particles/card",
       "optimization": "pause offscreen only if no visual change at section entry",
-      "regression_test": "particle count + trace"
+      "regression_test": "particle count + trace",
+      "verificationStatus": "NOT TESTED (runtime)"
     },
     {
       "id": "A15",
@@ -271,7 +285,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "style trace"
+      "regression_test": "style trace",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A16",
@@ -289,7 +304,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "scroll trace"
+      "regression_test": "scroll trace",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A17",
@@ -307,7 +323,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "transform trace"
+      "regression_test": "transform trace",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A18",
@@ -325,7 +342,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "transform trace"
+      "regression_test": "transform trace",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A19",
@@ -343,7 +361,8 @@
       "perf": "low",
       "preservation": "preserve all 5",
       "optimization": "none",
-      "regression_test": "getAnimations() check"
+      "regression_test": "getAnimations() check",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A20",
@@ -361,7 +380,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "computed style trace"
+      "regression_test": "computed style trace",
+      "verificationStatus": "NOT TESTED (runtime)"
     },
     {
       "id": "A21",
@@ -379,7 +399,8 @@
       "perf": "medium",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "computed style + hover"
+      "regression_test": "computed style + hover",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A22",
@@ -397,7 +418,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "loading screenshot"
+      "regression_test": "loading screenshot",
+      "verificationStatus": "NOT TESTED (runtime)"
     },
     {
       "id": "A23",
@@ -414,7 +436,8 @@
       "perf": "low",
       "preservation": "FE-I-43 corrected 12E-B: ServiceCard now uses usePrefersReducedMotion() + options prop; max:0 on explicit preference disables pointer tilt; normal motion unchanged; 5 component tests PASS",
       "optimization": "pointer trace + reduced-motion test",
-      "regression_test": "pointer trace + reduced-motion test"
+      "regression_test": "pointer trace + reduced-motion test",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A24",
@@ -432,7 +455,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "scroll trace"
+      "regression_test": "scroll trace",
+      "verificationStatus": "PRESENCE/COUNT ONLY"
     },
     {
       "id": "A25",
@@ -449,7 +473,8 @@
       "perf": "high",
       "preservation": "preserve desktop; conditional mobile restoration authorized for a later phase (OD-05) after feasibility/parity verification",
       "optimization": "shared resources, lazy load without blanking",
-      "regression_test": "GLTF load + drag trace"
+      "regression_test": "GLTF load + drag trace",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A26",
@@ -466,7 +491,8 @@
       "perf": "high",
       "preservation": "preserve count/timing; conditional restoration of all 13 on mobile authorized for a later phase (OD-06) after feasibility/parity verification",
       "optimization": "shared renderer/instancing after PoC",
-      "regression_test": "count + Float trace"
+      "regression_test": "count + Float trace",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A27",
@@ -483,7 +509,8 @@
       "perf": "high",
       "preservation": "preserve autoRotate + interaction",
       "optimization": "texture/geometry optimization with A/B",
-      "regression_test": "rotation + drag trace"
+      "regression_test": "rotation + drag trace",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A28",
@@ -500,7 +527,8 @@
       "perf": "high",
       "preservation": "preserve 5,000-point density + rotation",
       "optimization": "conditional repair only after verifying intended star density and original visual behavior; do not prescribe an unverified point count",
-      "regression_test": "point count + rotation + no NaN"
+      "regression_test": "point count + rotation + no NaN",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A29",
@@ -517,7 +545,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "hover trace"
+      "regression_test": "hover trace",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A30",
@@ -534,7 +563,8 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "hover trace"
+      "regression_test": "hover trace",
+      "verificationStatus": "Runtime PASS"
     },
     {
       "id": "A31",
@@ -551,12 +581,41 @@
       "perf": "low",
       "preservation": "preserve",
       "optimization": "none",
-      "regression_test": "anchor timing check"
+      "regression_test": "anchor timing check",
+      "verificationStatus": "Runtime PASS"
     }
   ],
   "total_families": 31,
   "source_inventory_only": true,
   "runtime_verification_status": "not_tested",
-  "previously_partial": ["A04", "A06", "A22", "A24", "A25"],
-  "previously_not_tested_motion_rotation_density": ["A25", "A26", "A27", "A28"]
+  "previously_partial": [
+    "A04",
+    "A06",
+    "A22",
+    "A24",
+    "A25"
+  ],
+  "previously_not_tested_motion_rotation_density": [
+    "A25",
+    "A26",
+    "A27",
+    "A28"
+  ],
+  "verificationClassification": {
+    "method": "Primary classification per family, computed programmatically from verificationStatus field",
+    "counts": {
+      "Runtime PASS": 22,
+      "Declaration PASS only": 5,
+      "NOT TESTED (runtime)": 3,
+      "PRESENCE/COUNT ONLY": 1
+    },
+    "total": 31,
+    "outsideRuntimePass": 9,
+    "reconciliation": {
+      "expectedFailureFamily": null,
+      "note": "No animation family is an expected failure. T042 (NaN geometry) and TA28 (stars rotation changing matrices) both PASS within the 157/157 regression suite. FE-I-18/T045 WebGL context restoration is a test-infrastructure condition, not an animation-family failure.",
+      "ta28Evidence": "tests/e2e/graphics.spec.js:36-60 — uniformMatrix4fv hash sampling, uniqueMatrices > 1",
+      "t042Evidence": "tests/e2e/graphics.spec.js:27-34 — zero computeBoundingSphere NaN console errors"
+    }
+  }
 }

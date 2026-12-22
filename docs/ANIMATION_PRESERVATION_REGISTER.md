@@ -125,3 +125,16 @@ motion transitions (T055/T060), all 13 desktop and mobile balls (T056/T059/C01/C
 timeline travelling light (T057), typewriter (T058), Tilt (A23/C03/C04), WebGL recovery (T045), and console
 classification with zero unexpected entries (T041). Previously PARTIAL families A04/A06/A22/A24/A25 remain
 PARTIAL; passing the regression suite is not treated as full runtime proof for those families.
+
+## Phase 13A reconciliation (2026-12-22)
+
+Current machine-readable inventory (`docs/Reports/Phase_13A_Evidence/animation-inventory.json`)
+assigns exactly one primary verification class to each of 31 unique families A01–A31:
+Runtime PASS 22 (A01, A02, A08–A19, A21, A23, A25–A31), Declaration PASS only 5
+(A03–A07), NOT TESTED runtime 3 (A14, A20, A22), PRESENCE/COUNT ONLY 1 (A24),
+EXPECTED FAIL 0. Totals computed programmatically and sum to 31; nine families are outside
+Runtime PASS. A28 is Runtime PASS: T042 (no NaN geometry) and TA28 (stars changing matrices)
+both PASS in the 157/157 suite; earlier "expected failure" wording was stale. Experimental
+comet is recorded separately as PENDING OWNER VISUAL ACCEPTANCE; it is not a production
+animation family change. Profiling introduced no animation restriction; 13 balls verified on
+both desktop and mobile in the measured baseline.
