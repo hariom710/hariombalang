@@ -1,7 +1,7 @@
 # Implementation Progress (Reconciled through Phase 02B)
 
-**Current Phase:** 11 — Accessibility & Contact Reliability  
-**Status:** Complete (all window.alert() removed, Contact StatusBanner role=alert/role=status + per-field aria-invalid + autoComplete + 10.39:1 placeholder contrast, .animate-spin-slow reduced-motion CSS rule, >=44px mobile touch targets verified, Vitest 32/32, Playwright 32/32, AXE_VIOLATIONS_JSON=[], 0 npm vulns)  
+**Current Phase:** 12 — SEO Modernization  
+**Status:** Complete (removed .git canonical defect, added src/seo/metadata.js + branded 1200x630 public/og-image.png + public/robots.txt, synced Schema.org Person JSON-LD + optional VITE_SITE_URL canonical/sitemap + deploy-preview noindex guard in prerender.mjs & verify-build.mjs, Vitest 35/35, Playwright 32/32, AXE_VIOLATIONS_JSON=[], 0 npm vulns)  
 **Report Date:** Mon Dec 14 2026  
 **Active Worktree:** `C:\Users\Hp\.local\share\opencode\worktree\77bbfd\mighty-rocket`  
 **Original Repository:** `D:\projets\hariombalang` (untouched `main` at `8d21e6f`)  
@@ -65,7 +65,8 @@ Historical Phase 01B, 01C, and 02A completion reports previously written by Open
 - **Phase 09 (Complete UI/UX Implementation):** Complete (`overflow-x-clip` eliminating 36px mobile overflow across all 11 viewports `320`–`2560px`, semantic `<header>`/`<main>`/`<footer>` + `<ol>` education timeline + skip link, keyboard/Escape mobile drawer, `44x44px` native icon buttons, `AXE_VIOLATIONS_JSON=[]` across all 4 scopes, instant hash scroll settlement `10251px`, `0` total npm audit vulnerabilities across 489 packages, Vitest `29/29`, Playwright `32/32`, lint `0/0`). External prune of `D:/projets/hariombalang/.git/worktrees/mighty-rocket` discovered during post-verification commit; re-initialized standalone Git repo on `portfolio-modernization` without altering `main` (`d02d032`).
 - **Phase 10 (Professional Content & Case Studies):** Complete (`Problem`/`Architecture`/`Highlights` case studies in `Works.jsx`, 4-domain `skillCategories` matrix in `Tech.jsx`, certificate category badges, reverse-chronological `experiences`, verified `LeetCode` footer link replacing `facebook`->Instagram alias, copy typo fixes, `contentSchema.js` validator; `CONTENT-01..10` unverified discrepancies explicitly documented without fabrication; Vitest `30/30`, Playwright `32/32`, `AXE_VIOLATIONS_JSON=[]`, `lint 0/0`)
 - **Phase 11 (Accessibility & Contact Reliability):** Complete (replaced all 5 `alert()` dialogs in `Contact.jsx` with inline `<StatusBanner>` `role="alert"` / `role="status"` + per-field `aria-invalid`/`aria-describedby` + `autoComplete` + `10.39:1` AAA placeholders + live character counter; added `.animate-spin-slow` under `@media (prefers-reduced-motion: reduce)`; added RTL `contact-accessibility.test.tsx` & mobile `>= 44px` touch-target checks; Vitest `32/32`, Playwright `32/32`, `AXE_VIOLATIONS_JSON=[]`, `lint 0/0`)
-- **Next Phase:** **Phase 12 — SEO Modernization** (semantic metadata, OpenGraph/Twitter tags, verified JSON-LD Person schema, canonical domain policy per `OD-019`, static HTML SEO verification without altering UI/motion)
+- **Phase 12 (SEO Modernization):** Complete (removed broken `.git` canonical URL, created `src/seo/metadata.js`, `public/og-image.png`, and `public/robots.txt`, synced Schema.org `Person` JSON-LD & `VITE_SITE_URL`-driven canonical/sitemap + preview `noindex` protection in `prerender.mjs` & `verify-build.mjs`, added `seo-metadata.test.ts` & raw HTML `AT-059` Playwright assertions; `Vitest 35/35`, `Playwright 32/32`, `AXE_VIOLATIONS_JSON=[]`, `lint 0/0`)
+- **Next Phase:** **Phase 13 — Hosting & CI/CD Hardening** (`netlify.toml` headers, CSP, caching rules, pinned Node build config, provenance/CI checks — without triggering production deploys)
 
 ---
 
