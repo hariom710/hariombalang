@@ -1,0 +1,101 @@
+name: CI Quality Gates
+
+on:
+  pull_request:
+    branches:
+      - main
+      - portfolio-modernization
+  push:
+    branches:
+      - portfolio-modernization
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality-and-build:
+    name: Lint Gate, Vitest, Build & Audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js from .nvmrc
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install dependencies cleanly
+        run: npm ci
+
+      - name: Run ESLint regression gate
+        run: npm run lint:gate
+
+      - name: Run unit tests
+        run: npm run test:unit
+
+      - name: Run component tests
+        run: npm run test:component
+
+      - name: Build production bundle
+        run: npm run build
+
+      - name: Validate built dist artifacts
+        run: npm run verify:build
+
+      - name: Check dependency audit baseline
+        run: npm run audit:summary
+
+      - name: Upload built dist bundle for E2E verification
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist-bundle
+          path: dist
+          retention-days: 7
+
+  browser-e2e:
+    name: Playwright E2E, Reliability & Accessibility
+    needs: quality-and-build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js from .nvmrc
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install dependencies cleanly
+        run: npm ci
+
+      - name: Download built dist bundle
+        uses: actions/download-artifact@v4
+        with:
+          name: dist-bundle
+          path: dist
+
+      - name: Install Playwright Chromium browser
+        run: npx playwright install --with-deps chromium
+
+      - name: Run Playwright browser suite against isolated preview server
+        run: npx playwright test --workers=1 --reporter=list --max-failures=0
+
+      - name: Upload Playwright report and trace artifacts on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-failure-artifacts
+          path: |
+            playwright-report
+            test-results
+          retention-days: 14
