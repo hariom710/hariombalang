@@ -1,8 +1,9 @@
 import { lazy, Suspense, useState, useEffect } from "react"
 import PropTypes from "prop-types"
 import { Section } from "../hoc/SectionWrapper"
-import { technologies } from "../constants"
+import { technologies, skillCategories } from "../constants"
 import { BallFallback } from "./errors/GraphicsFallbacks"
+import { Badge, Card } from "./ui"
 import useInViewport from "../hooks/useInViewport"
 
 const TechBallsGrid = lazy(() =>
@@ -46,7 +47,7 @@ const Tech = () => {
   }, [])
 
   return (
-    <Section idName="tech">
+    <Section idName="tech" ariaLabel="Technical skills">
       <div
         ref={sectionRef}
         data-testid="tech-section"
@@ -64,6 +65,21 @@ const Tech = () => {
         ) : (
           <TechFallbacks isMobile={isMobile} />
         )}
+
+        <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          {skillCategories.map((group) => (
+            <Card key={group.category} className="p-5 flex flex-col gap-3">
+              <h3 className="text-[16px] font-bold text-white">{group.category}</h3>
+              <ul className="flex flex-wrap gap-2 list-none" aria-label={group.category}>
+                {group.items.map((skill) => (
+                  <li key={skill}>
+                    <Badge>{skill}</Badge>
+                  </li>
+                ))}
+              </ul>
+            </Card>
+          ))}
+        </div>
       </div>
     </Section>
   )

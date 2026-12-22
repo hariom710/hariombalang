@@ -1,32 +1,32 @@
 import PropTypes from 'prop-types'
 import { socialLinks } from '../constants'
-import { FaFacebook, FaTwitter, FaInstagram, FaLinkedin, FaGithub } from 'react-icons/fa'
+import { FaCode, FaTwitter, FaInstagram, FaLinkedin, FaGithub } from 'react-icons/fa'
 
 const SOCIAL_ICON_MAP = {
-  facebook: {
-    Icon: FaFacebook,
-    label: 'Hariom Balang on Facebook',
-    className: 'text-blue-400 hover:text-blue-300 hover:scale-110 transition-transform duration-300',
-  },
   github: {
     Icon: FaGithub,
     label: 'Hariom Balang on GitHub',
     className: 'text-gray-300 hover:text-white hover:scale-110 transition-transform duration-300',
   },
+  linkedin: {
+    Icon: FaLinkedin,
+    label: 'Hariom Balang on LinkedIn',
+    className: 'text-blue-400 hover:text-blue-300 hover:scale-110 transition-transform duration-300',
+  },
+  leetcode: {
+    Icon: FaCode,
+    label: 'Hariom Balang on LeetCode',
+    className: 'text-amber-300 hover:text-amber-200 hover:scale-110 transition-transform duration-300',
+  },
   twitter: {
     Icon: FaTwitter,
-    label: 'Hariom Balang on Twitter',
+    label: 'Hariom Balang on X (Twitter)',
     className: 'text-blue-400 hover:text-blue-300 hover:scale-110 transition-transform duration-300',
   },
   instagram: {
     Icon: FaInstagram,
     label: 'Hariom Balang on Instagram',
     className: 'text-pink-400 hover:text-orange-400 hover:scale-110 transition-transform duration-300',
-  },
-  linkedin: {
-    Icon: FaLinkedin,
-    label: 'Hariom Balang on LinkedIn',
-    className: 'text-blue-400 hover:text-blue-300 hover:scale-110 transition-transform duration-300',
   },
 }
 

@@ -2,12 +2,12 @@ import PropTypes from "prop-types"
 import { Tilt } from "react-tilt"
 import { motion } from "framer-motion"
 import { Section } from "../hoc/SectionWrapper"
-import { SectionHeading } from "./ui"
+import { Badge, SectionHeading } from "./ui"
 import { certificates } from "../constants"
 import { fadeIn } from "../utils/motion"
 import { openExternalUrl } from "../utils/security"
 
-const CertificateCard = ({ index, name, issuer, date, description, tags, image, credential_link }) => {
+const CertificateCard = ({ index, name, category, issuer, date, description, tags, image, credential_link }) => {
   return (
     <motion.div
       variants={fadeIn("up", "spring", index % 3 * 0.5, 0.75)}
@@ -43,8 +43,13 @@ const CertificateCard = ({ index, name, issuer, date, description, tags, image, 
         </div>
 
         <div className="mt-5">
-          <h3 className="text-white font-bold text-[24px]">{name}</h3>
-          <p className="mt-1 text-[#c4b5fd] text-[14px] font-semibold">
+          {category && (
+            <div className="mb-2">
+              <Badge>{category}</Badge>
+            </div>
+          )}
+          <h3 className="text-white font-bold text-[22px] leading-snug">{name}</h3>
+          <p className="mt-1 text-[#c4b5fd] text-[14px] font-semibold tabular-nums">
             {issuer} &bull; {date}
           </p>
           <p className="mt-2 text-secondary text-[14px]">{description}</p>
@@ -76,6 +81,7 @@ const CertificateCard = ({ index, name, issuer, date, description, tags, image, 
 CertificateCard.propTypes = {
   index: PropTypes.number.isRequired,
   name: PropTypes.string.isRequired,
+  category: PropTypes.string,
   issuer: PropTypes.string.isRequired,
   date: PropTypes.string.isRequired,
   description: PropTypes.string.isRequired,

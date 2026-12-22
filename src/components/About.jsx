@@ -44,17 +44,13 @@ const About = () => (
 
     <motion.p
       variants={fadeIn(' ', ' ', 0.1, 1)}
-      className="mt-3 text-[17px] max-w-3xl leading-[21px] text-gray-200"
+      className="mt-3 text-[17px] max-w-3xl leading-[28px] text-gray-200"
     >
-      I am Hariom Balang, I am dedicated to creating innovative and efficient software solutions.
-      With a strong foundation in multiple programming languages and development methodologies, I
-      have a proven track record of delivering high-quality code and successful projects. My
-      expertise in both front-end and back-end development enables me to design seamless user
-      experiences and robust system architectures. I am an enthusiastic collaborator, adept at
-      working in cross-functional teams to transform complex ideas into practical and scalable
-      applications. A keen problem solver and continuous learner, I stay up-to-date with the
-      latest technologies to drive continuous improvement in my work. I am passionate about
-      leveraging my skills and creativity to make a positive impact in the digital landscape.
+      I am Hariom Balang, a B.Tech Computer Technology undergraduate and Trainee Analyst at Capgemini,
+      focused on backend systems, full-stack web engineering, and applied machine learning. I build
+      scalable REST services with Python, Django, C#/.NET, and modern React interfaces backed by SQL
+      and data-driven ML pipelines, pairing clean engineering architecture with continuous problem
+      solving across competitive programming and cloud platforms.
     </motion.p>
 
     <div className="mt-16 sm:mt-20 flex flex-wrap justify-center sm:justify-start gap-8 sm:gap-10">

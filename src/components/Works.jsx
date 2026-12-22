@@ -3,13 +3,24 @@ import { Tilt } from "react-tilt"
 import { motion } from 'framer-motion'
 import { github } from "../assets"
 import { Section } from "../hoc/SectionWrapper"
-import { SectionHeading } from "./ui"
+import { Badge, SectionHeading } from "./ui"
 import { projects } from "../constants"
 import { fadeIn, textVariant } from "../utils/motion"
 import { openExternalUrl } from "../utils/security"
 
-
-const ProjectCard = ({ index, name, description, tags, image, source_code_link, live_demo_link }) => {
+const ProjectCard = ({
+  index,
+  name,
+  role,
+  problem,
+  architecture,
+  highlights,
+  description,
+  tags,
+  image,
+  source_code_link,
+  live_demo_link,
+}) => {
   return (
     <motion.div
       variants={fadeIn("up", "spring", index % 3 * 0.5, 0.75)}
@@ -21,42 +32,68 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link, 
         options={{
           max: 45,
           scale: 1,
-          speed: 450
+          speed: 450,
         }}
-        className="bg-tertiary border border-[var(--color-border)] p-5 rounded-2xl gradient-border-hover sm:w-[360px] w-full"
+        className="bg-tertiary border border-[var(--color-border)] p-5 rounded-2xl gradient-border-hover sm:w-[360px] w-full flex flex-col justify-between h-full"
       >
-        <div className="relative w-full h-[230px]">
-          <img
-            src={image}
-            alt={name}
-            loading="lazy"
-            className="w-full h-full object-cover rounded-2xl "
-          />
-          <div className="absolute inset-0 flex justify-end m-3 card-img_hover gap-2">
-            {live_demo_link && (
+        <div>
+          <div className="relative w-full h-[230px]">
+            <img
+              src={image}
+              alt={name}
+              loading="lazy"
+              className="w-full h-full object-cover rounded-2xl "
+            />
+            <div className="absolute inset-0 flex justify-end m-3 card-img_hover gap-2">
+              {live_demo_link && (
+                <button
+                  type="button"
+                  aria-label={`Open live demo for ${name}`}
+                  onClick={() => openExternalUrl(live_demo_link)}
+                  className="bg-[var(--color-accent)] w-11 h-11 rounded-full justify-center flex items-center cursor-pointer hover:bg-[var(--color-accent-hover)] transition-colors"
+                >
+                  <span aria-hidden="true" className="text-white text-[18px]">🌐</span>
+                </button>
+              )}
               <button
                 type="button"
-                aria-label={`Open live demo for ${name}`}
-                onClick={() => openExternalUrl(live_demo_link)}
-                className="bg-[var(--color-accent)] w-11 h-11 rounded-full justify-center flex items-center cursor-pointer hover:bg-[var(--color-accent-hover)] transition-colors"
+                aria-label={`Open GitHub source repository for ${name}`}
+                onClick={() => openExternalUrl(source_code_link)}
+                className="black-gradient w-11 h-11 rounded-full justify-center flex items-center cursor-pointer"
               >
-                <span aria-hidden="true" className="text-white text-[18px]">🌐</span>
+                <img src={github} alt="" aria-hidden="true" className="w-3/4 h-3/4 object-contain" />
               </button>
-            )}
-            <button
-              type="button"
-              aria-label={`Open GitHub source repository for ${name}`}
-              onClick={() => openExternalUrl(source_code_link)}
-              className="black-gradient w-11 h-11 rounded-full justify-center flex items-center cursor-pointer"
-            >
-              <img src={github} alt="" aria-hidden="true" className="w-3/4 h-3/4 object-contain" />
-            </button>
+            </div>
           </div>
-        </div>
 
-        <div className="mt-5">
-          <h3 className="text-white font-bold text-[24px] ">{name}</h3>
-          <p className="mt-2 text-secondary text-[14px]">{description}</p>
+          <div className="mt-5">
+            {role && (
+              <div className="mb-2">
+                <Badge>{role}</Badge>
+              </div>
+            )}
+            <h3 className="text-white font-bold text-[22px] leading-snug">{name}</h3>
+            {problem && (
+              <p className="mt-3 text-[var(--color-text-muted)] text-[14px] leading-relaxed">
+                <span className="text-white font-semibold">Problem: </span>
+                {problem}
+              </p>
+            )}
+            {architecture && (
+              <p className="mt-2 text-[var(--color-text-muted)] text-[14px] leading-relaxed">
+                <span className="text-white font-semibold">Architecture: </span>
+                {architecture}
+              </p>
+            )}
+            {highlights?.length > 0 && (
+              <ul className="mt-3 list-disc ml-4 space-y-1 text-[var(--color-text-muted)] text-[13px]">
+                {highlights.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            )}
+            {!problem && <p className="mt-2 text-secondary text-[14px]">{description}</p>}
+          </div>
         </div>
 
         <div className="mt-4 flex flex-wrap gap-2">
@@ -64,13 +101,9 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link, 
             <p key={tag.name} className={`text-[14px] ${tag.color}`}>
               #{tag.name}
             </p>
-          )
-          )}
-
+          ))}
         </div>
-
       </Tilt>
-
     </motion.div>
   )
 }
@@ -78,6 +111,10 @@ const ProjectCard = ({ index, name, description, tags, image, source_code_link, 
 ProjectCard.propTypes = {
   index: PropTypes.number.isRequired,
   name: PropTypes.string.isRequired,
+  role: PropTypes.string,
+  problem: PropTypes.string,
+  architecture: PropTypes.string,
+  highlights: PropTypes.arrayOf(PropTypes.string),
   description: PropTypes.string.isRequired,
   tags: PropTypes.arrayOf(
     PropTypes.shape({

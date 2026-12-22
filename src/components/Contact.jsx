@@ -143,7 +143,7 @@ const Contact = () => {
 
         <div className="relative bg-black-100 p-6 sm:p-8 rounded-2xl z-10">
           <p className={styles.sectionSubText}>Currently Seeking. Looking for Software Engineer / ML Engineer roles where I can build scalable backend systems and AI-driven applications.</p>
-          <p className={styles.sectionSubText}>Get in  touch</p>
+          <p className={styles.sectionSubText}>Get in touch</p>
           <h2 className={styles.heroHeadText}>Contact.</h2>
           <form
             ref={formRef}
@@ -187,7 +187,7 @@ const Contact = () => {
                 onChange={handleChange}
                 required
                 maxLength={MAX_MESSAGE_LENGTH}
-                placeholder="write a message"
+                placeholder="Write a message"
                 className="bg-tertiary font-medium py-4 px-6 placeholder:text-secondary border-cyan-600 border-2 text-white rounded-lg outline-none"
               />
             </label>
