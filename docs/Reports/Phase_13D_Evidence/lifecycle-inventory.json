@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-23T15:10:58.549Z",
+  "profiler": "scripts/profile-lifecycle.mjs",
+  "profilerMath": "scripts/lib/lifecycle-math.mjs",
+  "profilerMathTests": "tests/unit/lifecycle-math.test.js",
+  "supportedArguments": [
+    "--url",
+    "--profile",
+    "--scenario",
+    "--runs",
+    "--duration",
+    "--output",
+    "--headed",
+    "--chromePath",
+    "--gcCheckpoints"
+  ],
+  "scenarios": {
+    "steady": "5-minute (configurable) natural observation sampled every 15 s; optional separate post-GC retained-memory checkpoints",
+    "resize": "20 desktop/mobile breakpoint cycles with canvas and heap sampling",
+    "navigation": "10 full section cycles (hero→…→contact→hero), asset request accounting",
+    "recovery": "single controlled WebGL_lose_context observation; detailed recovery delegated to existing e2e T045/FE-I-18",
+    "mount": "5 reload/mount cycles"
+  },
+  "tracks": {
+    "natural": "No forced GC — ordinary runtime behavior",
+    "postGcRetained": "CDP HeapProfiler.collectGarbage at designated checkpoints only — NOT representative of visitor behavior"
+  },
+  "diagnosticIsolation": "No diagnostic counters or code are included in production bundles; temporary instrumentation scripts live outside the normal entry graph."
+}

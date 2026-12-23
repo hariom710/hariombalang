@@ -1,0 +1,496 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-23T15:51:21.265Z",
+  "baselinePath": "docs/Reports/Phase_13B_Evidence/final-measurements.json",
+  "finalPaths": [
+    "docs/Reports/Phase_13D_Evidence/final-measurements-desktop.json",
+    "docs/Reports/Phase_13D_Evidence/final-measurements-mobile.json"
+  ],
+  "note": "rAF callback frequency is not rendered GPU FPS. Differences within ordinary run variability are not claimed as improvement. Phase 13D production change is Comet unmount timer guard only (+47 B raw / +28 B gzip entry JS).",
+  "startup": {
+    "desktop": {
+      "before": {
+        "coldFirst": {
+          "fcpMs": 4156,
+          "lcpMs": 4156,
+          "cls": 0.0029584958899021635,
+          "domContentLoadedMs": 3888.5999999940395,
+          "loadEventMs": 3891.0999999940395,
+          "requestCount": 66,
+          "transferredBytes": 17376496,
+          "note": "One cold observation; no robust cold median claimed"
+        },
+        "warmMedianOf4": {
+          "fcpMs": 293,
+          "lcpMs": 293,
+          "cls": 0.000004992778245971279,
+          "domContentLoadedMs": 197.65000000223517,
+          "loadEventMs": 198.12500000745058,
+          "requestCount": 79,
+          "transferredBytes": 2957762.25
+        }
+      },
+      "after": {
+        "coldFirst": {
+          "fcpMs": 600,
+          "lcpMs": 608,
+          "cls": 0.0031056463444682197,
+          "domContentLoadedMs": 389.90000000596046,
+          "loadEventMs": 392,
+          "requestCount": 66,
+          "transferredBytes": 17376519,
+          "note": "One cold observation; no robust cold median claimed"
+        },
+        "warmMedianOf4": {
+          "fcpMs": 280,
+          "lcpMs": 280,
+          "cls": 0.000005037645268196303,
+          "domContentLoadedMs": 183.25000000745058,
+          "loadEventMs": 183.4500000104308,
+          "requestCount": 79,
+          "transferredBytes": 23400
+        }
+      }
+    },
+    "mobile": {
+      "before": {
+        "coldFirst": {
+          "fcpMs": 648,
+          "lcpMs": 656,
+          "cls": 0,
+          "domContentLoadedMs": 430.59999999403954,
+          "loadEventMs": 431.09999999403954,
+          "requestCount": 13,
+          "transferredBytes": 1549397,
+          "note": "One cold observation; no robust cold median claimed"
+        },
+        "warmMedianOf4": {
+          "fcpMs": 234,
+          "lcpMs": 234,
+          "cls": 0,
+          "domContentLoadedMs": 143.05000000447035,
+          "loadEventMs": 143.30000000074506,
+          "requestCount": 23,
+          "transferredBytes": 6600
+        }
+      },
+      "after": {
+        "coldFirst": {
+          "fcpMs": 848,
+          "lcpMs": 848,
+          "cls": 0,
+          "domContentLoadedMs": 470.5,
+          "loadEventMs": 474.59999999403954,
+          "requestCount": 13,
+          "transferredBytes": 1549420,
+          "note": "One cold observation; no robust cold median claimed"
+        },
+        "warmMedianOf4": {
+          "fcpMs": 208,
+          "lcpMs": 208,
+          "cls": 0,
+          "domContentLoadedMs": 121.04999999701977,
+          "loadEventMs": 121.44999998807907,
+          "requestCount": 23,
+          "transferredBytes": 6600
+        }
+      }
+    }
+  },
+  "animation": {
+    "desktop": {
+      "initialLoad": {
+        "before": {
+          "validRuns": 5,
+          "frameSampleCount": 0,
+          "medianMs": null,
+          "meanMs": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null,
+          "estimatedRafCallbackHz": null,
+          "pctOver17": null,
+          "pctOver33_3": null,
+          "pctOver50": null,
+          "scenarioLongTaskCount": 0,
+          "scenarioLongTaskOverlapMs": 0,
+          "boundaryValid": true
+        },
+        "after": {
+          "validRuns": 5,
+          "frameSampleCount": 0,
+          "medianMs": null,
+          "meanMs": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null,
+          "estimatedRafCallbackHz": null,
+          "pctOver17": null,
+          "pctOver33_3": null,
+          "pctOver50": null,
+          "scenarioLongTaskCount": 0,
+          "scenarioLongTaskOverlapMs": 0,
+          "boundaryValid": true
+        },
+        "medianDeltaMs": null,
+        "longTaskOverlapDeltaMs": 0,
+        "interpretation": "Within ordinary run variability; no demonstrated regression or statistically confirmed improvement"
+      },
+      "heroSteadyState": {
+        "before": {
+          "validRuns": 5,
+          "frameSampleCount": 4500,
+          "medianMs": 16.69999999999891,
+          "meanMs": 16.66599999999832,
+          "p95Ms": 16.799999999999272,
+          "p99Ms": 16.80000000000109,
+          "maxMs": 16.80000000000291,
+          "estimatedRafCallbackHz": 60.002400096009886,
+          "pctOver17": 0,
+          "pctOver33_3": 0,
+          "pctOver50": 0,
+          "scenarioLongTaskCount": 0,
+          "scenarioLongTaskOverlapMs": 0,
+          "boundaryValid": true
+        },
+        "after": {
+          "validRuns": 5,
+          "frameSampleCount": 4407,
+          "medianMs": 16.69999999999891,
+          "meanMs": 17.017676423869364,
+          "p95Ms": 16.799999999999272,
+          "p99Ms": 16.80000000000291,
+          "maxMs": 366.6000000000022,
+          "estimatedRafCallbackHz": 58.76242884706505,
+          "pctOver17": 0.7261175402768323,
+          "pctOver33_3": 0.5445881552076243,
+          "pctOver50": 0.34036759700476515,
+          "scenarioLongTaskCount": 14,
+          "scenarioLongTaskOverlapMs": 1306,
+          "boundaryValid": true
+        },
+        "medianDeltaMs": 0,
+        "longTaskOverlapDeltaMs": 1306,
+        "interpretation": "Within ordinary run variability; no demonstrated regression or statistically confirmed improvement"
+      },
+      "techStack": {
+        "before": {
+          "validRuns": 5,
+          "frameSampleCount": 3688,
+          "medianMs": 16.69999999999709,
+          "meanMs": 20.35797180043318,
+          "p95Ms": 50,
+          "p99Ms": 66.70000000000073,
+          "maxMs": 100,
+          "estimatedRafCallbackHz": 49.120806817245025,
+          "pctOver17": 12.25596529284165,
+          "pctOver33_3": 10.113882863340564,
+          "pctOver50": 3.3351409978308024,
+          "scenarioLongTaskCount": 240,
+          "scenarioLongTaskOverlapMs": 16328,
+          "boundaryValid": true
+        },
+        "after": {
+          "validRuns": 5,
+          "frameSampleCount": 3911,
+          "medianMs": 16.69999999999709,
+          "meanMs": 19.20570186652932,
+          "p95Ms": 33.39999999999782,
+          "p99Ms": 50.10000000000218,
+          "maxMs": 533.2000000000007,
+          "estimatedRafCallbackHz": 52.06787062246066,
+          "pctOver17": 10.227563283047814,
+          "pctOver33_3": 6.775760675019177,
+          "pctOver50": 1.2528765021733572,
+          "scenarioLongTaskCount": 96,
+          "scenarioLongTaskOverlapMs": 7971,
+          "boundaryValid": true
+        },
+        "medianDeltaMs": 0,
+        "longTaskOverlapDeltaMs": -8357,
+        "interpretation": "Within ordinary run variability; no demonstrated regression or statistically confirmed improvement"
+      },
+      "contact": {
+        "before": {
+          "validRuns": 5,
+          "frameSampleCount": 1432,
+          "medianMs": 50,
+          "meanMs": 52.46501396648065,
+          "p95Ms": 66.70000000000437,
+          "p99Ms": 83.39999999999418,
+          "maxMs": 233.29999999999563,
+          "estimatedRafCallbackHz": 19.060320857607884,
+          "pctOver17": 100,
+          "pctOver33_3": 97.06703910614524,
+          "pctOver50": 30.58659217877095,
+          "scenarioLongTaskCount": 653,
+          "scenarioLongTaskOverlapMs": 37672,
+          "boundaryValid": true
+        },
+        "after": {
+          "validRuns": 5,
+          "frameSampleCount": 1544,
+          "medianMs": 50,
+          "meanMs": 48.670336787564985,
+          "p95Ms": 66.69999999999709,
+          "p99Ms": 83.29999999999563,
+          "maxMs": 216.6999999999971,
+          "estimatedRafCallbackHz": 20.546395731033748,
+          "pctOver17": 100,
+          "pctOver33_3": 94.49481865284974,
+          "pctOver50": 20.66062176165803,
+          "scenarioLongTaskCount": 396,
+          "scenarioLongTaskOverlapMs": 22813,
+          "boundaryValid": true
+        },
+        "medianDeltaMs": 0,
+        "longTaskOverlapDeltaMs": -14859,
+        "interpretation": "Within ordinary run variability; no demonstrated regression or statistically confirmed improvement"
+      },
+      "fullPageScroll": {
+        "before": {
+          "validRuns": 5,
+          "frameSampleCount": 1775,
+          "medianMs": 33.400000000001455,
+          "meanMs": 42.32692957746493,
+          "p95Ms": 66.59999999999854,
+          "p99Ms": 66.70000000000437,
+          "maxMs": 150.09999999999854,
+          "estimatedRafCallbackHz": 23.625621087630346,
+          "pctOver17": 99.6056338028169,
+          "pctOver33_3": 87.43661971830986,
+          "pctOver50": 13.971830985915492,
+          "scenarioLongTaskCount": 317,
+          "scenarioLongTaskOverlapMs": 18113,
+          "boundaryValid": true
+        },
+        "after": {
+          "validRuns": 5,
+          "frameSampleCount": 1942,
+          "medianMs": 33.39999999999418,
+          "meanMs": 38.704273944387474,
+          "p95Ms": 50.099999999998545,
+          "p99Ms": 66.69999999999709,
+          "maxMs": 83.29999999999563,
+          "estimatedRafCallbackHz": 25.83693990583204,
+          "pctOver17": 98.14624098867148,
+          "pctOver33_3": 82.08032955715757,
+          "pctOver50": 7.209062821833162,
+          "scenarioLongTaskCount": 222,
+          "scenarioLongTaskOverlapMs": 12412,
+          "boundaryValid": true
+        },
+        "medianDeltaMs": 0,
+        "longTaskOverlapDeltaMs": -5701,
+        "interpretation": "Within ordinary run variability; no demonstrated regression or statistically confirmed improvement"
+      }
+    },
+    "mobile": {
+      "initialLoad": {
+        "before": {
+          "validRuns": 5,
+          "frameSampleCount": 0,
+          "medianMs": null,
+          "meanMs": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null,
+          "estimatedRafCallbackHz": null,
+          "pctOver17": null,
+          "pctOver33_3": null,
+          "pctOver50": null,
+          "scenarioLongTaskCount": 0,
+          "scenarioLongTaskOverlapMs": 0,
+          "boundaryValid": true
+        },
+        "after": {
+          "validRuns": 5,
+          "frameSampleCount": 0,
+          "medianMs": null,
+          "meanMs": null,
+          "p95Ms": null,
+          "p99Ms": null,
+          "maxMs": null,
+          "estimatedRafCallbackHz": null,
+          "pctOver17": null,
+          "pctOver33_3": null,
+          "pctOver50": null,
+          "scenarioLongTaskCount": 0,
+          "scenarioLongTaskOverlapMs": 0,
+          "boundaryValid": true
+        },
+        "medianDeltaMs": null,
+        "longTaskOverlapDeltaMs": 0,
+        "interpretation": "Within ordinary run variability; no demonstrated regression or statistically confirmed improvement"
+      },
+      "heroSteadyState": {
+        "before": {
+          "validRuns": 5,
+          "frameSampleCount": 4500,
+          "medianMs": 16.69999999999891,
+          "meanMs": 16.66599999999823,
+          "p95Ms": 16.700000000000728,
+          "p99Ms": 16.800000000000182,
+          "maxMs": 16.80000000000291,
+          "estimatedRafCallbackHz": 60.002400096010206,
+          "pctOver17": 0,
+          "pctOver33_3": 0,
+          "pctOver50": 0,
+          "scenarioLongTaskCount": 0,
+          "scenarioLongTaskOverlapMs": 0,
+          "boundaryValid": true
+        },
+        "after": {
+          "validRuns": 5,
+          "frameSampleCount": 4407,
+          "medianMs": 16.69999999999891,
+          "meanMs": 17.017721806215633,
+          "p95Ms": 16.799999999999272,
+          "p99Ms": 33.29999999999927,
+          "maxMs": 66.79999999999927,
+          "estimatedRafCallbackHz": 58.7622721411955,
+          "pctOver17": 1.0891763104152485,
+          "pctOver33_3": 0.9530292716133424,
+          "pctOver50": 0.4084411164057182,
+          "scenarioLongTaskCount": 27,
+          "scenarioLongTaskOverlapMs": 1795,
+          "boundaryValid": true
+        },
+        "medianDeltaMs": 0,
+        "longTaskOverlapDeltaMs": 1795,
+        "interpretation": "Within ordinary run variability; no demonstrated regression or statistically confirmed improvement"
+      },
+      "techStack": {
+        "before": {
+          "validRuns": 5,
+          "frameSampleCount": 4279,
+          "medianMs": 16.69999999999709,
+          "meanMs": 17.54624912362577,
+          "p95Ms": 33.20000000000073,
+          "p99Ms": 33.400000000001455,
+          "maxMs": 50,
+          "estimatedRafCallbackHz": 56.99223765457168,
+          "pctOver17": 5.234867959803692,
+          "pctOver33_3": 2.7342837111474645,
+          "pctOver50": 0,
+          "scenarioLongTaskCount": 7,
+          "scenarioLongTaskOverlapMs": 2147,
+          "boundaryValid": true
+        },
+        "after": {
+          "validRuns": 5,
+          "frameSampleCount": 4036,
+          "medianMs": 16.700000000000728,
+          "meanMs": 18.602700693755057,
+          "p95Ms": 33.29999999999927,
+          "p99Ms": 33.400000000001455,
+          "maxMs": 816.6000000000022,
+          "estimatedRafCallbackHz": 53.75563561777354,
+          "pctOver17": 10.034687809712587,
+          "pctOver33_3": 4.856293359762141,
+          "pctOver50": 0.049554013875123884,
+          "scenarioLongTaskCount": 6,
+          "scenarioLongTaskOverlapMs": 3561,
+          "boundaryValid": true
+        },
+        "medianDeltaMs": 0,
+        "longTaskOverlapDeltaMs": 1414,
+        "interpretation": "Within ordinary run variability; no demonstrated regression or statistically confirmed improvement"
+      },
+      "contact": {
+        "before": {
+          "validRuns": 5,
+          "frameSampleCount": 2771,
+          "medianMs": 16.799999999995634,
+          "meanMs": 27.11302778780241,
+          "p95Ms": 50,
+          "p99Ms": 66.60000000000582,
+          "maxMs": 83.30000000000291,
+          "estimatedRafCallbackHz": 36.882638406392935,
+          "pctOver17": 47.527968242511726,
+          "pctOver33_3": 37.6037531577048,
+          "pctOver50": 3.5005413208228076,
+          "scenarioLongTaskCount": 160,
+          "scenarioLongTaskOverlapMs": 9275,
+          "boundaryValid": true
+        },
+        "after": {
+          "validRuns": 5,
+          "frameSampleCount": 3253,
+          "medianMs": 16.69999999999709,
+          "meanMs": 23.085398094067074,
+          "p95Ms": 50,
+          "p99Ms": 50.099999999998545,
+          "maxMs": 66.70000000000437,
+          "estimatedRafCallbackHz": 43.3174249768298,
+          "pctOver17": 29.142330156778357,
+          "pctOver33_3": 23.51675376575469,
+          "pctOver50": 1.2296341838303104,
+          "scenarioLongTaskCount": 17,
+          "scenarioLongTaskOverlapMs": 1753,
+          "boundaryValid": true
+        },
+        "medianDeltaMs": -0.1,
+        "longTaskOverlapDeltaMs": -7522,
+        "interpretation": "Within ordinary run variability; no demonstrated regression or statistically confirmed improvement"
+      },
+      "fullPageScroll": {
+        "before": {
+          "validRuns": 5,
+          "frameSampleCount": 2844,
+          "medianMs": 16.700000000004366,
+          "meanMs": 26.422925457102792,
+          "p95Ms": 50,
+          "p99Ms": 50.10000000000582,
+          "maxMs": 66.80000000000291,
+          "estimatedRafCallbackHz": 37.845922913550375,
+          "pctOver17": 44.83122362869198,
+          "pctOver33_3": 35.44303797468354,
+          "pctOver50": 2.8129395218002813,
+          "scenarioLongTaskCount": 122,
+          "scenarioLongTaskOverlapMs": 6514,
+          "boundaryValid": true
+        },
+        "after": {
+          "validRuns": 5,
+          "frameSampleCount": 3151,
+          "medianMs": 16.69999999999709,
+          "meanMs": 23.848587749920732,
+          "p95Ms": 50,
+          "p99Ms": 50.099999999998545,
+          "maxMs": 133.40000000000146,
+          "estimatedRafCallbackHz": 41.931204081605365,
+          "pctOver17": 31.831164709615994,
+          "pctOver33_3": 25.515709298635354,
+          "pctOver50": 1.7454776261504283,
+          "scenarioLongTaskCount": 38,
+          "scenarioLongTaskOverlapMs": 2325,
+          "boundaryValid": true
+        },
+        "medianDeltaMs": 0,
+        "longTaskOverlapDeltaMs": -4189,
+        "interpretation": "Within ordinary run variability; no demonstrated regression or statistically confirmed improvement"
+      }
+    }
+  },
+  "lifecycle": {
+    "steady5Min": {
+      "desktop": "post-GC retained delta +3,992 B (+0.019%); 16 canvases, 852 listeners stable",
+      "mobile": "post-GC retained delta +3,804 B (+0.028%); 15 canvases stable"
+    },
+    "suspectedRetention": "20 desktop/mobile resize cycles: ~8 MB post-GC retained increase from repeated computer renderer creation/disposal; no confirmed leak (requires heap-snapshot retained-reference analysis in Phase 13E)"
+  },
+  "bundle": {
+    "totalJsRawBytes": {
+      "before": 1455730,
+      "after": 1455783
+    },
+    "totalJsGzipBytes": {
+      "before": 414874,
+      "after": 414895
+    },
+    "changedFiles": [
+      "assets/index-povx9gmp.js"
+    ]
+  }
+}

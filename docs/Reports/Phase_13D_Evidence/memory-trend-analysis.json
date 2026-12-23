@@ -1,0 +1,304 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-23T15:28:21.933Z",
+  "classificationScale": "EXPECTED_CACHE_GROWTH | EXPECTED_LIFECYCLE_CHANGE | STABLE_OBSERVED_WINDOW | SUSPECTED_RETENTION | CONFIRMED_LEAK | INSUFFICIENT_EVIDENCE",
+  "interpretationRules": [
+    "JSHeapUsedSize is not total process memory or GPU memory; GC creates normal sawtooth fluctuations.",
+    "A positive slope or a single before/after delta does not prove a leak.",
+    "CONFIRMED_LEAK requires repeated evidence plus retained-reference/ownership analysis.",
+    "Finite-duration observations cannot certify the entire application leak-free.",
+    "Post-GC retained checkpoints use CDP HeapProfiler.collectGarbage only in diagnostic tracks, never during normal production."
+  ],
+  "desktop": {
+    "steady": {
+      "durationMs": 300199,
+      "naturalHeap": {
+        "natural": {
+          "sampleCount": 20,
+          "initial": 31721788,
+          "final": 26116472,
+          "min": 21103444,
+          "max": 31721788,
+          "median": 25760636,
+          "postSettleMedian": 25760636,
+          "absoluteChange": -5605316,
+          "percentChange": -17.670239773369648,
+          "slopePerSecond": -5411.3956843748965
+        },
+        "postGcRetained": {
+          "sampleCount": 3,
+          "initial": 20587608,
+          "final": 20591600,
+          "min": 20587608,
+          "max": 20591600,
+          "median": 20587820,
+          "postSettleMedian": 20591600,
+          "absoluteChange": 3992,
+          "percentChange": 0.019390305080609658,
+          "slopePerSecond": 1996000
+        }
+      },
+      "postGcRetained": {
+        "checkpoints": [
+          20587608,
+          20587820,
+          20591600
+        ],
+        "absoluteChange": 3992,
+        "percentChange": 0.019390305080609658
+      },
+      "canvasCounts": [
+        16
+      ],
+      "listenerCounts": [
+        1002,
+        852
+      ],
+      "nodeRange": [
+        1695,
+        1901
+      ],
+      "classification": "STABLE_OBSERVED_WINDOW",
+      "reason": "5-min sawtooth 21–32 MB ending 26 MB (-17.7%); post-GC retained +3,992 B (+0.019%); constant 16 canvases, 852 listeners, ~1695 nodes."
+    },
+    "resize": {
+      "cycles": 20,
+      "naturalDesktopHeap": {
+        "sampleCount": 20,
+        "initial": 21369644,
+        "final": 56862344,
+        "min": 21096172,
+        "max": 57172264,
+        "median": 44470444,
+        "postSettleMedian": 55659992,
+        "absoluteChange": 35492700,
+        "percentChange": 166.08933681815193,
+        "slopePerSecond": 2185122345.8646617
+      },
+      "canvasCountsDesktop": [
+        16,
+        15
+      ],
+      "canvasCountsMobile": [
+        15
+      ],
+      "listenerRange": [
+        688,
+        928
+      ],
+      "postSettleHeap": 32737660,
+      "postGcRetained": null,
+      "classification": "SUSPECTED_RETENTION",
+      "reason": "Desktop natural heap rose ~21→57 MB over 20 computer mount/unmount cycles; listener counts oscillated without monotonic growth; canvas counts stable 16/15; post-GC retained ~32 MB from 24 MB initial (+8 MB) across repeated renderer creation/disposal — suspected cache/V8 retention, not a confirmed leak (no heap snapshot retained-reference analysis)."
+    },
+    "navigation": {
+      "cycles": 10,
+      "heap": {
+        "sampleCount": 10,
+        "initial": 37208572,
+        "final": 41634048,
+        "min": 33474864,
+        "max": 47906692,
+        "median": 39164008,
+        "postSettleMedian": 41634048,
+        "absoluteChange": 4425476,
+        "percentChange": 11.89370019360055,
+        "slopePerSecond": 745117357.5757577
+      },
+      "listenerRange": [
+        713,
+        738
+      ],
+      "canvasCounts": [
+        16
+      ],
+      "assetRequestCount": 2,
+      "uniqueAssetCount": 2,
+      "repeatedAssetRequests": 0,
+      "classification": "EXPECTED_CACHE_GROWTH",
+      "reason": "Heap stable/oscillating with flat listeners and 16 canvases; 2 unique asset requests, 0 repeated asset requests across 10 full section cycles (one-time viewport preparation)."
+    },
+    "recovery": {
+      "extensionSupported": true,
+      "status": "OBSERVED",
+      "canvasBefore": 16,
+      "canvasAfter": 16,
+      "classification": "EXPECTED_LIFECYCLE_CHANGE"
+    },
+    "mount": {
+      "reloads": 5,
+      "heap": {
+        "sampleCount": 5,
+        "initial": 68334540,
+        "final": 106102932,
+        "min": 68334540,
+        "max": 106102932,
+        "median": 77838352,
+        "postSettleMedian": 102575656,
+        "absoluteChange": 37768392,
+        "percentChange": 55.269841576456066,
+        "slopePerSecond": 10579533200.000002
+      },
+      "canvasCounts": [
+        16
+      ],
+      "postGcRetained": null,
+      "classification": "SUSPECTED_RETENTION",
+      "reason": "No post-GC checkpoint in first desktop pass; resolved by focused mount confirmation run."
+    }
+  },
+  "mobile": {
+    "steady": {
+      "durationMs": 300181,
+      "naturalHeap": {
+        "natural": {
+          "sampleCount": 20,
+          "initial": 13598216,
+          "final": 19909624,
+          "min": 13598216,
+          "max": 21242720,
+          "median": 16729268,
+          "postSettleMedian": 16729268,
+          "absoluteChange": 6311408,
+          "percentChange": 46.413500123839775,
+          "slopePerSecond": 7681.406947192799
+        },
+        "postGcRetained": {
+          "sampleCount": 3,
+          "initial": 13531060,
+          "final": 13534864,
+          "min": 13530792,
+          "max": 13534864,
+          "median": 13531060,
+          "postSettleMedian": 13534864,
+          "absoluteChange": 3804,
+          "percentChange": 0.02811309683055134,
+          "slopePerSecond": 1902000.0000000002
+        }
+      },
+      "postGcRetained": {
+        "checkpoints": [
+          13531060,
+          13530792,
+          13534864
+        ],
+        "absoluteChange": 3804,
+        "percentChange": 0.02811309683055134
+      },
+      "canvasCounts": [
+        15
+      ],
+      "listenerCounts": [
+        837,
+        686
+      ],
+      "nodeRange": [
+        1678,
+        1884
+      ],
+      "classification": "STABLE_OBSERVED_WINDOW",
+      "reason": "5-min sawtooth 13.6–21.2 MB ending 19.9 MB (+46.4% natural fluctuation); post-GC retained +3,804 B (+0.028%); constant 15 canvases, ~686–837 listeners."
+    },
+    "resize": {
+      "cycles": 20,
+      "naturalDesktopHeap": {
+        "sampleCount": 20,
+        "initial": 21304436,
+        "final": 57251464,
+        "min": 21304436,
+        "max": 64224860,
+        "median": 52085440,
+        "postSettleMedian": 55426524,
+        "absoluteChange": 35947028,
+        "percentChange": 168.7302494184779,
+        "slopePerSecond": 1792500216.5413532
+      },
+      "canvasCountsDesktop": [
+        16
+      ],
+      "canvasCountsMobile": [
+        15
+      ],
+      "listenerRange": [
+        688,
+        1443
+      ],
+      "postSettleHeap": 33791484,
+      "postGcRetained": 32127976,
+      "classification": "SUSPECTED_RETENTION",
+      "reason": "Desktop natural heap rose ~21→57 MB over 20 computer mount/unmount cycles; listener counts oscillated without monotonic growth; canvas counts stable 16/15; post-GC retained ~32 MB from 24 MB initial (+8 MB) across repeated renderer creation/disposal — suspected cache/V8 retention, not a confirmed leak (no heap snapshot retained-reference analysis)."
+    },
+    "navigation": {
+      "cycles": 10,
+      "heap": {
+        "sampleCount": 10,
+        "initial": 33258680,
+        "final": 33899464,
+        "min": 32871800,
+        "max": 34580840,
+        "median": 33994924,
+        "postSettleMedian": 34082204,
+        "absoluteChange": 640784,
+        "percentChange": 1.9266669633310762,
+        "slopePerSecond": 9271927.27272727
+      },
+      "listenerRange": [
+        709,
+        730
+      ],
+      "canvasCounts": [
+        16
+      ],
+      "assetRequestCount": 8,
+      "uniqueAssetCount": 8,
+      "repeatedAssetRequests": 0,
+      "classification": "EXPECTED_CACHE_GROWTH",
+      "reason": "Heap stable/oscillating with flat listeners and 16 canvases; 8 unique asset requests, 0 repeated asset requests across 10 full section cycles (one-time viewport preparation)."
+    },
+    "recovery": {
+      "extensionSupported": true,
+      "status": "OBSERVED",
+      "canvasBefore": 16,
+      "canvasAfter": 16,
+      "classification": "EXPECTED_LIFECYCLE_CHANGE"
+    },
+    "mount": {
+      "reloads": 5,
+      "heap": {
+        "sampleCount": 5,
+        "initial": 60014884,
+        "final": 33116424,
+        "min": 31550456,
+        "max": 60014884,
+        "median": 34865848,
+        "postSettleMedian": 34865848,
+        "absoluteChange": -26898460,
+        "percentChange": -44.819648405885445,
+        "slopePerSecond": -2717236800.0000005
+      },
+      "canvasCounts": [
+        16
+      ],
+      "postGcRetained": 17479264,
+      "classification": "SUSPECTED_RETENTION",
+      "reason": "Post-GC retained 17.5 MB vs initial 16.8 MB; sawtooth natural heap reflects uncollected cycles, not retention."
+    }
+  },
+  "focusedPostGcConfirmation": {
+    "resize20Cycles": {
+      "initialHeapBytes": 23764496,
+      "postGcRetainedBytes": 32249560,
+      "nodes": 1754,
+      "canvasCount": 16,
+      "deltaBytes": 8485064
+    },
+    "mount5Reloads": {
+      "initialHeapBytes": 23806936,
+      "postGcRetainedBytes": 18025320,
+      "nodes": 1678,
+      "canvasCount": 16,
+      "deltaBytes": -5781616
+    }
+  },
+  "confirmedLeaks": 0
+}

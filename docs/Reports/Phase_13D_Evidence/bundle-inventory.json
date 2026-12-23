@@ -1,0 +1,209 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-23T15:28:22.008Z",
+  "baselinePath": "docs/Reports/Phase_13C_Evidence/bundle-inventory.json",
+  "phase13dFinalEntry": "assets/index-povx9gmp.js",
+  "before": {
+    "assets/es-DoHG4M1B.js": {
+      "rawBytes": 1460,
+      "gzipBytes": 759,
+      "sha256": "9ac3d86a7ccd5e7763d5f57971815478494fbe9744570058073e496027edd519",
+      "filename": "es-DoHG4M1B.js",
+      "entry": false,
+      "modulePreloaded": false,
+      "dynamicImports": [],
+      "staticImports": [],
+      "verifiedMatch": true
+    },
+    "assets/index-BrnpPcYW.css": {
+      "rawBytes": 36468,
+      "gzipBytes": 8357,
+      "sha256": "bb3e556e6d8064af01d1a958821625fcb6c12638642046e65063436fc38b5638",
+      "filename": "index-BrnpPcYW.css",
+      "entry": true,
+      "modulePreloaded": false,
+      "dynamicImports": [],
+      "staticImports": [],
+      "verifiedMatch": true
+    },
+    "assets/index-fg7bQYtI.js": {
+      "rawBytes": 101633,
+      "gzipBytes": 35108,
+      "sha256": "3c917a83137a520048b5b34e5ad4e5f003efc99c95bd8d30dc09947da93b1205",
+      "filename": "index-fg7bQYtI.js",
+      "entry": true,
+      "modulePreloaded": false,
+      "dynamicImports": [],
+      "staticImports": [
+        "rolldown-runtime-Dd404Og2.js",
+        "vendor-Ysn8LwUg.js",
+        "motion--4TosrR-.js",
+        "three-Dr5Q3jIs.js"
+      ],
+      "verifiedMatch": true
+    },
+    "assets/motion--4TosrR-.js": {
+      "rawBytes": 120512,
+      "gzipBytes": 38609,
+      "sha256": "2209fde0cf25f89e6c836bde7200760413c1578e6ca8324d4bff6bc6e74dc46d",
+      "filename": "motion--4TosrR-.js",
+      "entry": true,
+      "modulePreloaded": true,
+      "dynamicImports": [],
+      "staticImports": [
+        "rolldown-runtime-Dd404Og2.js",
+        "vendor-Ysn8LwUg.js"
+      ],
+      "verifiedMatch": true
+    },
+    "assets/rolldown-runtime-Dd404Og2.js": {
+      "rawBytes": 1053,
+      "gzipBytes": 578,
+      "sha256": "461fa4e26ef2f4d9839f6e9e715f1b483d57d182639acc78c4fac29bd556869b",
+      "filename": "rolldown-runtime-Dd404Og2.js",
+      "entry": true,
+      "modulePreloaded": true,
+      "dynamicImports": [],
+      "staticImports": [],
+      "verifiedMatch": true
+    },
+    "assets/three-Dr5Q3jIs.js": {
+      "rawBytes": 976868,
+      "gzipBytes": 260268,
+      "sha256": "52b85f284a264cef5d67ecb178774468aefb854dded116cc150c256fb789bed5",
+      "filename": "three-Dr5Q3jIs.js",
+      "entry": true,
+      "modulePreloaded": true,
+      "dynamicImports": [],
+      "staticImports": [
+        "rolldown-runtime-Dd404Og2.js",
+        "vendor-Ysn8LwUg.js"
+      ],
+      "verifiedMatch": true
+    },
+    "assets/vendor-Ysn8LwUg.js": {
+      "rawBytes": 254204,
+      "gzipBytes": 79552,
+      "sha256": "ad2b7236e79dcec13053884afa69cd29dde710b2aa1265b9e8a4d26c3c3a69f4",
+      "filename": "vendor-Ysn8LwUg.js",
+      "entry": true,
+      "modulePreloaded": true,
+      "dynamicImports": [],
+      "staticImports": [
+        "rolldown-runtime-Dd404Og2.js"
+      ],
+      "verifiedMatch": true
+    }
+  },
+  "after": {
+    "assets/es-DoHG4M1B.js": {
+      "rawBytes": 1460,
+      "gzipBytes": 759,
+      "sha256": "9ac3d86a7ccd5e7763d5f57971815478494fbe9744570058073e496027edd519",
+      "filename": "es-DoHG4M1B.js",
+      "entry": false,
+      "modulePreloaded": false,
+      "dynamicImports": [],
+      "staticImports": [],
+      "verifiedMatch": true,
+      "identicalToPhase13C": true
+    },
+    "assets/index-BrnpPcYW.css": {
+      "rawBytes": 36468,
+      "gzipBytes": 8357,
+      "sha256": "bb3e556e6d8064af01d1a958821625fcb6c12638642046e65063436fc38b5638",
+      "filename": "index-BrnpPcYW.css",
+      "entry": true,
+      "modulePreloaded": false,
+      "dynamicImports": [],
+      "staticImports": [],
+      "verifiedMatch": true,
+      "identicalToPhase13C": true
+    },
+    "assets/index-povx9gmp.js": {
+      "rawBytes": 101686,
+      "gzipBytes": 35129,
+      "sha256": "46b471ea8b51ced78e68cbbdbda844d029680b95558fd71000ecfd0b0f726859",
+      "filename": "index-povx9gmp.js",
+      "entry": true,
+      "modulePreloaded": false,
+      "dynamicImports": [],
+      "staticImports": [
+        "rolldown-runtime-Dd404Og2.js",
+        "vendor-Ysn8LwUg.js",
+        "motion--4TosrR-.js",
+        "three-Dr5Q3jIs.js"
+      ],
+      "verifiedMatch": true,
+      "identicalToPhase13C": false
+    },
+    "assets/motion--4TosrR-.js": {
+      "rawBytes": 120512,
+      "gzipBytes": 38609,
+      "sha256": "2209fde0cf25f89e6c836bde7200760413c1578e6ca8324d4bff6bc6e74dc46d",
+      "filename": "motion--4TosrR-.js",
+      "entry": true,
+      "modulePreloaded": true,
+      "dynamicImports": [],
+      "staticImports": [
+        "rolldown-runtime-Dd404Og2.js",
+        "vendor-Ysn8LwUg.js"
+      ],
+      "verifiedMatch": true,
+      "identicalToPhase13C": true
+    },
+    "assets/rolldown-runtime-Dd404Og2.js": {
+      "rawBytes": 1053,
+      "gzipBytes": 578,
+      "sha256": "461fa4e26ef2f4d9839f6e9e715f1b483d57d182639acc78c4fac29bd556869b",
+      "filename": "rolldown-runtime-Dd404Og2.js",
+      "entry": true,
+      "modulePreloaded": true,
+      "dynamicImports": [],
+      "staticImports": [],
+      "verifiedMatch": true,
+      "identicalToPhase13C": true
+    },
+    "assets/three-Dr5Q3jIs.js": {
+      "rawBytes": 976868,
+      "gzipBytes": 260268,
+      "sha256": "52b85f284a264cef5d67ecb178774468aefb854dded116cc150c256fb789bed5",
+      "filename": "three-Dr5Q3jIs.js",
+      "entry": true,
+      "modulePreloaded": true,
+      "dynamicImports": [],
+      "staticImports": [
+        "rolldown-runtime-Dd404Og2.js",
+        "vendor-Ysn8LwUg.js"
+      ],
+      "verifiedMatch": true,
+      "identicalToPhase13C": true
+    },
+    "assets/vendor-Ysn8LwUg.js": {
+      "rawBytes": 254204,
+      "gzipBytes": 79552,
+      "sha256": "ad2b7236e79dcec13053884afa69cd29dde710b2aa1265b9e8a4d26c3c3a69f4",
+      "filename": "vendor-Ysn8LwUg.js",
+      "entry": true,
+      "modulePreloaded": true,
+      "dynamicImports": [],
+      "staticImports": [
+        "rolldown-runtime-Dd404Og2.js"
+      ],
+      "verifiedMatch": true,
+      "identicalToPhase13C": true
+    }
+  },
+  "summary": {
+    "fileCount": 7,
+    "changedFiles": [
+      "assets/index-povx9gmp.js"
+    ],
+    "totalJsRawBytesBefore": 1455730,
+    "totalJsRawBytesAfter": 1455783,
+    "totalJsGzipBytesBefore": 414874,
+    "totalJsGzipBytesAfter": 414895,
+    "dynamicChunk": "es-DoHG4M1B.js (deferred until submit path)",
+    "diagnosticCodeIncluded": false
+  }
+}

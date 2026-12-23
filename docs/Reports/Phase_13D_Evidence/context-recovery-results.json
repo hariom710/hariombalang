@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-23T15:28:21.936Z",
+  "profilerObservations": {
+    "desktop": {
+      "scenario": "recovery",
+      "run": 1,
+      "startMs": 1798038644073,
+      "endMs": 1798038645648,
+      "boundariesValid": true,
+      "extensionSupported": true,
+      "before": {
+        "timestamp": 1798038644079,
+        "jsHeapUsedSize": 41695232,
+        "jsHeapTotalSize": 96817152,
+        "documents": 17,
+        "nodes": 1759,
+        "jsEventListeners": 731,
+        "taskDuration": 249.863067,
+        "scriptDuration": 85.281117,
+        "layoutDuration": 9.277918,
+        "recalcStyleDuration": 73.695095,
+        "canvasCount": 16,
+        "webgl2Contexts": 16,
+        "webglRenderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "observerSupport": {
+          "intersection": true,
+          "resize": true,
+          "performance": true
+        },
+        "reducedMotion": false
+      },
+      "after": {
+        "timestamp": 1798038645642,
+        "jsHeapUsedSize": 36842348,
+        "jsHeapTotalSize": 97341440,
+        "documents": 17,
+        "nodes": 1758,
+        "jsEventListeners": 709,
+        "taskDuration": 251.243297,
+        "scriptDuration": 86.039046,
+        "layoutDuration": 9.303738,
+        "recalcStyleDuration": 73.87894,
+        "canvasCount": 16,
+        "webgl2Contexts": 16,
+        "webglRenderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "observerSupport": {
+          "intersection": true,
+          "resize": true,
+          "performance": true
+        },
+        "reducedMotion": false
+      },
+      "status": "OBSERVED"
+    },
+    "mobile": {
+      "scenario": "recovery",
+      "run": 1,
+      "startMs": 1798039297685,
+      "endMs": 1798039299250,
+      "boundariesValid": true,
+      "extensionSupported": true,
+      "before": {
+        "timestamp": 1798039297690,
+        "jsHeapUsedSize": 33933352,
+        "jsHeapTotalSize": 41242624,
+        "documents": 17,
+        "nodes": 1759,
+        "jsEventListeners": 709,
+        "taskDuration": 203.834204,
+        "scriptDuration": 79.208578,
+        "layoutDuration": 6.467241,
+        "recalcStyleDuration": 55.65125,
+        "canvasCount": 16,
+        "webgl2Contexts": 16,
+        "webglRenderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "observerSupport": {
+          "intersection": true,
+          "resize": true,
+          "performance": true
+        },
+        "reducedMotion": false
+      },
+      "after": {
+        "timestamp": 1798039299249,
+        "jsHeapUsedSize": 38048072,
+        "jsHeapTotalSize": 45961216,
+        "documents": 17,
+        "nodes": 1758,
+        "jsEventListeners": 724,
+        "taskDuration": 205.197578,
+        "scriptDuration": 80.008562,
+        "layoutDuration": 6.487022,
+        "recalcStyleDuration": 55.825239,
+        "canvasCount": 16,
+        "webgl2Contexts": 16,
+        "webglRenderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "observerSupport": {
+          "intersection": true,
+          "resize": true,
+          "performance": true
+        },
+        "reducedMotion": false
+      },
+      "status": "OBSERVED"
+    }
+  },
+  "authoritativeRecoveryTests": "tests/e2e/graphics.spec.js T045 (visible animation resumes after WebGL context restoration), FE-I-18 (context listeners owned per canvas and cleared on unmount) — both PASS in full Playwright suite",
+  "extension": "WEBGL_lose_context",
+  "note": "Controlled single-canvas loss/restore observation in profiler; repeated representative-context recovery delegated to existing T045/FE-I-18 harness to avoid exceeding browser context limits."
+}

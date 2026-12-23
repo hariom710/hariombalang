@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-23T15:10:58.549Z",
+  "method": "Targeted source-path inspection + React Testing Library fake-timer test + existing e2e graphics lifecycle specs",
+  "pathsInspected": [
+    "src/App.jsx",
+    "src/components/canvas/Comet.jsx",
+    "src/components/canvas/Computers.jsx",
+    "src/components/layout/Navbar.jsx",
+    "src/utils/useNearViewport.js",
+    "src/utils/usePrefersReducedMotion.js",
+    "src/utils/webglRecovery.js"
+  ],
+  "symmetricCleanupConfirmed": [
+    "App.jsx rAF / cancelAnimationFrame",
+    "Computers.jsx matchMedia change listener add/remove with same handler",
+    "Navbar.jsx keydown listener add/remove with same handler",
+    "useNearViewport.js IntersectionObserver disconnect + hashchange removeEventListener",
+    "usePrefersReducedMotion.js matchMedia change listener add/remove",
+    "webglRecovery.js webglcontextlost/restored listener removal on unmount and re-registration",
+    "Comet.jsx timerRef + cleanupTimerRef clearTimeout and aliveRef guard"
+  ],
+  "acceptedCorrection": {
+    "candidateId": "P13D-C01",
+    "path": "src/components/canvas/Comet.jsx",
+    "change": "Added aliveRef guard in scheduleNext and in-flight guard in 50ms callback; aliveRef reset to true in effect cleanup for StrictMode remount",
+    "reason": "Prevents a dequeued comet timer from scheduling a new chain after unmount",
+    "test": "tests/component/comet-lifecycle.test.jsx (2/2 PASS)",
+    "animationImpact": "NONE — intervals, durations, tail randomization and CSS animation unchanged"
+  },
+  "r3fFrameworkCleanup": "Verified in @react-three/fiber 9.8.2 source: non-primitive objects disposed on unmount; primitives and Scene never disposed; renderer disposed + forceContextLoss on Canvas unmount."
+}

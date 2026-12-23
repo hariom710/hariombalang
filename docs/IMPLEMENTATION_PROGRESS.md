@@ -135,3 +135,19 @@ committed four essential untracked Phase 13B files (`src/components/ui/ContactFo
 `tests/component/contact-render-isolation.test.jsx`) so tracked source/profiler/tests are coherent.
 GPU timing BLOCKED (no `EXT_disjoint_timer_query_webgl2` on SwiftShader). Full details:
 `docs/Reports/PHASE_13C_COMPLETION_REPORT.md`. Phase 13D NOT STARTED.
+
+## Phase 13D addendum (2026-12-23)
+
+Phase 13D (lifecycle, memory, WebGL resource management and isolated renderer investigation) executed
+under explicit owner authorization. Added lightweight `scripts/profile-lifecycle.mjs` with shared math
+in `scripts/lib/lifecycle-math.mjs` and 5 unit tests. Hardware Chrome 159 (AMD Radeon D3D11) discovered
+with `EXT_disjoint_timer_query_webgl2` support; per-draw GPU median 0.010-0.030 ms. 5-minute steady
+observations stable on both profiles (post-GC retained delta +3,992 B desktop / +3,804 B mobile);
+20 resize cycles show suspected ~8 MB post-GC retention from repeated computer renderer lifecycle
+(no confirmed leak); 10 navigation cycles show expected one-time asset preparation with 0 repeated
+asset requests; 5 mounts stable post-GC (18 MB vs 24 MB initial). One accepted production correction:
+Comet unmount timer guard (`src/components/canvas/Comet.jsx`, `tests/component/comet-lifecycle.test.jsx`).
+`preserveDrawingBuffer` removal rejected (no benefit on hardware; test capture dependency). Isolated
+13-ball shared-renderer PoC (Drei View, 1 context vs 16) PROMISING but not production-ready due to
+context-loss blast radius, controls routing, stacking and responsive parity risks. Full details:
+`docs/Reports/PHASE_13D_COMPLETION_REPORT.md`. Phase 13E NOT STARTED.

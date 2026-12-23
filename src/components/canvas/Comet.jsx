@@ -19,13 +19,14 @@ const Comet = () => {
   const timerRef = useRef(null)
   const cleanupTimerRef = useRef(null)
   const activeRef = useRef(false)
+  const aliveRef = useRef(true)
 
   // Stable scheduler. The guard uses a ref instead of render state so the
   // callback identity never changes: one scheduling chain per mount, and no
   // timer restart on re-render. Randomized parameters, CSS variables, flight
   // duration and visibility behavior are unchanged.
   const scheduleNext = useCallback(() => {
-    if (!COMET_CONFIG.enabled) return
+    if (!aliveRef.current || !COMET_CONFIG.enabled) return
     if (activeRef.current) return // wait for the current comet to finish
     activeRef.current = true
 
@@ -49,6 +50,7 @@ const Comet = () => {
 
     // Schedule the fade-in/flight, then clean up and schedule the next comet.
     timerRef.current = setTimeout(() => {
+      if (!activeRef.current) return // unmounted while the 50ms timer was in flight
       setActive(true)
       cleanupTimerRef.current = setTimeout(() => {
         activeRef.current = false
@@ -65,8 +67,9 @@ const Comet = () => {
       clearTimeout(cleanupTimerRef.current)
       timerRef.current = null
       cleanupTimerRef.current = null
-      // Reset the guard so a StrictMode remount schedules exactly one chain.
+      // Reset the guards so a StrictMode remount schedules exactly one chain.
       activeRef.current = false
+      aliveRef.current = true
     }
   }, [scheduleNext])
 

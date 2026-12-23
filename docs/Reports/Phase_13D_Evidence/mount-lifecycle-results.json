@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-23T15:22:43.100Z",
+  "args": {
+    "url": "http://localhost:4199",
+    "profile": "desktop",
+    "scenario": "mount",
+    "runs": 1,
+    "duration": 1000,
+    "output": "docs/Reports/Phase_13D_Evidence/mount-lifecycle-results.json",
+    "headed": true,
+    "chromePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "gcCheckpoints": true
+  },
+  "environment": {
+    "nodeVersion": "v22.21.1",
+    "operatingSystem": "win32",
+    "browserExecutable": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "browserVersion": "159.0.8154.113",
+    "headed": true,
+    "viewportDesktop": {
+      "width": 1366,
+      "height": 768
+    },
+    "viewportMobile": {
+      "width": 390,
+      "height": 844
+    },
+    "devicePixelRatio": 1,
+    "motionPreference": "no-preference"
+  },
+  "buildIdentity": {
+    "indexHtmlSha256": "f24cdb7ee0de5814d545ab1450266d8f0169550a31ea7553bdc5b8be9d081ca7",
+    "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "canvasCountDesktopBaseline": 16
+  },
+  "tracks": {
+    "natural": "No forced garbage collection; ordinary runtime behavior",
+    "postGcRetained": "CDP HeapProfiler.collectGarbage at designated checkpoints only; NOT representative of ordinary visitor behavior"
+  },
+  "runs": [
+    {
+      "profile": "desktop",
+      "run": 1,
+      "initial": {
+        "timestamp": 1798039370933,
+        "jsHeapUsedSize": 23806936,
+        "jsHeapTotalSize": 57495552,
+        "documents": 17,
+        "nodes": 1895,
+        "jsEventListeners": 852,
+        "taskDuration": 0.001197,
+        "scriptDuration": 0.000934,
+        "layoutDuration": 0,
+        "recalcStyleDuration": 0,
+        "canvasCount": 16,
+        "webgl2Contexts": 16,
+        "webglRenderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "observerSupport": {
+          "intersection": true,
+          "resize": true,
+          "performance": true
+        },
+        "reducedMotion": false,
+        "contextCreations": 16
+      },
+      "scenarios": [
+        {
+          "scenario": "mount",
+          "run": 1,
+          "startMs": 1798039370961,
+          "endMs": 1798039380024,
+          "boundariesValid": true,
+          "samples": [
+            {
+              "mount": 1,
+              "timestamp": 1798039372917,
+              "jsHeapUsedSize": 49797864,
+              "jsHeapTotalSize": 68255744,
+              "documents": 21,
+              "nodes": 3038,
+              "jsEventListeners": 1993,
+              "taskDuration": 1.741235,
+              "scriptDuration": 0.96539,
+              "layoutDuration": 0.038338,
+              "recalcStyleDuration": 0.187044,
+              "canvasCount": 16,
+              "webgl2Contexts": 16,
+              "webglRenderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+              "observerSupport": {
+                "intersection": true,
+                "resize": true,
+                "performance": true
+              },
+              "reducedMotion": false
+            },
+            {
+              "mount": 2,
+              "timestamp": 1798039374785,
+              "jsHeapUsedSize": 47433368,
+              "jsHeapTotalSize": 101298176,
+              "documents": 18,
+              "nodes": 3809,
+              "jsEventListeners": 1478,
+              "taskDuration": 1.666125,
+              "scriptDuration": 0.904678,
+              "layoutDuration": 0.038592,
+              "recalcStyleDuration": 0.178301,
+              "canvasCount": 16,
+              "webgl2Contexts": 16,
+              "webglRenderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+              "observerSupport": {
+                "intersection": true,
+                "resize": true,
+                "performance": true
+              },
+              "reducedMotion": false
+            },
+            {
+              "mount": 3,
+              "timestamp": 1798039376588,
+              "jsHeapUsedSize": 72261600,
+              "jsHeapTotalSize": 117825536,
+              "documents": 22,
+              "nodes": 4945,
+              "jsEventListeners": 2479,
+              "taskDuration": 1.404926,
+              "scriptDuration": 0.688273,
+              "layoutDuration": 0.026223,
+              "recalcStyleDuration": 0.118836,
+              "canvasCount": 16,
+              "webgl2Contexts": 16,
+              "webglRenderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+              "observerSupport": {
+                "intersection": true,
+                "resize": true,
+                "performance": true
+              },
+              "reducedMotion": false
+            },
+            {
+              "mount": 4,
+              "timestamp": 1798039378403,
+              "jsHeapUsedSize": 34039300,
+              "jsHeapTotalSize": 124051456,
+              "documents": 17,
+              "nodes": 2729,
+              "jsEventListeners": 1007,
+              "taskDuration": 1.561313,
+              "scriptDuration": 0.697889,
+              "layoutDuration": 0.030673,
+              "recalcStyleDuration": 0.137088,
+              "canvasCount": 16,
+              "webgl2Contexts": 16,
+              "webglRenderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+              "observerSupport": {
+                "intersection": true,
+                "resize": true,
+                "performance": true
+              },
+              "reducedMotion": false
+            },
+            {
+              "mount": 5,
+              "timestamp": 1798039380016,
+              "jsHeapUsedSize": 58889352,
+              "jsHeapTotalSize": 124588032,
+              "documents": 21,
+              "nodes": 3865,
+              "jsEventListeners": 2008,
+              "taskDuration": 1.265312,
+              "scriptDuration": 0.701221,
+              "layoutDuration": 0.030021,
+              "recalcStyleDuration": 0.128251,
+              "canvasCount": 16,
+              "webgl2Contexts": 16,
+              "webglRenderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+              "observerSupport": {
+                "intersection": true,
+                "resize": true,
+                "performance": true
+              },
+              "reducedMotion": false
+            }
+          ],
+          "postGc": {
+            "preGc": {
+              "timestamp": 1798039380029,
+              "jsHeapUsedSize": 59039396,
+              "jsHeapTotalSize": 124588032,
+              "documents": 21,
+              "nodes": 3865,
+              "jsEventListeners": null,
+              "taskDuration": null,
+              "scriptDuration": null,
+              "layoutDuration": null,
+              "recalcStyleDuration": null
+            },
+            "postGc": {
+              "timestamp": 1798039380135,
+              "jsHeapUsedSize": 18025320,
+              "jsHeapTotalSize": 19148800,
+              "documents": 16,
+              "nodes": 1678,
+              "jsEventListeners": null,
+              "taskDuration": null,
+              "scriptDuration": null,
+              "layoutDuration": null,
+              "recalcStyleDuration": null
+            }
+          }
+        }
+      ],
+      "final": {
+        "timestamp": 1798039380141,
+        "jsHeapUsedSize": 18053472,
+        "jsHeapTotalSize": 19148800,
+        "documents": 16,
+        "nodes": 1678,
+        "jsEventListeners": 827,
+        "taskDuration": 1.39071,
+        "scriptDuration": 0.705447,
+        "layoutDuration": 0.031217,
+        "recalcStyleDuration": 0.135801,
+        "canvasCount": 16,
+        "webgl2Contexts": 16,
+        "webglRenderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "observerSupport": {
+          "intersection": true,
+          "resize": true,
+          "performance": true
+        },
+        "reducedMotion": false,
+        "contextCreations": 16
+      },
+      "pageErrors": []
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "JSHeapUsedSize is not total process memory, GPU memory, or a leak proof.",
+    "Memory.getDOMCounters JSEventListeners counts DOM event listeners, not all closures or React subscriptions.",
+    "Geometry/texture counts are not memory bytes; context count is not exact GPU allocation.",
+    "Renderer.info is not directly exposed by R3F Canvas DOM; draw-call/resource details come from separated diagnostic instrumentation in Phase 13C."
+  ]
+}
