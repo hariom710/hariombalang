@@ -1,0 +1,971 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-23T14:17:51.350Z",
+  "instrumented": true,
+  "note": "Diagnostic-only instrumentation (CDP Performance.getMetrics + WebGL API wrappers). Never used as authoritative uninstrumented performance measurement. GPU timer queries unavailable on SwiftShader.",
+  "environment": {
+    "browser": "Playwright Chromium 1259 (Chrome 160.0.8195.19) headless",
+    "webglRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "extDisjointTimerQueryWebgl2": false,
+    "url": "http://localhost:4199",
+    "viewportDesktop": {
+      "width": 1366,
+      "height": 768
+    },
+    "viewportMobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "canvasCounts": {
+    "desktop": {
+      "canvasCount": 16,
+      "webgl2": 16,
+      "webgl1": 0
+    },
+    "mobile": {
+      "canvasCount": 15,
+      "webgl2": 15,
+      "webgl1": 0
+    }
+  },
+  "cpu10sSamples": {
+    "desktop": {
+      "hero10s": {
+        "TaskDuration": 2.586,
+        "ScriptDuration": 0.42,
+        "LayoutDuration": 0.125,
+        "RecalcStyleDuration": 0.92,
+        "JSHeapUsedSize": -6250400,
+        "Nodes": -5
+      },
+      "heroRaf10s": 1200,
+      "tech10s": {
+        "TaskDuration": 9.23,
+        "ScriptDuration": 0.803,
+        "LayoutDuration": 0.082,
+        "RecalcStyleDuration": 0.725,
+        "JSHeapUsedSize": 1300388,
+        "Nodes": -278
+      },
+      "techRaf10s": 1074,
+      "contact10s": {
+        "TaskDuration": 10.049,
+        "ScriptDuration": 0.334,
+        "LayoutDuration": 0.044,
+        "RecalcStyleDuration": 0.33,
+        "JSHeapUsedSize": -638828,
+        "Nodes": 1
+      },
+      "contactRaf10s": 438
+    },
+    "mobile": {
+      "hero10s": {
+        "TaskDuration": 1.967,
+        "ScriptDuration": 0.319,
+        "LayoutDuration": 0.091,
+        "RecalcStyleDuration": 0.743,
+        "JSHeapUsedSize": -24128,
+        "Nodes": 0
+      },
+      "heroRaf10s": 1200,
+      "tech10s": {
+        "TaskDuration": 8.746,
+        "ScriptDuration": 0.797,
+        "LayoutDuration": 0.099,
+        "RecalcStyleDuration": 0.786,
+        "JSHeapUsedSize": -4494808,
+        "Nodes": -282
+      },
+      "techRaf10s": 1198,
+      "contact10s": {
+        "TaskDuration": 9.939,
+        "ScriptDuration": 0.596,
+        "LayoutDuration": 0.077,
+        "RecalcStyleDuration": 0.643,
+        "JSHeapUsedSize": 601100,
+        "Nodes": 0
+      },
+      "contactRaf10s": 946
+    }
+  },
+  "longTaskCountDuringDiagnostic": {
+    "desktop": 57,
+    "mobile": 9
+  },
+  "webglDrawCalls": {
+    "desktop": {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "contextCount": 16,
+      "hero": [
+        {
+          "size": "1152x768",
+          "draws": 0,
+          "frames": 302,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 302,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 302,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 302,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 302,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 302,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 302,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 302,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 302,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 302,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 302,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 302,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 302,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 302,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "1366x1421",
+          "draws": 302,
+          "frames": 302,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "633x620",
+          "draws": 0,
+          "frames": 302,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        }
+      ],
+      "tech": [
+        {
+          "size": "1152x768",
+          "draws": 0,
+          "frames": 265,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 530,
+          "frames": 265,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 530,
+          "frames": 265,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 530,
+          "frames": 265,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 530,
+          "frames": 265,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 530,
+          "frames": 265,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 530,
+          "frames": 265,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 530,
+          "frames": 265,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 530,
+          "frames": 265,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 530,
+          "frames": 265,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 530,
+          "frames": 265,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 530,
+          "frames": 265,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 530,
+          "frames": 265,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 530,
+          "frames": 265,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "1366x1421",
+          "draws": 265,
+          "frames": 265,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "633x620",
+          "draws": 0,
+          "frames": 265,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        }
+      ],
+      "contact": [
+        {
+          "size": "1152x768",
+          "draws": 0,
+          "frames": 111,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 222,
+          "frames": 111,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 222,
+          "frames": 111,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 222,
+          "frames": 111,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 222,
+          "frames": 111,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 222,
+          "frames": 111,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 222,
+          "frames": 111,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 222,
+          "frames": 111,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 222,
+          "frames": 111,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 222,
+          "frames": 111,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 222,
+          "frames": 111,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 222,
+          "frames": 111,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 222,
+          "frames": 111,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 222,
+          "frames": 111,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "1366x1421",
+          "draws": 111,
+          "frames": 111,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "633x620",
+          "draws": 222,
+          "frames": 111,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        }
+      ],
+      "errors": []
+    },
+    "mobile": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "contextCount": 15,
+      "hero": [
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 0,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "390x1739",
+          "draws": 301,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "342x350",
+          "draws": 0,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        }
+      ],
+      "tech": [
+        {
+          "size": "112x112",
+          "draws": 602,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 602,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 602,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 602,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 602,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 602,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 602,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 602,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 602,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 602,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 602,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 602,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 602,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "390x1739",
+          "draws": 301,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "342x350",
+          "draws": 0,
+          "frames": 301,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        }
+      ],
+      "contact": [
+        {
+          "size": "112x112",
+          "draws": 458,
+          "frames": 229,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 458,
+          "frames": 229,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 458,
+          "frames": 229,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 458,
+          "frames": 229,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 458,
+          "frames": 229,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 458,
+          "frames": 229,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 458,
+          "frames": 229,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 458,
+          "frames": 229,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 458,
+          "frames": 229,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 458,
+          "frames": 229,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 458,
+          "frames": 229,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 458,
+          "frames": 229,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "112x112",
+          "draws": 458,
+          "frames": 229,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "390x1739",
+          "draws": 229,
+          "frames": 229,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        },
+        {
+          "size": "342x350",
+          "draws": 458,
+          "frames": 229,
+          "textures": 0,
+          "buffers": 0,
+          "programs": 0,
+          "shaders": 0
+        }
+      ],
+      "errors": []
+    }
+  },
+  "gpuTiming": {
+    "status": "BLOCKED",
+    "reason": "EXT_disjoint_timer_query_webgl2 unavailable on ANGLE SwiftShader; CPU timing is not substituted for GPU timing"
+  },
+  "pageErrors": {
+    "desktop": [],
+    "mobile": []
+  }
+}

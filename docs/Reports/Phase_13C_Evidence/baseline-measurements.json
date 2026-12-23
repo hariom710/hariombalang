@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-23T14:24:47.839Z",
+  "reusedFrom": {
+    "path": "docs/Reports/Phase_13B_Evidence/final-measurements.json",
+    "sha256": "9c479380ac1ffe955652938a9096608faebda2a42b1bbe822f1cacade5dcfcb9",
+    "sizeBytes": 1001814,
+    "commit": "d02d03288cb718d9c3c8ca9e15bcf322a380311c",
+    "timestamp": "2026-12-22T05:32:25.879Z",
+    "environment": {
+      "nodeVersion": "v22.21.1",
+      "chromeVersion": "160.0.8195.19",
+      "headless": true,
+      "operatingSystem": "win32",
+      "webglRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    "measurementConfiguration": {
+      "url": "http://localhost:4199",
+      "profile": "all",
+      "runs": 5,
+      "durationMs": 15000,
+      "warmupDurationMs": 3000,
+      "activeProfiles": [
+        "desktop",
+        "mobile"
+      ],
+      "sequential": true,
+      "devicePixelRatio": 1,
+      "motionPreference": "no-preference",
+      "browserEmulation": {
+        "desktop": {
+          "viewport": [
+            1366,
+            768
+          ],
+          "dpr": 1,
+          "isMobile": false,
+          "hasTouch": false
+        },
+        "mobile": {
+          "viewport": [
+            390,
+            844
+          ],
+          "dpr": 1,
+          "isMobile": true,
+          "hasTouch": true
+        }
+      },
+      "cacheState": "fresh browser context per profile; repeated navigations in one context",
+      "cpuThrottling": "none",
+      "networkThrottling": "none",
+      "scrollProcedure": "fixed viewport-height increments with one bounded rAF per step"
+    },
+    "scenarioResults": 50,
+    "frameSamples": 25789,
+    "errors": 0
+  },
+  "comparability": {
+    "currentBuildEntry": "assets/index-fg7bQYtI.js",
+    "byteIdenticalEmittedFiles": 7,
+    "verificationMethod": "SHA-256 + rawBytes + gzipBytes comparison of all 7 emitted dist JS/CSS files against Phase 13B final-measurements.json bundleInventory",
+    "result": "PASS — byte-identical; historical baseline reused without repeating 5+5 runs",
+    "browserAndEnvironment": "Same Playwright Chromium 1259 / Chrome 160.0.8195.19 headless, SwiftShader, DPR 1, 1366×768 desktop / 390×844 mobile, no CPU/network throttling"
+  }
+}

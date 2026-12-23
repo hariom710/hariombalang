@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-23T14:24:47.842Z",
+  "status": "NO ACCEPTED PRODUCTION RENDERING CHANGES",
+  "finalBuildEntry": "assets/index-fg7bQYtI.js",
+  "identicalToBaseline": true,
+  "reusableEvidencePath": "docs/Reports/Phase_13B_Evidence/final-measurements.json",
+  "note": "Zero production-source rendering changes were accepted; the Phase 13C final source and build are byte-identical to the reused Phase 13B final baseline. Re-running 5+5 measurements would duplicate identical evidence; authoritative diagnostics are in rendering-diagnostics.json."
+}

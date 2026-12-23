@@ -118,3 +118,20 @@ isolated); CSS conic-gradient border rejected for visual parity; WebGL/Three.js 
 deferred to Phase 13C. Bundle delta: +12 B raw / +33 B gzip on one entry chunk; other six files
 byte-identical. Idle before/after differences inconclusive due to measurement variability; no
 demonstrated regression. Full details: `docs/Reports/PHASE_13B_COMPLETION_REPORT.md`. Phase 13C NOT STARTED.
+
+## Phase 13C addendum (2026-12-23)
+
+Phase 13C (Three.js / WebGL / 3D rendering performance optimization) executed under explicit owner
+authorization and classified CONDITIONAL. Rendering inventory and R3F 9.8.2 scheduler map verified:
+one global rAF loop across all roots; 16 desktop / 15 mobile WebGL2 contexts; zero project `useFrame`
+allocations; zero steady-state GL resource creation. CDP and WebGL diagnostics confirmed the measured
+cost is software SwiftShader rasterization/compositing (TaskDuration ~9-10 s per 10 s at Tech/Contact,
+ScriptDuration < 1 s), inherent to the 15-16 required continuous contexts. Eight candidates evaluated:
+zero accepted production rendering changes; shared-renderer architecture deferred to Phase 13D PoC
+(Phase 07CD parity risks). Phase 13B final measurements reused as baseline after byte-identical build
+verification (7/7 emitted files SHA-256 match; entry `index-fg7bQYtI.js`). Required reconciliation:
+committed four essential untracked Phase 13B files (`src/components/ui/ContactForm.jsx`,
+`scripts/lib/perf-math.mjs`, `tests/unit/profiling-math.test.js`,
+`tests/component/contact-render-isolation.test.jsx`) so tracked source/profiler/tests are coherent.
+GPU timing BLOCKED (no `EXT_disjoint_timer_query_webgl2` on SwiftShader). Full details:
+`docs/Reports/PHASE_13C_COMPLETION_REPORT.md`. Phase 13D NOT STARTED.

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-23T14:24:47.843Z",
+  "baselinePath": "docs/Reports/Phase_13B_Evidence/final-measurements.json",
+  "finalChangesAccepted": [],
+  "note": "No production rendering changes accepted; baseline and final measurements are identical. rAF callback frequency is not rendered GPU FPS. GPU timing BLOCKED on SwiftShader.",
+  "startup": {
+    "desktop": {
+      "firstObservation_cold": {
+        "fcpMs": 4156,
+        "lcpMs": 4156,
+        "cls": 0.0029584958899021635,
+        "requestCount": 66,
+        "transferredBytes": 17376496,
+        "note": "One cold observation only; not a robust cold median"
+      },
+      "warmMedianOf4": {
+        "fcpMs": 293,
+        "lcpMs": 293,
+        "cls": 0.000004992778245971279,
+        "domContentLoadedMs": null,
+        "loadEventMs": null,
+        "requestCount": 79,
+        "transferredBytes": 2957762.25
+      }
+    },
+    "mobile": {
+      "firstObservation_cold": {
+        "fcpMs": 648,
+        "lcpMs": 656,
+        "cls": 0,
+        "requestCount": 13,
+        "transferredBytes": 1549397,
+        "note": "One cold observation only; not a robust cold median"
+      },
+      "warmMedianOf4": {
+        "fcpMs": 234,
+        "lcpMs": 234,
+        "cls": 0,
+        "domContentLoadedMs": null,
+        "loadEventMs": null,
+        "requestCount": 23,
+        "transferredBytes": 6600
+      }
+    }
+  },
+  "animation": {
+    "desktop": {
+      "heroSteadyState": {
+        "before": {
+          "validRuns": 5,
+          "frameSampleCount": 4500,
+          "medianMs": 16.69999999999891,
+          "meanMs": 16.66599999999832,
+          "p95Ms": 16.799999999999272,
+          "p99Ms": 16.80000000000109,
+          "maxMs": 16.80000000000291,
+          "estimatedRafCallbackHz": 60.002400096009886,
+          "pctOver17": 0,
+          "pctOver33_3": 0,
+          "pctOver50": 0,
+          "scenarioLongTaskCount": 0,
+          "scenarioLongTaskOverlapMs": 0
+        },
+        "after": {
+          "validRuns": 5,
+          "frameSampleCount": 4500,
+          "medianMs": 16.69999999999891,
+          "meanMs": 16.66599999999832,
+          "p95Ms": 16.799999999999272,
+          "p99Ms": 16.80000000000109,
+          "maxMs": 16.80000000000291,
+          "estimatedRafCallbackHz": 60.002400096009886,
+          "pctOver17": 0,
+          "pctOver33_3": 0,
+          "pctOver50": 0,
+          "scenarioLongTaskCount": 0,
+          "scenarioLongTaskOverlapMs": 0
+        },
+        "delta": "NO PRODUCTION CHANGES"
+      },
+      "techStack": {
+        "before": {
+          "validRuns": 5,
+          "frameSampleCount": 3688,
+          "medianMs": 16.69999999999709,
+          "meanMs": 20.35797180043318,
+          "p95Ms": 50,
+          "p99Ms": 66.70000000000073,
+          "maxMs": 100,
+          "estimatedRafCallbackHz": 49.120806817245025,
+          "pctOver17": 12.25596529284165,
+          "pctOver33_3": 10.113882863340564,
+          "pctOver50": 3.3351409978308024,
+          "scenarioLongTaskCount": 240,
+          "scenarioLongTaskOverlapMs": 16328
+        },
+        "after": {
+          "validRuns": 5,
+          "frameSampleCount": 3688,
+          "medianMs": 16.69999999999709,
+          "meanMs": 20.35797180043318,
+          "p95Ms": 50,
+          "p99Ms": 66.70000000000073,
+          "maxMs": 100,
+          "estimatedRafCallbackHz": 49.120806817245025,
+          "pctOver17": 12.25596529284165,
+          "pctOver33_3": 10.113882863340564,
+          "pctOver50": 3.3351409978308024,
+          "scenarioLongTaskCount": 240,
+          "scenarioLongTaskOverlapMs": 16328
+        },
+        "delta": "NO PRODUCTION CHANGES"
+      },
+      "contact": {
+        "before": {
+          "validRuns": 5,
+          "frameSampleCount": 1432,
+          "medianMs": 50,
+          "meanMs": 52.46501396648065,
+          "p95Ms": 66.70000000000437,
+          "p99Ms": 83.39999999999418,
+          "maxMs": 233.29999999999563,
+          "estimatedRafCallbackHz": 19.060320857607884,
+          "pctOver17": 100,
+          "pctOver33_3": 97.06703910614524,
+          "pctOver50": 30.58659217877095,
+          "scenarioLongTaskCount": 653,
+          "scenarioLongTaskOverlapMs": 37672
+        },
+        "after": {
+          "validRuns": 5,
+          "frameSampleCount": 1432,
+          "medianMs": 50,
+          "meanMs": 52.46501396648065,
+          "p95Ms": 66.70000000000437,
+          "p99Ms": 83.39999999999418,
+          "maxMs": 233.29999999999563,
+          "estimatedRafCallbackHz": 19.060320857607884,
+          "pctOver17": 100,
+          "pctOver33_3": 97.06703910614524,
+          "pctOver50": 30.58659217877095,
+          "scenarioLongTaskCount": 653,
+          "scenarioLongTaskOverlapMs": 37672
+        },
+        "delta": "NO PRODUCTION CHANGES"
+      },
+      "fullPageScroll": {
+        "before": {
+          "validRuns": 5,
+          "frameSampleCount": 1775,
+          "medianMs": 33.400000000001455,
+          "meanMs": 42.32692957746493,
+          "p95Ms": 66.59999999999854,
+          "p99Ms": 66.70000000000437,
+          "maxMs": 150.09999999999854,
+          "estimatedRafCallbackHz": 23.625621087630346,
+          "pctOver17": 99.6056338028169,
+          "pctOver33_3": 87.43661971830986,
+          "pctOver50": 13.971830985915492,
+          "scenarioLongTaskCount": 317,
+          "scenarioLongTaskOverlapMs": 18113
+        },
+        "after": {
+          "validRuns": 5,
+          "frameSampleCount": 1775,
+          "medianMs": 33.400000000001455,
+          "meanMs": 42.32692957746493,
+          "p95Ms": 66.59999999999854,
+          "p99Ms": 66.70000000000437,
+          "maxMs": 150.09999999999854,
+          "estimatedRafCallbackHz": 23.625621087630346,
+          "pctOver17": 99.6056338028169,
+          "pctOver33_3": 87.43661971830986,
+          "pctOver50": 13.971830985915492,
+          "scenarioLongTaskCount": 317,
+          "scenarioLongTaskOverlapMs": 18113
+        },
+        "delta": "NO PRODUCTION CHANGES"
+      }
+    },
+    "mobile": {
+      "heroSteadyState": {
+        "before": {
+          "validRuns": 5,
+          "frameSampleCount": 4500,
+          "medianMs": 16.69999999999891,
+          "meanMs": 16.66599999999823,
+          "p95Ms": 16.700000000000728,
+          "p99Ms": 16.800000000000182,
+          "maxMs": 16.80000000000291,
+          "estimatedRafCallbackHz": 60.002400096010206,
+          "pctOver17": 0,
+          "pctOver33_3": 0,
+          "pctOver50": 0,
+          "scenarioLongTaskCount": 0,
+          "scenarioLongTaskOverlapMs": 0
+        },
+        "after": {
+          "validRuns": 5,
+          "frameSampleCount": 4500,
+          "medianMs": 16.69999999999891,
+          "meanMs": 16.66599999999823,
+          "p95Ms": 16.700000000000728,
+          "p99Ms": 16.800000000000182,
+          "maxMs": 16.80000000000291,
+          "estimatedRafCallbackHz": 60.002400096010206,
+          "pctOver17": 0,
+          "pctOver33_3": 0,
+          "pctOver50": 0,
+          "scenarioLongTaskCount": 0,
+          "scenarioLongTaskOverlapMs": 0
+        },
+        "delta": "NO PRODUCTION CHANGES"
+      },
+      "techStack": {
+        "before": {
+          "validRuns": 5,
+          "frameSampleCount": 4279,
+          "medianMs": 16.69999999999709,
+          "meanMs": 17.54624912362577,
+          "p95Ms": 33.20000000000073,
+          "p99Ms": 33.400000000001455,
+          "maxMs": 50,
+          "estimatedRafCallbackHz": 56.99223765457168,
+          "pctOver17": 5.234867959803692,
+          "pctOver33_3": 2.7342837111474645,
+          "pctOver50": 0,
+          "scenarioLongTaskCount": 7,
+          "scenarioLongTaskOverlapMs": 2147
+        },
+        "after": {
+          "validRuns": 5,
+          "frameSampleCount": 4279,
+          "medianMs": 16.69999999999709,
+          "meanMs": 17.54624912362577,
+          "p95Ms": 33.20000000000073,
+          "p99Ms": 33.400000000001455,
+          "maxMs": 50,
+          "estimatedRafCallbackHz": 56.99223765457168,
+          "pctOver17": 5.234867959803692,
+          "pctOver33_3": 2.7342837111474645,
+          "pctOver50": 0,
+          "scenarioLongTaskCount": 7,
+          "scenarioLongTaskOverlapMs": 2147
+        },
+        "delta": "NO PRODUCTION CHANGES"
+      },
+      "contact": {
+        "before": {
+          "validRuns": 5,
+          "frameSampleCount": 2771,
+          "medianMs": 16.799999999995634,
+          "meanMs": 27.11302778780241,
+          "p95Ms": 50,
+          "p99Ms": 66.60000000000582,
+          "maxMs": 83.30000000000291,
+          "estimatedRafCallbackHz": 36.882638406392935,
+          "pctOver17": 47.527968242511726,
+          "pctOver33_3": 37.6037531577048,
+          "pctOver50": 3.5005413208228076,
+          "scenarioLongTaskCount": 160,
+          "scenarioLongTaskOverlapMs": 9275
+        },
+        "after": {
+          "validRuns": 5,
+          "frameSampleCount": 2771,
+          "medianMs": 16.799999999995634,
+          "meanMs": 27.11302778780241,
+          "p95Ms": 50,
+          "p99Ms": 66.60000000000582,
+          "maxMs": 83.30000000000291,
+          "estimatedRafCallbackHz": 36.882638406392935,
+          "pctOver17": 47.527968242511726,
+          "pctOver33_3": 37.6037531577048,
+          "pctOver50": 3.5005413208228076,
+          "scenarioLongTaskCount": 160,
+          "scenarioLongTaskOverlapMs": 9275
+        },
+        "delta": "NO PRODUCTION CHANGES"
+      },
+      "fullPageScroll": {
+        "before": {
+          "validRuns": 5,
+          "frameSampleCount": 2844,
+          "medianMs": 16.700000000004366,
+          "meanMs": 26.422925457102792,
+          "p95Ms": 50,
+          "p99Ms": 50.10000000000582,
+          "maxMs": 66.80000000000291,
+          "estimatedRafCallbackHz": 37.845922913550375,
+          "pctOver17": 44.83122362869198,
+          "pctOver33_3": 35.44303797468354,
+          "pctOver50": 2.8129395218002813,
+          "scenarioLongTaskCount": 122,
+          "scenarioLongTaskOverlapMs": 6514
+        },
+        "after": {
+          "validRuns": 5,
+          "frameSampleCount": 2844,
+          "medianMs": 16.700000000004366,
+          "meanMs": 26.422925457102792,
+          "p95Ms": 50,
+          "p99Ms": 50.10000000000582,
+          "maxMs": 66.80000000000291,
+          "estimatedRafCallbackHz": 37.845922913550375,
+          "pctOver17": 44.83122362869198,
+          "pctOver33_3": 35.44303797468354,
+          "pctOver50": 2.8129395218002813,
+          "scenarioLongTaskCount": 122,
+          "scenarioLongTaskOverlapMs": 6514
+        },
+        "delta": "NO PRODUCTION CHANGES"
+      }
+    }
+  },
+  "bundle": {
+    "fileCount": {
+      "before": 7,
+      "after": 7,
+      "delta": 0
+    },
+    "totalJsRawBytes": {
+      "before": 1455730,
+      "after": 1455730,
+      "delta": 0
+    },
+    "totalJsGzipBytes": {
+      "before": 414874,
+      "after": 414874,
+      "delta": 0
+    },
+    "sameSha256ForAllEmittedFiles": true
+  }
+}

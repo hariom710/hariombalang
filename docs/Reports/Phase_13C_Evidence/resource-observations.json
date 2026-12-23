@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-23T14:24:47.838Z",
+  "note": "Short-duration observations only; not a memory-leak determination. Comprehensive lifecycle and disposal analysis assigned to Phase 13D.",
+  "webglContextCounts": {
+    "desktop": 16,
+    "mobile": 15
+  },
+  "glResourceCreationDuringSteadyState5s": {
+    "desktop": {
+      "textures": 0,
+      "buffers": 0,
+      "programs": 0,
+      "shaders": 0
+    },
+    "mobile": {
+      "textures": 0,
+      "buffers": 0,
+      "programs": 0,
+      "shaders": 0
+    }
+  },
+  "drawCallsPerFrame": {
+    "hero": 1,
+    "techStack": 28,
+    "contact": 29
+  },
+  "jsHeapDeltaBytesObserved": {
+    "desktop": {
+      "hero10s": {
+        "TaskDuration": 2.586,
+        "ScriptDuration": 0.42,
+        "LayoutDuration": 0.125,
+        "RecalcStyleDuration": 0.92,
+        "JSHeapUsedSize": -6250400,
+        "Nodes": -5
+      },
+      "heroRaf10s": 1200,
+      "tech10s": {
+        "TaskDuration": 9.23,
+        "ScriptDuration": 0.803,
+        "LayoutDuration": 0.082,
+        "RecalcStyleDuration": 0.725,
+        "JSHeapUsedSize": 1300388,
+        "Nodes": -278
+      },
+      "techRaf10s": 1074,
+      "contact10s": {
+        "TaskDuration": 10.049,
+        "ScriptDuration": 0.334,
+        "LayoutDuration": 0.044,
+        "RecalcStyleDuration": 0.33,
+        "JSHeapUsedSize": -638828,
+        "Nodes": 1
+      },
+      "contactRaf10s": 438
+    },
+    "mobile": {
+      "hero10s": {
+        "TaskDuration": 1.967,
+        "ScriptDuration": 0.319,
+        "LayoutDuration": 0.091,
+        "RecalcStyleDuration": 0.743,
+        "JSHeapUsedSize": -24128,
+        "Nodes": 0
+      },
+      "heroRaf10s": 1200,
+      "tech10s": {
+        "TaskDuration": 8.746,
+        "ScriptDuration": 0.797,
+        "LayoutDuration": 0.099,
+        "RecalcStyleDuration": 0.786,
+        "JSHeapUsedSize": -4494808,
+        "Nodes": -282
+      },
+      "techRaf10s": 1198,
+      "contact10s": {
+        "TaskDuration": 9.939,
+        "ScriptDuration": 0.596,
+        "LayoutDuration": 0.077,
+        "RecalcStyleDuration": 0.643,
+        "JSHeapUsedSize": 601100,
+        "Nodes": 0
+      },
+      "contactRaf10s": 946
+    },
+    "note": "CDP JSHeapUsedSize deltas over 10s windows include GC activity; no leak conclusion drawn"
+  },
+  "phase13DHandoff": [
+    "Renderer and resource lifecycle across repeated mount/unmount",
+    "Geometry/material/texture ownership and disposal",
+    "Context recovery and listener cleanup under repeated WebGL loss",
+    "Long-duration memory growth and GC behavior",
+    "Shared-renderer proof-of-concept parity investigation (P13C-C04)"
+  ]
+}

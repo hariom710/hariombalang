@@ -102,5 +102,11 @@ Phase 13A (animation inventory, runtime baseline, bottleneck profiling) is CONDI
 2026-12-22: executed profiling utility and validated 5+5 measured runs at source commit `7fc9951`
 (`docs/Reports/Phase_13A_Evidence/baseline-measurements.json`, `baseline-validation.md`). All 31 families
 and 13 balls preserved; no production changes. Phase 13B (AN-P01 typewriter investigation, AN-P03
-Motion-scheduler investigation) is NOT STARTED pending explicit owner authorization; AN-P02 Three.js
-orchestration is assigned to Phase 13C. Supplementary verification items remain carried forward.
+Motion-scheduler investigation, contact form state isolation and corrected profiling methodology) is
+CONDITIONALLY COMPLETE (`docs/Reports/PHASE_13B_COMPLETION_REPORT.md`, commit `b3b799d`). Phase 13C
+(AN-P02 Three.js / WebGL / 3D rendering optimization) is CONDITIONALLY COMPLETE as of 2026-12-23:
+rendering inventory, R3F scheduler map, CDP/WebGL diagnostics and eight candidate dispositions
+recorded in `docs/Reports/PHASE_13C_COMPLETION_REPORT.md`; zero production rendering changes accepted
+because remaining cost is inherent software-rasterizer workload and shared-renderer alternatives carry
+unresolved parity risks. Phase 13D (renderer lifecycle/resources and isolated shared-renderer PoC)
+NOT STARTED. Supplementary verification items remain carried forward.
