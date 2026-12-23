@@ -4,24 +4,19 @@ import { EarthCanvas } from '../canvas'
 import Comet from '../canvas/Comet'
 import { SectionWrapper } from "../../hoc"
 import { slideIn } from "../../utils/motion"
-import useContactForm from "../../hooks/useContactForm"
+import ContactForm from "../ui/ContactForm"
+
+// Stable variant objects: slideIn() argument values never change.
+const slideInLeft = slideIn("left", "tween", 0.2, 1)
+const slideInRight = slideIn("right", "tween", 0.2, 1)
 
 const Contact = () => {
-  const {
-    formRef,
-    form,
-    loading,
-    notice,
-    handleChange,
-    handleSubmit,
-  } = useContactForm()
-
   return (
     <div className="flex flex-col gap-10">
 
       {/* Career Opportunities */}
       <motion.div
-        variants={slideIn("left", "tween", 0.2, 1)}
+        variants={slideInLeft}
         className="w-full"
       >
         <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px] font-semibold leading-tight tracking-tight`}>
@@ -35,7 +30,7 @@ const Contact = () => {
 
       <div className="xl:mt-4 xl:flex-row flex-col-reverse flex gap-10 overflow-hidden ">
       <motion.div
-        variants={slideIn("left", "tween", 0.2, 1)}
+        variants={slideInLeft}
         className="flex-[0.75] relative rounded-2xl p-[2px]"
       >
         {/* Google colors rotating gradient border */}
@@ -52,67 +47,11 @@ const Contact = () => {
           <h2 className={`${styles.sectionHeadText} md:text-[50px] sm:text-[45px] xs:text-[40px] text-[30px] font-semibold leading-tight tracking-tight`}>
             Contact.
           </h2>
-          <form
-            ref={formRef}
-            onSubmit={handleSubmit}
-            className="mt-12 flex flex-col gap-8  "
-          >
-            <label className="flex flex-col">
-              <span className="text-white font-medium mb-4"> Name
-              </span>
-              <input
-                type="text"
-                name="name"
-                value={form.name}
-                onChange={handleChange}
-                required
-                placeholder="What is your name?"
-                className="bg-tertiary  py-4 px-6 placeholder:text-secondary border-cyan-600 border-2 text-white rounded-lg outline-none font-medium"
-              />
-            </label>
-            <label className="flex flex-col">
-              <span className="text-white font-medium mb-4"> Email
-              </span>
-              <input
-                type="email"
-                name="email"
-                value={form.email}
-                onChange={handleChange}
-                required
-                placeholder="What is your email"
-                className="bg-tertiary font-medium py-4 px-6 placeholder:text-secondary border-cyan-600 border-2 text-white rounded-lg outline-none"
-              />
-            </label>
-            <label className="flex flex-col">
-              <span className="text-white font-medium mb-4"> Message</span>
-              <textarea
-                rows={5}
-                name="message"
-                value={form.message}
-                onChange={handleChange}
-                required
-                placeholder="write a message"
-                className="bg-tertiary font-medium py-4 px-6 placeholder:text-secondary border-cyan-600 border-2 text-white rounded-lg outline-none"
-              />
-            </label>
-            <button
-              type="submit"
-              disabled={loading}
-              aria-busy={loading}
-              className="bg-cyan-700 py-3 px-8 outline-none font-bold  text-white w-fit rounded-full shadow-primary  "
-            >
-              {loading ? 'sending...' : 'Send'}
-            </button>
-            {notice.text && (
-              <p role={notice.error ? 'alert' : 'status'} className="text-sm font-medium text-white">
-                {notice.text}
-              </p>
-            )}
-          </form>
+          <ContactForm />
         </div>
       </motion.div>
       <motion.div
-        variants={slideIn("right", "tween", 0.2, 1)}
+        variants={slideInRight}
         className="xl:flex-1 xl:h-[620px] md:h-[550px] h-[350px] min-w-0 max-w-full relative"
       >
         <EarthCanvas />

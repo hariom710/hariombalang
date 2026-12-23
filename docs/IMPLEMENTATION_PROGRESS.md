@@ -103,3 +103,18 @@ or dependency changes. Outstanding supplementary requirements (Chrome zoom, DPR/
 variants, intermediate geometry, GPU/memory, Lighthouse/TBT, physical-device, controlled
 OD-21 comparison, comet visual acceptance) remain assigned to later phases. Phase 13B is
 NOT STARTED and requires explicit owner authorization.
+
+## Phase 13B addendum (2026-12-22)
+
+Phase 13B (evidence-based CSS/React/Framer Motion/DOM optimization) executed under explicit owner
+authorization. Profiling methodology defects corrected: scenario-scoped Long Tasks overlap accounting,
+17 ms threshold and mean statistics, recursive bundle inventory including the dynamic EmailJS chunk,
+dirty-tree/source fingerprints and refresh calibration (11 unit tests PASS). Corrected pre-optimization
+baseline and final candidate measurements collected under identical conditions (5 desktop + 5 mobile
+runs, 50 scenarios each, 26,002 and 25,789 valid frame samples, 0 errors). One production change
+accepted: isolated Contact form state in `ContactForm.jsx` so typing no longer re-renders Earth/Comet;
+Contact `slideIn` variants hoisted with unchanged values. AN-P01 required no change (typewriter already
+isolated); CSS conic-gradient border rejected for visual parity; WebGL/Three.js continuous frameloop
+deferred to Phase 13C. Bundle delta: +12 B raw / +33 B gzip on one entry chunk; other six files
+byte-identical. Idle before/after differences inconclusive due to measurement variability; no
+demonstrated regression. Full details: `docs/Reports/PHASE_13B_COMPLETION_REPORT.md`. Phase 13C NOT STARTED.

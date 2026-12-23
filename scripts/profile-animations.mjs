@@ -17,6 +17,12 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import zlib from 'node:zlib';
 import { execFileSync } from 'node:child_process';
+import {
+  summarizeLongTasks,
+  unsupportedLongTasks,
+  summarizeFrameIntervals,
+  estimateRefreshInterval,
+} from './lib/perf-math.mjs';
 
 const { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync } = fs;
 const { dirname, resolve, join } = path;
@@ -67,22 +73,69 @@ function getCommit() {
 
 function collectBundleInventory() {
   const inv = {};
-  const assetsDir = resolve('dist/assets');
-  if (!existsSync(assetsDir)) return inv;
-  const prefixes = ['index-', 'vendor-', 'motion-', 'three-', 'rolldown-'];
-  for (const name of readdirSync(assetsDir)) {
-    if (!prefixes.some((p) => name.startsWith(p))) continue;
-    if (!/\.(js|css)$/.test(name)) continue;
-    const full = join(assetsDir, name);
-    const raw = readFileSync(full);
-    inv[name] = {
-      rawBytes: raw.length,
-      gzipBytes: gzipSync(raw, { level: 9 }).length,
-      sha256: createHash('sha256').update(raw).digest('hex'),
-      filename: name,
-    };
-  }
+  const distDir = resolve('dist');
+  if (!existsSync(distDir)) return inv;
+  const htmlPath = join(distDir, 'index.html');
+  const html = existsSync(htmlPath) ? readFileSync(htmlPath, 'utf8') : '';
+
+  // Entry scripts/styles and modulepreloaded resources referenced by the HTML.
+  const normalize = (s) => s.replace(/^\.?\//, '');
+  const referenced = new Set(
+    [...html.matchAll(/(?:src|href)="\/?([^"\s]+\.(?:js|css))"/g)].map((m) => normalize(m[1]))
+  );
+  const modulePreloaded = new Set(
+    [...html.matchAll(/rel="modulepreload"[^>]*href="\/?([^"\s]+)"/g)].map((m) => normalize(m[1]))
+  );
+
+  const walk = (dir) => {
+    for (const entry of readdirSync(dir, { withFileTypes: true })) {
+      const full = join(dir, entry.name);
+      if (entry.isDirectory()) {
+        walk(full);
+        continue;
+      }
+      if (!/\.(js|css)$/.test(entry.name)) continue;
+      const raw = readFileSync(full);
+      const rel = full.slice(distDir.length + 1).replace(/\\/g, '/');
+      const text = raw.toString('utf8');
+      const dynamic = [...text.matchAll(/import\(\s*["']\.\/([^"']+)["']\s*\)/g)].map((m) => m[1]);
+      const staticImports = [...text.matchAll(/(?:from|import)\s*["']\.\/([^"']+)["']/g)].map((m) => m[1]);
+      inv[rel] = {
+        rawBytes: raw.length,
+        gzipBytes: gzipSync(raw, { level: 9 }).length,
+        sha256: createHash('sha256').update(raw).digest('hex'),
+        filename: entry.name,
+        entry: referenced.has(rel),
+        modulePreloaded: modulePreloaded.has(rel),
+        dynamicImports: dynamic,
+        staticImports: staticImports,
+      };
+    }
+  };
+  walk(distDir);
   return inv;
+}
+
+function collectIdentity() {
+  let status = 'unknown';
+  let sourceFingerprints = null;
+  try {
+    status = execFileSync('git', ['status', '--porcelain'], { encoding: 'utf8' }).trim();
+    if (status) {
+      sourceFingerprints = {};
+      const candidates = [
+        'src/components/sections/Contact.jsx',
+        'src/components/sections/Hero.jsx',
+        'src/index.css',
+        'scripts/profile-animations.mjs',
+      ];
+      for (const f of candidates) {
+        if (!existsSync(f)) continue;
+        sourceFingerprints[f] = createHash('sha256').update(readFileSync(f)).digest('hex');
+      }
+    }
+  } catch { /* git unavailable */ }
+  return { commit: getCommit(), dirtyTree: !!status, gitStatus: status, sourceFingerprints };
 }
 
 function identityFromDist() {
@@ -190,15 +243,23 @@ function readCanvases() {
   const canvases = Array.from(document.querySelectorAll('canvas'));
   let webgl2 = 0;
   let webgl1 = 0;
+  let renderer = null;
   for (const c of canvases) {
     try {
+      // For R3F canvases this returns the existing context; no new context is created.
       const gl2 = c.getContext('webgl2');
       const gl = gl2 || c.getContext('webgl');
       if (gl2) webgl2++;
       else if (gl) webgl1++;
+      if (!renderer && gl) {
+        try {
+          const ext = gl.getExtension('WEBGL_debug_renderer_info');
+          renderer = ext ? gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER);
+        } catch (e) { renderer = null; }
+      }
     } catch (e) { /* do not create new contexts */ }
   }
-  return { canvasCount: canvases.length, webgl2Contexts: webgl2, webgl1Contexts: webgl1 };
+  return { canvasCount: canvases.length, webgl2Contexts: webgl2, webgl1Contexts: webgl1, webglRenderer: renderer };
 }
 
 function sampleFrames(dur) {
@@ -218,29 +279,6 @@ function sampleFrames(dur) {
   });
 }
 
-function summarize(intervals) {
-  if (!intervals.length) {
-    return {
-      sampleCount: 0, medianMs: null, p95Ms: null, p99Ms: null, maxMs: null, minMs: null,
-      intervalsOver16_67: 0, intervalsOver33_3: 0, intervalsOver50: 0, approxCallbackHz: null,
-    };
-  }
-  const s = [...intervals].sort((a, b) => a - b);
-  const sum = s.reduce((a, b) => a + b, 0);
-  return {
-    sampleCount: s.length,
-    medianMs: s[Math.floor(s.length / 2)],
-    p95Ms: s[Math.min(s.length - 1, Math.floor(s.length * 0.95))],
-    p99Ms: s[Math.min(s.length - 1, Math.floor(s.length * 0.99))],
-    maxMs: s[s.length - 1],
-    minMs: s[0],
-    intervalsOver16_67: s.filter((x) => x > 16.67).length,
-    intervalsOver33_3: s.filter((x) => x > 33.3).length,
-    intervalsOver50: s.filter((x) => x > 50).length,
-    approxCallbackHz: sum > 0 ? (s.length / (sum / 1000)) : null,
-  };
-}
-
 // ── Main ──────────────────────────────────────────────────────────────────
 async function runProfiling() {
   const outputPath = resolve(output);
@@ -253,12 +291,27 @@ async function runProfiling() {
     schemaVersion: '1.0',
     timestamp: new Date().toISOString(),
     commit: getCommit(),
-    environment: { nodeVersion: process.version, chromeVersion: null },
+    identity: collectIdentity(),
+    environment: {
+      nodeVersion: process.version,
+      chromeVersion: null,
+      headless: true,
+      operatingSystem: process.platform,
+      webglRenderer: null,
+    },
     buildIdentity: identityFromDist(),
     bundleInventory: collectBundleInventory(),
     measurementConfiguration: {
       url, profile, runs, durationMs: duration, warmupDurationMs: warmupDuration,
       activeProfiles, sequential: true, devicePixelRatio: 1, motionPreference: 'no-preference',
+      browserEmulation: {
+        desktop: { viewport: [1366, 768], dpr: 1, isMobile: false, hasTouch: false },
+        mobile: { viewport: [390, 844], dpr: 1, isMobile: true, hasTouch: true },
+      },
+      cacheState: 'fresh browser context per profile; repeated navigations in one context',
+      cpuThrottling: 'none',
+      networkThrottling: 'none',
+      scrollProcedure: 'fixed viewport-height increments with one bounded rAF per step',
     },
     supportedMetrics: {},
     warmup: { runs: 1, durationMs: warmupDuration },
@@ -319,31 +372,69 @@ async function runProfiling() {
 
           const measure = async (label, setup) => {
             if (setup) await setup();
+
+            // Drain pending observer deliveries, clear cumulative records, and
+            // capture a browser-time start boundary in the same time origin as
+            // PerformanceObserver entries.
+            const startMs = await page.evaluate(async () => {
+              await new Promise((resolve) => setTimeout(resolve, 0));
+              window.__perf.longTasks.length = 0;
+              return performance.now();
+            });
+
+            // Short, separately identified refresh calibration.
+            const calibration = await page.evaluate(sampleFrames, 500);
+            const refreshMs = estimateRefreshInterval(calibration.intervals);
+
             const data = await page.evaluate(sampleFrames, duration);
+            const endMs = await page.evaluate(async () => {
+              const now = performance.now();
+              await new Promise((resolve) => setTimeout(resolve, 0));
+              return now;
+            });
             const obs = await page.evaluate(readObservers);
             const canvas = await page.evaluate(readCanvases);
-            const stats = summarize(data.intervals);
+            const stats = summarizeFrameIntervals(data.intervals);
+            stats.estimatedRefreshIntervalMs = refreshMs;
+            const lt = obs.supportedEntryTypes.includes('longtask')
+              ? summarizeLongTasks(obs.longTasks, startMs, endMs)
+              : unsupportedLongTasks(startMs, endMs);
+
+            // Validate scenario boundaries: overlap cannot exceed the window.
+            const toleranceMs = 1;
+            const boundaryValid = !lt.supported || lt.totalOverlapMs <= (endMs - startMs) + toleranceMs;
+            if (!boundaryValid) {
+              scenarioErrors.push({
+                profile: prof, run, scenario: label,
+                message: `long-task overlap ${lt.totalOverlapMs.toFixed(2)}ms exceeds window ${(endMs - startMs).toFixed(2)}ms`,
+              });
+            }
+
             const entry = {
               scenario: label, profile: prof, run,
               viewport: { ...viewport, dpr: 1 },
-              observationStartMs: data.elapsedMs ? data.elapsedMs - data.elapsedMs : 0,
-              observationEndMs: data.elapsedMs,
-              observationDurationMs: data.elapsedMs,
+              observationStartMs: startMs,
+              observationEndMs: endMs,
+              observationDurationMs: endMs - startMs,
               callbackCount: data.callbackCount,
               frameIntervals: data.intervals,
               statistics: stats,
-              longTaskCount: obs.longTaskCount,
-              longTaskDurationMs: obs.longTasks.reduce((s, t) => s + t.duration, 0),
+              longTasks: lt,
+              longTaskCount: lt.count,
+              longTaskOverlapMs: lt.totalOverlapMs,
+              boundaryValid,
+              refreshCalibrationSamples: calibration.intervals,
               canvasCount: canvas.canvasCount,
               webgl2Contexts: canvas.webgl2Contexts,
               webgl1Contexts: canvas.webgl1Contexts,
+              webglRenderer: canvas.webglRenderer,
               pageErrors: pageErrors.filter((e) => e.profile === prof).length,
               resourceRequests: resources.requestCount,
               transferredBytes: resources.transferredBytes,
               scrollY: await page.evaluate(() => Math.round(window.scrollY)),
             };
             results.scenarioResults[`${prof}_${label}_run${run}`] = entry;
-            console.log(`[${prof}] run ${run}/${runs}: ${label} median=${stats.medianMs?.toFixed(1)}ms samples=${stats.sampleCount} longTasks=${obs.longTaskCount}`);
+            console.log(`[${prof}] run ${run}/${runs}: ${label} median=${stats.medianMs?.toFixed(1)}ms samples=${stats.sampleCount} longTasks=${lt.count} overlap=${lt.totalOverlapMs?.toFixed(0)}ms`);
             return entry;
           };
 
@@ -425,10 +516,31 @@ async function runProfiling() {
     for (const [key, entry] of Object.entries(results.scenarioResults)) {
       if (Array.isArray(entry.frameIntervals)) allIntervals.push(...entry.frameIntervals);
     }
-    results.summaryStatistics = summarize(allIntervals);
+    results.summaryStatistics = summarizeFrameIntervals(allIntervals);
     results.summaryStatistics.totalFrameSamples = allIntervals.length;
     results.summaryStatistics.pageErrors = pageErrors;
     results.summaryStatistics.consoleErrors = consoleErrors;
+    const firstMeasured = Object.values(results.scenarioResults).find((e) => e.webglRenderer);
+    if (firstMeasured) results.environment.webglRenderer = firstMeasured.webglRenderer;
+
+    const bundles = Object.values(results.bundleInventory);
+    const js = bundles.filter((b) => b.filename.endsWith('.js'));
+    const css = bundles.filter((b) => b.filename.endsWith('.css'));
+    const initialJs = js.filter((b) => b.entry);
+    results.bundleSummary = {
+      fileCount: bundles.length,
+      jsFileCount: js.length,
+      cssFileCount: css.length,
+      totalJsRawBytes: js.reduce((s, b) => s + b.rawBytes, 0),
+      totalJsGzipBytes: js.reduce((s, b) => s + b.gzipBytes, 0),
+      totalCssRawBytes: css.reduce((s, b) => s + b.rawBytes, 0),
+      totalCssGzipBytes: css.reduce((s, b) => s + b.gzipBytes, 0),
+      initialJsRawBytes: initialJs.reduce((s, b) => s + b.rawBytes, 0),
+      initialJsGzipBytes: initialJs.reduce((s, b) => s + b.gzipBytes, 0),
+      entryFiles: bundles.filter((b) => b.entry).map((b) => b.filename),
+      modulePreloadedFiles: bundles.filter((b) => b.modulePreloaded).map((b) => b.filename),
+      gzipMethod: 'zlib.gzipSync level 9',
+    };
     results.errors = [...scenarioErrors];
   } catch (err) {
     results.errors.push({ fatal: String(err && err.stack ? err.stack : err) });
