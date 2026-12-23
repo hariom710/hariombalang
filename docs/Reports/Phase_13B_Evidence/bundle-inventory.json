@@ -1,0 +1,256 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-22T05:50:57.754Z",
+  "gzipMethod": "zlib.gzipSync level 9",
+  "note": "Recursive scan of dist JS/CSS. before = pre-optimization build; after = Phase 13B candidate build. Startup request classification comes from generated HTML references and modulepreload links.",
+  "before": {
+    "commit": "d02d03288cb718d9c3c8ca9e15bcf322a380311c",
+    "identity": {
+      "commit": "d02d03288cb718d9c3c8ca9e15bcf322a380311c",
+      "dirtyTree": true,
+      "gitStatus": "M scripts/profile-animations.mjs\n M src/components/sections/Contact.jsx\n?? ABOUT_TIME\n?? CONFIRMED\n?? DONE\n?? PHASE_13A-R2_FINAL.txt\n?? PHASE_13A-R2_SUMMARY.txt\n?? REPORTCARD\n?? docs/Reports/Phase_13B_Evidence/\n?? extract-baseline.cjs\n?? profiling-smoke.json\n?? scripts/compare-baselines.mjs\n?? scripts/lib/\n?? scripts/swap-contact-source.mjs\n?? src/components/ui/ContactForm.jsx\n?? tests/component/contact-render-isolation.test.jsx\n?? tests/unit/profiling-math.test.js\n?? tests/unit/validate-corrected-smoke.cjs\n?? update-classification.cjs\n?? validate-baseline.cjs\n?? verify-bundles.cjs\n?? verify-smoke.cjs",
+      "sourceFingerprints": {
+        "src/components/sections/Contact.jsx": "304a9b3becf8ccec04e2970c3454bbfb3456ae0ca4796c8a42216c14c0e13f55",
+        "src/components/sections/Hero.jsx": "c2cd366d421c3b780af33411737da0cfb593864dabfc9d098a22bc2e5699b0df",
+        "src/index.css": "2d56af02201d57569c07280b9a7950cfa110746b7cc43534332acfe837bffdfc",
+        "scripts/profile-animations.mjs": "74f2e9d48d5b89f8ce302160b73abadbdd1f4e5371a328e2e117e6aaaf8489a6"
+      }
+    },
+    "summary": {
+      "fileCount": 7,
+      "jsFileCount": 6,
+      "cssFileCount": 1,
+      "totalJsRawBytes": 1455718,
+      "totalJsGzipBytes": 414841,
+      "totalCssRawBytes": 36468,
+      "totalCssGzipBytes": 8357,
+      "initialJsRawBytes": 1454258,
+      "initialJsGzipBytes": 414082,
+      "entryFiles": [
+        "index-BQcB6JnD.js",
+        "index-BrnpPcYW.css",
+        "motion--4TosrR-.js",
+        "rolldown-runtime-Dd404Og2.js",
+        "three-Dr5Q3jIs.js",
+        "vendor-Ysn8LwUg.js"
+      ],
+      "modulePreloadedFiles": [
+        "motion--4TosrR-.js",
+        "rolldown-runtime-Dd404Og2.js",
+        "three-Dr5Q3jIs.js",
+        "vendor-Ysn8LwUg.js"
+      ],
+      "gzipMethod": "zlib.gzipSync level 9"
+    },
+    "files": {
+      "assets/es-DoHG4M1B.js": {
+        "rawBytes": 1460,
+        "gzipBytes": 759,
+        "sha256": "9ac3d86a7ccd5e7763d5f57971815478494fbe9744570058073e496027edd519",
+        "filename": "es-DoHG4M1B.js",
+        "entry": false,
+        "modulePreloaded": false,
+        "dynamicImports": [],
+        "staticImports": []
+      },
+      "assets/index-BQcB6JnD.js": {
+        "rawBytes": 101621,
+        "gzipBytes": 35075,
+        "sha256": "61a1b57979c17a5ef8459ba5a6154ba28166af64dfc05beb3774ae632d665cdf",
+        "filename": "index-BQcB6JnD.js",
+        "entry": true,
+        "modulePreloaded": false,
+        "dynamicImports": [],
+        "staticImports": [
+          "rolldown-runtime-Dd404Og2.js",
+          "vendor-Ysn8LwUg.js",
+          "motion--4TosrR-.js",
+          "three-Dr5Q3jIs.js"
+        ]
+      },
+      "assets/index-BrnpPcYW.css": {
+        "rawBytes": 36468,
+        "gzipBytes": 8357,
+        "sha256": "bb3e556e6d8064af01d1a958821625fcb6c12638642046e65063436fc38b5638",
+        "filename": "index-BrnpPcYW.css",
+        "entry": true,
+        "modulePreloaded": false,
+        "dynamicImports": [],
+        "staticImports": []
+      },
+      "assets/motion--4TosrR-.js": {
+        "rawBytes": 120512,
+        "gzipBytes": 38609,
+        "sha256": "2209fde0cf25f89e6c836bde7200760413c1578e6ca8324d4bff6bc6e74dc46d",
+        "filename": "motion--4TosrR-.js",
+        "entry": true,
+        "modulePreloaded": true,
+        "dynamicImports": [],
+        "staticImports": [
+          "rolldown-runtime-Dd404Og2.js",
+          "vendor-Ysn8LwUg.js"
+        ]
+      },
+      "assets/rolldown-runtime-Dd404Og2.js": {
+        "rawBytes": 1053,
+        "gzipBytes": 578,
+        "sha256": "461fa4e26ef2f4d9839f6e9e715f1b483d57d182639acc78c4fac29bd556869b",
+        "filename": "rolldown-runtime-Dd404Og2.js",
+        "entry": true,
+        "modulePreloaded": true,
+        "dynamicImports": [],
+        "staticImports": []
+      },
+      "assets/three-Dr5Q3jIs.js": {
+        "rawBytes": 976868,
+        "gzipBytes": 260268,
+        "sha256": "52b85f284a264cef5d67ecb178774468aefb854dded116cc150c256fb789bed5",
+        "filename": "three-Dr5Q3jIs.js",
+        "entry": true,
+        "modulePreloaded": true,
+        "dynamicImports": [],
+        "staticImports": [
+          "rolldown-runtime-Dd404Og2.js",
+          "vendor-Ysn8LwUg.js"
+        ]
+      },
+      "assets/vendor-Ysn8LwUg.js": {
+        "rawBytes": 254204,
+        "gzipBytes": 79552,
+        "sha256": "ad2b7236e79dcec13053884afa69cd29dde710b2aa1265b9e8a4d26c3c3a69f4",
+        "filename": "vendor-Ysn8LwUg.js",
+        "entry": true,
+        "modulePreloaded": true,
+        "dynamicImports": [],
+        "staticImports": [
+          "rolldown-runtime-Dd404Og2.js"
+        ]
+      }
+    }
+  },
+  "after": {
+    "commit": "d02d03288cb718d9c3c8ca9e15bcf322a380311c",
+    "identity": {
+      "commit": "d02d03288cb718d9c3c8ca9e15bcf322a380311c",
+      "dirtyTree": true,
+      "gitStatus": "M scripts/profile-animations.mjs\n M src/components/sections/Contact.jsx\n?? ABOUT_TIME\n?? CONFIRMED\n?? DONE\n?? PHASE_13A-R2_FINAL.txt\n?? PHASE_13A-R2_SUMMARY.txt\n?? REPORTCARD\n?? docs/Reports/Phase_13B_Evidence/\n?? extract-baseline.cjs\n?? profiling-smoke.json\n?? scripts/compare-baselines.mjs\n?? scripts/lib/\n?? scripts/swap-contact-source.mjs\n?? scripts/validate-profiler-output.mjs\n?? src/components/ui/ContactForm.jsx\n?? tests/component/contact-render-isolation.test.jsx\n?? tests/unit/profiling-math.test.js\n?? tests/unit/validate-corrected-smoke.cjs\n?? update-classification.cjs\n?? validate-baseline.cjs\n?? verify-bundles.cjs\n?? verify-smoke.cjs",
+      "sourceFingerprints": {
+        "src/components/sections/Contact.jsx": "f29f204d040a03c3f4a6619700d5598cd5f8bcc8d4cb589ff4b8b44f3d2c7c3e",
+        "src/components/sections/Hero.jsx": "c2cd366d421c3b780af33411737da0cfb593864dabfc9d098a22bc2e5699b0df",
+        "src/index.css": "2d56af02201d57569c07280b9a7950cfa110746b7cc43534332acfe837bffdfc",
+        "scripts/profile-animations.mjs": "74f2e9d48d5b89f8ce302160b73abadbdd1f4e5371a328e2e117e6aaaf8489a6"
+      }
+    },
+    "summary": {
+      "fileCount": 7,
+      "jsFileCount": 6,
+      "cssFileCount": 1,
+      "totalJsRawBytes": 1455730,
+      "totalJsGzipBytes": 414874,
+      "totalCssRawBytes": 36468,
+      "totalCssGzipBytes": 8357,
+      "initialJsRawBytes": 1454270,
+      "initialJsGzipBytes": 414115,
+      "entryFiles": [
+        "index-BrnpPcYW.css",
+        "index-fg7bQYtI.js",
+        "motion--4TosrR-.js",
+        "rolldown-runtime-Dd404Og2.js",
+        "three-Dr5Q3jIs.js",
+        "vendor-Ysn8LwUg.js"
+      ],
+      "modulePreloadedFiles": [
+        "motion--4TosrR-.js",
+        "rolldown-runtime-Dd404Og2.js",
+        "three-Dr5Q3jIs.js",
+        "vendor-Ysn8LwUg.js"
+      ],
+      "gzipMethod": "zlib.gzipSync level 9"
+    },
+    "files": {
+      "assets/es-DoHG4M1B.js": {
+        "rawBytes": 1460,
+        "gzipBytes": 759,
+        "sha256": "9ac3d86a7ccd5e7763d5f57971815478494fbe9744570058073e496027edd519",
+        "filename": "es-DoHG4M1B.js",
+        "entry": false,
+        "modulePreloaded": false,
+        "dynamicImports": [],
+        "staticImports": []
+      },
+      "assets/index-BrnpPcYW.css": {
+        "rawBytes": 36468,
+        "gzipBytes": 8357,
+        "sha256": "bb3e556e6d8064af01d1a958821625fcb6c12638642046e65063436fc38b5638",
+        "filename": "index-BrnpPcYW.css",
+        "entry": true,
+        "modulePreloaded": false,
+        "dynamicImports": [],
+        "staticImports": []
+      },
+      "assets/index-fg7bQYtI.js": {
+        "rawBytes": 101633,
+        "gzipBytes": 35108,
+        "sha256": "3c917a83137a520048b5b34e5ad4e5f003efc99c95bd8d30dc09947da93b1205",
+        "filename": "index-fg7bQYtI.js",
+        "entry": true,
+        "modulePreloaded": false,
+        "dynamicImports": [],
+        "staticImports": [
+          "rolldown-runtime-Dd404Og2.js",
+          "vendor-Ysn8LwUg.js",
+          "motion--4TosrR-.js",
+          "three-Dr5Q3jIs.js"
+        ]
+      },
+      "assets/motion--4TosrR-.js": {
+        "rawBytes": 120512,
+        "gzipBytes": 38609,
+        "sha256": "2209fde0cf25f89e6c836bde7200760413c1578e6ca8324d4bff6bc6e74dc46d",
+        "filename": "motion--4TosrR-.js",
+        "entry": true,
+        "modulePreloaded": true,
+        "dynamicImports": [],
+        "staticImports": [
+          "rolldown-runtime-Dd404Og2.js",
+          "vendor-Ysn8LwUg.js"
+        ]
+      },
+      "assets/rolldown-runtime-Dd404Og2.js": {
+        "rawBytes": 1053,
+        "gzipBytes": 578,
+        "sha256": "461fa4e26ef2f4d9839f6e9e715f1b483d57d182639acc78c4fac29bd556869b",
+        "filename": "rolldown-runtime-Dd404Og2.js",
+        "entry": true,
+        "modulePreloaded": true,
+        "dynamicImports": [],
+        "staticImports": []
+      },
+      "assets/three-Dr5Q3jIs.js": {
+        "rawBytes": 976868,
+        "gzipBytes": 260268,
+        "sha256": "52b85f284a264cef5d67ecb178774468aefb854dded116cc150c256fb789bed5",
+        "filename": "three-Dr5Q3jIs.js",
+        "entry": true,
+        "modulePreloaded": true,
+        "dynamicImports": [],
+        "staticImports": [
+          "rolldown-runtime-Dd404Og2.js",
+          "vendor-Ysn8LwUg.js"
+        ]
+      },
+      "assets/vendor-Ysn8LwUg.js": {
+        "rawBytes": 254204,
+        "gzipBytes": 79552,
+        "sha256": "ad2b7236e79dcec13053884afa69cd29dde710b2aa1265b9e8a4d26c3c3a69f4",
+        "filename": "vendor-Ysn8LwUg.js",
+        "entry": true,
+        "modulePreloaded": true,
+        "dynamicImports": [],
+        "staticImports": [
+          "rolldown-runtime-Dd404Og2.js"
+        ]
+      }
+    }
+  }
+}

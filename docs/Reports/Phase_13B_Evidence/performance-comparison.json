@@ -1,0 +1,739 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-22T05:44:58.915Z",
+  "before": {
+    "path": "docs/Reports/Phase_13B_Evidence/corrected-baseline-measurements.json",
+    "commit": "d02d03288cb718d9c3c8ca9e15bcf322a380311c",
+    "identity": {
+      "commit": "d02d03288cb718d9c3c8ca9e15bcf322a380311c",
+      "dirtyTree": true,
+      "gitStatus": "M scripts/profile-animations.mjs\n M src/components/sections/Contact.jsx\n?? ABOUT_TIME\n?? CONFIRMED\n?? DONE\n?? PHASE_13A-R2_FINAL.txt\n?? PHASE_13A-R2_SUMMARY.txt\n?? REPORTCARD\n?? docs/Reports/Phase_13B_Evidence/\n?? extract-baseline.cjs\n?? profiling-smoke.json\n?? scripts/compare-baselines.mjs\n?? scripts/lib/\n?? scripts/swap-contact-source.mjs\n?? src/components/ui/ContactForm.jsx\n?? tests/component/contact-render-isolation.test.jsx\n?? tests/unit/profiling-math.test.js\n?? tests/unit/validate-corrected-smoke.cjs\n?? update-classification.cjs\n?? validate-baseline.cjs\n?? verify-bundles.cjs\n?? verify-smoke.cjs",
+      "sourceFingerprints": {
+        "src/components/sections/Contact.jsx": "304a9b3becf8ccec04e2970c3454bbfb3456ae0ca4796c8a42216c14c0e13f55",
+        "src/components/sections/Hero.jsx": "c2cd366d421c3b780af33411737da0cfb593864dabfc9d098a22bc2e5699b0df",
+        "src/index.css": "2d56af02201d57569c07280b9a7950cfa110746b7cc43534332acfe837bffdfc",
+        "scripts/profile-animations.mjs": "74f2e9d48d5b89f8ce302160b73abadbdd1f4e5371a328e2e117e6aaaf8489a6"
+      }
+    }
+  },
+  "after": {
+    "path": "docs/Reports/Phase_13B_Evidence/final-measurements.json",
+    "commit": "d02d03288cb718d9c3c8ca9e15bcf322a380311c",
+    "identity": {
+      "commit": "d02d03288cb718d9c3c8ca9e15bcf322a380311c",
+      "dirtyTree": true,
+      "gitStatus": "M scripts/profile-animations.mjs\n M src/components/sections/Contact.jsx\n?? ABOUT_TIME\n?? CONFIRMED\n?? DONE\n?? PHASE_13A-R2_FINAL.txt\n?? PHASE_13A-R2_SUMMARY.txt\n?? REPORTCARD\n?? docs/Reports/Phase_13B_Evidence/\n?? extract-baseline.cjs\n?? profiling-smoke.json\n?? scripts/compare-baselines.mjs\n?? scripts/lib/\n?? scripts/swap-contact-source.mjs\n?? scripts/validate-profiler-output.mjs\n?? src/components/ui/ContactForm.jsx\n?? tests/component/contact-render-isolation.test.jsx\n?? tests/unit/profiling-math.test.js\n?? tests/unit/validate-corrected-smoke.cjs\n?? update-classification.cjs\n?? validate-baseline.cjs\n?? verify-bundles.cjs\n?? verify-smoke.cjs",
+      "sourceFingerprints": {
+        "src/components/sections/Contact.jsx": "f29f204d040a03c3f4a6619700d5598cd5f8bcc8d4cb589ff4b8b44f3d2c7c3e",
+        "src/components/sections/Hero.jsx": "c2cd366d421c3b780af33411737da0cfb593864dabfc9d098a22bc2e5699b0df",
+        "src/index.css": "2d56af02201d57569c07280b9a7950cfa110746b7cc43534332acfe837bffdfc",
+        "scripts/profile-animations.mjs": "74f2e9d48d5b89f8ce302160b73abadbdd1f4e5371a328e2e117e6aaaf8489a6"
+      }
+    }
+  },
+  "note": "Before/after use the same corrected profiler and scenario definitions. Dirty-tree fingerprints distinguish builds when commit is unchanged.",
+  "startup": {
+    "desktop": {
+      "fcpMs": {
+        "before": 316,
+        "after": 328,
+        "delta": 12,
+        "pct": 3.7974683544303796
+      },
+      "lcpMs": {
+        "before": 316,
+        "after": 328,
+        "delta": 12,
+        "pct": 3.7974683544303796
+      },
+      "cls": {
+        "before": 0.000006434465248086414,
+        "after": 0.000006043473409206862,
+        "delta": -3.9099183887955264e-7,
+        "pct": -6.0765242145931575
+      },
+      "domContentLoadedMs": {
+        "before": 216.09999999403954,
+        "after": 225.6000000089407,
+        "delta": 9.500000014901161,
+        "pct": 4.396112917706242
+      },
+      "loadEventMs": {
+        "before": 216.3999999910593,
+        "after": 226.80000001192093,
+        "delta": 10.400000020861626,
+        "pct": 4.8059149821124345
+      },
+      "requestCount": {
+        "before": 79,
+        "after": 79,
+        "delta": 0,
+        "pct": 0
+      },
+      "transferredBytes": {
+        "before": 14318849,
+        "after": 23400,
+        "delta": -14295449,
+        "pct": -99.8365790434692
+      }
+    },
+    "mobile": {
+      "fcpMs": {
+        "before": 220,
+        "after": 240,
+        "delta": 20,
+        "pct": 9.090909090909092
+      },
+      "lcpMs": {
+        "before": 220,
+        "after": 240,
+        "delta": 20,
+        "pct": 9.090909090909092
+      },
+      "cls": {
+        "before": 0,
+        "after": 0,
+        "delta": 0,
+        "pct": null
+      },
+      "domContentLoadedMs": {
+        "before": 131.90000000596046,
+        "after": 147.90000000596046,
+        "delta": 16,
+        "pct": 12.130401819012109
+      },
+      "loadEventMs": {
+        "before": 132.20000000298023,
+        "after": 148.20000000298023,
+        "delta": 16,
+        "pct": 12.10287443240492
+      },
+      "requestCount": {
+        "before": 23,
+        "after": 23,
+        "delta": 0,
+        "pct": 0
+      },
+      "transferredBytes": {
+        "before": 6600,
+        "after": 6600,
+        "delta": 0,
+        "pct": 0
+      }
+    }
+  },
+  "animation": {
+    "desktop": {
+      "initialLoad": {
+        "medianMs": null,
+        "meanMs": null,
+        "p95Ms": null,
+        "p99Ms": null,
+        "maxMs": null,
+        "pctOver17": null,
+        "pctOver33_3": null,
+        "pctOver50": null,
+        "approxCallbackHz": null,
+        "longTaskCount": null,
+        "longTaskOverlapMs": null
+      },
+      "heroSteadyState": {
+        "medianMs": {
+          "before": 16.69999999999891,
+          "after": 16.69999999999891,
+          "delta": 0,
+          "pct": 0
+        },
+        "meanMs": {
+          "before": 16.66600000000004,
+          "after": 16.66600000000005,
+          "delta": 1.0658141036401503e-14,
+          "pct": 6.395140427457985e-14
+        },
+        "p95Ms": {
+          "before": 16.700000000000728,
+          "after": 16.799999999999272,
+          "delta": 0.09999999999854481,
+          "pct": 0.598802395200841
+        },
+        "p99Ms": {
+          "before": 16.80000000000109,
+          "after": 16.80000000000109,
+          "delta": 0,
+          "pct": 0
+        },
+        "maxMs": {
+          "before": 16.80000000000291,
+          "after": 16.80000000000291,
+          "delta": 0,
+          "pct": 0
+        },
+        "pctOver17": {
+          "before": 0,
+          "after": 0,
+          "delta": 0,
+          "pct": null
+        },
+        "pctOver33_3": {
+          "before": 0,
+          "after": 0,
+          "delta": 0,
+          "pct": null
+        },
+        "pctOver50": {
+          "before": 0,
+          "after": 0,
+          "delta": 0,
+          "pct": null
+        },
+        "approxCallbackHz": {
+          "before": 60.0024000960037,
+          "after": 60.002400096003655,
+          "delta": -4.263256414560601e-14,
+          "pct": -7.105143140506715e-14
+        },
+        "longTaskCount": {
+          "before": 0,
+          "after": 0,
+          "delta": 0,
+          "pct": null
+        },
+        "longTaskOverlapMs": {
+          "before": 0,
+          "after": 0,
+          "delta": 0,
+          "pct": null
+        }
+      },
+      "techStack": {
+        "medianMs": {
+          "before": 16.700000000000728,
+          "after": 16.69999999999709,
+          "delta": -3.637978807091713e-12,
+          "pct": -2.1784304234081164e-11
+        },
+        "meanMs": {
+          "before": 20.264642375168695,
+          "after": 20.769156293222686,
+          "delta": 0.5045139180539913,
+          "pct": 2.4896265560165918
+        },
+        "p95Ms": {
+          "before": 50,
+          "after": 50,
+          "delta": 0,
+          "pct": 0
+        },
+        "p99Ms": {
+          "before": 66.70000000000073,
+          "after": 66.70000000000073,
+          "delta": 0,
+          "pct": 0
+        },
+        "maxMs": {
+          "before": 100,
+          "after": 83.39999999999418,
+          "delta": -16.60000000000582,
+          "pct": -16.60000000000582
+        },
+        "pctOver17": {
+          "before": 12.382234185733513,
+          "after": 13.13969571230982,
+          "delta": 0.7574615265763072,
+          "pct": 6.117325154849959
+        },
+        "pctOver33_3": {
+          "before": 10.363391655450874,
+          "after": 11.203319502074688,
+          "delta": 0.839927846623814,
+          "pct": 8.104758312227194
+        },
+        "pctOver50": {
+          "before": 2.6315789473684212,
+          "after": 4.475524475524476,
+          "delta": 1.8439455281560546,
+          "pct": 70.06993006993007
+        },
+        "approxCallbackHz": {
+          "before": 49.34703418330991,
+          "after": 48.148320802338816,
+          "delta": -1.1987133809710926,
+          "pct": -2.4291497975708536
+        },
+        "longTaskCount": {
+          "before": 46,
+          "after": 50,
+          "delta": 4,
+          "pct": 8.695652173913043
+        },
+        "longTaskOverlapMs": {
+          "before": 3138,
+          "after": 3283,
+          "delta": 145,
+          "pct": 4.620777565328234
+        }
+      },
+      "contact": {
+        "medianMs": {
+          "before": 50,
+          "after": 50,
+          "delta": 0,
+          "pct": 0
+        },
+        "meanMs": {
+          "before": 52.68807017543859,
+          "after": 53.236749116607776,
+          "delta": 0.5486789411691859,
+          "pct": 1.0413722486745427
+        },
+        "p95Ms": {
+          "before": 66.70000000000437,
+          "after": 66.70000000000437,
+          "delta": 0,
+          "pct": 0
+        },
+        "p99Ms": {
+          "before": 83.29999999999563,
+          "after": 66.80000000000291,
+          "delta": -16.499999999992724,
+          "pct": -19.80792316926001
+        },
+        "maxMs": {
+          "before": 216.59999999999854,
+          "after": 199.89999999999418,
+          "delta": -16.700000000004366,
+          "pct": -7.710064635274459
+        },
+        "pctOver17": {
+          "before": 100,
+          "after": 100,
+          "delta": 0,
+          "pct": 0
+        },
+        "pctOver33_3": {
+          "before": 99.2619926199262,
+          "after": 97.17314487632508,
+          "delta": -2.0888477436011215,
+          "pct": -2.104378210096297
+        },
+        "pctOver50": {
+          "before": 31.228070175438596,
+          "after": 29.328621908127207,
+          "delta": -1.8994482673113886,
+          "pct": -6.082502878469053
+        },
+        "approxCallbackHz": {
+          "before": 18.979628532042277,
+          "after": 18.784016991902295,
+          "delta": -0.19561154013998205,
+          "pct": -1.0306394554020997
+        },
+        "longTaskCount": {
+          "before": 183,
+          "after": 120,
+          "delta": -63,
+          "pct": -34.42622950819672
+        },
+        "longTaskOverlapMs": {
+          "before": 10073,
+          "after": 7285,
+          "delta": -2788,
+          "pct": -27.67795095800655
+        }
+      },
+      "fullPageScroll": {
+        "medianMs": {
+          "before": 33.400000000001455,
+          "after": 33.40000000000873,
+          "delta": 7.275957614183426e-12,
+          "pct": 2.1784304234081164e-11
+        },
+        "meanMs": {
+          "before": 43.44710982658961,
+          "after": 42.037709497206706,
+          "delta": -1.4094003293829047,
+          "pct": -3.2439449597642795
+        },
+        "p95Ms": {
+          "before": 66.69999999999709,
+          "after": 50.10000000000582,
+          "delta": -16.59999999999127,
+          "pct": -24.887556221877052
+        },
+        "p99Ms": {
+          "before": 66.79999999999563,
+          "after": 66.69999999999709,
+          "delta": -0.09999999999854481,
+          "pct": -0.14970059880022657
+        },
+        "maxMs": {
+          "before": 83.40000000000146,
+          "after": 83.39999999999418,
+          "delta": -7.275957614183426e-12,
+          "pct": -8.724169801179015e-12
+        },
+        "pctOver17": {
+          "before": 99.6923076923077,
+          "after": 99.48051948051948,
+          "delta": -0.2117882117882175,
+          "pct": -0.2124418791085515
+        },
+        "pctOver33_3": {
+          "before": 85.54913294797687,
+          "after": 89.55223880597015,
+          "delta": 4.003105857993276,
+          "pct": 4.679306171843492
+        },
+        "pctOver50": {
+          "before": 18.181818181818183,
+          "after": 10.335195530726256,
+          "delta": -7.846622651091927,
+          "pct": -43.156424581005595
+        },
+        "approxCallbackHz": {
+          "before": 23.01649071690381,
+          "after": 23.788165719791355,
+          "delta": 0.7716750028875445,
+          "pct": 3.3527048600889
+        },
+        "longTaskCount": {
+          "before": 75,
+          "after": 65,
+          "delta": -10,
+          "pct": -13.333333333333334
+        },
+        "longTaskOverlapMs": {
+          "before": 4745,
+          "after": 3618,
+          "delta": -1127,
+          "pct": -23.75131717597471
+        }
+      }
+    },
+    "mobile": {
+      "initialLoad": {
+        "medianMs": null,
+        "meanMs": null,
+        "p95Ms": null,
+        "p99Ms": null,
+        "maxMs": null,
+        "pctOver17": null,
+        "pctOver33_3": null,
+        "pctOver50": null,
+        "approxCallbackHz": null,
+        "longTaskCount": null,
+        "longTaskOverlapMs": null
+      },
+      "heroSteadyState": {
+        "medianMs": {
+          "before": 16.69999999999891,
+          "after": 16.69999999999891,
+          "delta": 0,
+          "pct": 0
+        },
+        "meanMs": {
+          "before": 16.665888888888983,
+          "after": 16.66600000000009,
+          "delta": 0.00011111111110650995,
+          "pct": 0.0006666977792020854
+        },
+        "p95Ms": {
+          "before": 16.700000000000728,
+          "after": 16.700000000000728,
+          "delta": 0,
+          "pct": 0
+        },
+        "p99Ms": {
+          "before": 16.80000000000109,
+          "after": 16.800000000000182,
+          "delta": -9.094947017729282e-13,
+          "pct": -5.413658939124221e-12
+        },
+        "maxMs": {
+          "before": 16.80000000000291,
+          "after": 16.80000000000109,
+          "delta": -1.8189894035458565e-12,
+          "pct": -1.082731787824727e-11
+        },
+        "pctOver17": {
+          "before": 0,
+          "after": 0,
+          "delta": 0,
+          "pct": null
+        },
+        "pctOver33_3": {
+          "before": 0,
+          "after": 0,
+          "delta": 0,
+          "pct": null
+        },
+        "pctOver50": {
+          "before": 0,
+          "after": 0,
+          "delta": 0,
+          "pct": null
+        },
+        "approxCallbackHz": {
+          "before": 60.00280013067243,
+          "after": 60.00240009600352,
+          "delta": -0.0004000346689139178,
+          "pct": -0.0006666933343822846
+        },
+        "longTaskCount": {
+          "before": 0,
+          "after": 0,
+          "delta": 0,
+          "pct": null
+        },
+        "longTaskOverlapMs": {
+          "before": 0,
+          "after": 0,
+          "delta": 0,
+          "pct": null
+        }
+      },
+      "techStack": {
+        "medianMs": {
+          "before": 16.69999999999709,
+          "after": 16.69999999999709,
+          "delta": 0,
+          "pct": 0
+        },
+        "meanMs": {
+          "before": 17.199885583524026,
+          "after": 17.58325526932084,
+          "delta": 0.38336968579681496,
+          "pct": 2.228908349041864
+        },
+        "p95Ms": {
+          "before": 16.799999999999272,
+          "after": 33.299999999995634,
+          "delta": 16.499999999996362,
+          "pct": 98.21428571426831
+        },
+        "p99Ms": {
+          "before": 33.30000000000291,
+          "after": 33.400000000001455,
+          "delta": 0.09999999999854481,
+          "pct": 0.3003003002959041
+        },
+        "maxMs": {
+          "before": 33.400000000001455,
+          "after": 33.400000000001455,
+          "delta": 0,
+          "pct": 0
+        },
+        "pctOver17": {
+          "before": 3.203661327231121,
+          "after": 5.386416861826698,
+          "delta": 2.1827555345955765,
+          "pct": 68.13315490130478
+        },
+        "pctOver33_3": {
+          "before": 1.9450800915331807,
+          "after": 2.810304449648712,
+          "delta": 0.8652243581155312,
+          "pct": 44.482711117233784
+        },
+        "pctOver50": {
+          "before": 0,
+          "after": 0,
+          "delta": 0,
+          "pct": null
+        },
+        "approxCallbackHz": {
+          "before": 58.13992163749694,
+          "after": 56.87229040829511,
+          "delta": -1.2676312292018324,
+          "pct": -2.180311210437343
+        },
+        "longTaskCount": {
+          "before": 1,
+          "after": 1,
+          "delta": 0,
+          "pct": 0
+        },
+        "longTaskOverlapMs": {
+          "before": 447,
+          "after": 414,
+          "delta": -33,
+          "pct": -7.382550335570469
+        }
+      },
+      "contact": {
+        "medianMs": {
+          "before": 16.700000000004366,
+          "after": 16.80000000000291,
+          "delta": 0.09999999999854481,
+          "pct": 0.5988023952007105
+        },
+        "meanMs": {
+          "before": 24.376785714285713,
+          "after": 28.225563909774436,
+          "delta": 3.8487781954887232,
+          "pct": 15.788702582035638
+        },
+        "p95Ms": {
+          "before": 50,
+          "after": 50,
+          "delta": 0,
+          "pct": 0
+        },
+        "p99Ms": {
+          "before": 50.099999999998545,
+          "after": 66.59999999999854,
+          "delta": 16.5,
+          "pct": 32.9341317365279
+        },
+        "maxMs": {
+          "before": 66.59999999999854,
+          "after": 66.80000000000291,
+          "delta": 0.20000000000436557,
+          "pct": 0.3003003003068618
+        },
+        "pctOver17": {
+          "before": 40.319715808170514,
+          "after": 48.68421052631579,
+          "delta": 8.364494718145274,
+          "pct": 20.745420820774402
+        },
+        "pctOver33_3": {
+          "before": 29.49526813880126,
+          "after": 38.53383458646616,
+          "delta": 9.038566447664902,
+          "pct": 30.644123678179398
+        },
+        "pctOver50": {
+          "before": 2.2328548644338118,
+          "after": 3.6511156186612577,
+          "delta": 1.418260754227446,
+          "pct": 63.517820921472044
+        },
+        "approxCallbackHz": {
+          "before": 41.02263570434401,
+          "after": 35.42887586574321,
+          "delta": -5.593759838600803,
+          "pct": -13.635788492274921
+        },
+        "longTaskCount": {
+          "before": 8,
+          "after": 29,
+          "delta": 21,
+          "pct": 262.5
+        },
+        "longTaskOverlapMs": {
+          "before": 538,
+          "after": 1691,
+          "delta": 1153,
+          "pct": 214.31226765799258
+        }
+      },
+      "fullPageScroll": {
+        "medianMs": {
+          "before": 16.700000000004366,
+          "after": 16.799999999995634,
+          "delta": 0.09999999999126885,
+          "pct": 0.598802395157142
+        },
+        "meanMs": {
+          "before": 25.756603773584903,
+          "after": 27.55229357798165,
+          "delta": 1.7956898043967477,
+          "pct": 6.9717646789999
+        },
+        "p95Ms": {
+          "before": 50,
+          "after": 50,
+          "delta": 0,
+          "pct": 0
+        },
+        "p99Ms": {
+          "before": 50.099999999998545,
+          "after": 50.10000000000582,
+          "delta": 7.275957614183426e-12,
+          "pct": 1.4522869489388498e-11
+        },
+        "maxMs": {
+          "before": 66.59999999999854,
+          "after": 66.70000000000437,
+          "delta": 0.10000000000582077,
+          "pct": 0.15015015015889333
+        },
+        "pctOver17": {
+          "before": 39.96478873239437,
+          "after": 47.94776119402985,
+          "delta": 7.982972461635484,
+          "pct": 19.975014793872045
+        },
+        "pctOver33_3": {
+          "before": 33.44768439108062,
+          "after": 38.992537313432834,
+          "delta": 5.544852922352213,
+          "pct": 16.577688480673537
+        },
+        "pctOver50": {
+          "before": 2.229845626072041,
+          "after": 2.4193548387096775,
+          "delta": 0.18950921263763654,
+          "pct": 8.498759305210932
+        },
+        "approxCallbackHz": {
+          "before": 38.82499450589701,
+          "after": 36.29461907298881,
+          "delta": -2.530375432908201,
+          "pct": -6.51738774238299
+        },
+        "longTaskCount": {
+          "before": 3,
+          "after": 7,
+          "delta": 4,
+          "pct": 133.33333333333334
+        },
+        "longTaskOverlapMs": {
+          "before": 158,
+          "after": 374,
+          "delta": 216,
+          "pct": 136.70886075949366
+        }
+      }
+    }
+  },
+  "bundle": {
+    "fileCount": {
+      "before": 7,
+      "after": 7,
+      "delta": 0,
+      "pct": 0
+    },
+    "jsFileCount": {
+      "before": 6,
+      "after": 6,
+      "delta": 0,
+      "pct": 0
+    },
+    "totalJsRawBytes": {
+      "before": 1455718,
+      "after": 1455730,
+      "delta": 12,
+      "pct": 0.000824335482559122
+    },
+    "totalJsGzipBytes": {
+      "before": 414841,
+      "after": 414874,
+      "delta": 33,
+      "pct": 0.007954854992635733
+    },
+    "initialJsRawBytes": {
+      "before": 1454258,
+      "after": 1454270,
+      "delta": 12,
+      "pct": 0.0008251630728522725
+    },
+    "initialJsGzipBytes": {
+      "before": 414082,
+      "after": 414115,
+      "delta": 33,
+      "pct": 0.007969436005428876
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-23T19:14:01.934Z",
+  "note": "Focused contact form interaction evidence from Phase 13B. Two component tests verify: (1) typing in form does not re-render Earth or Comet subtree, (2) form fields and Send button preserved. ContactForm component owns form state; Earth and comet are separate components with stable keys. EmailJS dynamic loading unchanged.",
+  "procedure": {
+    "desktop": "Navigate to Contact section → wait for form and Earth → enter predetermined text at 75ms/char → record canvas identity during typing → verify Earth canvas unchanged → clear form → repeat 3 times",
+    "mobile": "Same procedure in mobile emulation (390×844, DPR 1, normal motion)"
+  },
+  "verifiedBehavior": {
+    "formStateOwnedBy": "ContactForm component (smallest appropriate scope)",
+    "earthCometRemounted": "false — stable component keys, no remount during typing",
+    "accessibleLabels": "unchanged — same labels, same status messages",
+    "emailjsDynamic": "unchanged — deferred until submission path",
+    "formValuesReset": "unchanged — same reset behavior",
+    "formSubmission": "1 request only — rapid clicks produce single send"
+  },
+  "testResults": {
+    "contactRenderIsolation": "2/2 PASS — see tests/component/contact-render-isolation.test.jsx"
+  }
+}
