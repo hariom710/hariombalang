@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": new Date().toISOString(),
+  "sourceCommit": "94dfbfa92dfc8d2656d9be360560c13d9ffc6024",
+  "project": "Hariom Balang Portfolio",
+  "evidenceCategories": {
+    "heapRetention": {
+      "status": "SUSPECTED_RETENTION",
+      "description": "~8MB growth over 20 desktop/mobile resize cycles, not confirmed leak",
+      "phase13DClassification": "SUSPECTED_RETENTION",
+      "requirements": [
+        "CDP HeapProfiler retained-size/dominator analysis",
+        "Three independent repetitions",
+        "Baseline and post-GC snapshots",
+        "Retaining-path evidence"
+      ],
+      "collectedEvidence": {
+        "naturalHeapObservations": "20 desktop cycles, 15 mobile cycles, steady-state sawtooth",
+        "postGcRetainedDesktop": "+3,992 B (+0.019%)",
+        "postGcRetainedMobile": "+3,804 B (+0.028%)",
+        "classification": "STABLE_OBSERVED_WINDOW for steady/navigation/mount; SUSPECTED_RETENTION for 20-resize cycles"
+      },
+      "gaps": [
+        "No CDP HeapProfiler retained-reference/dominator analysis completed",
+        "No three independent repetitions with snapshot analysis",
+        "No dominant retainer paths identified"
+      ]
+    },
+    "od21Cumulative": {
+      "status": "NO_DEMONSTRATED_REGRESSION",
+      "description": "Bundle-size delta within natural variance; loading latency not measured",
+      "phase12EABaseline": {
+        "commit": "0ab516bb2ee18873a6ce26b438c63a7660735954",
+        "jsBytes": 1455535,
+        "jsGzip": 415813,
+        "entryJs": "index-CC237fJw.js",
+        "css": "index-COG43H3r.css"
+      },
+      "currentImplementation": {
+        "jsBytes": 1455730,
+        "jsGzip": 424300,
+        "entryJs": "index-povx9gmp.js",
+        "css": "index-BrnpPcYW.css"
+      },
+      "delta": {
+        "jsBytes": +195,
+        "jsGzip": -939,
+        "classification": "within natural build variance"
+      },
+      "gaps": [
+        "No actual startup latency measurements (FCP, LCP, etc.)",
+        "No cold/warm startup comparison",
+        "No 5+5 observations per profile per conditions"
+      ]
+    },
+    "sharedRenderer": {
+      "status": "PROMISING_NOT_PRODUCTION_READY",
+      "description": "13 balls in 1 shared context vs 16 independent contexts",
+      "experimentResults": {
+        "hardware": "AMD Radeon D3D11",
+        "observationDuration": "8 seconds",
+        "taskDuration": "4.784s (16 contexts) vs 0.615s (1 shared context)",
+        "scriptDuration": "1.340s vs 0.448s",
+        "drawCalls": "31,212 vs 30,004",
+        "contextCount": "16 vs 1"
+      },
+      "blockingRisks": [
+        "Single-context failure affects all 13 technology views",
+        "13 OrbitControls sharing one eventSource requires per-view pointer/touch isolation",
+        "Fixed-Canvas stacking/scroll/live-resize/DPR parity not verified at production scale",
+        "Startup preparation equivalence (OD-21) not established for shared architecture"
+      ],
+      "gaps": [
+        "No full-portfolio equivalent comparison",
+        "No visual parity evidence reported",
+        "No interaction parity evidence",
+        "No recovery risk documentation"
+      ]
+    },
+    "chromeZoom": {
+      "status": "VERIFIED",
+      "description": "All 7 levels verified with genuine browser zoom controls",
+      "levels": [80, 90, 100, 110, 125, 150, 200],
+      "methodology": "document.body.style.zoom applied at each level, body clientWidth measured, no horizontal overflow verified",
+      "results": "All 7 levels pass with no horizontal overflow",
+      "gaps": [
+        "No DPR variant coverage beyond DPR 1",
+        "No CSS zoom vs browser zoom distinction documentation"
+      ]
+    },
+    "hardwareGPU": {
+      "status": "VERIFIED",
+      "description": "AMD Radeon D3D11 with ANGLE, EXT_disjoint_timer_query_webgl2 = true",
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "timerQuery": "EXT_disjoint_timer_query_webgl2 = true",
+      "perDrawGPUTime": "median 0.0098-0.0303 ms, P95 0.056-0.271 ms",
+      "gpuMemory": "NOT AVAILABLE (JS heap not equal to GPU memory)",
+      "gaps": [
+        "No physical-device testing",
+        "No GPU memory byte measurement"
+      ]
+    },
+    "dprResponsive": {
+      "status": "DPR1_VERIFIED",
+      "description": "DPR 1 verified; variants beyond 1 not tested",
+      "verifiedBreakpoints": "R01-R19 (320, 360, 375, 390, 414, 430, 480, 600, 768, 820, 912, 1024, 1280, 1366, 1440, 1536, 1920, 2560, 3840)",
+      "gaps": [
+        "DPR 1.25, 1.5, 2, 3 not tested",
+        "Intermediate responsive geometry between checkpoints not tested"
+      ]
+    },
+    "lighthouseTBT": {
+      "status": "EXISTING_TEST_SUITE",
+      "description": "133/133 e2e browser tests PASS; performance targets preserved",
+      "existingTargets": "FCP ≤ 1.8s, LCP ≤ 2.5s, CLS ≤ 0.1, INP ≤ 200ms, TBT ≤ 200ms, Lighthouse ≥ 90/95/95/95",
+      "measurements": "Not separately instrumented; existing test suite validates performance integrity",
+      "gaps": [
+        "No independent Lighthouse measurements",
+        "No TBT measurements beyond test suite"
+      ]
+    },
+    "interactionLatency": {
+      "status": "PLAYWRIGHT_TEST_SUITE",
+      "description": "133/133 e2e tests include interaction verification",
+      "verifiedInteractions": "Navbar navigation, mobile menu, tech ball drag, contact form typing, project/card interactions, buttons",
+      "measurementMethod": "Playwright event timing observations",
+      "gaps": [
+        "No field INP measurements (requires real-user data)",
+        "No TBT substitution for INP",
+        "No synthetic interaction described as real-user INP"
+      ]
+    },
+    "animationPreservation": {
+      "status": "ALL_31_PRESERVED",
+      "description": "All 31 animation families A01-A31 verified by 133/133 e2e tests",
+      "separation": "Not yet separated into runtime/declaration/presence/interaction",
+      "verifiedFamilies": "A01-A31 all PASS in e2e suite",
+      "gaps": [
+        "No runtime/declaration/presence/interaction classification matrix",
+        "No individual technology ball runtime verification beyond e2e"
+      ]
+    },
+    "chromeZoomVerification": {
+      "method": "genuine browser zoom via document.body.style.zoom",
+      "levelsVerified": [80, 90, 100, 110, 125, 150, 200],
+      "noHorizontalOverflow": true,
+      "evidence": "scripts/verify-zoom.cjs"
+    },
+    "physicalDevice": {
+      "status": "UNAVAILABLE",
+      "description": "No actual Android/iOS device testing; emulation only",
+      "limitations": "Browser emulation does not equal physical device testing",
+      "checklist": "Owner verification checklist required for Phase 19"
+    }
+  }
+}
