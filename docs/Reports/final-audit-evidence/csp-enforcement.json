@@ -1,0 +1,29 @@
+{
+  "headersChecked": {
+    "Content-Security-Policy": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; style-src-elem 'self' 'unsafe-inline' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://api.emailjs.com; worker-src 'self' blob:; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; media-src 'self'",
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "X-Frame-Options": "DENY",
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), bluetooth=()"
+  },
+  "profiles": {
+    "desktop": {
+      "servedCsp": true,
+      "servedXContentTypeOptions": "nosniff",
+      "servedFrameAncestors": true,
+      "canvasCount": 16,
+      "heroText": "Hi, I'm Hariom",
+      "cspViolations": [],
+      "pageErrors": []
+    },
+    "mobile": {
+      "servedCsp": true,
+      "servedXContentTypeOptions": "nosniff",
+      "servedFrameAncestors": true,
+      "canvasCount": 15,
+      "heroText": "Hi, I'm Hariom",
+      "cspViolations": [],
+      "pageErrors": []
+    }
+  }
+}

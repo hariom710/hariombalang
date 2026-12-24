@@ -1,0 +1,298 @@
+{
+  "generatedAt": "2026-12-24T06:30:43.886Z",
+  "lighthouseVersion": "13.9.1",
+  "runs": [
+    {
+      "profile": "desktop",
+      "scores": {
+        "performance": 64,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "fcp": 807.9109000000001,
+      "lcp": 807.9109000000001,
+      "cls": 0.009834140058610696,
+      "tbt": 1393.677125,
+      "speedIndex": 2286.937074668869,
+      "mainThreadWork": 5010.694999999974,
+      "bootupTime": 3143.2919999999845,
+      "longTaskCount": 6,
+      "longTasks": [
+        {
+          "start": 2411,
+          "dur": 822,
+          "url": "motion--4TosrR-.js"
+        },
+        {
+          "start": 1894,
+          "dur": 356,
+          "url": "three-Dr5Q3jIs.js"
+        },
+        {
+          "start": 1615,
+          "dur": 268,
+          "url": "vendor-Ysn8LwUg.js"
+        },
+        {
+          "start": 1349,
+          "dur": 258,
+          "url": "vendor-Ysn8LwUg.js"
+        },
+        {
+          "start": 1209,
+          "dur": 110,
+          "url": "motion--4TosrR-.js"
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "scores": {
+        "performance": 68,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "fcp": 813.1639,
+      "lcp": 813.1639,
+      "cls": 0.009834140058610696,
+      "tbt": 924.9058,
+      "speedIndex": 1756.2311651428947,
+      "mainThreadWork": 4029.0580000000136,
+      "bootupTime": 2362.68699999997,
+      "longTaskCount": 6,
+      "longTasks": [
+        {
+          "start": 2240,
+          "dur": 500,
+          "url": "motion--4TosrR-.js"
+        },
+        {
+          "start": 1804,
+          "dur": 331,
+          "url": "three-Dr5Q3jIs.js"
+        },
+        {
+          "start": 1555,
+          "dur": 241,
+          "url": "vendor-Ysn8LwUg.js"
+        },
+        {
+          "start": 1334,
+          "dur": 212,
+          "url": "vendor-Ysn8LwUg.js"
+        },
+        {
+          "start": 1217,
+          "dur": 91,
+          "url": "motion--4TosrR-.js"
+        }
+      ]
+    },
+    {
+      "profile": "desktop",
+      "scores": {
+        "performance": 67,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "fcp": 789.4471000000001,
+      "lcp": 789.4471000000001,
+      "cls": 0.009834140058610696,
+      "tbt": 1048.7617999999998,
+      "speedIndex": 1806.2410312437546,
+      "mainThreadWork": 4151.889000000005,
+      "bootupTime": 2515.3919999999707,
+      "longTaskCount": 5,
+      "longTasks": [
+        {
+          "start": 2241,
+          "dur": 565,
+          "url": "motion--4TosrR-.js"
+        },
+        {
+          "start": 1804,
+          "dur": 352,
+          "url": "three-Dr5Q3jIs.js"
+        },
+        {
+          "start": 1522,
+          "dur": 269,
+          "url": "vendor-Ysn8LwUg.js"
+        },
+        {
+          "start": 1304,
+          "dur": 210,
+          "url": "vendor-Ysn8LwUg.js"
+        },
+        {
+          "start": 1190,
+          "dur": 87,
+          "url": "motion--4TosrR-.js"
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "scores": {
+        "performance": 38,
+        "accessibility": 95,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "fcp": 5225.458,
+      "lcp": 5225.458,
+      "cls": 0.009219331567182215,
+      "tbt": 1665.5550000000048,
+      "speedIndex": 7228,
+      "mainThreadWork": 13229.65499999998,
+      "bootupTime": 3950.6249999999673,
+      "longTaskCount": 20,
+      "longTasks": [
+        {
+          "start": 5803,
+          "dur": 1046,
+          "url": "vendor-Ysn8LwUg.js"
+        },
+        {
+          "start": 4243,
+          "dur": 835,
+          "url": "motion--4TosrR-.js"
+        },
+        {
+          "start": 3771,
+          "dur": 471,
+          "url": "vendor-Ysn8LwUg.js"
+        },
+        {
+          "start": 5395,
+          "dur": 203,
+          "url": "vendor-Ysn8LwUg.js"
+        },
+        {
+          "start": 7147,
+          "dur": 188,
+          "url": "vendor-Ysn8LwUg.js"
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "scores": {
+        "performance": 40,
+        "accessibility": 95,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "fcp": 5381.851,
+      "lcp": 5381.851,
+      "cls": 0.004959973632581101,
+      "tbt": 1189.0689999999995,
+      "speedIndex": 7347,
+      "mainThreadWork": 18721.075999999997,
+      "bootupTime": 4560.786999999954,
+      "longTaskCount": 18,
+      "longTasks": [
+        {
+          "start": 4339,
+          "dur": 889,
+          "url": "motion--4TosrR-.js"
+        },
+        {
+          "start": 5856,
+          "dur": 872,
+          "url": "vendor-Ysn8LwUg.js"
+        },
+        {
+          "start": 3822,
+          "dur": 515,
+          "url": "vendor-Ysn8LwUg.js"
+        },
+        {
+          "start": 5364,
+          "dur": 297,
+          "url": "motion--4TosrR-.js"
+        },
+        {
+          "start": 3605,
+          "dur": 112,
+          "url": "Unattributable"
+        }
+      ]
+    },
+    {
+      "profile": "mobile",
+      "scores": {
+        "performance": 39,
+        "accessibility": 95,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "fcp": 7179.345,
+      "lcp": 7179.345,
+      "cls": 0.0002483968045415167,
+      "tbt": 821.9720000000016,
+      "speedIndex": 8432,
+      "mainThreadWork": 9306.559999999938,
+      "bootupTime": 2642.3429999999585,
+      "longTaskCount": 11,
+      "longTasks": [
+        {
+          "start": 5725,
+          "dur": 1293,
+          "url": "motion--4TosrR-.js"
+        },
+        {
+          "start": 5056,
+          "dur": 666,
+          "url": "vendor-Ysn8LwUg.js"
+        },
+        {
+          "start": 7581,
+          "dur": 585,
+          "url": "vendor-Ysn8LwUg.js"
+        },
+        {
+          "start": 4897,
+          "dur": 144,
+          "url": "vendor-Ysn8LwUg.js"
+        },
+        {
+          "start": 7382,
+          "dur": 138,
+          "url": "vendor-Ysn8LwUg.js"
+        }
+      ]
+    }
+  ],
+  "medians": {
+    "desktop": {
+      "performance": 67,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "fcp": 807.9109000000001,
+      "lcp": 807.9109000000001,
+      "cls": 0.009834140058610696,
+      "tbt": 1048.7617999999998,
+      "speedIndex": 1806.2410312437546,
+      "mainThreadWork": 4151.889000000005,
+      "bootupTime": 2515.3919999999707
+    },
+    "mobile": {
+      "performance": 39,
+      "accessibility": 95,
+      "bestPractices": 100,
+      "seo": 100,
+      "fcp": 5381.851,
+      "lcp": 5381.851,
+      "cls": 0.004959973632581101,
+      "tbt": 1189.0689999999995,
+      "speedIndex": 7347,
+      "mainThreadWork": 13229.65499999998,
+      "bootupTime": 3950.6249999999673
+    }
+  }
+}

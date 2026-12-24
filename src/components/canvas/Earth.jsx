@@ -6,6 +6,7 @@ import { OrbitControls, Preload, useGLTF } from "@react-three/drei";
 import { useWebGLRecovery } from "../../utils/webglRecovery";
 import { useNearViewport } from "../../utils/useNearViewport";
 import CanvasLoader from "./Loader";
+import GraphicsErrorBoundary from "./GraphicsErrorBoundary";
 
 const Earth = () => {
   const earth = useGLTF("./planet/scene.gltf");
@@ -30,6 +31,7 @@ const EarthCanvas = () => {
   const [ref, ready] = useNearViewport({ hashId: 'contact' });
   return (
     <div ref={ref} className="w-full h-full">
+      <GraphicsErrorBoundary>
       <Canvas
         shadows
         frameloop='always'
@@ -59,6 +61,7 @@ const EarthCanvas = () => {
           {ready && <Preload all />}
         </Suspense>
       </Canvas>
+      </GraphicsErrorBoundary>
     </div>
   );
 };

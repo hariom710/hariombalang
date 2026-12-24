@@ -4,6 +4,7 @@ import { usePrefersReducedMotion } from '../../utils/usePrefersReducedMotion'
 import {Points ,PointMaterial,Preload} from '@react-three/drei'
 import { createStarPositions } from '../../utils/stars'
 import { useWebGLRecovery } from '../../utils/webglRecovery'
+import GraphicsErrorBoundary from './GraphicsErrorBoundary'
 
 
 
@@ -44,6 +45,7 @@ const StarsCanvas=()=>{
   const { onCreated } = useWebGLRecovery();
   return(
     <div  className='w-full h-full absolute inset-0 z-[0]' style={{pointerEvents:'none'}}>
+      <GraphicsErrorBoundary>
       <Canvas
         camera={{position:[0,0,1]}}
         gl={{ 
@@ -60,6 +62,7 @@ const StarsCanvas=()=>{
         </Suspense>
         <Preload all />
       </Canvas>
+      </GraphicsErrorBoundary>
 
     </div>
   )

@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-12-24T06:42:09.111Z",
+  "checks": {
+    "failedModelFont": {
+      "heroVisible": true,
+      "canvasCount": 15,
+      "uncaughtExceptions": [
+        "Error: Could not load ./desktop_pc/scene.gltf: THREE.GLTFLoader: Failed to load buffer \"scene.bin\"."
+      ]
+    },
+    "contactMock": {
+      "invalidNotice": "",
+      "failureNotice": "Message could not be sent. Please try again later.",
+      "buttonEnabledAfterFailure": true,
+      "formValuePreserved": "Test User"
+    },
+    "webglAndResize": {
+      "loss": "lost",
+      "restored": false,
+      "canvasCount": 16,
+      "uncaughtExceptions": []
+    }
+  }
+}

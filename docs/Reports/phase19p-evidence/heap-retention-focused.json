@@ -1,6 +1,6 @@
 {
   "url": "http://localhost:4205/",
-  "generatedAt": "2026-12-24T05:25:46.944Z",
+  "generatedAt": "2026-12-24T06:36:11.983Z",
   "gcMethod": "CDP HeapProfiler.collectGarbage",
   "metric": "Runtime.getHeapUsage.usedSize (whole V8 JS heap, bytes)",
   "snapshotDirOutsideRepo": "C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase19p-heap",
@@ -9,93 +9,93 @@
       "checkpoints": [
         {
           "label": 0,
-          "usedSize": 17916252,
-          "totalSize": 26677248,
-          "nodes": 1569,
+          "usedSize": 18659308,
+          "totalSize": 21958656,
+          "nodes": 1570,
           "documents": 3,
           "jsEventListeners": 814,
           "canvases": 16,
           "snapshotFile": "C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase19p-heap\\breakpoint_crossing_cycle0.heapsnapshot",
-          "snapshotBytes": 46539348
+          "snapshotBytes": 46583210
         },
         {
           "label": 5,
-          "usedSize": 21391608,
-          "totalSize": 22818816,
-          "nodes": 1578,
+          "usedSize": 20849868,
+          "totalSize": 22294528,
+          "nodes": 1576,
           "documents": 3,
           "jsEventListeners": 684,
           "canvases": 16
         },
         {
           "label": 10,
-          "usedSize": 23833688,
-          "totalSize": 25178112,
-          "nodes": 1590,
+          "usedSize": 23860240,
+          "totalSize": 24915968,
+          "nodes": 1591,
           "documents": 3,
           "jsEventListeners": 684,
           "canvases": 16
         },
         {
           "label": 20,
-          "usedSize": 28996532,
-          "totalSize": 30683136,
-          "nodes": 1617,
+          "usedSize": 29564248,
+          "totalSize": 31207424,
+          "nodes": 1621,
           "documents": 3,
           "jsEventListeners": 684,
           "canvases": 16,
           "snapshotFile": "C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase19p-heap\\breakpoint_crossing_cycle20.heapsnapshot",
-          "snapshotBytes": 83669710
+          "snapshotBytes": 85663417
         }
       ],
-      "deltaBytes": 11080280
+      "deltaBytes": 10904940
     },
     "control_no_remount": {
       "checkpoints": [
         {
           "label": 0,
-          "usedSize": 16864140,
-          "totalSize": 19075072,
-          "nodes": 1564,
+          "usedSize": 16812664,
+          "totalSize": 18550784,
+          "nodes": 1565,
           "documents": 3,
           "jsEventListeners": 814,
           "canvases": 16,
           "snapshotFile": "C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase19p-heap\\control_no_remount_cycle0.heapsnapshot",
-          "snapshotBytes": 46590355
+          "snapshotBytes": 46575317
         },
         {
           "label": 5,
-          "usedSize": 18338228,
-          "totalSize": 19673088,
-          "nodes": 1564,
+          "usedSize": 18345984,
+          "totalSize": 19410944,
+          "nodes": 1565,
           "documents": 3,
           "jsEventListeners": 827,
           "canvases": 16
         },
         {
           "label": 10,
-          "usedSize": 18499628,
-          "totalSize": 19673088,
-          "nodes": 1564,
+          "usedSize": 18484088,
+          "totalSize": 19410944,
+          "nodes": 1565,
           "documents": 3,
           "jsEventListeners": 827,
           "canvases": 16
         },
         {
           "label": 20,
-          "usedSize": 18773672,
-          "totalSize": 19410944,
-          "nodes": 1564,
+          "usedSize": 18793748,
+          "totalSize": 19935232,
+          "nodes": 1565,
           "documents": 3,
           "jsEventListeners": 827,
           "canvases": 16,
           "snapshotFile": "C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase19p-heap\\control_no_remount_cycle20.heapsnapshot",
-          "snapshotBytes": 47363988
+          "snapshotBytes": 47440255
         }
       ],
-      "deltaBytes": 1909532
+      "deltaBytes": 1981084
     }
   },
   "classification": "SUSPECTED_RETENTION",
-  "conclusion": "Matched post-GC whole-heap delta: breakpoint-crossing 11080280 B vs control 1909532 B. Both measured with identical GC, duration and checkpoint schedule."
+  "conclusion": "Matched post-GC whole-heap delta: breakpoint-crossing 10904940 B vs control 1981084 B. Both measured with identical GC, duration and checkpoint schedule."
 }

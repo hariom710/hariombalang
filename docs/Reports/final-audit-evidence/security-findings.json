@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-12-24T06:44:18.189Z",
+  "confirmedFindings": [
+    {
+      "id": "FA-01",
+      "severity": "HIGH",
+      "area": "Error handling / resilience",
+      "defect": "Failed desktop_pc/scene.bin request unmounted entire React tree (blank screen); no error boundary",
+      "evidence": "final-audit-resilience.cjs before fix: heroVisible=false, canvasCount=0, 2 uncaught exceptions",
+      "rootCause": "useGLTF async rejection propagated through R3F/Suspense with no React error boundary",
+      "fix": "Added src/components/canvas/GraphicsErrorBoundary.jsx wrapping Canvas in Computers/Earth/Ball/Stars",
+      "verification": "After fix: heroVisible=true, 15 canvases, no blank screen; new e2e test passes"
+    }
+  ],
+  "acceptedCorrections": [
+    "FA-01 GraphicsErrorBoundary",
+    "FA-02 header banner landmark in Navbar.jsx"
+  ],
+  "rejectedCandidates": [
+    "P19P-C01 non-blocking font CSS",
+    "P19P-C04 remove Preload all",
+    "C05 lazy canvas mounting",
+    "shared-renderer production integration"
+  ]
+}

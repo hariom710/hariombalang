@@ -6,6 +6,7 @@ import { LinearFilter } from 'three'
 import { useWebGLRecovery } from '../../utils/webglRecovery'
 import { useNearViewport } from '../../utils/useNearViewport'
 import CanvasLoader from './Loader'
+import GraphicsErrorBoundary from './GraphicsErrorBoundary'
 
 
 
@@ -86,6 +87,7 @@ const BallCanvas=({icon}) =>{
   const [ref, ready] = useNearViewport({ hashId: 'tech', rootMargin: '700px' });
   return(
     <div ref={ref} className="w-full h-full">
+      <GraphicsErrorBoundary>
       <Canvas
         frameloop="demand"
 
@@ -102,6 +104,7 @@ const BallCanvas=({icon}) =>{
 
         {ready && <Preload all />}
       </Canvas>
+      </GraphicsErrorBoundary>
     </div>
   )
 

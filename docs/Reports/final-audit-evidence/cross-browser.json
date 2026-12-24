@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-12-24T06:31:33.759Z",
+  "browsers": [
+    {
+      "name": "Chrome",
+      "version": "159.0.8154.113",
+      "hero": "Hi, I'm Hariom",
+      "typewriter": "Djan",
+      "canvases": 16,
+      "webglContexts": 16,
+      "sections": 10,
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "name": "Chromium",
+      "version": "160.0.8195.19",
+      "hero": "Hi, I'm Hariom",
+      "typewriter": "Djan",
+      "canvases": 16,
+      "webglContexts": 16,
+      "sections": 10,
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "name": "Edge",
+      "version": "159.0.4402.78",
+      "hero": "Hi, I'm Hariom",
+      "typewriter": "Djan",
+      "canvases": 16,
+      "webglContexts": 16,
+      "sections": 10,
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "name": "Firefox",
+      "version": "162.0",
+      "hero": "Hi, I'm Hariom",
+      "typewriter": "Django Dev",
+      "canvases": 16,
+      "webglContexts": 16,
+      "sections": 10,
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "name": "WebKit",
+      "version": "27.2",
+      "hero": "Hi, I'm Hariom",
+      "typewriter": "Dj",
+      "canvases": 16,
+      "webglContexts": 16,
+      "sections": 10,
+      "overflow": false,
+      "pageErrors": []
+    }
+  ]
+}

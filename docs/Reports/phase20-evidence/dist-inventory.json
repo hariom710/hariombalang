@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T05:53:48.215Z",
+  "generatedAt": "2026-12-24T06:47:00.999Z",
   "fileCount": 92,
-  "totalBytes": 22999972,
-  "totalMiB": 21.93,
+  "totalBytes": 23000525,
+  "totalMiB": 21.94,
   "largest": [
     {
       "path": "desktop_pc/scene.bin",
@@ -63,10 +63,10 @@
       "sha256": "9ac3d86a7ccd5e7763d5f57971815478494fbe9744570058073e496027edd519"
     },
     {
-      "path": "assets/index-DbzId-UB.js",
-      "raw": 101792,
-      "gzip": 35204,
-      "sha256": "146d517e5cf4682548f8562e144a19094943a60c1f1cf62437739e45a189e10e"
+      "path": "assets/index-Dlx2Ft_x.js",
+      "raw": 102321,
+      "gzip": 35358,
+      "sha256": "82c8e80902ec9721ac5f6512adb98ec50d330bf7c73d242c417df1706164c15b"
     },
     {
       "path": "assets/motion--4TosrR-.js",
@@ -95,14 +95,14 @@
   ],
   "cssFiles": [
     {
-      "path": "assets/index-Dii-b0Qn.css",
-      "raw": 36468,
-      "gzip": 8375,
-      "sha256": "aa3789a7c9e1f4d1cd69fb85ffdcc32b6aff9d5a33fc1ea9a340dc1249d76804"
+      "path": "assets/index-DTCO_F4m.css",
+      "raw": 36492,
+      "gzip": 8384,
+      "sha256": "3505272446d317375569ab7161b60b0660f24c718007df7c5ce457d05906da55"
     }
   ],
-  "totalJsRaw": 1455889,
-  "totalJsGzip": 415934,
+  "totalJsRaw": 1456418,
+  "totalJsGzip": 416088,
   "required": {
     "models": [
       {
@@ -131,17 +131,13 @@
       "bytes": 328932
     },
     "favicon": {
-      "present": true,
-      "bytes": 10637
+      "present": true
     },
     "robots": {
       "present": true
     },
     "headers": {
       "present": true
-    },
-    "sitemap": {
-      "present": false
     }
   },
   "disallowedFound": []

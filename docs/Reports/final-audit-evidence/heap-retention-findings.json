@@ -1,0 +1,84 @@
+{
+  "generatedAt": "2026-12-24T06:54:20.081Z",
+  "classification": "SUSPECTED_RETENTION",
+  "conclusion": "Matched post-GC whole-heap delta: breakpoint-crossing 10904940 B vs control 1981084 B. Both measured with identical GC, duration and checkpoint schedule.",
+  "checkpoints": {
+    "breakpoint_crossing": {
+      "deltaBytes": 10904940,
+      "values": [
+        {
+          "label": 0,
+          "usedSize": 18659308,
+          "nodes": 1570,
+          "listeners": 814,
+          "canvases": 16
+        },
+        {
+          "label": 5,
+          "usedSize": 20849868,
+          "nodes": 1576,
+          "listeners": 684,
+          "canvases": 16
+        },
+        {
+          "label": 10,
+          "usedSize": 23860240,
+          "nodes": 1591,
+          "listeners": 684,
+          "canvases": 16
+        },
+        {
+          "label": 20,
+          "usedSize": 29564248,
+          "nodes": 1621,
+          "listeners": 684,
+          "canvases": 16
+        }
+      ]
+    },
+    "control_no_remount": {
+      "deltaBytes": 1981084,
+      "values": [
+        {
+          "label": 0,
+          "usedSize": 16812664,
+          "nodes": 1565,
+          "listeners": 814,
+          "canvases": 16
+        },
+        {
+          "label": 5,
+          "usedSize": 18345984,
+          "nodes": 1565,
+          "listeners": 827,
+          "canvases": 16
+        },
+        {
+          "label": 10,
+          "usedSize": 18484088,
+          "nodes": 1565,
+          "listeners": 827,
+          "canvases": 16
+        },
+        {
+          "label": 20,
+          "usedSize": 18793748,
+          "nodes": 1565,
+          "listeners": 827,
+          "canvases": 16
+        }
+      ]
+    }
+  },
+  "snapshotAnalysis": {
+    "topGrowth": [
+      "object:Object +80,031",
+      "native:WebGLBuffer +68,704",
+      "number:heap number +20,439",
+      "object:Array +14,179",
+      "native:WebGLUniformLocation +8,740"
+    ],
+    "retainingPaths": "98/100 sampled WebGLBuffer nodes had no incoming JS edges (native/Blink WebGL wrapper retention from repeated context teardown); prior Phase 19P showed Promise/PropertyArray chains",
+    "applicationOwnershipDefect": "NOT CONFIRMED"
+  }
+}

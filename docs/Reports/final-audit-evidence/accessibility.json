@@ -1,0 +1,45 @@
+{
+  "generatedAt": "2026-12-24T06:33:57.150Z",
+  "checks": {
+    "desktop": {
+      "h1Count": 1,
+      "landmarks": {
+        "header": true,
+        "main": true,
+        "nav": true,
+        "footer": true
+      },
+      "labels": [
+        {
+          "name": "name",
+          "labelled": true,
+          "required": true
+        },
+        {
+          "name": "email",
+          "labelled": true,
+          "required": true
+        },
+        {
+          "name": "message",
+          "labelled": true,
+          "required": true
+        }
+      ],
+      "submitButton": true,
+      "notices": 0,
+      "externalLinksSafe": true,
+      "imagesWithoutAlt": 0,
+      "hrefWithoutText": 0,
+      "firstTabFocus": "A:Hariom Balang"
+    },
+    "mobileMenu": {
+      "menuVisible": true,
+      "escapeCloses": true
+    },
+    "reducedMotion": {
+      "matches": true,
+      "typewriterStatic": "Django Developer"
+    }
+  }
+}

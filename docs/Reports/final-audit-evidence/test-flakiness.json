@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-12-24T07:18:49.360Z",
+  "observation": "Environment-dependent WebGL flakiness under sequential multi-context test load (15-16 WebGL contexts x many browser contexts in one Chrome process on 7.3 GB RAM machine)",
+  "affectedTests": [
+    "tests/e2e/candidate-compat.spec.js:36 C02 all 13 technology balls render on mobile width",
+    "tests/e2e/animation-restoration.spec.js:85 T059 all 13 technology balls animate on mobile",
+    "tests/e2e/known-defects.spec.js:43 FE-I-30 / T039 navbar overlap at 639px (page.goto 20s timeout on earlier config)"
+  ],
+  "evidence": [
+    "Isolated starting commit 7ac1633 full suite: 133/133 PASS (5.8m)",
+    "Isolated starting commit 7ac1633 targeted 3-spec sequence: 15/15 PASS on first run, then 14 passed / 1 failed (T059) on later run with identical code",
+    "Current audit tree targeted 3-spec sequence: T059 failed with and without GraphicsErrorBoundary on Ball and with and without header landmark",
+    "Current audit tree C02/T059 pass in isolation (13/13 balls ink 273-318, 0 console errors) and on full-suite reruns"
+  ],
+  "conclusion": "Not a product regression; GPU/context contention under sequential browser automation. Tests were NOT weakened or given retries for these failures (only CI navigation timeout raised from 20s to 45s)."
+}
