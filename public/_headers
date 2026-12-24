@@ -1,0 +1,35 @@
+# Cloudflare Pages response headers.
+# CSP and security values verified locally in Phase 04C (report-only and enforced).
+# Platform-managed headers (Etag, Cf-Ray, Server, X-Robots-Tag on preview URLs) are preserved.
+
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; style-src-elem 'self' 'unsafe-inline' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://api.emailjs.com; worker-src 'self' blob:; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; media-src 'self'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), bluetooth=()
+
+# Vite content-hashed JS/CSS chunks: immutable long-lived browser caching.
+/assets/index-*.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/index-*.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/three-*.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/vendor-*.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/motion-*.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/rolldown-runtime-*.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/es-*.js
+  Cache-Control: public, max-age=31536000, immutable
+
+# Unversioned model, texture, hero and font assets intentionally keep Cloudflare
+# Pages' default public, max-age=0, must-revalidate + Etag/304 behavior.

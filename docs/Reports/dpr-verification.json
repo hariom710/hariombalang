@@ -1,6 +1,6 @@
 {
-  "url": "http://localhost:4205/",
-  "generatedAt": "2026-12-24T04:50:55.477Z",
+  "url": "http://127.0.0.1:4212/",
+  "generatedAt": "2026-12-24T05:55:13.687Z",
   "combinations": [
     {
       "profile": "desktop",
@@ -358,9 +358,9 @@
       "height": 844,
       "dpr": 3,
       "actualDpr": 3,
-      "innerWidth": 390,
-      "innerHeight": 844,
-      "horizontalOverflow": false,
+      "innerWidth": 457,
+      "innerHeight": 989,
+      "horizontalOverflow": true,
       "canvasCount": 15,
       "canvases": [
         {
@@ -408,9 +408,9 @@
       "height": 390,
       "dpr": 2,
       "actualDpr": 2,
-      "innerWidth": 862,
-      "innerHeight": 399,
-      "horizontalOverflow": true,
+      "innerWidth": 844,
+      "innerHeight": 390,
+      "horizontalOverflow": false,
       "canvasCount": 16,
       "canvases": [
         {

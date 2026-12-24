@@ -1,0 +1,197 @@
+{
+  "generatedAt": "2026-12-24T05:54:19.402Z",
+  "profiles": [
+    {
+      "name": "320x568",
+      "width": 320,
+      "height": 568,
+      "isMobile": true,
+      "innerWidth": 320,
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "realOverflow": false,
+      "navbarAligned": true,
+      "heroHeading": "Hi, I'm Hariom",
+      "typewriter": "Django Developer",
+      "canvasCount": 15,
+      "sections": [
+        "hero",
+        "about",
+        "work",
+        "tech",
+        "contact"
+      ],
+      "heroBg": "url(\"http://127.0.0.1:4212/assets/herobg.webp\")",
+      "runtimeErrors": []
+    },
+    {
+      "name": "390x844",
+      "width": 390,
+      "height": 844,
+      "isMobile": true,
+      "innerWidth": 390,
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "realOverflow": false,
+      "navbarAligned": true,
+      "heroHeading": "Hi, I'm Hariom",
+      "typewriter": "Django Developer",
+      "canvasCount": 15,
+      "sections": [
+        "hero",
+        "about",
+        "work",
+        "tech",
+        "contact"
+      ],
+      "heroBg": "url(\"http://127.0.0.1:4212/assets/herobg.webp\")",
+      "runtimeErrors": []
+    },
+    {
+      "name": "768x1024",
+      "width": 768,
+      "height": 1024,
+      "isMobile": false,
+      "innerWidth": 768,
+      "clientWidth": 768,
+      "scrollWidth": 768,
+      "realOverflow": false,
+      "navbarAligned": true,
+      "heroHeading": "Hi, I'm Hariom",
+      "typewriter": "Django Developer",
+      "canvasCount": 15,
+      "sections": [
+        "hero",
+        "about",
+        "work",
+        "tech",
+        "contact"
+      ],
+      "heroBg": "url(\"http://127.0.0.1:4212/assets/herobg.webp\")",
+      "runtimeErrors": []
+    },
+    {
+      "name": "844x390",
+      "width": 844,
+      "height": 390,
+      "isMobile": true,
+      "innerWidth": 844,
+      "clientWidth": 844,
+      "scrollWidth": 844,
+      "realOverflow": false,
+      "navbarAligned": true,
+      "heroHeading": "Hi, I'm Hariom",
+      "typewriter": "Django Developer",
+      "canvasCount": 16,
+      "sections": [
+        "hero",
+        "about",
+        "work",
+        "tech",
+        "contact"
+      ],
+      "heroBg": "url(\"http://127.0.0.1:4212/assets/herobg.webp\")",
+      "runtimeErrors": []
+    },
+    {
+      "name": "1024x768",
+      "width": 1024,
+      "height": 768,
+      "isMobile": false,
+      "innerWidth": 1024,
+      "clientWidth": 1024,
+      "scrollWidth": 1024,
+      "realOverflow": false,
+      "navbarAligned": true,
+      "heroHeading": "Hi, I'm Hariom",
+      "typewriter": "Django Developer",
+      "canvasCount": 16,
+      "sections": [
+        "hero",
+        "about",
+        "work",
+        "tech",
+        "contact"
+      ],
+      "heroBg": "url(\"http://127.0.0.1:4212/assets/herobg.webp\")",
+      "runtimeErrors": []
+    },
+    {
+      "name": "1366x768",
+      "width": 1366,
+      "height": 768,
+      "isMobile": false,
+      "innerWidth": 1366,
+      "clientWidth": 1366,
+      "scrollWidth": 1366,
+      "realOverflow": false,
+      "navbarAligned": true,
+      "heroHeading": "Hi, I'm Hariom",
+      "typewriter": "Django Developer",
+      "canvasCount": 16,
+      "sections": [
+        "hero",
+        "about",
+        "work",
+        "tech",
+        "contact"
+      ],
+      "heroBg": "url(\"http://127.0.0.1:4212/assets/herobg.webp\")",
+      "runtimeErrors": []
+    },
+    {
+      "name": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "isMobile": false,
+      "innerWidth": 1920,
+      "clientWidth": 1920,
+      "scrollWidth": 1920,
+      "realOverflow": false,
+      "navbarAligned": true,
+      "heroHeading": "Hi, I'm Hariom",
+      "typewriter": "Django Developer",
+      "canvasCount": 16,
+      "sections": [
+        "hero",
+        "about",
+        "work",
+        "tech",
+        "contact"
+      ],
+      "heroBg": "url(\"http://127.0.0.1:4212/assets/herobg.webp\")",
+      "runtimeErrors": []
+    },
+    {
+      "name": "2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "isMobile": false,
+      "innerWidth": 2560,
+      "clientWidth": 2560,
+      "scrollWidth": 2560,
+      "realOverflow": false,
+      "navbarAligned": true,
+      "heroHeading": "Hi, I'm Hariom",
+      "typewriter": "Django Developer",
+      "canvasCount": 16,
+      "sections": [
+        "hero",
+        "about",
+        "work",
+        "tech",
+        "contact"
+      ],
+      "heroBg": "url(\"http://127.0.0.1:4212/assets/herobg.webp\")",
+      "runtimeErrors": []
+    }
+  ],
+  "heroComparison": {
+    "method": "Matched 1366x768 reduced-motion screenshots; WebP runtime vs original PNG override",
+    "meanAbsoluteChannelDiff": 0,
+    "maxChannelDiff": 1,
+    "comparedChannels": 3147264,
+    "shotDir": "C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase20-shots",
+    "classification": "VISUALLY_EQUIVALENT"
+  }
+}

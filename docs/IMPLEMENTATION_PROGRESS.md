@@ -110,3 +110,17 @@ Phase 13E: COMPLETE - Integrated verification, Chrome zoom 7 levels verified, OD
 - Landscape 844x390 DPR2 "overflow" and mobile color-contrast finding both verified as measurement artifacts (scrollbar width 18 px; white fallback background vs actual rgb(7,10,19) 11.8:1 contrast).
 - GitHub Actions CI run #5 for 9df5579: success (public API verified). `npm audit --audit-level=high`: 0 vulnerabilities.
 - No production deployment.
+
+## 2026-12-24 — Phase 20A-20D Local Release Preparation (from e56f7c0)
+
+- Planned official domain: https://hariombalang.dev/ — PENDING REGISTRATION (Name.com; student first-year free offer; future renewal owner expense). NOT active, NOT registered in this phase.
+- Planned host: Cloudflare Pages Free. Verified compatible against current official docs: 500 builds/month, 20,000 files, 25 MiB max asset, 100 custom domains, 100 _headers rules; actual dist 92 files / 21.93 MiB / max 4.08 MiB -> PASS with zero asset deletion or reduction.
+- Created public/_headers (verified Phase 04C CSP + security headers + immutable cache for hashed Vite chunks only; unversioned models/textures keep Pages default revalidation).
+- Created .node-version (22.21.1); CI updated to node-version-file: .node-version.
+- vite.config.js: controlled releaseSeoPlugin emits canonical/og:url/sitemap.xml/Sitemap only when VITE_SITE_URL is explicitly set; default build emits NO canonical and NO sitemap. .env.example documents the activation gate.
+- Critical compression finding: model/gltf+json NOT in Cloudflare default compressed MIME list; scene.gltf (1,787,071 B raw / 140,743 B gzip) needs a Free-plan Compression Rule after zone is proxied. Live verification pending deployment.
+- No _redirects, no Wrangler/Functions, no service worker, no deployment job added.
+- Evidence: docs/PRODUCTION_DEPLOYMENT_GUIDE.md, docs/Reports/PHASE_20_RELEASE_PREPARATION_REPORT.md, docs/Reports/phase20-evidence/dist-inventory.json, visual-verification.json, scripts/phase20-visual-verification.cjs.
+- Visual: 8 profiles PASS, 0 errors/overflow; matched hero WebP vs PNG mean diff 0 / max 1 (VISUALLY_EQUIVALENT; owner acceptance pending). DPR 1.25/1.5/2/3 re-verified 0 runtime errors.
+- Latest CI: run #6 for e56f7c0 success (public API). npm audit 0 high vulnerabilities; 44/44 unit + 133/133 browser tests PASS; 0 lint warnings; build PASS.
+- No production deployment, no DNS/nameserver changes, no domain purchase, no Cloudflare account changes, no tags/releases. Stop after Phase 20A-20D; await Phase 20E authorization.

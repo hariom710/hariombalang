@@ -1,0 +1,148 @@
+{
+  "generatedAt": "2026-12-24T05:53:48.215Z",
+  "fileCount": 92,
+  "totalBytes": 22999972,
+  "totalMiB": 21.93,
+  "largest": [
+    {
+      "path": "desktop_pc/scene.bin",
+      "bytes": 4282040,
+      "sha256": "0fd29a4f649f012be2ea374da99d942acacdfee758cc8c66c78f0c3752d1a276"
+    },
+    {
+      "path": "desktop_pc/textures/Material_baseColor.jpeg",
+      "bytes": 2927179,
+      "sha256": "5cc13be6f350b4e2a4e5c65756fa21529dfb5081795aca498b6e88444a99675a"
+    },
+    {
+      "path": "desktop_pc/scene.gltf",
+      "bytes": 1787071,
+      "sha256": "36d0dfbacf97e84f7c4430ae90140317ac11115fec7388f7848f9a74fa107b86"
+    },
+    {
+      "path": "desktop_pc/textures/Material.074_25_baseColor.jpeg",
+      "bytes": 1732397,
+      "sha256": "652b3926706c56688ca30cfe3ec561334c66554a63df025e5c29857752450b15"
+    },
+    {
+      "path": "planet/scene.bin",
+      "bytes": 1649176,
+      "sha256": "ac5660916025fb3045d974bcc12261328a7dcaaa8e86ab6a1f1dd97ead4e890d"
+    },
+    {
+      "path": "assets/three-Dr5Q3jIs.js",
+      "bytes": 976868,
+      "sha256": "52b85f284a264cef5d67ecb178774468aefb854dded116cc150c256fb789bed5"
+    },
+    {
+      "path": "planet/textures/Clouds_baseColor.png",
+      "bytes": 730186,
+      "sha256": "2c854d34f61e078db4403e9a657a5260dd5a72d0a13f513d885014361a2bcf30"
+    },
+    {
+      "path": "desktop_pc/textures/Material_metallicRoughness.png",
+      "bytes": 654920,
+      "sha256": "ab8ed00fecfce6d9a0b28fb6ad670e0da242a0eb34147f80974e5e525283d128"
+    },
+    {
+      "path": "planet/textures/Planet_baseColor.png",
+      "bytes": 627053,
+      "sha256": "16cadcc7ee5026007eb73f5acb11b1f83ccb6f11b42a66017363cc0d8d7770cc"
+    },
+    {
+      "path": "desktop_pc/textures/Material.074_baseColor.png",
+      "bytes": 562994,
+      "sha256": "4584a25d385fd59182587314265c7ac8fa9b160386301bca7c1ea042c0e4e8c4"
+    }
+  ],
+  "jsFiles": [
+    {
+      "path": "assets/es-DoHG4M1B.js",
+      "raw": 1460,
+      "gzip": 759,
+      "sha256": "9ac3d86a7ccd5e7763d5f57971815478494fbe9744570058073e496027edd519"
+    },
+    {
+      "path": "assets/index-DbzId-UB.js",
+      "raw": 101792,
+      "gzip": 35204,
+      "sha256": "146d517e5cf4682548f8562e144a19094943a60c1f1cf62437739e45a189e10e"
+    },
+    {
+      "path": "assets/motion--4TosrR-.js",
+      "raw": 120512,
+      "gzip": 38718,
+      "sha256": "2209fde0cf25f89e6c836bde7200760413c1578e6ca8324d4bff6bc6e74dc46d"
+    },
+    {
+      "path": "assets/rolldown-runtime-Dd404Og2.js",
+      "raw": 1053,
+      "gzip": 578,
+      "sha256": "461fa4e26ef2f4d9839f6e9e715f1b483d57d182639acc78c4fac29bd556869b"
+    },
+    {
+      "path": "assets/three-Dr5Q3jIs.js",
+      "raw": 976868,
+      "gzip": 260972,
+      "sha256": "52b85f284a264cef5d67ecb178774468aefb854dded116cc150c256fb789bed5"
+    },
+    {
+      "path": "assets/vendor-Ysn8LwUg.js",
+      "raw": 254204,
+      "gzip": 79703,
+      "sha256": "ad2b7236e79dcec13053884afa69cd29dde710b2aa1265b9e8a4d26c3c3a69f4"
+    }
+  ],
+  "cssFiles": [
+    {
+      "path": "assets/index-Dii-b0Qn.css",
+      "raw": 36468,
+      "gzip": 8375,
+      "sha256": "aa3789a7c9e1f4d1cd69fb85ffdcc32b6aff9d5a33fc1ea9a340dc1249d76804"
+    }
+  ],
+  "totalJsRaw": 1455889,
+  "totalJsGzip": 415934,
+  "required": {
+    "models": [
+      {
+        "path": "desktop_pc/scene.gltf",
+        "present": true,
+        "bytes": 1787071
+      },
+      {
+        "path": "desktop_pc/scene.bin",
+        "present": true,
+        "bytes": 4282040
+      },
+      {
+        "path": "planet/scene.gltf",
+        "present": true,
+        "bytes": 10226
+      },
+      {
+        "path": "planet/scene.bin",
+        "present": true,
+        "bytes": 1649176
+      }
+    ],
+    "heroWebp": {
+      "present": true,
+      "bytes": 328932
+    },
+    "favicon": {
+      "present": true,
+      "bytes": 10637
+    },
+    "robots": {
+      "present": true
+    },
+    "headers": {
+      "present": true
+    },
+    "sitemap": {
+      "present": false
+    }
+  },
+  "disallowedFound": []
+}
