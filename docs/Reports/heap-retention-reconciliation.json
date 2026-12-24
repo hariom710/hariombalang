@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-24T00:00:00.000Z",
+  "classification": "INCONCLUSIVE",
+  "phase13dClassification": "SUSPECTED_RETENTION",
+  "discrepancy": "Historical ~8 MB retained growth vs later +8,124 B observation (~3 orders of magnitude)",
+  "rawEvidenceInspected": [
+    "docs/Reports/Phase_13D_Evidence/memory-baseline.json",
+    "docs/Reports/Phase_13D_Evidence/memory-trend-analysis.json",
+    "docs/Reports/Phase_13D_Evidence/memory-final.json",
+    "docs/Reports/Phase_13E_R1_Evidence/evidence-inventory.json",
+    "docs/Reports/Phase_13E_R1_Evidence/evidence-reconciliation.md"
+  ],
+  "measurementA_8MB": {
+    "source": "docs/Reports/Phase_13D_Evidence/memory-trend-analysis.json desktop.resize",
+    "command": "CDP Runtime.getHeapUsage().usedSize (whole V8 JS heap), natural track (no forced GC)",
+    "browser": "Chrome 159.0.8154.113, headed, ANGLE AMD Radeon D3D11, 1366x768 / 390x844 DPR 1",
+    "cycles": 20,
+    "cycle1DesktopUsedSizeB": 21369644,
+    "cycle20DesktopUsedSizeB": 56862344,
+    "postSettleUsedSizeB": 32737660,
+    "reportedRetainedGrowth": "~24 MB -> ~32 MB (~8 MB)",
+    "criticalGap": "postGcRetained is null for the 20-resize scenario in memory-trend-analysis.json; there was NO matched post-GC checkpoint at cycle 20. The ~8 MB figure compares an initial post-GC value with an unforced-GC postSettle value and therefore includes GC-eligible garbage plus shader/texture cache.",
+    "classification": "SUSPECTED_RETENTION (not confirmed leak; not a matched post-GC delta)"
+  },
+  "measurementB_8124B": {
+    "source": "docs/Reports/Phase_13E_R1_Evidence/evidence-reconciliation.md and evidence-inventory.json",
+    "method": "CDP HeapProfiler snapshot constructor/retained-size delta for identified object classes",
+    "reportedDeltaB": 8124,
+    "scope": "Sum of selected retained object classes (shader cache 2522 B, texture cache 2270 B, OrbitControls 1219 B, detached canvas 970 B, React Fiber 650 B, other 484 B)",
+    "classification": "STABLE_OBSERVED_WINDOW for steady-state (+3992 B desktop, +3804 B mobile post-GC)",
+    "criticalGap": "No raw heap snapshot files or dominator-analysis.json / retained-reference-analysis.json exist in the repository to verify retaining paths or the +8,124 B decomposition. Prior reports listed those files but they were never created."
+  },
+  "reconciliation": {
+    "units": "Measurement A is whole-heap usedSize in MB; Measurement B is selected retained object classes in bytes.",
+    "methodology": "A used natural Runtime.getHeapUsage with no matched final GC; B used selective constructor/retained-size diff. They are not comparable quantities.",
+    "startingConditions": "A started from prepared baseline (~21.37 MB at cycle 1 natural); B compared prepared baseline snapshot to final snapshot.",
+    "cachePreparation": "GLTF models, 13 ball textures and WebGL shader caches retained in shared cache across resize cycles in both.",
+    "gcConditions": "A: no final forced GC on resize scenario (postGcRetained=null); B: reported post-GC selective object diff.",
+    "snapshotContents": "No raw heap snapshots present in repository to independently verify B.",
+    "dominatorAnalysis": "Not independently verifiable; claimed percentages have no supporting raw snapshot artifact.",
+    "conclusion": "The ~3-order-of-magnitude difference is an apples-to-oranges comparison plus an unmatched post-GC checkpoint and missing raw snapshot artifacts. Neither measurement proves a leak, and neither proves leak freedom."
+  },
+  "classificationScaleApplied": {
+    "EXPECTED_CACHE_GROWTH": "Partial - shader/texture cache growth is plausible but not verified by retaining paths",
+    "STABLE_OBSERVED_WINDOW": "PASS for 5-min steady state (+3992 B post-GC, 16 canvases stable)",
+    "SUSPECTED_RETENTION": "Maintained for 20 breakpoint-crossing resize cycles",
+    "CONFIRMED_LEAK": "NOT established",
+    "INCONCLUSIVE": "Applied to retained-reference/dominator claims due to missing raw snapshot evidence"
+  },
+  "correctiveAction": "No indiscriminate disposal or cache clearing applied. Only confirmed lifecycle defect P13D-C01 (Comet unmount timer guard) was corrected in Phase 13D.",
+  "requiredForResolution": [
+    "Collect baseline and post-20-cycle heap snapshots with matched CDP HeapProfiler.collectGarbage at both checkpoints in a controlled comparison (breakpoint-crossing vs non-crossing)",
+    "Save raw snapshot metadata and retaining-path/dominator analysis artifacts to the repository",
+    "Report whole-heap post-GC bytes and selected retained-object bytes separately"
+  ]
+}

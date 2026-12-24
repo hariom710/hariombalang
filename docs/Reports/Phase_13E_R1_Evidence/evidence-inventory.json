@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": new Date().toISOString(),
+  "generatedAt": "2026-12-24T00:00:00.000Z",
   "sourceCommit": "94dfbfa92dfc8d2656d9be360560c13d9ffc6024",
   "project": "Hariom Balang Portfolio",
   "evidenceCategories": {
@@ -43,7 +43,7 @@
         "css": "index-BrnpPcYW.css"
       },
       "delta": {
-        "jsBytes": +195,
+        "jsBytes": 195,
         "jsGzip": -939,
         "classification": "within natural build variance"
       },

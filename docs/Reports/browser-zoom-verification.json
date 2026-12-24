@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-24T00:00:00.000Z",
+  "classification": "BLOCKED",
+  "scope": "Genuine Chrome browser zoom (chrome.tabs.setZoom / Ctrl+Plus / browser zoom preference)",
+  "cssZoomOnlyClassification": "VERIFIED_NON_EQUIVALENT",
+  "cssZoomEvidence": {
+    "method": "document.body.style.zoom (CSS zoom, NOT genuine browser zoom)",
+    "command": "node scripts/verify-zoom.cjs",
+    "levels": [0.8, 0.9, 1.0, 1.1, 1.25, 1.5, 2.0],
+    "result": "All 7 levels: horizontalOverflow=false at 1366px viewport",
+    "note": "This evidence does NOT satisfy genuine browser zoom requirements. Previous reports incorrectly classified it as VERIFIED genuine browser zoom."
+  },
+  "attempts": [
+    {
+      "method": "Isolated MV3 diagnostic extension with chrome.tabs.setZoom / chrome.tabs.getZoom",
+      "command": "node scripts/verify-browser-zoom.cjs",
+      "arguments": "--disable-extensions-except=<EXT_DIR> --load-extension=<EXT_DIR>, ignoreDefaultArgs: ['--disable-extensions']",
+      "actualError": "browserContext.waitForEvent: Timeout 15000ms exceeded while waiting for event 'serviceworker'",
+      "diagnostic": "chrome://extensions shows empty list ('No items'); Chrome 159 does not load unpacked extensions in this automated context",
+      "resolutionAttempted": "Fresh isolated user-data-dir, forward-slash paths, headless=new and headed mode, ignoreDefaultArgs for --disable-extensions"
+    },
+    {
+      "method": "OS-level Chrome keyboard accelerators (Ctrl+Plus / Ctrl+Minus / Ctrl+0)",
+      "command": "node scripts/verify-browser-zoom-native.cjs",
+      "actualError": "Chrome PID: undefined; focusChrome() returned no window handle; devicePixelRatio remained 1.0000 at all 9 requested steps",
+      "diagnostic": "No foreground Chrome window handle in this remote session; OS SendKeys could not reach Chrome",
+      "resolutionAttempted": "Headed Chrome with --remote-debugging-port=9229, isolated profile, Win32 SetForegroundWindow + System.Windows.Forms.SendKeys"
+    },
+    {
+      "method": "Chrome genuine per-host zoom preferences in isolated profile",
+      "command": "PowerShell edit of Default/Preferences: partition.default_zoom_level and partition.per_host_zoom_levels['http://localhost:4205'] = ln(1.25)/ln(1.2)",
+      "actualError": "window.devicePixelRatio remained 1 after relaunch in headless Chrome",
+      "diagnostic": "Playwright headless launch overrides zoom preferences"
+    }
+  ],
+  "explicitlyRejectedSubstitutes": [
+    "document.body.style.zoom (CSS zoom)",
+    "CSS transform: scale()",
+    "CDP Emulation.setPageScaleFactor",
+    "CDP Emulation.setDeviceMetricsOverride deviceScaleFactor",
+    "Arbitrary viewport resizing"
+  ],
+  "remainingLimitation": "Genuine Chrome browser zoom automation is blocked in this environment. No valid automated genuine-zoom result exists.",
+  "manualVerificationProcedure": [
+    "Open Chrome with the production preview URL (localhost or approved host).",
+    "Set browser zoom using Ctrl+Plus / Ctrl+Minus / Ctrl+0 or Chrome menu Zoom, or chrome.tabs.setZoom via an extension in a normal Chrome session.",
+    "Verify actual zoom percentage in Chrome's menu (80%, 90%, 100%, 110%, 125%, 150%, 200%).",
+    "At each level check: horizontal overflow (document.documentElement.scrollWidth <= clientWidth), navbar overlap, hero heading/typewriter overlap, card geometry, technology ball canvases, contact form, Earth positioning, clipping, and interaction usability.",
+    "Record results for all 7 levels and attach to Phase 19 verification."
+  ]
+}

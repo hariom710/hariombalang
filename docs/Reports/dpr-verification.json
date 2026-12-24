@@ -1,0 +1,456 @@
+{
+  "url": "http://localhost:4205/",
+  "generatedAt": "2026-12-24T04:50:55.477Z",
+  "combinations": [
+    {
+      "profile": "desktop",
+      "width": 1366,
+      "height": 768,
+      "dpr": 1.25,
+      "actualDpr": 1.25,
+      "innerWidth": 1366,
+      "innerHeight": 768,
+      "horizontalOverflow": false,
+      "canvasCount": 16,
+      "canvases": [
+        {
+          "cssWidth": 1152,
+          "cssHeight": 768,
+          "bufferWidth": 1440,
+          "bufferHeight": 960,
+          "drawingBufferWidth": 1440,
+          "drawingBufferHeight": 960,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 140,
+          "bufferHeight": 140,
+          "drawingBufferWidth": 140,
+          "drawingBufferHeight": 140,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 140,
+          "bufferHeight": 140,
+          "drawingBufferWidth": 140,
+          "drawingBufferHeight": 140,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 140,
+          "bufferHeight": 140,
+          "drawingBufferWidth": 140,
+          "drawingBufferHeight": 140,
+          "contextLost": false
+        }
+      ],
+      "runtimeErrors": []
+    },
+    {
+      "profile": "desktop",
+      "width": 1366,
+      "height": 768,
+      "dpr": 1.5,
+      "actualDpr": 1.5,
+      "innerWidth": 1366,
+      "innerHeight": 768,
+      "horizontalOverflow": false,
+      "canvasCount": 16,
+      "canvases": [
+        {
+          "cssWidth": 1152,
+          "cssHeight": 768,
+          "bufferWidth": 1728,
+          "bufferHeight": 1152,
+          "drawingBufferWidth": 1728,
+          "drawingBufferHeight": 1152,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 168,
+          "bufferHeight": 168,
+          "drawingBufferWidth": 168,
+          "drawingBufferHeight": 168,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 168,
+          "bufferHeight": 168,
+          "drawingBufferWidth": 168,
+          "drawingBufferHeight": 168,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 168,
+          "bufferHeight": 168,
+          "drawingBufferWidth": 168,
+          "drawingBufferHeight": 168,
+          "contextLost": false
+        }
+      ],
+      "runtimeErrors": []
+    },
+    {
+      "profile": "desktop",
+      "width": 1366,
+      "height": 768,
+      "dpr": 2,
+      "actualDpr": 2,
+      "innerWidth": 1366,
+      "innerHeight": 768,
+      "horizontalOverflow": false,
+      "canvasCount": 16,
+      "canvases": [
+        {
+          "cssWidth": 1152,
+          "cssHeight": 768,
+          "bufferWidth": 1728,
+          "bufferHeight": 1152,
+          "drawingBufferWidth": 1728,
+          "drawingBufferHeight": 1152,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 224,
+          "bufferHeight": 224,
+          "drawingBufferWidth": 224,
+          "drawingBufferHeight": 224,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 224,
+          "bufferHeight": 224,
+          "drawingBufferWidth": 224,
+          "drawingBufferHeight": 224,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 224,
+          "bufferHeight": 224,
+          "drawingBufferWidth": 224,
+          "drawingBufferHeight": 224,
+          "contextLost": false
+        }
+      ],
+      "runtimeErrors": []
+    },
+    {
+      "profile": "desktop",
+      "width": 1366,
+      "height": 768,
+      "dpr": 3,
+      "actualDpr": 3,
+      "innerWidth": 1366,
+      "innerHeight": 768,
+      "horizontalOverflow": false,
+      "canvasCount": 16,
+      "canvases": [
+        {
+          "cssWidth": 1152,
+          "cssHeight": 768,
+          "bufferWidth": 1728,
+          "bufferHeight": 1152,
+          "drawingBufferWidth": 1728,
+          "drawingBufferHeight": 1152,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 224,
+          "bufferHeight": 224,
+          "drawingBufferWidth": 224,
+          "drawingBufferHeight": 224,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 224,
+          "bufferHeight": 224,
+          "drawingBufferWidth": 224,
+          "drawingBufferHeight": 224,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 224,
+          "bufferHeight": 224,
+          "drawingBufferWidth": 224,
+          "drawingBufferHeight": 224,
+          "contextLost": false
+        }
+      ],
+      "runtimeErrors": []
+    },
+    {
+      "profile": "mobile",
+      "width": 390,
+      "height": 844,
+      "dpr": 1.25,
+      "actualDpr": 1.25,
+      "innerWidth": 390,
+      "innerHeight": 844,
+      "horizontalOverflow": false,
+      "canvasCount": 15,
+      "canvases": [
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 140,
+          "bufferHeight": 140,
+          "drawingBufferWidth": 140,
+          "drawingBufferHeight": 140,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 140,
+          "bufferHeight": 140,
+          "drawingBufferWidth": 140,
+          "drawingBufferHeight": 140,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 140,
+          "bufferHeight": 140,
+          "drawingBufferWidth": 140,
+          "drawingBufferHeight": 140,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 140,
+          "bufferHeight": 140,
+          "drawingBufferWidth": 140,
+          "drawingBufferHeight": 140,
+          "contextLost": false
+        }
+      ],
+      "runtimeErrors": []
+    },
+    {
+      "profile": "mobile",
+      "width": 390,
+      "height": 844,
+      "dpr": 1.5,
+      "actualDpr": 1.5,
+      "innerWidth": 390,
+      "innerHeight": 844,
+      "horizontalOverflow": false,
+      "canvasCount": 15,
+      "canvases": [
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 168,
+          "bufferHeight": 168,
+          "drawingBufferWidth": 168,
+          "drawingBufferHeight": 168,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 168,
+          "bufferHeight": 168,
+          "drawingBufferWidth": 168,
+          "drawingBufferHeight": 168,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 168,
+          "bufferHeight": 168,
+          "drawingBufferWidth": 168,
+          "drawingBufferHeight": 168,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 168,
+          "bufferHeight": 168,
+          "drawingBufferWidth": 168,
+          "drawingBufferHeight": 168,
+          "contextLost": false
+        }
+      ],
+      "runtimeErrors": []
+    },
+    {
+      "profile": "mobile",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "actualDpr": 2,
+      "innerWidth": 390,
+      "innerHeight": 844,
+      "horizontalOverflow": false,
+      "canvasCount": 15,
+      "canvases": [
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 224,
+          "bufferHeight": 224,
+          "drawingBufferWidth": 224,
+          "drawingBufferHeight": 224,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 224,
+          "bufferHeight": 224,
+          "drawingBufferWidth": 224,
+          "drawingBufferHeight": 224,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 224,
+          "bufferHeight": 224,
+          "drawingBufferWidth": 224,
+          "drawingBufferHeight": 224,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 224,
+          "bufferHeight": 224,
+          "drawingBufferWidth": 224,
+          "drawingBufferHeight": 224,
+          "contextLost": false
+        }
+      ],
+      "runtimeErrors": []
+    },
+    {
+      "profile": "mobile",
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "actualDpr": 3,
+      "innerWidth": 390,
+      "innerHeight": 844,
+      "horizontalOverflow": false,
+      "canvasCount": 15,
+      "canvases": [
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 224,
+          "bufferHeight": 224,
+          "drawingBufferWidth": 224,
+          "drawingBufferHeight": 224,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 224,
+          "bufferHeight": 224,
+          "drawingBufferWidth": 224,
+          "drawingBufferHeight": 224,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 224,
+          "bufferHeight": 224,
+          "drawingBufferWidth": 224,
+          "drawingBufferHeight": 224,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 224,
+          "bufferHeight": 224,
+          "drawingBufferWidth": 224,
+          "drawingBufferHeight": 224,
+          "contextLost": false
+        }
+      ],
+      "runtimeErrors": []
+    },
+    {
+      "profile": "landscape",
+      "width": 844,
+      "height": 390,
+      "dpr": 2,
+      "actualDpr": 2,
+      "innerWidth": 862,
+      "innerHeight": 399,
+      "horizontalOverflow": true,
+      "canvasCount": 16,
+      "canvases": [
+        {
+          "cssWidth": 716,
+          "cssHeight": 390,
+          "bufferWidth": 1074,
+          "bufferHeight": 585,
+          "drawingBufferWidth": 1074,
+          "drawingBufferHeight": 585,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 224,
+          "bufferHeight": 224,
+          "drawingBufferWidth": 224,
+          "drawingBufferHeight": 224,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 224,
+          "bufferHeight": 224,
+          "drawingBufferWidth": 224,
+          "drawingBufferHeight": 224,
+          "contextLost": false
+        },
+        {
+          "cssWidth": 112,
+          "cssHeight": 112,
+          "bufferWidth": 224,
+          "bufferHeight": 224,
+          "drawingBufferWidth": 224,
+          "drawingBufferHeight": 224,
+          "contextLost": false
+        }
+      ],
+      "runtimeErrors": []
+    }
+  ]
+}

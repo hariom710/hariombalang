@@ -70,3 +70,28 @@ Phase 13E: COMPLETE - Integrated verification, Chrome zoom 7 levels verified, OD
 - Heap Profiler retained-size/dominator analysis: DEFERRED - CDP protocol complexity; SUSPECTED_RETENTION classification maintained without confirmed leak
 - Force dependency upgrades: REJECTED - OD-21 no-loading-regression requirement
 - Production shared-renderer merge: REJECTED - requires explicit owner approval
+## 2026-12-24 — Execution-Only Implementation and Actual Measurements (HEAD c762b82)
+
+### Concrete source/config changes
+- `.github/workflows/ci.yml` created: npm ci, lint, unit tests, production build, required asset verification, `npm audit --audit-level=high`, Playwright browser regression, failure artifact upload. No deployment job.
+- `public/robots.txt` created (`User-agent: * / Allow: /`): fixes Lighthouse `robots-txt` 67 errors -> SEO 92 to 100 on desktop and mobile.
+- `index.html`: removed `<link rel="canonical" href="https://github.com/hariom710/hariombalang.git" />` (forbidden by AGENTS.md 27; no production URL established).
+- `scripts/heap-retention-analysis.mjs`: fixed ESLint parsing error (`formatBytes`), restoring 0 lint warnings.
+- `docs/Reports/Phase_13E_R1_Evidence/evidence-inventory.json`: repaired invalid JSON (`new Date().toISOString()`, `+195`, `-939`).
+- New authorized measurement scripts: `scripts/od21-startup-latency.cjs`, `scripts/lighthouse-measure.cjs`, `scripts/verify-dpr.cjs`, `scripts/verify-browser-zoom.cjs`, `scripts/verify-browser-zoom-native.cjs`.
+
+### Actual executed measurements
+- **OD-21 startup latency** (`docs/Reports/od21-startup-latency.json`): isolated baseline `0ab516b` built from `git archive` and served on port 4201; current build on 4202; 5 matched observations per build/profile/cache (40 total). Median deltas (current - baseline): desktop cold FCP -72 ms, 3D first frame -74.3 ms; desktop warm FCP +4 ms, 3D +20 ms; mobile cold FCP +24 ms, 3D +22.1 ms; mobile warm FCP -8 ms, 3D -15 ms. Only entry JS chunk differs (+248 B); 5 of 6 JS chunks byte-identical. **NO_DEMONSTRATED_REGRESSION**. Note: earlier `scripts/od21-comparison.cjs` "+36,716 B" was a script bug (actual total JS delta +2,248 B).
+- **Lighthouse 13.9.1** (`docs/Reports/lighthouse-results.json`): 3 observations/profile against `vite preview`. Desktop median: Performance 68, Accessibility 100, Best Practices 100, SEO 100, FCP 792 ms, LCP 792 ms, CLS 0, TBT 1004 ms. Mobile median: Performance 36, Accessibility 95, Best Practices 100, SEO 100, FCP 5671 ms, LCP 5671 ms, CLS 0, TBT 1371 ms. **Targets Performance >=90 and TBT <=200 ms NOT MET**; driven by Three.js/vendor/motion script evaluation (~2.8 s) and 17 MB asset load at startup. No animations were degraded to chase scores.
+- **DPR verification** (`docs/Reports/dpr-verification.json`): DPR 1.25, 1.5, 2, 3 on desktop (1366x768), mobile (390x844), landscape (844x390 @2). All actual DPR values applied; canvas drawing buffers scale correctly; 0 runtime errors; no settled horizontal overflow. R3F DPR cap [1,2] preserved (existing policy).
+- **Genuine Chrome zoom**: **BLOCKED** (`docs/Reports/browser-zoom-verification.json`). Extension loading blocked in Chrome 159 automated context; OS SendKeys could not focus a Chrome window; headless zoom preferences ignored. Prior `document.body.style.zoom` results are CSS zoom ONLY and must not be classified as genuine browser zoom. Manual procedure documented.
+- **Heap retention reconciliation** (`docs/Reports/heap-retention-reconciliation.json`): ~8 MB = whole-heap `usedSize` natural track with `postGcRetained: null` at cycle 20 (unmatched GC); +8,124 B = selective constructor/retained-size diff with no raw snapshot artifacts in repository. Different units and methodology; **INCONCLUSIVE** for retained-reference claims; SUSPECTED_RETENTION maintained.
+- **Accessibility**: Lighthouse mobile `color-contrast` finding verified as instrumentation artifact via Playwright computed styles (foreground rgb(199,191,234) on rgb(7,10,19), ~11.8:1 contrast). No color change made.
+
+### Verification
+- `npm run lint`: PASS (0 warnings)
+- `npm run test:unit`: PASS (44/44)
+- `npx playwright test --workers=1 --retries=0`: PASS (133/133)
+- `npm run build`: PASS (1079 modules, 2.81s)
+- All 31 animation families, 13 technology balls, dark-only design, original assets, contact form isolation preserved.
+- No production deployment.
