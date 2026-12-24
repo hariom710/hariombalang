@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-24T00:00:00.000Z",
+  "candidates": [
+    {
+      "id": "P19P-C01",
+      "problem": "Google Fonts stylesheet is render-blocking in head (Lighthouse mobile networkEndTime 1430 ms over slow 4G)",
+      "proposed": "Load Poppins stylesheet non-blocking via media=print onload=this.media='all' with noscript fallback",
+      "changedFiles": ["index.html (temporarily)"],
+      "baseline": "Desktop FCP 792 ms / Perf 68; Mobile FCP 5671 ms / Perf 36 / TBT 1371 ms (medians)",
+      "candidate": "Desktop FCP 670 ms / Perf 68; Mobile FCP 6167 ms / Perf 33 / TBT 1590 ms (single run)",
+      "visualParity": "FOUT risk (font swap timing changed)",
+      "functionalParity": "PASS",
+      "animationParity": "PASS",
+      "decision": "REJECTED",
+      "reason": "Mobile FCP and Performance regressed in focused measurement; no reliable win; introduced font-swap visual risk. Reverted."
+    },
+    {
+      "id": "P19P-C02",
+      "problem": "Hero background uses 930,529 B PNG while 328,932 B visually equivalent WebP already exists in repository (public/assets/herobg.webp)",
+      "proposed": "Point tailwind backgroundImage hero-pattern to /assets/herobg.webp; original PNG preserved",
+      "changedFiles": ["tailwind.config.js"],
+      "baseline": "930,529 B hero PNG; mobile total startup 1.43 MB unthrottled",
+      "candidate": "328,932 B hero WebP (-601,597 B / -64.7%); identical 2880x1566 dimensions; mean absolute RGB channel diff 0.55/255 (max 23)",
+      "visualParity": "VERIFIED (pixel comparison via sharp)",
+      "functionalParity": "PASS",
+      "animationParity": "PASS",
+      "decision": "ACCEPTED",
+      "reason": "Objective 601 KB transfer reduction on mobile and desktop with strong visual equivalence; original asset preserved; zero animation impact."
+    },
+    {
+      "id": "P19P-C03",
+      "problem": "ComputersCanvas initialized isMobile=false, mounting then unmounting a desktop WebGL context on mobile startup (16 context creations instead of 15)",
+      "proposed": "Initialize useState lazily from window.matchMedia('(max-width: 768px)').matches; keep change listener and OD-19 visibility policy",
+      "changedFiles": ["src/components/canvas/Computers.jsx"],
+      "baseline": "Mobile 16 WebGL context creations (one wasted); Lighthouse mobile median Perf 36 / FCP 5671 ms / TBT 1371 ms",
+      "candidate": "Mobile 15 WebGL context creations (verified via init-script hook); desktop unchanged at 16; 3-run median mobile Perf 40 / FCP 5507 ms / TBT 1167 ms",
+      "visualParity": "VERIFIED (no visual change; OD-19 policy unchanged)",
+      "functionalParity": "PASS",
+      "animationParity": "PASS",
+      "decision": "ACCEPTED",
+      "reason": "Eliminates genuine duplicate initialization on mobile; measurable mobile FCP/TBT improvement with no quality or animation reduction."
+    },
+    {
+      "id": "P19P-C04",
+      "problem": "Hypothesis: <Preload all /> in ComputersCanvas causes a ~1.1 s desktop startup long task via eager shader compilation",
+      "proposed": "Remove <Preload all /> and rely on lazy shader compilation",
+      "changedFiles": ["src/components/canvas/Computers.jsx (temporarily)"],
+      "baseline": "Desktop median Perf 68 / FCP 779 ms / TBT 1036 ms (with C02+C03)",
+      "candidate": "Desktop Perf 67 / FCP 840 ms / TBT 1143 ms (single run)",
+      "visualParity": "Risk of shader-compile stutter on first OrbitControls interaction",
+      "functionalParity": "PASS",
+      "animationParity": "RISK",
+      "decision": "REJECTED",
+      "reason": "No measured benefit; FCP and TBT worse; risks first-interaction stutter. Reverted."
+    },
+    {
+      "id": "P19P-C05",
+      "problem": "Extension: deferring offscreen canvas mounting would cut startup WebGL contexts",
+      "proposed": "Lazy mount BallCanvas/EarthCanvas/StarsCanvas",
+      "changedFiles": [],
+      "baseline": "16 desktop / 15 mobile canvases asserted at startup by 133/133 e2e tests",
+      "candidate": "Not implemented",
+      "visualParity": "N/A",
+      "functionalParity": "FAIL (breaks smoke.spec.js, responsive.spec.js, live-responsive.spec.js, animations.spec.js, browser-security.spec.js)",
+      "animationParity": "N/A",
+      "decision": "REJECTED_BEFORE_IMPLEMENTATION",
+      "reason": "Violates established canvas-lifecycle architecture and existing regression assertions; existing useNearViewport already defers texture/model work."
+    }
+  ]
+}

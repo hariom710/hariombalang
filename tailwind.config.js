@@ -50,7 +50,7 @@ module.exports = {
         nav: "820px",
       },
       backgroundImage: {
-        "hero-pattern": "url('/src/assets/herobg.png')",
+        "hero-pattern": "url('/assets/herobg.webp')",
       },
       animation: {
         "spin-slow": "spin 3s linear infinite",

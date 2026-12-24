@@ -1,0 +1,910 @@
+{
+  "url": "http://localhost:4211/",
+  "generatedAt": "2026-12-24T05:34:47.370Z",
+  "profiles": {
+    "desktop": {
+      "profile": "desktop",
+      "marks": {
+        "fcp": 1384,
+        "lcp": 1384
+      },
+      "longTasks": [
+        {
+          "start": 527.4,
+          "dur": 87,
+          "name": "self",
+          "attribution": [
+            "unknown"
+          ]
+        },
+        {
+          "start": 618.2,
+          "dur": 91,
+          "name": "self",
+          "attribution": [
+            "unknown"
+          ]
+        },
+        {
+          "start": 721.7,
+          "dur": 272,
+          "name": "self",
+          "attribution": [
+            "unknown"
+          ]
+        },
+        {
+          "start": 1023,
+          "dur": 54,
+          "name": "self",
+          "attribution": [
+            "unknown"
+          ]
+        },
+        {
+          "start": 1137.1,
+          "dur": 440,
+          "name": "self",
+          "attribution": [
+            "unknown"
+          ]
+        },
+        {
+          "start": 1600.8,
+          "dur": 339,
+          "name": "self",
+          "attribution": [
+            "unknown"
+          ]
+        },
+        {
+          "start": 2012.1,
+          "dur": 101,
+          "name": "self",
+          "attribution": [
+            "unknown"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "name": "fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap",
+          "initiator": "link",
+          "start": 174.9,
+          "end": 524,
+          "duration": 349.1,
+          "transferSize": 881,
+          "encodedBodySize": 581,
+          "decodedBodySize": 7272
+        },
+        {
+          "name": "assets/index-DbzId-UB.js",
+          "initiator": "script",
+          "start": 175.6,
+          "end": 259.8,
+          "duration": 84.2,
+          "transferSize": 35504,
+          "encodedBodySize": 35204,
+          "decodedBodySize": 101792
+        },
+        {
+          "name": "assets/rolldown-runtime-Dd404Og2.js",
+          "initiator": "other",
+          "start": 175.8,
+          "end": 247.6,
+          "duration": 71.8,
+          "transferSize": 878,
+          "encodedBodySize": 578,
+          "decodedBodySize": 1053
+        },
+        {
+          "name": "assets/vendor-Ysn8LwUg.js",
+          "initiator": "other",
+          "start": 175.9,
+          "end": 275.8,
+          "duration": 99.9,
+          "transferSize": 80003,
+          "encodedBodySize": 79703,
+          "decodedBodySize": 254204
+        },
+        {
+          "name": "assets/motion--4TosrR-.js",
+          "initiator": "other",
+          "start": 176,
+          "end": 263.2,
+          "duration": 87.2,
+          "transferSize": 39018,
+          "encodedBodySize": 38718,
+          "decodedBodySize": 120512
+        },
+        {
+          "name": "assets/three-Dr5Q3jIs.js",
+          "initiator": "other",
+          "start": 176.2,
+          "end": 316.7,
+          "duration": 140.5,
+          "transferSize": 261272,
+          "encodedBodySize": 260972,
+          "decodedBodySize": 976868
+        },
+        {
+          "name": "assets/index-Dii-b0Qn.css",
+          "initiator": "link",
+          "start": 176.3,
+          "end": 251.8,
+          "duration": 75.5,
+          "transferSize": 8675,
+          "encodedBodySize": 8375,
+          "decodedBodySize": 36468
+        },
+        {
+          "name": "assets/herobg.webp",
+          "initiator": "css",
+          "start": 684.8,
+          "end": 690,
+          "duration": 5.2,
+          "transferSize": 329232,
+          "encodedBodySize": 328932,
+          "decodedBodySize": 328932
+        },
+        {
+          "name": "assets/logo-CcJg_X-x.svg",
+          "initiator": "img",
+          "start": 705.2,
+          "end": 750.4,
+          "duration": 45.2,
+          "transferSize": 58893,
+          "encodedBodySize": 58593,
+          "decodedBodySize": 180064
+        },
+        {
+          "name": "assets/mobile-DOyYxxYf.png",
+          "initiator": "img",
+          "start": 993.9,
+          "end": 1006.3,
+          "duration": 12.4,
+          "transferSize": 22963,
+          "encodedBodySize": 22663,
+          "decodedBodySize": 22663
+        },
+        {
+          "name": "assets/web-08ko_qNY.png",
+          "initiator": "img",
+          "start": 994,
+          "end": 1005.7,
+          "duration": 11.7,
+          "transferSize": 59342,
+          "encodedBodySize": 59042,
+          "decodedBodySize": 59042
+        },
+        {
+          "name": "assets/backend-hTXvHAtb.png",
+          "initiator": "img",
+          "start": 994.1,
+          "end": 1007,
+          "duration": 12.9,
+          "transferSize": 29076,
+          "encodedBodySize": 28776,
+          "decodedBodySize": 28776
+        },
+        {
+          "name": "assets/creator-B3dXWOt8.png",
+          "initiator": "img",
+          "start": 994.2,
+          "end": 1007.2,
+          "duration": 13,
+          "transferSize": 22072,
+          "encodedBodySize": 21772,
+          "decodedBodySize": 21772
+        },
+        {
+          "name": "localhost:4211/logo.svg",
+          "initiator": "other",
+          "start": 1117.5,
+          "end": 1131.4,
+          "duration": 13.9,
+          "transferSize": 4103,
+          "encodedBodySize": 3803,
+          "decodedBodySize": 10637
+        },
+        {
+          "name": "desktop_pc/scene.gltf",
+          "initiator": "fetch",
+          "start": 1479.4,
+          "end": 1494.4,
+          "duration": 15,
+          "transferSize": 1787371,
+          "encodedBodySize": 1787071,
+          "decodedBodySize": 1787071
+        },
+        {
+          "name": "desktop_pc/scene.bin",
+          "initiator": "fetch",
+          "start": 2027.8,
+          "end": 2269.3,
+          "duration": 241.5,
+          "transferSize": 4282340,
+          "encodedBodySize": 4282040,
+          "decodedBodySize": 4282040
+        },
+        {
+          "name": "textures/Material_baseColor.jpeg",
+          "initiator": "fetch",
+          "start": 2075.3,
+          "end": 2233.9,
+          "duration": 158.6,
+          "transferSize": 2927479,
+          "encodedBodySize": 2927179,
+          "decodedBodySize": 2927179
+        },
+        {
+          "name": "textures/Material_metallicRoughness.png",
+          "initiator": "fetch",
+          "start": 2075.4,
+          "end": 2113.9,
+          "duration": 38.5,
+          "transferSize": 655220,
+          "encodedBodySize": 654920,
+          "decodedBodySize": 654920
+        },
+        {
+          "name": "textures/Material.074_baseColor.png",
+          "initiator": "fetch",
+          "start": 2075.7,
+          "end": 2110.7,
+          "duration": 35,
+          "transferSize": 563294,
+          "encodedBodySize": 562994,
+          "decodedBodySize": 562994
+        },
+        {
+          "name": "textures/Material.074_0_baseColor.png",
+          "initiator": "fetch",
+          "start": 2076.1,
+          "end": 2092.7,
+          "duration": 16.6,
+          "transferSize": 28722,
+          "encodedBodySize": 28422,
+          "decodedBodySize": 28422
+        },
+        {
+          "name": "textures/Material.074_1_baseColor.jpeg",
+          "initiator": "fetch",
+          "start": 2076.5,
+          "end": 2094.6,
+          "duration": 18.1,
+          "transferSize": 59178,
+          "encodedBodySize": 58878,
+          "decodedBodySize": 58878
+        },
+        {
+          "name": "textures/Material.074_2_baseColor.jpeg",
+          "initiator": "fetch",
+          "start": 2077.7,
+          "end": 2119.6,
+          "duration": 41.9,
+          "transferSize": 404203,
+          "encodedBodySize": 403903,
+          "decodedBodySize": 403903
+        },
+        {
+          "name": "textures/Material.074_3_baseColor.png",
+          "initiator": "fetch",
+          "start": 2078.1,
+          "end": 2111.8,
+          "duration": 33.7,
+          "transferSize": 104713,
+          "encodedBodySize": 104413,
+          "decodedBodySize": 104413
+        },
+        {
+          "name": "textures/Material.074_4_baseColor.png",
+          "initiator": "fetch",
+          "start": 2078.3,
+          "end": 2124.2,
+          "duration": 45.9,
+          "transferSize": 19768,
+          "encodedBodySize": 19468,
+          "decodedBodySize": 19468
+        },
+        {
+          "name": "textures/Material.074_4_emissive.png",
+          "initiator": "fetch",
+          "start": 2078.5,
+          "end": 2129.3,
+          "duration": 50.8,
+          "transferSize": 14781,
+          "encodedBodySize": 14481,
+          "decodedBodySize": 14481
+        },
+        {
+          "name": "textures/Material.023_baseColor.jpeg",
+          "initiator": "fetch",
+          "start": 2078.8,
+          "end": 2129.4,
+          "duration": 50.6,
+          "transferSize": 6732,
+          "encodedBodySize": 6432,
+          "decodedBodySize": 6432
+        },
+        {
+          "name": "textures/Material.024_baseColor.jpeg",
+          "initiator": "fetch",
+          "start": 2079,
+          "end": 2140.4,
+          "duration": 61.4,
+          "transferSize": 22920,
+          "encodedBodySize": 22620,
+          "decodedBodySize": 22620
+        },
+        {
+          "name": "textures/Material.074_5_baseColor.png",
+          "initiator": "fetch",
+          "start": 2079.3,
+          "end": 2145.8,
+          "duration": 66.5,
+          "transferSize": 213779,
+          "encodedBodySize": 213479,
+          "decodedBodySize": 213479
+        },
+        {
+          "name": "textures/Material.074_6_baseColor.png",
+          "initiator": "fetch",
+          "start": 2079.6,
+          "end": 2143.7,
+          "duration": 64.1,
+          "transferSize": 11712,
+          "encodedBodySize": 11412,
+          "decodedBodySize": 11412
+        },
+        {
+          "name": "textures/Material.074_7_baseColor.png",
+          "initiator": "fetch",
+          "start": 2079.7,
+          "end": 2144.3,
+          "duration": 64.6,
+          "transferSize": 92410,
+          "encodedBodySize": 92110,
+          "decodedBodySize": 92110
+        },
+        {
+          "name": "textures/Material.074_8_baseColor.png",
+          "initiator": "fetch",
+          "start": 2080.5,
+          "end": 2162.4,
+          "duration": 81.9,
+          "transferSize": 79989,
+          "encodedBodySize": 79689,
+          "decodedBodySize": 79689
+        },
+        {
+          "name": "textures/Material.074_9_baseColor.png",
+          "initiator": "fetch",
+          "start": 2080.8,
+          "end": 2156,
+          "duration": 75.2,
+          "transferSize": 14868,
+          "encodedBodySize": 14568,
+          "decodedBodySize": 14568
+        },
+        {
+          "name": "textures/Material.074_9_emissive.png",
+          "initiator": "fetch",
+          "start": 2080.9,
+          "end": 2166.4,
+          "duration": 85.5,
+          "transferSize": 11670,
+          "encodedBodySize": 11370,
+          "decodedBodySize": 11370
+        },
+        {
+          "name": "textures/Material.074_10_baseColor.jpeg",
+          "initiator": "fetch",
+          "start": 2081.1,
+          "end": 2168,
+          "duration": 86.9,
+          "transferSize": 18782,
+          "encodedBodySize": 18482,
+          "decodedBodySize": 18482
+        },
+        {
+          "name": "textures/Material.074_11_baseColor.png",
+          "initiator": "fetch",
+          "start": 2081.3,
+          "end": 2182.2,
+          "duration": 100.9,
+          "transferSize": 1212,
+          "encodedBodySize": 912,
+          "decodedBodySize": 912
+        },
+        {
+          "name": "textures/Material.074_12_baseColor.jpeg",
+          "initiator": "fetch",
+          "start": 2081.6,
+          "end": 2193.6,
+          "duration": 112,
+          "transferSize": 44530,
+          "encodedBodySize": 44230,
+          "decodedBodySize": 44230
+        },
+        {
+          "name": "textures/Material.074_13_baseColor.png",
+          "initiator": "fetch",
+          "start": 2081.7,
+          "end": 2195.3,
+          "duration": 113.6,
+          "transferSize": 237865,
+          "encodedBodySize": 237565,
+          "decodedBodySize": 237565
+        },
+        {
+          "name": "textures/Material.074_14_baseColor.png",
+          "initiator": "fetch",
+          "start": 2082,
+          "end": 2193.8,
+          "duration": 111.8,
+          "transferSize": 2146,
+          "encodedBodySize": 1846,
+          "decodedBodySize": 1846
+        },
+        {
+          "name": "textures/Material.074_15_baseColor.png",
+          "initiator": "fetch",
+          "start": 2082.3,
+          "end": 2201.8,
+          "duration": 119.5,
+          "transferSize": 104117,
+          "encodedBodySize": 103817,
+          "decodedBodySize": 103817
+        },
+        {
+          "name": "textures/Material.074_16_baseColor.png",
+          "initiator": "fetch",
+          "start": 2082.4,
+          "end": 2215.5,
+          "duration": 133.1,
+          "transferSize": 226052,
+          "encodedBodySize": 225752,
+          "decodedBodySize": 225752
+        },
+        {
+          "name": "textures/Material.074_17_baseColor.png",
+          "initiator": "fetch",
+          "start": 2082.7,
+          "end": 2222,
+          "duration": 139.3,
+          "transferSize": 311022,
+          "encodedBodySize": 310722,
+          "decodedBodySize": 310722
+        },
+        {
+          "name": "textures/Material.074_18_baseColor.png",
+          "initiator": "fetch",
+          "start": 2083.1,
+          "end": 2215.9,
+          "duration": 132.8,
+          "transferSize": 172021,
+          "encodedBodySize": 171721,
+          "decodedBodySize": 171721
+        },
+        {
+          "name": "textures/Material.074_18_emissive.png",
+          "initiator": "fetch",
+          "start": 2083.5,
+          "end": 2220.7,
+          "duration": 137.2,
+          "transferSize": 135138,
+          "encodedBodySize": 134838,
+          "decodedBodySize": 134838
+        },
+        {
+          "name": "textures/Material.074_19_baseColor.png",
+          "initiator": "fetch",
+          "start": 2083.9,
+          "end": 2235.7,
+          "duration": 151.8,
+          "transferSize": 24350,
+          "encodedBodySize": 24050,
+          "decodedBodySize": 24050
+        },
+        {
+          "name": "textures/Material.074_20_baseColor.png",
+          "initiator": "fetch",
+          "start": 2084.2,
+          "end": 2237.6,
+          "duration": 153.4,
+          "transferSize": 25447,
+          "encodedBodySize": 25147,
+          "decodedBodySize": 25147
+        },
+        {
+          "name": "textures/Material.074_21_baseColor.png",
+          "initiator": "fetch",
+          "start": 2084.5,
+          "end": 2262,
+          "duration": 177.5,
+          "transferSize": 170665,
+          "encodedBodySize": 170365,
+          "decodedBodySize": 170365
+        },
+        {
+          "name": "textures/Material.074_22_baseColor.png",
+          "initiator": "fetch",
+          "start": 2084.7,
+          "end": 2243,
+          "duration": 158.3,
+          "transferSize": 50643,
+          "encodedBodySize": 50343,
+          "decodedBodySize": 50343
+        },
+        {
+          "name": "textures/Material.074_23_baseColor.png",
+          "initiator": "fetch",
+          "start": 2084.9,
+          "end": 2272.2,
+          "duration": 187.3,
+          "transferSize": 170076,
+          "encodedBodySize": 169776,
+          "decodedBodySize": 169776
+        },
+        {
+          "name": "textures/Material.074_24_baseColor.png",
+          "initiator": "fetch",
+          "start": 2085,
+          "end": 2264.6,
+          "duration": 179.6,
+          "transferSize": 3787,
+          "encodedBodySize": 3487,
+          "decodedBodySize": 3487
+        },
+        {
+          "name": "textures/Material.074_24_emissive.png",
+          "initiator": "fetch",
+          "start": 2085.3,
+          "end": 2264.8,
+          "duration": 179.5,
+          "transferSize": 2825,
+          "encodedBodySize": 2525,
+          "decodedBodySize": 2525
+        },
+        {
+          "name": "textures/Material.074_25_baseColor.jpeg",
+          "initiator": "fetch",
+          "start": 2085.8,
+          "end": 2337.3,
+          "duration": 251.5,
+          "transferSize": 1732697,
+          "encodedBodySize": 1732397,
+          "decodedBodySize": 1732397
+        },
+        {
+          "name": "textures/Material.074_26_baseColor.png",
+          "initiator": "fetch",
+          "start": 2086.3,
+          "end": 2294.1,
+          "duration": 207.8,
+          "transferSize": 150997,
+          "encodedBodySize": 150697,
+          "decodedBodySize": 150697
+        },
+        {
+          "name": "textures/Material.074_27_baseColor.png",
+          "initiator": "fetch",
+          "start": 2086.8,
+          "end": 2295.1,
+          "duration": 208.3,
+          "transferSize": 153970,
+          "encodedBodySize": 153670,
+          "decodedBodySize": 153670
+        },
+        {
+          "name": "textures/Material.074_27_emissive.png",
+          "initiator": "fetch",
+          "start": 2087,
+          "end": 2294.3,
+          "duration": 207.3,
+          "transferSize": 131530,
+          "encodedBodySize": 131230,
+          "decodedBodySize": 131230
+        },
+        {
+          "name": "textures/Material.074_28_baseColor.png",
+          "initiator": "fetch",
+          "start": 2087.8,
+          "end": 2294.9,
+          "duration": 207.1,
+          "transferSize": 11348,
+          "encodedBodySize": 11048,
+          "decodedBodySize": 11048
+        },
+        {
+          "name": "textures/Material.074_29_baseColor.png",
+          "initiator": "fetch",
+          "start": 2088.1,
+          "end": 2293.4,
+          "duration": 205.3,
+          "transferSize": 11461,
+          "encodedBodySize": 11161,
+          "decodedBodySize": 11161
+        },
+        {
+          "name": "textures/Material.074_30_baseColor.png",
+          "initiator": "fetch",
+          "start": 2088.3,
+          "end": 2320.1,
+          "duration": 231.8,
+          "transferSize": 389094,
+          "encodedBodySize": 388794,
+          "decodedBodySize": 388794
+        },
+        {
+          "name": "textures/Material.074_31_baseColor.png",
+          "initiator": "fetch",
+          "start": 2088.5,
+          "end": 2308.9,
+          "duration": 220.4,
+          "transferSize": 11153,
+          "encodedBodySize": 10853,
+          "decodedBodySize": 10853
+        },
+        {
+          "name": "textures/Material.002_baseColor.png",
+          "initiator": "fetch",
+          "start": 2088.7,
+          "end": 2308.1,
+          "duration": 219.4,
+          "transferSize": 529,
+          "encodedBodySize": 229,
+          "decodedBodySize": 229
+        },
+        {
+          "name": "textures/Material.074_32_baseColor.jpeg",
+          "initiator": "fetch",
+          "start": 2089.3,
+          "end": 2309.5,
+          "duration": 220.2,
+          "transferSize": 2124,
+          "encodedBodySize": 1824,
+          "decodedBodySize": 1824
+        },
+        {
+          "name": "textures/Tasten_2_baseColor.jpeg",
+          "initiator": "fetch",
+          "start": 2089.6,
+          "end": 2311.1,
+          "duration": 221.5,
+          "transferSize": 21634,
+          "encodedBodySize": 21334,
+          "decodedBodySize": 21334
+        },
+        {
+          "name": "textures/Material.074_33_baseColor.png",
+          "initiator": "fetch",
+          "start": 2089.8,
+          "end": 2322.9,
+          "duration": 233.1,
+          "transferSize": 399,
+          "encodedBodySize": 99,
+          "decodedBodySize": 99
+        },
+        {
+          "name": "textures/Material.074_34_baseColor.jpeg",
+          "initiator": "fetch",
+          "start": 2090,
+          "end": 2329.6,
+          "duration": 239.6,
+          "transferSize": 98993,
+          "encodedBodySize": 98693,
+          "decodedBodySize": 98693
+        },
+        {
+          "name": "textures/Material.074_35_baseColor.png",
+          "initiator": "fetch",
+          "start": 2090.2,
+          "end": 2325.1,
+          "duration": 234.9,
+          "transferSize": 399,
+          "encodedBodySize": 99,
+          "decodedBodySize": 99
+        },
+        {
+          "name": "textures/Material.074_36_baseColor.jpeg",
+          "initiator": "fetch",
+          "start": 2090.3,
+          "end": 2326,
+          "duration": 235.7,
+          "transferSize": 48411,
+          "encodedBodySize": 48111,
+          "decodedBodySize": 48111
+        },
+        {
+          "name": "textures/Material.074_39_baseColor.jpeg",
+          "initiator": "fetch",
+          "start": 2090.9,
+          "end": 2339.6,
+          "duration": 248.7,
+          "transferSize": 40956,
+          "encodedBodySize": 40656,
+          "decodedBodySize": 40656
+        },
+        {
+          "name": "textures/Material.074_40_baseColor.png",
+          "initiator": "fetch",
+          "start": 2107.6,
+          "end": 2339.8,
+          "duration": 232.2,
+          "transferSize": 19600,
+          "encodedBodySize": 19300,
+          "decodedBodySize": 19300
+        }
+      ],
+      "canvasCount": 16,
+      "requestEvents": 74
+    },
+    "mobile": {
+      "profile": "mobile",
+      "marks": {
+        "fcp": 864,
+        "lcp": 864
+      },
+      "longTasks": [
+        {
+          "start": 357.6,
+          "dur": 73,
+          "name": "self",
+          "attribution": [
+            "unknown"
+          ]
+        },
+        {
+          "start": 432.2,
+          "dur": 99,
+          "name": "self",
+          "attribution": [
+            "unknown"
+          ]
+        },
+        {
+          "start": 533.8,
+          "dur": 237,
+          "name": "self",
+          "attribution": [
+            "unknown"
+          ]
+        },
+        {
+          "start": 872.7,
+          "dur": 351,
+          "name": "self",
+          "attribution": [
+            "unknown"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "name": "fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap",
+          "initiator": "link",
+          "start": 41.2,
+          "end": 353.8,
+          "duration": 312.6,
+          "transferSize": 881,
+          "encodedBodySize": 581,
+          "decodedBodySize": 7272
+        },
+        {
+          "name": "assets/index-DbzId-UB.js",
+          "initiator": "script",
+          "start": 41.7,
+          "end": 115.5,
+          "duration": 73.8,
+          "transferSize": 35504,
+          "encodedBodySize": 35204,
+          "decodedBodySize": 101792
+        },
+        {
+          "name": "assets/rolldown-runtime-Dd404Og2.js",
+          "initiator": "other",
+          "start": 41.8,
+          "end": 79.6,
+          "duration": 37.8,
+          "transferSize": 878,
+          "encodedBodySize": 578,
+          "decodedBodySize": 1053
+        },
+        {
+          "name": "assets/vendor-Ysn8LwUg.js",
+          "initiator": "other",
+          "start": 41.8,
+          "end": 135.2,
+          "duration": 93.4,
+          "transferSize": 80003,
+          "encodedBodySize": 79703,
+          "decodedBodySize": 254204
+        },
+        {
+          "name": "assets/motion--4TosrR-.js",
+          "initiator": "other",
+          "start": 41.9,
+          "end": 118.2,
+          "duration": 76.3,
+          "transferSize": 39018,
+          "encodedBodySize": 38718,
+          "decodedBodySize": 120512
+        },
+        {
+          "name": "assets/three-Dr5Q3jIs.js",
+          "initiator": "other",
+          "start": 42,
+          "end": 181.4,
+          "duration": 139.4,
+          "transferSize": 261272,
+          "encodedBodySize": 260972,
+          "decodedBodySize": 976868
+        },
+        {
+          "name": "assets/index-Dii-b0Qn.css",
+          "initiator": "link",
+          "start": 42.1,
+          "end": 97.9,
+          "duration": 55.8,
+          "transferSize": 8675,
+          "encodedBodySize": 8375,
+          "decodedBodySize": 36468
+        },
+        {
+          "name": "assets/herobg.webp",
+          "initiator": "css",
+          "start": 504.1,
+          "end": 512,
+          "duration": 7.9,
+          "transferSize": 329232,
+          "encodedBodySize": 328932,
+          "decodedBodySize": 328932
+        },
+        {
+          "name": "assets/logo-CcJg_X-x.svg",
+          "initiator": "img",
+          "start": 527.2,
+          "end": 545.6,
+          "duration": 18.4,
+          "transferSize": 58893,
+          "encodedBodySize": 58593,
+          "decodedBodySize": 180064
+        },
+        {
+          "name": "assets/mobile-DOyYxxYf.png",
+          "initiator": "img",
+          "start": 771.1,
+          "end": 776.5,
+          "duration": 5.4,
+          "transferSize": 22963,
+          "encodedBodySize": 22663,
+          "decodedBodySize": 22663
+        },
+        {
+          "name": "assets/web-08ko_qNY.png",
+          "initiator": "img",
+          "start": 771.2,
+          "end": 776.7,
+          "duration": 5.5,
+          "transferSize": 59342,
+          "encodedBodySize": 59042,
+          "decodedBodySize": 59042
+        },
+        {
+          "name": "localhost:4211/logo.svg",
+          "initiator": "other",
+          "start": 822.1,
+          "end": 832.8,
+          "duration": 10.7,
+          "transferSize": 4103,
+          "encodedBodySize": 3803,
+          "decodedBodySize": 10637
+        }
+      ],
+      "canvasCount": 15,
+      "requestEvents": 18
+    }
+  }
+}

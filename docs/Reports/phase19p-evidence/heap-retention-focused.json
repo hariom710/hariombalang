@@ -1,0 +1,101 @@
+{
+  "url": "http://localhost:4205/",
+  "generatedAt": "2026-12-24T05:25:46.944Z",
+  "gcMethod": "CDP HeapProfiler.collectGarbage",
+  "metric": "Runtime.getHeapUsage.usedSize (whole V8 JS heap, bytes)",
+  "snapshotDirOutsideRepo": "C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase19p-heap",
+  "tracks": {
+    "breakpoint_crossing": {
+      "checkpoints": [
+        {
+          "label": 0,
+          "usedSize": 17916252,
+          "totalSize": 26677248,
+          "nodes": 1569,
+          "documents": 3,
+          "jsEventListeners": 814,
+          "canvases": 16,
+          "snapshotFile": "C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase19p-heap\\breakpoint_crossing_cycle0.heapsnapshot",
+          "snapshotBytes": 46539348
+        },
+        {
+          "label": 5,
+          "usedSize": 21391608,
+          "totalSize": 22818816,
+          "nodes": 1578,
+          "documents": 3,
+          "jsEventListeners": 684,
+          "canvases": 16
+        },
+        {
+          "label": 10,
+          "usedSize": 23833688,
+          "totalSize": 25178112,
+          "nodes": 1590,
+          "documents": 3,
+          "jsEventListeners": 684,
+          "canvases": 16
+        },
+        {
+          "label": 20,
+          "usedSize": 28996532,
+          "totalSize": 30683136,
+          "nodes": 1617,
+          "documents": 3,
+          "jsEventListeners": 684,
+          "canvases": 16,
+          "snapshotFile": "C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase19p-heap\\breakpoint_crossing_cycle20.heapsnapshot",
+          "snapshotBytes": 83669710
+        }
+      ],
+      "deltaBytes": 11080280
+    },
+    "control_no_remount": {
+      "checkpoints": [
+        {
+          "label": 0,
+          "usedSize": 16864140,
+          "totalSize": 19075072,
+          "nodes": 1564,
+          "documents": 3,
+          "jsEventListeners": 814,
+          "canvases": 16,
+          "snapshotFile": "C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase19p-heap\\control_no_remount_cycle0.heapsnapshot",
+          "snapshotBytes": 46590355
+        },
+        {
+          "label": 5,
+          "usedSize": 18338228,
+          "totalSize": 19673088,
+          "nodes": 1564,
+          "documents": 3,
+          "jsEventListeners": 827,
+          "canvases": 16
+        },
+        {
+          "label": 10,
+          "usedSize": 18499628,
+          "totalSize": 19673088,
+          "nodes": 1564,
+          "documents": 3,
+          "jsEventListeners": 827,
+          "canvases": 16
+        },
+        {
+          "label": 20,
+          "usedSize": 18773672,
+          "totalSize": 19410944,
+          "nodes": 1564,
+          "documents": 3,
+          "jsEventListeners": 827,
+          "canvases": 16,
+          "snapshotFile": "C:\\Users\\Hp\\AppData\\Local\\Temp\\opencode\\phase19p-heap\\control_no_remount_cycle20.heapsnapshot",
+          "snapshotBytes": 47363988
+        }
+      ],
+      "deltaBytes": 1909532
+    }
+  },
+  "classification": "SUSPECTED_RETENTION",
+  "conclusion": "Matched post-GC whole-heap delta: breakpoint-crossing 11080280 B vs control 1909532 B. Both measured with identical GC, duration and checkpoint schedule."
+}

@@ -34,7 +34,13 @@ const Computers = ({ isMobile }) => {
 }
 
 const ComputersCanvas = () => {
-  const [isMobile, setIsMobile] = useState(false);
+  // Initialize from matchMedia so mobile never mounts (then unmounts) a desktop
+  // WebGL context during startup; behavior and OD-19 visibility are unchanged.
+  const [isMobile, setIsMobile] = useState(() =>
+    typeof window !== 'undefined' && typeof window.matchMedia === 'function'
+      ? window.matchMedia('(max-width: 768px)').matches
+      : false
+  );
   const { onCreated } = useWebGLRecovery();
 
   useEffect(() => {

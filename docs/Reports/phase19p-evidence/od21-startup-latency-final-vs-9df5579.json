@@ -1,0 +1,1288 @@
+﻿{
+  "generatedAt": "2026-12-24T05:30:25.565Z",
+  "observations": 5,
+  "profiles": [
+    {
+      "name": "desktop",
+      "width": 1366,
+      "height": 768,
+      "dpr": 1,
+      "isMobile": false
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "isMobile": true
+    }
+  ],
+  "builds": {
+    "start_9df5579": {
+      "desktop_cold": {
+        "raw": [
+          {
+            "fcp": 1080,
+            "lcp": 1080,
+            "cls": 0.002403592345475322,
+            "dcl": 590.0999999996275,
+            "load": 591.4000000003725,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 1400.0999999996275,
+            "requestCount": 120,
+            "transferredBytes": 18556321,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 6,
+            "startupLongTaskMs": 827,
+            "heroReady": 677.8000000007451,
+            "typewriterReady": 1445.5,
+            "wallMs": 1885,
+            "profile": "desktop"
+          },
+          {
+            "fcp": 700,
+            "lcp": 700,
+            "cls": 0.0024059611934093704,
+            "dcl": 385.09999999962747,
+            "load": 386.59999999962747,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 1045.2999999988824,
+            "requestCount": 120,
+            "transferredBytes": 18556321,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 6,
+            "startupLongTaskMs": 647,
+            "heroReady": 468.7999999988824,
+            "typewriterReady": 1084.8999999985099,
+            "wallMs": 1515,
+            "profile": "desktop"
+          },
+          {
+            "fcp": 676,
+            "lcp": 676,
+            "cls": 0.0024228841619297623,
+            "dcl": 399.80000000074506,
+            "load": 402.2000000011176,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 1004.3000000007451,
+            "requestCount": 120,
+            "transferredBytes": 18556321,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 6,
+            "startupLongTaskMs": 593,
+            "heroReady": 476.40000000037253,
+            "typewriterReady": 1035.800000000745,
+            "wallMs": 1463,
+            "profile": "desktop"
+          },
+          {
+            "fcp": 724,
+            "lcp": 724,
+            "cls": 0.0024060983567482743,
+            "dcl": 414.5,
+            "load": 415.69999999925494,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 1039.0999999996275,
+            "requestCount": 120,
+            "transferredBytes": 18556321,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 5,
+            "startupLongTaskMs": 650,
+            "heroReady": 501.40000000037253,
+            "typewriterReady": 1123,
+            "wallMs": 1554,
+            "profile": "desktop"
+          },
+          {
+            "fcp": 696,
+            "lcp": 696,
+            "cls": 0.00240672856668378,
+            "dcl": 380.3999999985099,
+            "load": 381.3999999985099,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 996.1999999992549,
+            "requestCount": 120,
+            "transferredBytes": 18556321,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 5,
+            "startupLongTaskMs": 637,
+            "heroReady": 461.7999999988824,
+            "typewriterReady": 1074.199999999255,
+            "wallMs": 1510,
+            "profile": "desktop"
+          }
+        ],
+        "median": {
+          "fcp": 700,
+          "lcp": 700,
+          "cls": 0.0024060983567482743,
+          "heroReady": 476.40000000037253,
+          "typewriterReady": 1084.8999999985099,
+          "dcl": 399.80000000074506,
+          "load": 402.2000000011176,
+          "first3dFrameMs": 1039.0999999996275,
+          "requestCount": 120,
+          "transferredBytes": 18556321,
+          "startupJsBytes": 1454323,
+          "startupLongTaskMs": 647,
+          "startupLongTaskCount": 6
+        }
+      },
+      "desktop_warm": {
+        "raw": [
+          {
+            "fcp": 688,
+            "lcp": 688,
+            "cls": 0.0000034571267244065062,
+            "dcl": 370.19999999925494,
+            "load": 372.5,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 992,
+            "requestCount": 120,
+            "transferredBytes": 18556321,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 6,
+            "startupLongTaskMs": 652,
+            "heroReady": 453.40000000037253,
+            "typewriterReady": 1020.9000000003725,
+            "wallMs": 1453,
+            "profile": "desktop"
+          },
+          {
+            "fcp": 424,
+            "lcp": 424,
+            "cls": 0.002403592345475322,
+            "dcl": 110.60000000149012,
+            "load": 111.90000000037253,
+            "heroVisible": true,
+            "typewriterText": "Djan",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 755.7000000011176,
+            "requestCount": 120,
+            "transferredBytes": 18556321,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 6,
+            "startupLongTaskMs": 642,
+            "heroReady": 193.30000000074506,
+            "typewriterReady": 684.4000000003725,
+            "wallMs": 1210,
+            "profile": "desktop"
+          },
+          {
+            "fcp": 384,
+            "lcp": 384,
+            "cls": 0.000009781556009359278,
+            "dcl": 114,
+            "load": 115.40000000037253,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 681.0999999996275,
+            "requestCount": 120,
+            "transferredBytes": 18556321,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 5,
+            "startupLongTaskMs": 601,
+            "heroReady": 196.80000000074506,
+            "typewriterReady": 732.5,
+            "wallMs": 1159,
+            "profile": "desktop"
+          },
+          {
+            "fcp": 384,
+            "lcp": 384,
+            "cls": 0.000005473449612870471,
+            "dcl": 118.5,
+            "load": 119.69999999925494,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 671.8000000007451,
+            "requestCount": 120,
+            "transferredBytes": 18556321,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 6,
+            "startupLongTaskMs": 569,
+            "heroReady": 199.59999999962747,
+            "typewriterReady": 699.3000000007451,
+            "wallMs": 1124,
+            "profile": "desktop"
+          },
+          {
+            "fcp": 372,
+            "lcp": 372,
+            "cls": 0.000009070225625407744,
+            "dcl": 105.69999999925494,
+            "load": 106.79999999888241,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 656.7999999988824,
+            "requestCount": 120,
+            "transferredBytes": 18556321,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 5,
+            "startupLongTaskMs": 589,
+            "heroReady": 185.69999999925494,
+            "typewriterReady": 709.1999999992549,
+            "wallMs": 1172,
+            "profile": "desktop"
+          }
+        ],
+        "median": {
+          "fcp": 384,
+          "lcp": 384,
+          "cls": 0.000009070225625407744,
+          "heroReady": 196.80000000074506,
+          "typewriterReady": 709.1999999992549,
+          "dcl": 114,
+          "load": 115.40000000037253,
+          "first3dFrameMs": 681.0999999996275,
+          "requestCount": 120,
+          "transferredBytes": 18556321,
+          "startupJsBytes": 1454323,
+          "startupLongTaskMs": 601,
+          "startupLongTaskCount": 6
+        }
+      },
+      "mobile_cold": {
+        "raw": [
+          {
+            "fcp": 756,
+            "lcp": 756,
+            "cls": 0,
+            "dcl": 433.5,
+            "load": 434.7000000011176,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 1023.0999999996275,
+            "requestCount": 12,
+            "transferredBytes": 2694551,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 4,
+            "startupLongTaskMs": 551,
+            "heroReady": 517.4000000003725,
+            "typewriterReady": 1089.800000000745,
+            "wallMs": 1508,
+            "profile": "mobile"
+          },
+          {
+            "fcp": 696,
+            "lcp": 696,
+            "cls": 0,
+            "dcl": 384.7999999988824,
+            "load": 386.09999999962747,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 1047.199999999255,
+            "requestCount": 12,
+            "transferredBytes": 2694551,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 5,
+            "startupLongTaskMs": 514,
+            "heroReady": 462.7999999988824,
+            "typewriterReady": 1010.6999999992549,
+            "wallMs": 1468,
+            "profile": "mobile"
+          },
+          {
+            "fcp": 760,
+            "lcp": 760,
+            "cls": 0,
+            "dcl": 435.09999999962747,
+            "load": 436.3999999985099,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 1024,
+            "requestCount": 12,
+            "transferredBytes": 2694551,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 4,
+            "startupLongTaskMs": 544,
+            "heroReady": 517,
+            "typewriterReady": 1096,
+            "wallMs": 1521,
+            "profile": "mobile"
+          },
+          {
+            "fcp": 672,
+            "lcp": 672,
+            "cls": 0,
+            "dcl": 357.7999999988824,
+            "load": 360.09999999962747,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 950.0999999996275,
+            "requestCount": 12,
+            "transferredBytes": 2694551,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 4,
+            "startupLongTaskMs": 563,
+            "heroReady": 440.8999999985099,
+            "typewriterReady": 1020.7999999988824,
+            "wallMs": 1443,
+            "profile": "mobile"
+          },
+          {
+            "fcp": 676,
+            "lcp": 676,
+            "cls": 0,
+            "dcl": 381.19999999925494,
+            "load": 382.30000000074506,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 1007.9000000003725,
+            "requestCount": 12,
+            "transferredBytes": 2694551,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 5,
+            "startupLongTaskMs": 498,
+            "heroReady": 455.90000000037253,
+            "typewriterReady": 973.4000000003725,
+            "wallMs": 1433,
+            "profile": "mobile"
+          }
+        ],
+        "median": {
+          "fcp": 696,
+          "lcp": 696,
+          "cls": 0,
+          "heroReady": 462.7999999988824,
+          "typewriterReady": 1020.7999999988824,
+          "dcl": 384.7999999988824,
+          "load": 386.09999999962747,
+          "first3dFrameMs": 1023.0999999996275,
+          "requestCount": 12,
+          "transferredBytes": 2694551,
+          "startupJsBytes": 1454323,
+          "startupLongTaskMs": 544,
+          "startupLongTaskCount": 4
+        }
+      },
+      "mobile_warm": {
+        "raw": [
+          {
+            "fcp": 780,
+            "lcp": 780,
+            "cls": 0,
+            "dcl": 460.7000000011176,
+            "load": 462,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 1133.4000000003725,
+            "requestCount": 12,
+            "transferredBytes": 2694551,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 4,
+            "startupLongTaskMs": 503,
+            "heroReady": 539.5,
+            "typewriterReady": 1098.7000000011176,
+            "wallMs": 1564,
+            "profile": "mobile"
+          },
+          {
+            "fcp": 384,
+            "lcp": 384,
+            "cls": 0,
+            "dcl": 117.70000000111759,
+            "load": 118.70000000111759,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 654.5,
+            "requestCount": 12,
+            "transferredBytes": 2694551,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 5,
+            "startupLongTaskMs": 498,
+            "heroReady": 195.10000000149012,
+            "typewriterReady": 677,
+            "wallMs": 1102,
+            "profile": "mobile"
+          },
+          {
+            "fcp": 384,
+            "lcp": 384,
+            "cls": 0,
+            "dcl": 114.59999999962747,
+            "load": 116,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 661.8000000007451,
+            "requestCount": 12,
+            "transferredBytes": 2694551,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 5,
+            "startupLongTaskMs": 509,
+            "heroReady": 198.7000000011176,
+            "typewriterReady": 684.3000000007451,
+            "wallMs": 1105,
+            "profile": "mobile"
+          },
+          {
+            "fcp": 392,
+            "lcp": 392,
+            "cls": 0,
+            "dcl": 127,
+            "load": 128.19999999925494,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 657,
+            "requestCount": 12,
+            "transferredBytes": 2694551,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 4,
+            "startupLongTaskMs": 489,
+            "heroReady": 208.40000000037253,
+            "typewriterReady": 688.2999999988824,
+            "wallMs": 1114,
+            "profile": "mobile"
+          },
+          {
+            "fcp": 380,
+            "lcp": 380,
+            "cls": 0,
+            "dcl": 115.5,
+            "load": 116.70000000111759,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 640.3000000007451,
+            "requestCount": 12,
+            "transferredBytes": 2694551,
+            "startupJsBytes": 1454323,
+            "startupLongTaskCount": 5,
+            "startupLongTaskMs": 496,
+            "heroReady": 195.59999999962747,
+            "typewriterReady": 664.7000000011176,
+            "wallMs": 1095,
+            "profile": "mobile"
+          }
+        ],
+        "median": {
+          "fcp": 384,
+          "lcp": 384,
+          "cls": 0,
+          "heroReady": 198.7000000011176,
+          "typewriterReady": 684.3000000007451,
+          "dcl": 117.70000000111759,
+          "load": 118.70000000111759,
+          "first3dFrameMs": 657,
+          "requestCount": 12,
+          "transferredBytes": 2694551,
+          "startupJsBytes": 1454323,
+          "startupLongTaskMs": 498,
+          "startupLongTaskCount": 5
+        }
+      }
+    },
+    "final_phase19p": {
+      "desktop_cold": {
+        "raw": [
+          {
+            "fcp": 744,
+            "lcp": 744,
+            "cls": 0.002403592345475322,
+            "dcl": 427.3999999985099,
+            "load": 428.69999999925494,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 1075.699999999255,
+            "requestCount": 120,
+            "transferredBytes": 17954586,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 6,
+            "startupLongTaskMs": 636,
+            "heroReady": 510.19999999925494,
+            "typewriterReady": 1118,
+            "wallMs": 1543,
+            "profile": "desktop"
+          },
+          {
+            "fcp": 692,
+            "lcp": 692,
+            "cls": 0.002362266176308524,
+            "dcl": 387.80000000074506,
+            "load": 389,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 1025.800000000745,
+            "requestCount": 120,
+            "transferredBytes": 17954586,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 6,
+            "startupLongTaskMs": 646,
+            "heroReady": 469.09999999962747,
+            "typewriterReady": 1082.5,
+            "wallMs": 1513,
+            "profile": "desktop"
+          },
+          {
+            "fcp": 732,
+            "lcp": 732,
+            "cls": 0.0024058789826323164,
+            "dcl": 418.40000000037253,
+            "load": 420,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 1069,
+            "requestCount": 120,
+            "transferredBytes": 17954586,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 6,
+            "startupLongTaskMs": 639,
+            "heroReady": 498.19999999925494,
+            "typewriterReady": 1116.7999999988824,
+            "wallMs": 1547,
+            "profile": "desktop"
+          },
+          {
+            "fcp": 728,
+            "lcp": 728,
+            "cls": 0.0024171784178069274,
+            "dcl": 413.90000000037253,
+            "load": 415.30000000074506,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 1071.5999999996275,
+            "requestCount": 120,
+            "transferredBytes": 17954586,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 6,
+            "startupLongTaskMs": 633,
+            "heroReady": 496.30000000074506,
+            "typewriterReady": 1114.300000000745,
+            "wallMs": 1539,
+            "profile": "desktop"
+          },
+          {
+            "fcp": 664,
+            "lcp": 664,
+            "cls": 0.002403592345475322,
+            "dcl": 356.09999999962747,
+            "load": 358.90000000037253,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 1003.0999999996275,
+            "requestCount": 120,
+            "transferredBytes": 17954586,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 6,
+            "startupLongTaskMs": 633,
+            "heroReady": 437.80000000074506,
+            "typewriterReady": 1033.5,
+            "wallMs": 1454,
+            "profile": "desktop"
+          }
+        ],
+        "median": {
+          "fcp": 728,
+          "lcp": 728,
+          "cls": 0.002403592345475322,
+          "heroReady": 496.30000000074506,
+          "typewriterReady": 1114.300000000745,
+          "dcl": 413.90000000037253,
+          "load": 415.30000000074506,
+          "first3dFrameMs": 1069,
+          "requestCount": 120,
+          "transferredBytes": 17954586,
+          "startupJsBytes": 1454429,
+          "startupLongTaskMs": 636,
+          "startupLongTaskCount": 6
+        }
+      },
+      "desktop_warm": {
+        "raw": [
+          {
+            "fcp": 740,
+            "lcp": 740,
+            "cls": 0.002031131993298609,
+            "dcl": 418.7999999988824,
+            "load": 420,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 1092.5,
+            "requestCount": 120,
+            "transferredBytes": 17954586,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 6,
+            "startupLongTaskMs": 648,
+            "heroReady": 499.69999999925494,
+            "typewriterReady": 1134.7999999988824,
+            "wallMs": 1567,
+            "profile": "desktop"
+          },
+          {
+            "fcp": 364,
+            "lcp": 364,
+            "cls": 0.0000027803379507608966,
+            "dcl": 113.59999999962747,
+            "load": 114.59999999962747,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 648.6999999992549,
+            "requestCount": 120,
+            "transferredBytes": 17954586,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 6,
+            "startupLongTaskMs": 569,
+            "heroReady": 192,
+            "typewriterReady": 676.3000000007451,
+            "wallMs": 1110,
+            "profile": "desktop"
+          },
+          {
+            "fcp": 376,
+            "lcp": 376,
+            "cls": 0,
+            "dcl": 114.59999999962747,
+            "load": 116,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 689.6999999992549,
+            "requestCount": 120,
+            "transferredBytes": 17954586,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 6,
+            "startupLongTaskMs": 586,
+            "heroReady": 195.5,
+            "typewriterReady": 719.5999999996275,
+            "wallMs": 1145,
+            "profile": "desktop"
+          },
+          {
+            "fcp": 384,
+            "lcp": 384,
+            "cls": 0,
+            "dcl": 126.70000000111759,
+            "load": 127.80000000074506,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 695.3000000007451,
+            "requestCount": 120,
+            "transferredBytes": 17954586,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 6,
+            "startupLongTaskMs": 583,
+            "heroReady": 207.90000000037253,
+            "typewriterReady": 726.3000000007451,
+            "wallMs": 1156,
+            "profile": "desktop"
+          },
+          {
+            "fcp": 376,
+            "lcp": 376,
+            "cls": 0.0000021479473580388105,
+            "dcl": 115.59999999962747,
+            "load": 116.80000000074506,
+            "heroVisible": true,
+            "typewriterText": "Dja",
+            "canvasCount": 16,
+            "webglContextsCreated": 16,
+            "first3dFrameMs": 679.5,
+            "requestCount": 120,
+            "transferredBytes": 17954586,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 6,
+            "startupLongTaskMs": 576,
+            "heroReady": 196.90000000037253,
+            "typewriterReady": 707.6999999992549,
+            "wallMs": 1143,
+            "profile": "desktop"
+          }
+        ],
+        "median": {
+          "fcp": 376,
+          "lcp": 376,
+          "cls": 0.0000021479473580388105,
+          "heroReady": 196.90000000037253,
+          "typewriterReady": 719.5999999996275,
+          "dcl": 115.59999999962747,
+          "load": 116.80000000074506,
+          "first3dFrameMs": 689.6999999992549,
+          "requestCount": 120,
+          "transferredBytes": 17954586,
+          "startupJsBytes": 1454429,
+          "startupLongTaskMs": 583,
+          "startupLongTaskCount": 6
+        }
+      },
+      "mobile_cold": {
+        "raw": [
+          {
+            "fcp": 768,
+            "lcp": 768,
+            "cls": 0,
+            "dcl": 442.59999999962747,
+            "load": 443.8999999985099,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 1095.5,
+            "requestCount": 12,
+            "transferredBytes": 2092816,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 5,
+            "startupLongTaskMs": 523,
+            "heroReady": 523.0999999996275,
+            "typewriterReady": 1059,
+            "wallMs": 1528,
+            "profile": "mobile"
+          },
+          {
+            "fcp": 744,
+            "lcp": 744,
+            "cls": 0,
+            "dcl": 401.59999999962747,
+            "load": 402.69999999925494,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 1044.699999999255,
+            "requestCount": 12,
+            "transferredBytes": 2092816,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 5,
+            "startupLongTaskMs": 584,
+            "heroReady": 479.2999999988824,
+            "typewriterReady": 1095.7999999988824,
+            "wallMs": 1528,
+            "profile": "mobile"
+          },
+          {
+            "fcp": 704,
+            "lcp": 704,
+            "cls": 0,
+            "dcl": 403,
+            "load": 404.2000000011176,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 954,
+            "requestCount": 12,
+            "transferredBytes": 2092816,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 5,
+            "startupLongTaskMs": 522,
+            "heroReady": 480.30000000074506,
+            "typewriterReady": 998.4000000003725,
+            "wallMs": 1437,
+            "profile": "mobile"
+          },
+          {
+            "fcp": 732,
+            "lcp": 732,
+            "cls": 0,
+            "dcl": 417.69999999925494,
+            "load": 419.09999999962747,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 999.0999999996275,
+            "requestCount": 12,
+            "transferredBytes": 2092816,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 4,
+            "startupLongTaskMs": 549,
+            "heroReady": 495.7999999988824,
+            "typewriterReady": 1067.699999999255,
+            "wallMs": 1494,
+            "profile": "mobile"
+          },
+          {
+            "fcp": 744,
+            "lcp": 744,
+            "cls": 0,
+            "dcl": 427.19999999925494,
+            "load": 428.59999999962747,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 1011,
+            "requestCount": 12,
+            "transferredBytes": 2092816,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 4,
+            "startupLongTaskMs": 551,
+            "heroReady": 507.59999999962747,
+            "typewriterReady": 1075,
+            "wallMs": 1500,
+            "profile": "mobile"
+          }
+        ],
+        "median": {
+          "fcp": 744,
+          "lcp": 744,
+          "cls": 0,
+          "heroReady": 495.7999999988824,
+          "typewriterReady": 1067.699999999255,
+          "dcl": 417.69999999925494,
+          "load": 419.09999999962747,
+          "first3dFrameMs": 1011,
+          "requestCount": 12,
+          "transferredBytes": 2092816,
+          "startupJsBytes": 1454429,
+          "startupLongTaskMs": 549,
+          "startupLongTaskCount": 5
+        }
+      },
+      "mobile_warm": {
+        "raw": [
+          {
+            "fcp": 768,
+            "lcp": 768,
+            "cls": 0,
+            "dcl": 438.7000000011176,
+            "load": 440.2000000011176,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 1118.300000000745,
+            "requestCount": 12,
+            "transferredBytes": 2092816,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 5,
+            "startupLongTaskMs": 530,
+            "heroReady": 520.5,
+            "typewriterReady": 1083.800000000745,
+            "wallMs": 1536,
+            "profile": "mobile"
+          },
+          {
+            "fcp": 388,
+            "lcp": 388,
+            "cls": 0,
+            "dcl": 118.09999999962747,
+            "load": 119.5,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 653.9000000003725,
+            "requestCount": 12,
+            "transferredBytes": 2092816,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 5,
+            "startupLongTaskMs": 500,
+            "heroReady": 197.69999999925494,
+            "typewriterReady": 677.5,
+            "wallMs": 1104,
+            "profile": "mobile"
+          },
+          {
+            "fcp": 396,
+            "lcp": 396,
+            "cls": 0,
+            "dcl": 119.19999999925494,
+            "load": 120.40000000037253,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 657.7999999988824,
+            "requestCount": 12,
+            "transferredBytes": 2092816,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 4,
+            "startupLongTaskMs": 505,
+            "heroReady": 201.2999999988824,
+            "typewriterReady": 687,
+            "wallMs": 1109,
+            "profile": "mobile"
+          },
+          {
+            "fcp": 392,
+            "lcp": 392,
+            "cls": 0,
+            "dcl": 114.30000000074506,
+            "load": 115.5,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 646.8000000007451,
+            "requestCount": 12,
+            "transferredBytes": 2092816,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 5,
+            "startupLongTaskMs": 495,
+            "heroReady": 195.40000000037253,
+            "typewriterReady": 669.5,
+            "wallMs": 1088,
+            "profile": "mobile"
+          },
+          {
+            "fcp": 364,
+            "lcp": 364,
+            "cls": 0,
+            "dcl": 104.29999999888241,
+            "load": 105.5,
+            "heroVisible": true,
+            "typewriterText": "Djang",
+            "canvasCount": 15,
+            "webglContextsCreated": 15,
+            "first3dFrameMs": 628.5,
+            "requestCount": 12,
+            "transferredBytes": 2092816,
+            "startupJsBytes": 1454429,
+            "startupLongTaskCount": 4,
+            "startupLongTaskMs": 432,
+            "heroReady": 179.59999999962747,
+            "typewriterReady": 651.2999999988824,
+            "wallMs": 1083,
+            "profile": "mobile"
+          }
+        ],
+        "median": {
+          "fcp": 392,
+          "lcp": 392,
+          "cls": 0,
+          "heroReady": 197.69999999925494,
+          "typewriterReady": 677.5,
+          "dcl": 118.09999999962747,
+          "load": 119.5,
+          "first3dFrameMs": 653.9000000003725,
+          "requestCount": 12,
+          "transferredBytes": 2092816,
+          "startupJsBytes": 1454429,
+          "startupLongTaskMs": 500,
+          "startupLongTaskCount": 5
+        }
+      }
+    }
+  },
+  "summary": {
+    "desktop_cold": {
+      "fcp": {
+        "baseline": 700,
+        "current": 728,
+        "delta": 28
+      },
+      "lcp": {
+        "baseline": 700,
+        "current": 728,
+        "delta": 28
+      },
+      "cls": {
+        "baseline": 0.0024060983567482743,
+        "current": 0.002403592345475322,
+        "delta": 0
+      },
+      "heroReady": {
+        "baseline": 476.40000000037253,
+        "current": 496.30000000074506,
+        "delta": 19.9
+      },
+      "typewriterReady": {
+        "baseline": 1084.8999999985099,
+        "current": 1114.300000000745,
+        "delta": 29.4
+      },
+      "dcl": {
+        "baseline": 399.80000000074506,
+        "current": 413.90000000037253,
+        "delta": 14.1
+      },
+      "load": {
+        "baseline": 402.2000000011176,
+        "current": 415.30000000074506,
+        "delta": 13.1
+      },
+      "first3dFrameMs": {
+        "baseline": 1039.0999999996275,
+        "current": 1069,
+        "delta": 29.9
+      },
+      "requestCount": {
+        "baseline": 120,
+        "current": 120,
+        "delta": 0
+      },
+      "transferredBytes": {
+        "baseline": 18556321,
+        "current": 17954586,
+        "delta": -601735
+      },
+      "startupJsBytes": {
+        "baseline": 1454323,
+        "current": 1454429,
+        "delta": 106
+      },
+      "startupLongTaskMs": {
+        "baseline": 647,
+        "current": 636,
+        "delta": -11
+      },
+      "startupLongTaskCount": {
+        "baseline": 6,
+        "current": 6,
+        "delta": 0
+      }
+    },
+    "desktop_warm": {
+      "fcp": {
+        "baseline": 384,
+        "current": 376,
+        "delta": -8
+      },
+      "lcp": {
+        "baseline": 384,
+        "current": 376,
+        "delta": -8
+      },
+      "cls": {
+        "baseline": 0.000009070225625407744,
+        "current": 0.0000021479473580388105,
+        "delta": 0
+      },
+      "heroReady": {
+        "baseline": 196.80000000074506,
+        "current": 196.90000000037253,
+        "delta": 0.1
+      },
+      "typewriterReady": {
+        "baseline": 709.1999999992549,
+        "current": 719.5999999996275,
+        "delta": 10.4
+      },
+      "dcl": {
+        "baseline": 114,
+        "current": 115.59999999962747,
+        "delta": 1.6
+      },
+      "load": {
+        "baseline": 115.40000000037253,
+        "current": 116.80000000074506,
+        "delta": 1.4
+      },
+      "first3dFrameMs": {
+        "baseline": 681.0999999996275,
+        "current": 689.6999999992549,
+        "delta": 8.6
+      },
+      "requestCount": {
+        "baseline": 120,
+        "current": 120,
+        "delta": 0
+      },
+      "transferredBytes": {
+        "baseline": 18556321,
+        "current": 17954586,
+        "delta": -601735
+      },
+      "startupJsBytes": {
+        "baseline": 1454323,
+        "current": 1454429,
+        "delta": 106
+      },
+      "startupLongTaskMs": {
+        "baseline": 601,
+        "current": 583,
+        "delta": -18
+      },
+      "startupLongTaskCount": {
+        "baseline": 6,
+        "current": 6,
+        "delta": 0
+      }
+    },
+    "mobile_cold": {
+      "fcp": {
+        "baseline": 696,
+        "current": 744,
+        "delta": 48
+      },
+      "lcp": {
+        "baseline": 696,
+        "current": 744,
+        "delta": 48
+      },
+      "cls": {
+        "baseline": 0,
+        "current": 0,
+        "delta": 0
+      },
+      "heroReady": {
+        "baseline": 462.7999999988824,
+        "current": 495.7999999988824,
+        "delta": 33
+      },
+      "typewriterReady": {
+        "baseline": 1020.7999999988824,
+        "current": 1067.699999999255,
+        "delta": 46.9
+      },
+      "dcl": {
+        "baseline": 384.7999999988824,
+        "current": 417.69999999925494,
+        "delta": 32.9
+      },
+      "load": {
+        "baseline": 386.09999999962747,
+        "current": 419.09999999962747,
+        "delta": 33
+      },
+      "first3dFrameMs": {
+        "baseline": 1023.0999999996275,
+        "current": 1011,
+        "delta": -12.1
+      },
+      "requestCount": {
+        "baseline": 12,
+        "current": 12,
+        "delta": 0
+      },
+      "transferredBytes": {
+        "baseline": 2694551,
+        "current": 2092816,
+        "delta": -601735
+      },
+      "startupJsBytes": {
+        "baseline": 1454323,
+        "current": 1454429,
+        "delta": 106
+      },
+      "startupLongTaskMs": {
+        "baseline": 544,
+        "current": 549,
+        "delta": 5
+      },
+      "startupLongTaskCount": {
+        "baseline": 4,
+        "current": 5,
+        "delta": 1
+      }
+    },
+    "mobile_warm": {
+      "fcp": {
+        "baseline": 384,
+        "current": 392,
+        "delta": 8
+      },
+      "lcp": {
+        "baseline": 384,
+        "current": 392,
+        "delta": 8
+      },
+      "cls": {
+        "baseline": 0,
+        "current": 0,
+        "delta": 0
+      },
+      "heroReady": {
+        "baseline": 198.7000000011176,
+        "current": 197.69999999925494,
+        "delta": -1
+      },
+      "typewriterReady": {
+        "baseline": 684.3000000007451,
+        "current": 677.5,
+        "delta": -6.8
+      },
+      "dcl": {
+        "baseline": 117.70000000111759,
+        "current": 118.09999999962747,
+        "delta": 0.4
+      },
+      "load": {
+        "baseline": 118.70000000111759,
+        "current": 119.5,
+        "delta": 0.8
+      },
+      "first3dFrameMs": {
+        "baseline": 657,
+        "current": 653.9000000003725,
+        "delta": -3.1
+      },
+      "requestCount": {
+        "baseline": 12,
+        "current": 12,
+        "delta": 0
+      },
+      "transferredBytes": {
+        "baseline": 2694551,
+        "current": 2092816,
+        "delta": -601735
+      },
+      "startupJsBytes": {
+        "baseline": 1454323,
+        "current": 1454429,
+        "delta": 106
+      },
+      "startupLongTaskMs": {
+        "baseline": 498,
+        "current": 500,
+        "delta": 2
+      },
+      "startupLongTaskCount": {
+        "baseline": 5,
+        "current": 5,
+        "delta": 0
+      }
+    }
+  }
+}

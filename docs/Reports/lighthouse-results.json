@@ -1,23 +1,23 @@
 {
   "url": "http://localhost:4205/",
-  "generatedAt": "2026-12-24T04:59:30.844Z",
+  "generatedAt": "2026-12-24T05:20:37.804Z",
   "observationsPerProfile": 3,
   "profiles": {
     "desktop": {
       "raw": [
         {
           "scores": {
-            "performance": 67,
+            "performance": 68,
             "accessibility": 100,
             "best-practices": 100,
             "seo": 100
           },
           "metrics": {
-            "first-contentful-paint": 792.36,
-            "largest-contentful-paint": 792.36,
+            "first-contentful-paint": 768.58,
+            "largest-contentful-paint": 768.58,
             "cumulative-layout-shift": 0.01,
-            "total-blocking-time": 1161.08,
-            "speed-index": 1820.18
+            "total-blocking-time": 1080.16,
+            "speed-index": 1657.74
           }
         },
         {
@@ -28,11 +28,11 @@
             "seo": 100
           },
           "metrics": {
-            "first-contentful-paint": 816.84,
-            "largest-contentful-paint": 816.84,
+            "first-contentful-paint": 782.01,
+            "largest-contentful-paint": 782.01,
             "cumulative-layout-shift": 0.01,
-            "total-blocking-time": 1004.02,
-            "speed-index": 1775.16
+            "total-blocking-time": 1036.47,
+            "speed-index": 1644.3
           }
         },
         {
@@ -43,11 +43,11 @@
             "seo": 100
           },
           "metrics": {
-            "first-contentful-paint": 783.85,
-            "largest-contentful-paint": 783.85,
+            "first-contentful-paint": 779.28,
+            "largest-contentful-paint": 779.28,
             "cumulative-layout-shift": 0.01,
-            "total-blocking-time": 986.08,
-            "speed-index": 1634.21
+            "total-blocking-time": 1025.11,
+            "speed-index": 1660.2
           }
         }
       ],
@@ -58,73 +58,73 @@
         "seo": 100
       },
       "medianMetrics": {
-        "first-contentful-paint": 792.36,
-        "largest-contentful-paint": 792.36,
+        "first-contentful-paint": 779.28,
+        "largest-contentful-paint": 779.28,
         "cumulative-layout-shift": 0.01,
-        "total-blocking-time": 1004.02,
-        "speed-index": 1775.16
+        "total-blocking-time": 1036.47,
+        "speed-index": 1657.74
       }
     },
     "mobile": {
       "raw": [
         {
           "scores": {
-            "performance": 36,
+            "performance": 40,
             "accessibility": 95,
             "best-practices": 100,
             "seo": 100
           },
           "metrics": {
-            "first-contentful-paint": 5671.03,
-            "largest-contentful-paint": 5671.03,
+            "first-contentful-paint": 5556.2,
+            "largest-contentful-paint": 5556.2,
             "cumulative-layout-shift": 0.01,
-            "total-blocking-time": 1414.22,
-            "speed-index": 9166
+            "total-blocking-time": 1136.95,
+            "speed-index": 7367
           }
         },
         {
           "scores": {
-            "performance": 36,
+            "performance": 40,
             "accessibility": 95,
             "best-practices": 100,
             "seo": 100
           },
           "metrics": {
-            "first-contentful-paint": 5599.24,
-            "largest-contentful-paint": 5599.24,
+            "first-contentful-paint": 5506.74,
+            "largest-contentful-paint": 5506.74,
             "cumulative-layout-shift": 0.01,
-            "total-blocking-time": 1371.02,
-            "speed-index": 9000
+            "total-blocking-time": 1166.07,
+            "speed-index": 7211
           }
         },
         {
           "scores": {
-            "performance": 35,
+            "performance": 39,
             "accessibility": 95,
             "best-practices": 100,
             "seo": 100
           },
           "metrics": {
-            "first-contentful-paint": 5716.94,
-            "largest-contentful-paint": 5716.94,
+            "first-contentful-paint": 5496.73,
+            "largest-contentful-paint": 5496.73,
             "cumulative-layout-shift": 0.01,
-            "total-blocking-time": 1450.77,
-            "speed-index": 9203
+            "total-blocking-time": 1236.74,
+            "speed-index": 7277
           }
         }
       ],
       "medianScores": {
-        "performance": 36,
+        "performance": 40,
         "accessibility": 95,
         "best-practices": 100,
         "seo": 100
       },
       "medianMetrics": {
-        "first-contentful-paint": 5671.03,
-        "largest-contentful-paint": 5671.03,
+        "first-contentful-paint": 5506.74,
+        "largest-contentful-paint": 5506.74,
         "cumulative-layout-shift": 0.01,
-        "total-blocking-time": 1414.22,
-        "speed-index": 9166
+        "total-blocking-time": 1166.07,
+        "speed-index": 7277
       }
     }
   }

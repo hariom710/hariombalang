@@ -95,3 +95,18 @@ Phase 13E: COMPLETE - Integrated verification, Chrome zoom 7 levels verified, OD
 - `npm run build`: PASS (1079 modules, 2.81s)
 - All 31 animation families, 13 technology balls, dark-only design, original assets, contact form isolation preserved.
 - No production deployment.
+
+## 2026-12-24 — Phase 19P Targeted Performance Optimization (from 9df5579)
+
+- Accepted P19P-C02: `tailwind.config.js` hero-pattern -> existing `/assets/herobg.webp` (328,932 B vs 930,529 B PNG, -601,597 B; identical 2880x1566, mean RGB diff 0.55/255; original PNG preserved)
+- Accepted P19P-C03: `src/components/canvas/Computers.jsx` lazy matchMedia initial state; mobile WebGL context creations 16 -> 15 (eliminates duplicate mount/unmount); OD-19 policy unchanged
+- Rejected P19P-C01 (non-blocking font CSS: mobile FCP regressed, FOUT risk) and P19P-C04 (remove Preload all: desktop FCP/TBT regressed, interaction stutter risk); both reverted
+- Rejected P19P-C05 (lazy canvas mounting: breaks 5 e2e specs and established canvas lifecycle)
+- Lighthouse 13.9.1 medians (3 runs/profile): desktop Perf 68->68, FCP 792->779 ms, TBT 1004->1036 ms (variance); mobile Perf 36->40, FCP 5671->5507 ms, TBT 1371->1167 ms (-14.9%). A11y 100/95, BP 100, SEO 100 unchanged. Targets >=90 Perf / <=200 ms TBT remain unmet.
+- Evidence: `docs/Reports/PHASE_19P_PERFORMANCE_OPTIMIZATION_REPORT.md`, `docs/Reports/phase19p-evidence/`
+- OD-21: no demonstrated regression vs 0ab516b and 9df5579 (deltas <=48 ms)
+- Corrected prior arithmetic: startup JS delta 1,454,075 -> 1,454,323 B = 248 B (not 2,248 B); DCL/load exist in raw evidence
+- Focused matched post-GC heap: breakpoint crossings +11,080,280 B vs control +1,909,532 B; SUSPECTED_RETENTION (WebGLBuffer/UniformLocation/Texture native wrappers via Promise/PropertyArray paths). Raw snapshots outside repo.
+- Landscape 844x390 DPR2 "overflow" and mobile color-contrast finding both verified as measurement artifacts (scrollbar width 18 px; white fallback background vs actual rgb(7,10,19) 11.8:1 contrast).
+- GitHub Actions CI run #5 for 9df5579: success (public API verified). `npm audit --audit-level=high`: 0 vulnerabilities.
+- No production deployment.
