@@ -1,7 +1,7 @@
 # Implementation Progress (Reconciled through Phase 02B)
 
-**Current Phase:** 12 — SEO Modernization  
-**Status:** Complete (removed .git canonical defect, added src/seo/metadata.js + branded 1200x630 public/og-image.png + public/robots.txt, synced Schema.org Person JSON-LD + optional VITE_SITE_URL canonical/sitemap + deploy-preview noindex guard in prerender.mjs & verify-build.mjs, Vitest 35/35, Playwright 32/32, AXE_VIOLATIONS_JSON=[], 0 npm vulns)  
+**Current Phase:** 13 — Hosting & CI/CD Hardening  
+**Status:** Complete (`netlify.toml` security headers + `Content-Security-Policy-Report-Only` without `unsafe-eval` + preview `VITE_NOINDEX="true"` + caching rules + `NODE_VERSION = "22"`, replaced legacy `gh-pages` / `harry-portfolio.git` deploy script with `scripts/deploy-guard.mjs`, added `x-build-commit` meta tag + `dist/build-info.json` provenance + `eval`/`new Function` build guard in `prerender.mjs` & `verify-build.mjs`, Vitest 38/38, Playwright 32/32, AXE_VIOLATIONS_JSON=[], ESLint 0/0, 0 npm vulns)  
 **Report Date:** Mon Dec 14 2026  
 **Active Worktree:** `C:\Users\Hp\.local\share\opencode\worktree\77bbfd\mighty-rocket`  
 **Original Repository:** `D:\projets\hariombalang` (untouched `main` at `8d21e6f`)  
@@ -66,7 +66,8 @@ Historical Phase 01B, 01C, and 02A completion reports previously written by Open
 - **Phase 10 (Professional Content & Case Studies):** Complete (`Problem`/`Architecture`/`Highlights` case studies in `Works.jsx`, 4-domain `skillCategories` matrix in `Tech.jsx`, certificate category badges, reverse-chronological `experiences`, verified `LeetCode` footer link replacing `facebook`->Instagram alias, copy typo fixes, `contentSchema.js` validator; `CONTENT-01..10` unverified discrepancies explicitly documented without fabrication; Vitest `30/30`, Playwright `32/32`, `AXE_VIOLATIONS_JSON=[]`, `lint 0/0`)
 - **Phase 11 (Accessibility & Contact Reliability):** Complete (replaced all 5 `alert()` dialogs in `Contact.jsx` with inline `<StatusBanner>` `role="alert"` / `role="status"` + per-field `aria-invalid`/`aria-describedby` + `autoComplete` + `10.39:1` AAA placeholders + live character counter; added `.animate-spin-slow` under `@media (prefers-reduced-motion: reduce)`; added RTL `contact-accessibility.test.tsx` & mobile `>= 44px` touch-target checks; Vitest `32/32`, Playwright `32/32`, `AXE_VIOLATIONS_JSON=[]`, `lint 0/0`)
 - **Phase 12 (SEO Modernization):** Complete (removed broken `.git` canonical URL, created `src/seo/metadata.js`, `public/og-image.png`, and `public/robots.txt`, synced Schema.org `Person` JSON-LD & `VITE_SITE_URL`-driven canonical/sitemap + preview `noindex` protection in `prerender.mjs` & `verify-build.mjs`, added `seo-metadata.test.ts` & raw HTML `AT-059` Playwright assertions; `Vitest 35/35`, `Playwright 32/32`, `AXE_VIOLATIONS_JSON=[]`, `lint 0/0`)
-- **Next Phase:** **Phase 13 — Hosting & CI/CD Hardening** (`netlify.toml` headers, CSP, caching rules, pinned Node build config, provenance/CI checks — without triggering production deploys)
+- **Phase 13 (Hosting & CI/CD Hardening):** Complete (created `netlify.toml` with security headers, eval-free `Content-Security-Policy-Report-Only`, caching rules, `NODE_VERSION = "22"` matching `.nvmrc`, and `deploy-preview`/`branch-deploy` `VITE_NOINDEX = "true"`; replaced `package.json` legacy `gh-pages` / `harry-portfolio.git` `"deploy"` script with `scripts/deploy-guard.mjs`; added `<meta name="x-build-commit">` + `dist/build-info.json` provenance in `scripts/prerender.mjs` and automated `eval`/`new Function` + provenance enforcement in `scripts/verify-build.mjs`; added `hosting-and-ci.test.ts`; `Vitest 38/38`, `Playwright 32/32`, `AXE_VIOLATIONS_JSON=[]`, `lint 0/0`, `0` npm audit vulnerabilities)
+- **Next Phase:** **Phase 14 — Final Quality Assurance** (final pre-release cross-cutting verification & evidence compilation; no production deploy without explicit owner approval)
 
 ---
 
