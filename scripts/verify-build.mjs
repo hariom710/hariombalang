@@ -10,7 +10,21 @@ export const validateDistArtifacts = (distDir) => {
   const errors = []
 
   if (!fs.existsSync(distDir)) {
-    return { ok: false, errors: [`Missing build output directory: ${distDir}`], metrics: null }
+    const buildInfoPath = path.join(distDir, 'build-info.json')
+  if (!fs.existsSync(buildInfoPath) || fs.statSync(buildInfoPath).size === 0) {
+    errors.push('Missing or empty dist/build-info.json provenance file')
+  } else {
+    try {
+      const buildInfo = JSON.parse(fs.readFileSync(buildInfoPath, 'utf8'))
+      if (!buildInfo.commit || !buildInfo.nodeVersion || !buildInfo.builtAt) {
+        errors.push('dist/build-info.json is missing required commit, nodeVersion, or builtAt fields')
+      }
+    } catch {
+      errors.push('dist/build-info.json contains invalid JSON')
+    }
+  }
+
+  return { ok: false, errors: [`Missing build output directory: ${distDir}`], metrics: null }
   }
 
   const indexPath = path.join(distDir, 'index.html')
@@ -43,6 +57,9 @@ export const validateDistArtifacts = (distDir) => {
     }
     if (!/<meta[^>]+property="og:image"/i.test(indexHtml)) {
       errors.push('dist/index.html is missing og:image metadata')
+    }
+    if (!/<meta[^>]+name="x-build-commit"[^>]+content="[^"]+"/i.test(indexHtml)) {
+      errors.push('dist/index.html is missing x-build-commit provenance metadata')
     }
     const jsonLdMatch = indexHtml.match(
       /<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/i,
@@ -99,6 +116,9 @@ export const validateDistArtifacts = (distDir) => {
         if (/https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?/i.test(content)) {
           errors.push(`Localhost URL detected in production bundle assets/${file}`)
         }
+        if (/\beval\s*\(/.test(content) || /\bnew\s+Function\s*\(/.test(content)) {
+          errors.push(`Forbidden eval() or new Function() detected in assets/${file}`)
+        }
       }
     }
   }
@@ -114,6 +134,20 @@ export const validateDistArtifacts = (distDir) => {
     const assetPath = path.join(distDir, relAsset)
     if (!fs.existsSync(assetPath) || fs.statSync(assetPath).size === 0) {
       errors.push(`Missing or empty static model asset in dist: ${relAsset}`)
+    }
+  }
+
+  const buildInfoPath = path.join(distDir, 'build-info.json')
+  if (!fs.existsSync(buildInfoPath) || fs.statSync(buildInfoPath).size === 0) {
+    errors.push('Missing or empty dist/build-info.json provenance file')
+  } else {
+    try {
+      const buildInfo = JSON.parse(fs.readFileSync(buildInfoPath, 'utf8'))
+      if (!buildInfo.commit || !buildInfo.nodeVersion || !buildInfo.builtAt) {
+        errors.push('dist/build-info.json is missing required commit, nodeVersion, or builtAt fields')
+      }
+    } catch {
+      errors.push('dist/build-info.json contains invalid JSON')
     }
   }
 

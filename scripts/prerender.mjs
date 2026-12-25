@@ -1,5 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
+import { execSync } from 'node:child_process'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { build } from 'vite'
 import {
@@ -14,6 +15,23 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const projectRoot = path.resolve(__dirname, '..')
 const distDir = path.join(projectRoot, 'dist')
 const ssrOutDir = path.join(projectRoot, '.ssr-temp')
+
+const resolveBuildCommit = () => {
+  const envSha = (process.env.COMMIT_REF || process.env.GITHUB_SHA || '').trim()
+  if (/^[0-9a-f]{7,40}$/i.test(envSha)) {
+    return envSha.slice(0, 12)
+  }
+  try {
+    const sha = execSync('git rev-parse --short=12 HEAD', {
+      cwd: projectRoot,
+      stdio: ['ignore', 'pipe', 'ignore'],
+      encoding: 'utf8',
+    }).trim()
+    return sha || 'unknown'
+  } catch {
+    return 'unknown'
+  }
+}
 
 const REQUIRED_PRERENDER_MARKERS = [
   'Hariom',
@@ -115,11 +133,34 @@ export const prerenderDistHtml = async () => {
       `<script type="application/ld+json">${jsonLdString}</script>`,
     )
 
+    const buildCommit = resolveBuildCommit()
+    const builtAt = new Date().toISOString()
+
+    html = html.replace(
+      '</head>',
+      `    <meta name="x-build-commit" content="${buildCommit}" />\n  </head>`,
+    )
+
     html = html.replace(
       rootPlaceholder,
       `<div id="root" data-prerendered="true" data-hydrated="false">${appHtml}</div>`,
     )
     fs.writeFileSync(indexHtmlPath, html, 'utf8')
+
+    fs.writeFileSync(
+      path.join(distDir, 'build-info.json'),
+      JSON.stringify(
+        {
+          commit: buildCommit,
+          nodeVersion: process.version,
+          allowIndexing,
+          builtAt,
+        },
+        null,
+        2,
+      ) + '\n',
+      'utf8',
+    )
 
     // Write policy-aware robots.txt and optional single-URL sitemap.xml
     fs.writeFileSync(

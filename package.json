@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "deploy": "vite build && gh-pages -b main -d dist --repo=https://github.com/hariom710/harry-portfolio.git",
+    "deploy": "node scripts/deploy-guard.mjs",
     "dev": "vite",
     "build": "vite build && node scripts/prerender.mjs",
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
