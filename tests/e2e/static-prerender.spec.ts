@@ -27,6 +27,14 @@ test.describe('Phase 05 Static Rendering Architecture (AT-058 / ADR-001)', () =>
     expect(html).not.toMatch(/<link[^>]+rel="canonical"[^>]+harry-portfolio\.git/i)
     expect(html).toContain('property="og:image"')
     expect(html).toContain('name="google-site-verification"')
+    expect(html).toMatch(/<meta[^>]+name="x-build-commit"[^>]+content="[^"]+"/i)
+
+    const buildInfoRes = await request.get('/build-info.json')
+    expect(buildInfoRes.status()).toBe(200)
+    const buildInfo = await buildInfoRes.json()
+    expect(buildInfo.commit).toBeTruthy()
+    expect(buildInfo.nodeVersion).toMatch(/^v\d+/)
+    expect(buildInfo.builtAt).toBeTruthy()
 
     const jsonLdMatch = html.match(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/i)
     expect(jsonLdMatch).not.toBeNull()

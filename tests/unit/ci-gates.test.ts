@@ -17,7 +17,7 @@ describe('Phase 02C CI quality gate helpers', () => {
     fs.mkdirSync(path.join(dir, 'planet'))
     fs.writeFileSync(
       path.join(dir, 'index.html'),
-      '<!doctype html><html><head><meta property="og:image" content="/og-image.png"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Hariom Balang"}</script></head><body><div id="root" data-prerendered="true" data-hydrated="false"><h1>Hariom</h1><h2>Overview.</h2><h2>Education.</h2><h2>Experience</h2><h2>Projects.</h2><h2>Certificates.</h2><h2>Contact.</h2></div><link rel="stylesheet" href="assets/index.css"><script src="assets/index.js"></script></body></html>',
+      '<!doctype html><html><head><meta property="og:image" content="/og-image.png"><meta name="x-build-commit" content="abc123def456" /><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Hariom Balang"}</script></head><body><div id="root" data-prerendered="true" data-hydrated="false"><h1>Hariom</h1><h2>Overview.</h2><h2>Education.</h2><h2>Experience</h2><h2>Projects.</h2><h2>Certificates.</h2><h2>Contact.</h2></div><link rel="stylesheet" href="assets/index.css"><script src="assets/index.js"></script></body></html>',
     )
     fs.writeFileSync(path.join(dir, 'assets', 'index.js'), 'console.log("ok");')
     fs.writeFileSync(path.join(dir, 'assets', 'index.css'), 'body{margin:0}')
@@ -25,6 +25,10 @@ describe('Phase 02C CI quality gate helpers', () => {
     fs.writeFileSync(path.join(dir, 'planet', 'scene.glb'), 'glTF')
     fs.writeFileSync(path.join(dir, 'og-image.png'), 'PNG')
     fs.writeFileSync(path.join(dir, 'robots.txt'), 'User-agent: *\nAllow: /\n')
+    fs.writeFileSync(
+      path.join(dir, 'build-info.json'),
+      JSON.stringify({ commit: 'abc123def456', nodeVersion: 'v22.0.0', allowIndexing: true, builtAt: '2026-12-25T00:00:00Z' }),
+    )
     return dir
   }
 
@@ -45,14 +49,17 @@ describe('Phase 02C CI quality gate helpers', () => {
 
     fs.writeFileSync(
       path.join(validDir, 'assets', 'index.js'),
-      'globalThis.Suspense=function(){};fetch("http://127.0.0.1:4174");',
+      'globalThis.Suspense=function(){};fetch("http://127.0.0.1:4174");eval("1");',
     )
     fs.rmSync(path.join(validDir, 'planet', 'scene.glb'))
+    fs.rmSync(path.join(validDir, 'build-info.json'))
 
     const badResult = validateDistArtifacts(validDir)
     expect(badResult.ok).toBe(false)
     expect(badResult.errors.some((e) => e.includes('globalThis.Suspense'))).toBe(true)
     expect(badResult.errors.some((e) => e.includes('Localhost URL'))).toBe(true)
+    expect(badResult.errors.some((e) => e.includes('eval()'))).toBe(true)
+    expect(badResult.errors.some((e) => e.includes('build-info.json'))).toBe(true)
     expect(badResult.errors.some((e) => e.includes('planet'))).toBe(true)
   })
 
